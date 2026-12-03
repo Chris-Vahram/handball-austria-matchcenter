@@ -3,7 +3,7 @@
 ## MODIFIED Requirements
 
 ### Requirement: Allowlisted sources only
-The importer SHALL fetch only URLs on host `oehb-handball.liga.nu` that belong to the configured championships of season 26/27 (ÖHB, WHV, NÖHV, HVB, OÖHV, SHV, StHV, KHV, THV, VHV, ÖMS 2027, International 2026/27): their `leaguePage`, `groupsGroupingPage`, and for every discovered group its group page, Spielplan (Gesamt), reports, player and group statistics, and `courtInfo`. Any other URL MUST be rejected before a request is made.
+The importer SHALL fetch only URLs on host `oehb-handball.liga.nu` that belong to the configured championships of season 26/27 (ÖHB, WHV, NÖHV, HVB, OÖHV, SHV, StHV, KHV, THV, VHV, ÖMS 2027, International 2026/27) plus the finished championship ÖMS 2026: their `leaguePage`, `groupsGroupingPage`, and for every discovered group its group page, Spielplan (Gesamt), reports, player and group statistics, and `courtInfo`. Any other URL MUST be rejected before a request is made.
 
 #### Scenario: Unconfigured group rejected
 - **WHEN** an import is requested for a groupPage URL whose group was not discovered from a configured championship
@@ -14,7 +14,7 @@ The importer SHALL fetch only URLs on host `oehb-handball.liga.nu` that belong t
 - **THEN** the importer accepts it as an allowlisted source
 
 #### Scenario: Unconfigured championship rejected
-- **WHEN** a leaguePage URL for championship "ÖMS 2026" or any page with a login, club or person parameter is requested
+- **WHEN** a leaguePage URL for championship "ÖMS 2025" (not configured) or any page with a login, club or person parameter is requested
 - **THEN** the importer refuses without a network request
 
 ### Requirement: Operator-only, rate-limited fetching
@@ -84,8 +84,16 @@ An approved match report and a venue page SHALL be fetched only once; an unappro
 Groups whose source has no table or no statistics (tournament days, knockout cups) SHALL be imported with what exists (schedule, results, reports) and MUST NOT fail validation for the missing parts.
 
 #### Scenario: Minis tournament day
-- **WHEN** an OÖHV "gemischte Jugend Minis" group has a schedule but no table
-- **THEN** it is imported with matches only and the import succeeds
+- **WHEN** an OÖHV "gemischte Jugend Minis" tournament day (e.g. group 218746 "S2 - 08.11.2026") shows neither table nor schedule on nuLiga (checked 2026-12-01)
+- **THEN** it is imported with empty standings and matches, no statistics request is made, and the import succeeds
+
+#### Scenario: Participants list
+- **WHEN** a "Teilnehmer" group (e.g. OÖHV 218754) shows a table of teams with zero games and no schedule
+- **THEN** it is imported with its table and no matches
+
+#### Scenario: Source suddenly empty
+- **WHEN** a group with stored table or matches comes back with an empty page
+- **THEN** the group's import fails, its stored files stay unchanged and the failure names the group
 
 ### Requirement: Scheduled automated import
 A scheduled job SHALL run the import nightly, then schema validation, privacy checks and unit tests, and commit the changed data to `main` only if all pass. On failure it MUST keep the last valid data and report the failure in one open issue. A repository setting MUST be able to disable the job without a code change.

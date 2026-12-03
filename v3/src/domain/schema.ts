@@ -113,6 +113,49 @@ export const datasetSchema = z.object({
   venues: z.record(z.string(), venueSchema)
 }).strict();
 
+/*
+ * expand-v3-austria layout: snapshots/<slug>/group.json + reports/<meeting>.json, shared
+ * venues.json, index.json. Groups without a table or schedule (youth tournament days)
+ * have empty arrays, never missing fields.
+ */
+export const groupFileSchema = z.object({
+  /** Time the content last changed; unchanged groups keep it so their file stays byte-identical. */
+  source: z.object({ urls: z.array(z.url()).min(1), importedAt: z.iso.datetime() }).strict(),
+  standings: z.array(standingRowSchema),
+  matches: z.array(matchSchema),
+  stats: z.record(z.string(), z.array(statRowSchema)),
+  groupStats: z.object({ group: teamStatsSchema, teams: z.array(teamStatsSchema) }).strict().nullable()
+}).strict();
+
+export const venuesFileSchema = z.record(z.string(), venueSchema);
+
+export const indexEntrySchema = z.object({
+  slug: z.string().regex(/^[a-z0-9-]+$/),
+  championship: z.string().min(1),
+  verband: z.string().min(1),
+  heading: z.string().min(1),
+  grouping: z.string().nullable(),
+  /** Short name (phone): curated or nuLiga name without sponsor suffix. */
+  name: z.string().min(1),
+  /** Long name (desktop): curated or full nuLiga name. */
+  fullName: z.string().min(1),
+  nuligaName: z.string().min(1),
+  season: z.string().min(1),
+  phase: z.string().nullable(),
+  round: count,
+  rounds: count,
+  leader: z.string().nullable(),
+  teams: z.array(z.string().min(1)),
+  hasTable: z.boolean(),
+  hasStats: z.boolean(),
+  importedAt: z.iso.datetime(),
+  /** Last successful import run for this group (drives "Stand"/"veraltet"). */
+  checkedAt: z.iso.datetime()
+}).strict();
+export const indexFileSchema = z.array(indexEntrySchema);
+
+export type GroupFile = z.infer<typeof groupFileSchema>;
+export type IndexEntry = z.infer<typeof indexEntrySchema>;
 export type StandingRow = z.infer<typeof standingRowSchema>;
 export type Match = z.infer<typeof matchSchema>;
 export type Report = z.infer<typeof reportSchema>;

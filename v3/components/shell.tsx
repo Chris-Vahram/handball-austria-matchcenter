@@ -92,7 +92,7 @@ export function Footer({ id, importedAt, pdf = false }: { id?: CompetitionId; im
     <footer className="foot">
       {id && pdf && <a className="link-action pdf" href={`/${id}/druck`}>Tabelle &amp; Spielplan als PDF</a>}
       <span>
-        Quelle: {id ? <a href={sourceUrls.groupPage(id)} rel="noopener noreferrer">nuLiga ({COMPETITIONS[id].fullName})</a> : "nuLiga"}
+        Quelle: {id ? <a href={sourceUrls.groupPage(COMPETITIONS[id])} rel="noopener noreferrer">nuLiga ({COMPETITIONS[id].fullName})</a> : "nuLiga"}
         {id && importedAt && <> · Stand {formatStand(importedAt)}</>}.
         Unabhängiger Prototyp, kein Angebot von ÖHB oder nuLiga.
       </span>

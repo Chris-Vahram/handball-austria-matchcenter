@@ -24,6 +24,14 @@ function resultTables(html: string) {
   return parse(html).querySelectorAll("table.result-set");
 }
 
+/**
+ * nuLiga renders a group without table or schedule (youth tournament days, "Teilnehmer"
+ * lists) as an empty content area: #content-row2 present, no result-set table
+ * (fixtures minis-group.html, minis-schedule.html, 2026-12-01). Anything else without a
+ * table is treated as broken markup.
+ */
+const isEmptyGroupPage = (html: string) => !!parse(html).querySelector("#content-row2") && resultTables(html).length === 0;
+
 function headerIndex(table: HTMLElement) {
   const headers = table.querySelectorAll("th").map((th) => text(th));
   return (name: string) => {
@@ -36,6 +44,7 @@ function headerIndex(table: HTMLElement) {
 
 /** Standings from a groupPage (first result-set table). */
 export function parseStandings(html: string): StandingRow[] {
+  if (isEmptyGroupPage(html)) return [];
   const table = resultTables(html)[0];
   if (!table) throw new Error("Standings table not found");
   const col = headerIndex(table);
@@ -59,6 +68,7 @@ type RawMatch = Omit<Match, "round">;
 
 /** Full-season schedule from groupPage?displayTyp=vorrunde&displayDetail=meetings. */
 export function parseSchedule(html: string): RawMatch[] {
+  if (isEmptyGroupPage(html)) return [];
   const table = resultTables(html)[0];
   if (!table) throw new Error("Schedule table not found");
   const col = headerIndex(table);

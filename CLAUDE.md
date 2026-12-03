@@ -50,7 +50,7 @@ Next.js, React, TypeScript, Tailwind CSS, Zod, Vitest, Playwright (ADR-001). Com
 - Public-launch checklist remains intentionally open (placeholders, legal/privacy review, public domain) — do not treat as a coding TODO without Chris explicitly asking.
 
 ## Out of scope (do not add without explicit request)
-Automated/broad scraping, login-protected access, login/admin/result-entry, live score ingestion, English UI/dark mode, native app, push notifications, analytics, backend/database, productive nuLiga integration.
+Automated/broad scraping beyond the ADR-004 amendment 2026-12-01 (v3 nightly import of the 13 configured championships, kill switch `IMPORT_ENABLED`), login-protected access, login/admin/result-entry, live score ingestion, English UI/dark mode, native app, push notifications, analytics, backend/database, productive nuLiga integration.
 
 ## Cold-restart entry point
-See `continuations/v3-handoff-2026-11-07.md` (local, gitignored) for the current v3 state, decisions and next options. Older context: `continuations/v3-handoff-2026-11-05.md`, `continuations/sales-outreach-next-steps-2026-06-11.md`.
+See `continuations/v3-handoff-2026-11-23.md` (local, gitignored) for the current v3 state, decisions, next options and **section 0 "Beim Start wieder öffnen"** (no database exists; restart the v3 server on port 3030, check the port is free first). Project was fully closed 2026-11-23. Older context: `continuations/v3-handoff-2026-11-07.md`, `continuations/v3-handoff-2026-11-05.md`.

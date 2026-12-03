@@ -1,6 +1,7 @@
-import { datasetSchema, type Dataset, type Report } from "../domain/schema";
+import { createHash } from "node:crypto";
+import { groupFileSchema, reportSchema, venueSchema, type GroupFile, type Match, type Report, type StatRow, type Venue } from "../domain/schema";
 import { assignRounds } from "../lib/rounds";
-import { COMPETITIONS, STAT_KINDS, sourceUrls, type CompetitionId, type StatKind } from "./config";
+import { STAT_KINDS, sourceUrls, type GroupRef, type StatKind } from "./config";
 import { STAT_VALUE_HEADER, parseGroupStats, parseReport, parseSchedule, parseStandings, parseStats, parseVenue } from "./parse";
 
 /**
@@ -27,40 +28,82 @@ export function teamResolver(reports: Report[]) {
   };
 }
 
-/** Fetches and normalizes one competition. Throws instead of returning invalid data. */
-export async function importCompetition(id: CompetitionId, get: (url: string) => Promise<string>, now = new Date()): Promise<Dataset> {
-  const urls = [sourceUrls.groupPage(id), sourceUrls.schedule(id)];
-  const standings = parseStandings(await get(urls[0]));
-  const matches = assignRounds(parseSchedule(await get(urls[1])), standings.length);
+const normalize = (s: string) => s.normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim();
 
-  const reports: Dataset["reports"] = {};
+/** Suppression-list entry (ADR-005 removal on request): one-way hash, never the name itself. */
+export const removalHash = (name: string, team: string) =>
+  createHash("sha256").update(`${normalize(name)}|${normalize(team)}`).digest("hex");
+
+/** Drops removed players from a report: lineup rows go, timeline events stay without the name. */
+export function applyRemovalsToReport(report: Report, removed: Set<string>): Report {
+  if (!removed.size) return report;
+  const side = (s: "home" | "away") => ({ ...report[s], players: report[s].players.filter((p) => !removed.has(removalHash(p.name, report[s].name))) });
+  return {
+    ...report, home: side("home"), away: side("away"),
+    timeline: report.timeline.map((e) => (e.name && removed.has(removalHash(e.name, report[e.side].name)) ? { ...e, name: null } : e))
+  };
+}
+
+const applyRemovalsToStats = (stats: Record<string, StatRow[]>, removed: Set<string>) => !removed.size ? stats :
+  Object.fromEntries(Object.entries(stats).map(([k, rows]) => [k, rows.filter((r) => !removed.has(removalHash(r.name, r.team)))]));
+
+export interface StoredGroup { group: GroupFile; reports: Record<string, Report> }
+export interface GroupImport { group: GroupFile; reports: Record<string, Report>; venues: Record<string, Venue>; requests: number }
+
+/** Played results that drive the statistics pages; a change here is the only reason to refetch them. */
+const resultKey = (matches: Match[]) => JSON.stringify(matches.filter((m) => m.score).map((m) => [m.number, m.score, m.reportId]));
+const withoutTime = (g: GroupFile) => JSON.stringify({ ...g, source: { ...g.source, importedAt: "" } });
+
+/**
+ * Incremental import of one group (spec "Incremental import"): approved reports and known
+ * venues are never refetched, statistics only when results changed, and an unchanged group
+ * keeps its importedAt so its files stay byte-identical. Throws instead of returning invalid data.
+ */
+export async function importGroup(
+  ref: GroupRef, get: (url: string) => Promise<string>, stored: StoredGroup | null,
+  knownVenues: Set<string>, removed: Set<string>, now = new Date()
+): Promise<GroupImport> {
+  let requests = 0;
+  const fetch = (url: string) => { requests++; return get(url); };
+
+  const standings = parseStandings(await fetch(sourceUrls.groupPage(ref)));
+  const raw = parseSchedule(await fetch(sourceUrls.schedule(ref)));
+  const teamCount = standings.length || new Set(raw.flatMap((m) => [m.home, m.away])).size;
+  const matches = assignRounds(raw, teamCount);
+  // An empty page where data was stored before means nuLiga or the parser broke, not a real reset.
+  if ((stored?.group.standings.length && !standings.length) || (stored?.group.matches.length && !matches.length)) {
+    throw new Error("Source lost its table or schedule; keeping the stored data");
+  }
+
+  const reports: Record<string, Report> = {};
   for (const m of matches) {
     if (!m.reportId) continue;
-    const url = sourceUrls.report(id, m.reportId);
-    urls.push(url);
-    reports[m.reportId] = parseReport(await get(url), m.reportId);
+    const kept = stored?.reports[m.reportId];
+    reports[m.reportId] = kept?.approved ? kept : parseReport(await fetch(sourceUrls.report(ref, m.reportId)), m.reportId);
   }
 
-  // ADR-005 amendment 2026-11-06: youth competitions are imported like adult ones.
-  const stats: Dataset["stats"] = {};
-  const teamOf = teamResolver(Object.values(reports));
-  for (const kind of Object.keys(STAT_KINDS) as StatKind[]) {
-    const url = sourceUrls.stats(id, kind);
-    urls.push(url);
-    const rows = parseStats(await get(url), STAT_VALUE_HEADER[kind]);
-    stats[kind] = rows.map((row) => ({ ...row, team: teamOf(row, rows) }));
+  let stats = stored?.group.stats ?? {};
+  let groupStats = stored?.group.groupStats ?? null;
+  if (resultKey(matches) !== resultKey(stored?.group.matches ?? [])) {
+    stats = {};
+    const teamOf = teamResolver(Object.values(reports));
+    for (const kind of Object.keys(STAT_KINDS) as StatKind[]) {
+      const rows = parseStats(await fetch(sourceUrls.stats(ref, kind)), STAT_VALUE_HEADER[kind]);
+      stats[kind] = rows.map((row) => ({ ...row, team: teamOf(row, rows) }));
+    }
+    groupStats = parseGroupStats(await fetch(sourceUrls.groupStats(ref)));
   }
 
-  const groupStatsUrl = sourceUrls.groupStats(id);
-  urls.push(groupStatsUrl);
-  const groupStats = parseGroupStats(await get(groupStatsUrl));
-
-  const venues: Dataset["venues"] = {};
-  for (const venueId of [...new Set(matches.map((m) => m.venueId).filter((v): v is string => v !== null))].sort()) {
-    const url = sourceUrls.venue(id, venueId);
-    urls.push(url);
-    venues[venueId] = parseVenue(await get(url), venueId);
+  const venues: Record<string, Venue> = {};
+  for (const id of [...new Set(matches.map((m) => m.venueId).filter((v): v is string => v !== null && !knownVenues.has(v)))].sort()) {
+    venues[id] = venueSchema.parse(parseVenue(await fetch(sourceUrls.venue(ref, id)), id));
   }
 
-  return datasetSchema.parse({ competitionId: id, source: { urls, importedAt: now.toISOString() }, standings, matches, reports, stats, groupStats, venues });
+  const urls = [sourceUrls.groupPage(ref), sourceUrls.schedule(ref), ...Object.keys(reports).map((id) => sourceUrls.report(ref, id))];
+  if (Object.keys(stats).length) urls.push(...(Object.keys(STAT_KINDS) as StatKind[]).map((k) => sourceUrls.stats(ref, k)), sourceUrls.groupStats(ref));
+  const group = groupFileSchema.parse({ source: { urls, importedAt: now.toISOString() }, standings, matches, stats: applyRemovalsToStats(stats, removed), groupStats });
+  if (stored && withoutTime(stored.group) === withoutTime(group)) group.source.importedAt = stored.group.source.importedAt;
+
+  const cleanReports = Object.fromEntries(Object.entries(reports).map(([id, r]) => [id, reportSchema.parse(applyRemovalsToReport(r, removed))]));
+  return { group, reports: cleanReports, venues, requests };
 }
