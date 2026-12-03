@@ -37,6 +37,13 @@ The header search SHALL suggest at most 8 matching Bewerbe, teams and players af
 
 ## ADDED Requirements
 
+### Requirement: Bewerbe without matches findable
+Bewerbe without published matches SHALL be found by name like every other Bewerb and carry the note "Keine Spiele auf nuLiga veröffentlicht".
+
+#### Scenario: Search a tournament day
+- **WHEN** the user searches "Minis"
+- **THEN** the OÖHV Minis days are listed, those without matches with the note
+
 ### Requirement: Paged results
 The results page SHALL show at most 20 hits per kind (Bewerbe, teams, players) with a way to see more.
 

@@ -50,6 +50,11 @@ Who uses nuLiga AT (checked 2026-11-21): public pages serve players, parents, co
     - ÖMS 2026: "Jetzt mit" → 13th configured championship. Finished season: all reports approved, so after the first run it costs only leaguePage + 2 requests per group per night. Listed in the ÖMS area with its season in the name; no season switch UI.
     - Curated names: "Alle Erwachsenen-Ligen" → every adult (Männer/Frauen) league group gets a curated display name in `names.json`; youth/tournament groups keep nuLiga names. Draft list after the first full import, owner reviews it (task 2.5).
 
+16. **Owner answers 2026-12-04.**
+    - Empty groups (Minis/U10 days without schedule, "Teilnehmer", "KEIN BEWERB"): **"1a"** — listed on the Verband page and in search with "Keine Spiele auf nuLiga veröffentlicht"; the Bewerb opens on its Spielplan with that note.
+    - Names: **"passt"** — season derived from the championship string; `names.json` entries are `{ name, fullName?, phase? }`; phone shows the short name, desktop the long name ("wenn auf Handy zu lang ist der Langname, passt auch Kürzel, dynamisch auf Desktop"). Uncurated short name = nuLiga name without "powered by …"; no abbreviation is expanded by guessing — curated long names for adult leagues come from the owner's review (task 2.5).
+    - Old two-file snapshots deleted; "debloat … was nicht mehr nötig ist" (owner); first full import: "go"; commit/push/merge allowed without asking.
+
 ## Risks / Trade-offs
 
 - **[Legal / relationship risk]** Nightly automated mirroring of all public nuLiga data without permission; ÖHB or nu may object or block. → ADR-004 amendment records the owner's decision; kill switch stops it without deploy; rate limits unchanged; recommended (not required): enable the schedule only after wave-2 outreach is sent, so nu/ÖHB hear about it from the owner first.
@@ -70,7 +75,4 @@ Who uses nuLiga AT (checked 2026-11-21): public pages serve players, parents, co
 
 ## Open Questions
 
-Resolved 2026-12-01 → decision 15. New, found while implementing (2026-12-02):
-
-- **Empty groups.** Real nuLiga data: Minis tournament days S1–S8 and U10 Spieltage show neither table nor schedule (e.g. OÖHV 218746); "Teilnehmer" groups show only a zero table (218754). The importer stores them truthfully (empty). Should the directory and search list them (with a note like "Keine Spiele auf nuLiga veröffentlicht"), hide them, or show them only when they have matches? → owner decision before 4.3.
-- **Index fields season / phase / fullName** (spec "Search-ready index"). nuLiga gives only the group name (e.g. "LLM-GD", "… West Hauptrunde powered by …") and the championship string ("OÖHV 26/27", "ÖMS 2027"). `index.json` currently has `name` (curated or nuLiga), `nuligaName`, no season/phase. Proposal: season derived from the championship string; phase and fullName only from `names.json` (format to extend from `{key: name}` to `{key: {name, fullName?, phase?}}`) together with task 2.5. → decide with 2.5.
+Resolved 2026-12-01 → decision 15. Resolved 2026-12-04 → decision 16.

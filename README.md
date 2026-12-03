@@ -1,57 +1,35 @@
 # handball-austria-matchcenter
 
-Unabhängiger, deutschsprachiger Matchcenter-Pilot für ausgewählte
-österreichische Handball-Bewerbe.
+Unabhängiger, deutschsprachiger, mobiler Matchcenter-Prototyp für österreichischen
+Handball (nuLiga AT). Kein Angebot von ÖHB, Landesverbänden oder nu Datenautomaten.
+
+Die App liegt in [`v3/`](v3/). Frühere Prototypen (v1 Sales-Demo, v2) wurden am
+2026-12-04 entfernt und sind nur noch in der Git-History.
 
 ## Lokal starten
 
 ```bash
+cd v3
 npm install
 npm run playwright:install
-npm run dev
+npm run dev          # http://localhost:3030
 ```
 
-Prüfungen:
+Prüfungen (in `v3/`): `npm test`, `npm run lint`, `npm run typecheck`,
+`npm run build`, dann `npm run start` + `npm run test:e2e`.
 
-```bash
-npm test
-npm run lint
-npm run typecheck
-npm run build
-npm run test:e2e
-```
+## Daten
 
-## Sales-Demo Deployment
+Öffentliche nuLiga-AT-Seiten der in ADR-004 (Zusatz 2026-12-01) erlaubten
+Meisterschaften, importiert per `npm run import` (siehe
+[Importer-Betrieb](openspec/docs/oehb-importer-operations.md)); gespeichert als
+JSON in `v3/src/data/`. Keine Kontakte, Schiedsrichter, Geburtsdaten,
+Personen-IDs oder Porträts (ADR-005).
 
-Der dokumentierte Standard für einen Preview-Deploy ist Vercel. Der aktuelle
-Stand hat eine unlistete, geprüfte Preview:
+## Deployment
 
-- Pitch: https://handball-austria-matchcenter-k1il6x1uu-chris-vahrams-projects.vercel.app/pitch
-- Demo: https://handball-austria-matchcenter-k1il6x1uu-chris-vahrams-projects.vercel.app/demo
+Vercel mit **Root Directory `v3`**.
 
-Dies ist kein öffentlicher Launch und keine offizielle nuLiga-, ÖHB-, OÖHV-
-oder HLA-Anwendung.
+## Spezifikation
 
-Für den gezielten Versand an nuLiga und für einen späteren öffentlichen Launch
-gelten getrennte Freigaben:
-
-- [Deployment-Guide](openspec/docs/sales-demo-deployment.md)
-- [Pre-Launch-Checkliste](openspec/docs/sales-demo-prelaunch-checklist.md)
-- [Sales-Demo-Handoff](openspec/docs/sales-demo-handoff.md)
-- [Kontakt-/Outreach-Plan](openspec/docs/sales-outreach-contact-plan.md)
-
-## Datenhinweis
-
-Die Anwendung zeigt validierte Pilotdaten, keine garantierten Live-Daten. Der
-Adapter in `src/data/adapter.ts` validiert Datensätze vor Verwendung.
-
-Enthalten sind ausschließlich Bewerb, Saison, Vereine, Teams, Hallennamen,
-Spieltermine, Ergebnisse, Status und Tabelle. Nicht enthalten sind
-Spielerlisten, Kontakte, Telefonnummern, E-Mail-Adressen, Schiedsrichterdaten
-oder andere persönliche Details. Einzelne erwachsene Demo-Spielberichtsdaten
-sind nur im dokumentierten, geprüften Veröffentlichungsprofil enthalten; U18-
-Spielerdaten bleiben deaktiviert.
-
-Produktive Synchronisierung braucht freigegebenen `nuPortalRS`-Zugriff, einen
-freigegebenen Export oder schriftliche Erlaubnis. Login-geschützter Zugriff und
-aggressives Crawling sind nicht Bestandteil dieses Piloten.
+OpenSpec in [`openspec/`](openspec/) (Changes, Specs, ADRs in `decisions/`).

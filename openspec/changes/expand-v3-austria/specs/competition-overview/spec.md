@@ -25,6 +25,13 @@ The overview SHALL list the Verbände and areas (ÖHB first, then the Landesverb
 
 ## ADDED Requirements
 
+### Requirement: Bewerbe without published matches
+Bewerbe that nuLiga lists without any match (youth tournament days without schedule, "Teilnehmer" lists, groups marked "KEIN BEWERB") SHALL stay listed on their Verband page and in search, marked "Keine Spiele auf nuLiga veröffentlicht" (owner 2026-12-04: "1a").
+
+#### Scenario: Minis tournament day
+- **WHEN** the OÖHV page lists the Minis day "S2 - 08.11.2026" that has neither table nor schedule on nuLiga
+- **THEN** it appears under "gemischte Jugend Minis" with the note "Keine Spiele auf nuLiga veröffentlicht"
+
 ### Requirement: Coverage and freshness line
 The overview SHALL state which season and how many Bewerbe are covered and when the data was last imported, and that the app is an independent project, not an offer of ÖHB or nuLiga.
 
