@@ -42,11 +42,19 @@ function headerIndex(table: HTMLElement) {
   };
 }
 
-/** Standings from a groupPage (first result-set table). */
+const headersOf = (table: HTMLElement) => table.querySelectorAll("th").map((th) => text(th));
+
+/**
+ * Standings from a groupPage: the first result-set table with "Rang" and "Punkte" columns.
+ * Cups and knockout groups show their matches (fixture cup-group.html) or a draw list
+ * (ehf-group.html) there instead; those have no table.
+ */
 export function parseStandings(html: string): StandingRow[] {
   if (isEmptyGroupPage(html)) return [];
-  const table = resultTables(html)[0];
-  if (!table) throw new Error("Standings table not found");
+  const tables = resultTables(html);
+  if (!tables.length) throw new Error("Standings table not found");
+  const table = tables.find((tb) => { const h = headersOf(tb); return h.includes("Rang") && h.includes("Punkte"); });
+  if (!table) return [];
   const col = headerIndex(table);
   const [rank, team, played, won, drawn, lost, goals, diff, points] =
     ["Rang", "Mannschaft", "Begegnungen", "S", "U", "N", "Tore", "+/-", "Punkte"].map(col);
@@ -77,9 +85,12 @@ export function parseSchedule(html: string): RawMatch[] {
   let date = "";
   const out: RawMatch[] = [];
   for (const tr of table.querySelectorAll("tr")) {
-    const tds = tr.querySelectorAll("td");
+    // Expand colspan so column indexes stay aligned ("Termin offen" spans Tag + Datum).
+    const tds = tr.querySelectorAll("td").flatMap((td) => Array<HTMLElement>(Math.max(1, Number(td.getAttribute("colspan")) || 1)).fill(td));
     if (tds.length <= scoreCol) continue;
     const d = text(tds[dateCol]);
+    // ponytail: undated fixtures are left out until nuLiga sets a date; a nullable date if they must show.
+    if (d === "Termin offen") continue;
     if (d) date = isoDate(d);
     const scoreCell = tds[scoreCol];
     const score = pair(text(scoreCell).replace(/\s/g, ""));

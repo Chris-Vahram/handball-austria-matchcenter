@@ -553,3 +553,7 @@ body:has(.entry) .app-head .search { display: none; }
 .nowrap { white-space: nowrap; }
 @media (min-width: 900px) { .home > * { max-width: 760px; } }
 .comp-list [data-team].me { color: var(--red-ink); font-weight: 700; }
+
+/* Bewerb names: short on phones, long from 900 px (expand-v3-austria). */
+.n-long { display: none; }
+@media (min-width: 900px) { .n-short { display: none; } .n-long { display: inline; } }

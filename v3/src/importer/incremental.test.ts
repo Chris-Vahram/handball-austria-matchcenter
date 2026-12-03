@@ -4,6 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { createAllowlist, type GroupRef } from "./config";
 import { applyRemovalsToReport, importGroup, removalHash, type StoredGroup } from "./import";
+import { parseSchedule, parseStandings } from "./parse";
 import { indexEntry, loadStoredGroup, saveGroup } from "./store";
 
 const fixture = (name: string) => readFile(path.join(__dirname, "__fixtures__", name), "utf8");
@@ -112,5 +113,21 @@ describe("incremental import (expand-v3-austria)", () => {
     const { stored } = await importTwice();
     const s = await site(HLA, { "displayDetail=meetings": await fixture("minis-schedule.html"), "groupPage?championship": await fixture("minis-group.html") });
     await expect(importGroup(HLA, s.get, stored as StoredGroup, new Set(), new Set())).rejects.toThrow(/keeping the stored data/);
+  });
+});
+
+describe("nuLiga formats met in the first full import (2026-12-04)", () => {
+  it("a cup page shows matches instead of a table: no standings", async () => {
+    expect(parseStandings(await fixture("cup-group.html"))).toEqual([]);
+  });
+
+  it("a European cup draw list is not a table", async () => {
+    expect(parseStandings(await fixture("ehf-group.html"))).toEqual([]);
+  });
+
+  it("skips 'Termin offen' rows and keeps the numbers of all dated matches", async () => {
+    const matches = parseSchedule(await fixture("schedule-termin-offen.html"));
+    expect(matches.length).toBeGreaterThan(0);
+    expect(matches.every((m) => m.number >= 1 && /^\d{4}-\d{2}-\d{2}$/.test(m.date))).toBe(true);
   });
 });

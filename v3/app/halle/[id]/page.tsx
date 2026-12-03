@@ -3,8 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Footer, TopBar } from "@ui/shell";
 import { Chevron, RIGHT } from "@ui/chevron";
-import { COMPETITIONS } from "@/data";
-import { allVenues, mapsUrl, resinRule } from "@/lib/dashboard";
+import { getEntry } from "@/data";
+import { curatedVenueIds, mapsUrl, resinRule, venueWithMatches } from "@/lib/dashboard";
 import { formatDay } from "@/lib/format";
 
 type Props = { params: Promise<{ id: string }> };
@@ -12,16 +12,16 @@ type Props = { params: Promise<{ id: string }> };
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return [...allVenues().keys()].map((id) => ({ id }));
+  return curatedVenueIds().map((id) => ({ id }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const v = allVenues().get((await params).id);
+  const v = venueWithMatches((await params).id);
   return v ? { title: v.venue.name } : {};
 }
 
 export default async function VenuePage({ params }: Props) {
-  const entry = allVenues().get((await params).id);
+  const entry = venueWithMatches((await params).id);
   if (!entry) notFound();
   const { venue, matches } = entry;
   const resin = resinRule(venue.resin);
@@ -52,7 +52,7 @@ export default async function VenuePage({ params }: Props) {
                 <Link href={`/${competitionId}/spielplan?runde=${m.round}`}>
                   <span>
                     <strong>{m.home} – {m.away}</strong>
-                    <small>{formatDay(m.date)}{m.time && `, ${m.time}`} · {COMPETITIONS[competitionId].name}, Runde {m.round}</small>
+                    <small>{formatDay(m.date)}{m.time && `, ${m.time}`} · {getEntry(competitionId)!.name}, Runde {m.round}</small>
                   </span>
                   <Chevron d={RIGHT} size={16} />
                 </Link>

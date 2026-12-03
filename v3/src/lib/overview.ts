@@ -1,28 +1,34 @@
-import { COMPETITIONS, COMPETITION_IDS, getDataset, type CompetitionId } from "../data";
-import { currentRound } from "./rounds";
+import { areaOf, getIndex, hasNoMatches } from "../data";
+import type { IndexEntry } from "../domain/schema";
+import { AREAS } from "../importer/config";
 
-export type CompetitionSummary = { id: CompetitionId; name: string; phase: string; season: string; round: number; rounds: number; played: number; total: number; leader: string | null };
+/** Every Verband/area in nuLiga order with its number of Bewerbe (areas without Bewerbe stay listed with 0). */
+export function areasWithCounts() {
+  const index = getIndex();
+  return AREAS.map((a) => ({ ...a, count: index.filter((e) => areaOf(e).slug === a.slug).length }));
+}
 
-/** Anchor id of a Verband on /bewerbe ("ÖHB – Österreichischer Handballbund" → "oehb"). */
-export const verbandSlug = (association: string) =>
-  association.split(" – ")[0].normalize("NFD").replace(/\p{Diacritic}/gu, (m) => (m === "\u0308" ? "e" : "")).toLowerCase().replace(/[^a-z0-9]+/g, "-");
-
-/** Competitions grouped by association, in configuration order (ÖHB first, then Landesverbände). */
-export function competitionsByAssociation(): { association: string; competitions: CompetitionSummary[] }[] {
-  const groups = new Map<string, CompetitionSummary[]>();
-  for (const id of COMPETITION_IDS) {
-    const c = COMPETITIONS[id];
-    const data = getDataset(id);
-    const list = groups.get(c.association) ?? [];
-    list.push({
-      id, name: c.name, phase: c.phase, season: c.season,
-      round: data ? currentRound(data.matches) : 0,
-      rounds: data ? new Set(data.matches.map((m) => m.round)).size : 0,
-      played: data ? data.matches.filter((m) => m.score).length : 0,
-      total: data?.matches.length ?? 0,
-      leader: data?.standings[0]?.team ?? null
-    });
-    groups.set(c.association, list);
+/**
+ * One area's Bewerbe under nuLiga's category headings, in nuLiga order. Areas spanning two
+ * championships (ÖMS 2027 + 2026) name the season in the heading.
+ */
+export function areaSections(slug: string): { heading: string; entries: IndexEntry[] }[] {
+  const entries = getIndex().filter((e) => areaOf(e).slug === slug);
+  const multi = new Set(entries.map((e) => e.championship)).size > 1;
+  const sections = new Map<string, IndexEntry[]>();
+  for (const e of entries) {
+    const heading = multi ? `${e.heading} · ${e.season}` : e.heading;
+    sections.set(heading, [...(sections.get(heading) ?? []), e]);
   }
-  return [...groups].map(([association, competitions]) => ({ association, competitions }));
+  return [...sections].map(([heading, list]) => ({ heading, entries: list }));
+}
+
+/** Coverage line: Bewerbe count, seasons and the latest successful import. */
+export function coverage() {
+  const index = getIndex();
+  return {
+    count: index.length,
+    withMatches: index.filter((e) => !hasNoMatches(e)).length,
+    lastImport: index.map((e) => e.checkedAt).sort().at(-1) ?? null
+  };
 }

@@ -5,6 +5,8 @@
   "scripts": {
     "dev": "next dev -p 3030",
     "start": "next start -p 3030",
+    "build:e2e": "MATCHCENTER_DATA_DIR=src/test-data next build",
+    "start:e2e": "MATCHCENTER_DATA_DIR=src/test-data next start -p 3030",
     "build": "next build",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",

@@ -105,7 +105,7 @@ export const teamStatsSchema = z.object({
 export const datasetSchema = z.object({
   competitionId: z.string().min(1),
   source: z.object({ urls: z.array(z.url()).min(1), importedAt: z.iso.datetime() }).strict(),
-  standings: z.array(standingRowSchema).min(2),
+  standings: z.array(standingRowSchema),
   matches: z.array(matchSchema),
   reports: z.record(z.string(), reportSchema),
   stats: z.record(z.string(), z.array(statRowSchema)),
@@ -154,7 +154,17 @@ export const indexEntrySchema = z.object({
 }).strict();
 export const indexFileSchema = z.array(indexEntrySchema);
 
+/** search.json: teams (with Verein aliases from the rankings) and ranked players of every Bewerb. */
+export const searchFileSchema = z.object({
+  teams: z.array(z.object({ team: z.string().min(1), slug: z.string().min(1), aliases: z.array(z.string()) }).strict()),
+  players: z.array(z.object({ name: z.string().min(1), team: z.string().min(1), slug: z.string().min(1) }).strict())
+}).strict();
+
+/** venue-matches.json: venue id → matches played there (Bewerb slug + match number). */
+export const venueMatchesFileSchema = z.record(z.string(), z.array(z.object({ slug: z.string().min(1), number: z.number().int().min(1) }).strict()));
+
 export type GroupFile = z.infer<typeof groupFileSchema>;
+export type SearchFile = z.infer<typeof searchFileSchema>;
 export type IndexEntry = z.infer<typeof indexEntrySchema>;
 export type StandingRow = z.infer<typeof standingRowSchema>;
 export type Match = z.infer<typeof matchSchema>;

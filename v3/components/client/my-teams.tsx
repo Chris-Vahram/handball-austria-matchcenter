@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useState, type ReactNode } from "react";
 import { COMPETITIONS_KEY, TEAMS, myLists, teamKey, type HomeCompetition, type HomeTeam } from "@/lib/favorites";
 import { formatWeekdayDate } from "@/lib/format";
 import { Chevron, RIGHT } from "../chevron";
@@ -9,19 +10,31 @@ import { SearchBox } from "./search-box";
 
 const RESULT = { S: "Sieg", U: "Unentschieden", N: "Niederlage" } as const;
 
-export type VerbandRow = { slug: string; association: string; count: number };
+type BewerbHome = { competition: HomeCompetition; teams: HomeTeam[] };
+const loaded = new Map<string, Promise<BewerbHome | null>>();
+const loadBewerb = (id: string) => {
+  if (!loaded.has(id)) loaded.set(id, fetch(`/${encodeURIComponent(id)}/home.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  return loaded.get(id)!;
+};
 
 /**
- * Home. With favorites: three short lists (next matches, last results, my Bewerbe) and one link to all Bewerbe.
+ * Home. With favorites: three short lists (next matches, last results, my Bewerbe) and one link to all Bewerbe;
+ * the rows come from /<slug>/home.json, one request per followed Bewerb or favorite team's Bewerb.
  * Without (and before hydration / without JS): one search, a hint how ★ works, and the Verbände (the header search is hidden by CSS while `.entry` exists).
- * ponytail: every team's row data ships with the page; fetch per favorite once there are many Bewerbe (expand-v3-austria).
  */
-export function FavoritesHome({ teams, competitions, verbande }: { teams: HomeTeam[]; competitions: HomeCompetition[]; verbande: VerbandRow[] }) {
+export function FavoritesHome({ areas }: { areas: ReactNode }) {
   const [teamKeys, , teamsReady] = useFavorites(TEAMS);
   const [competitionIds, , compsReady] = useFavorites(COMPETITIONS_KEY);
+  const [homes, setHomes] = useState<BewerbHome[]>([]);
   // Until localStorage is read (and without JS) the server-rendered entry view stands in, so the first paint is never empty.
   const ready = teamsReady && compsReady;
-  const { next, last, bewerbe } = myLists(teams, competitions, ready ? teamKeys : [], ready ? competitionIds : []);
+  const wanted = ready ? [...new Set([...competitionIds, ...teamKeys.map((k) => k.slice(0, k.indexOf("|")))])].sort().join(",") : "";
+  useEffect(() => {
+    let live = true;
+    Promise.all(wanted ? wanted.split(",").map(loadBewerb) : []).then((list) => { if (live) setHomes(list.filter((h): h is BewerbHome => h !== null)); });
+    return () => { live = false; };
+  }, [wanted]);
+  const { next, last, bewerbe } = myLists(homes.flatMap((h) => h.teams), homes.map((h) => h.competition), ready ? teamKeys : [], ready ? competitionIds : []);
 
   if (!last.length && !next.length && !bewerbe.length) {
     return (
@@ -33,16 +46,7 @@ export function FavoritesHome({ teams, competitions, verbande }: { teams: HomeTe
         </section>
         <section className="panel" aria-labelledby="h-verbaende">
           <h2 className="section-title" id="h-verbaende">Nach Verband</h2>
-          <ul className="comp-list">
-            {verbande.map((v) => (
-              <li key={v.slug}>
-                <Link href={`/bewerbe#${v.slug}`}>
-                  <span><strong>{v.association}</strong><small>{v.count === 1 ? "1 Bewerb" : `${v.count} Bewerbe`}</small></span>
-                  <Chevron d={RIGHT} size={16} />
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {areas}
         </section>
       </>
     );
@@ -97,12 +101,12 @@ export function FavoritesHome({ teams, competitions, verbande }: { teams: HomeTe
           <ul className="comp-list">
             {bewerbe.map((b) => (
               <li key={b.id}>
-                <Link href={`/${b.id}`}>
+                <Link href={b.href}>
                   <span>
                     <strong>{b.name}</strong>
                     {b.rows.map((r) => (
                       <small key={r.team}>
-                        {r.favorite ? <><span data-team={teamKey(b.id, r.team)}>{r.team}</span> · {r.rank}. Platz</> : <>Erster: {r.team}</>} · {r.points} Pkt
+                        {r.favorite ? <><span data-team={teamKey(b.id, r.team)}>{r.team}</span>{r.rank !== null && <> · {r.rank}. Platz</>}</> : <>Erster: {r.team}</>}{r.points !== null && <> · {r.points} Pkt</>}
                       </small>
                     ))}
                   </span>

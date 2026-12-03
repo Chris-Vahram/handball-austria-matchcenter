@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Chevron, LEFT } from "@ui/chevron";
 import { PrintButton } from "@ui/print-button";
 import { Standings } from "@ui/standings";
-import { COMPETITIONS, COMPETITION_IDS, getDataset, isCompetitionId } from "@/data";
+import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import { formatShortDate, formatStand } from "@/lib/format";
 import { roundsOf } from "@/lib/rounds";
 
@@ -14,18 +14,18 @@ type Props = { params: Promise<{ competition: string }> };
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return COMPETITION_IDS.map((competition) => ({ competition }));
+  return curatedIds().map((competition) => ({ competition }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition } = await params;
-  return isCompetitionId(competition) ? { title: `${COMPETITIONS[competition].name} – Tabelle und Spielplan`, robots: { index: false } } : {};
+  return isCompetitionId(competition) ? { title: `${getEntry(competition)!.name} – Tabelle und Spielplan`, robots: { index: false } } : {};
 }
 
 export default async function PrintPage({ params }: Props) {
   const { competition } = await params;
   if (!isCompetitionId(competition)) notFound();
-  const c = COMPETITIONS[competition];
+  const c = getEntry(competition)!;
   const data = getDataset(competition);
   if (!data) notFound();
   const stand = formatStand(data.source.importedAt);

@@ -112,7 +112,10 @@ export function assignSlugs(registry: Record<string, string>, groups: (GroupRef 
   for (const g of groups) {
     const key = registryKey(g);
     if (next[key]) continue;
-    const base = `${championshipOf(g.championship)!.slug}-${slugify(names[key]?.name ?? shortName(g.name))}`;
+    const prefix = championshipOf(g.championship)!.slug;
+    const name = slugify(names[key]?.name ?? shortName(g.name));
+    // "WHV-ML" → "whv-ml", not "whv-whv-ml".
+    const base = name === prefix || name.startsWith(`${prefix}-`) ? name : `${prefix}-${name}`;
     let slug = base;
     for (let n = 2; taken.has(slug); n++) slug = `${base}-${n}`;
     next[key] = slug;

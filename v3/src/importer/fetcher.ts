@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { IMPORT_LIMITS, USER_AGENT, isAllowedSourceUrl } from "./config";
+import { IMPORT_LIMITS, USER_AGENT } from "./config";
 
 export type Transport = (url: string) => Promise<string>;
 
@@ -10,8 +10,8 @@ export interface FetcherDeps {
   cacheDir: string;
   now: () => number;
   sleep: (ms: number) => Promise<void>;
-  /** ADR-004 allowlist; defaults to the curated groups. */
-  isAllowed?: (url: string) => boolean;
+  /** ADR-004 allowlist (config.createAllowlist). */
+  isAllowed: (url: string) => boolean;
 }
 
 const httpTransport: Transport = async (url) => {
@@ -22,9 +22,10 @@ const httpTransport: Transport = async (url) => {
   return res.text();
 };
 
-export const defaultDeps = (cacheDir: string): FetcherDeps => ({
+export const defaultDeps = (cacheDir: string, isAllowed: (url: string) => boolean): FetcherDeps => ({
   transport: httpTransport,
   cacheDir,
+  isAllowed,
   now: Date.now,
   sleep: (ms) => new Promise((r) => setTimeout(r, ms))
 });
@@ -34,7 +35,7 @@ export function createFetcher(deps: FetcherDeps) {
   let lastRequestAt = -Infinity;
 
   return async function get(url: string): Promise<string> {
-    if (!(deps.isAllowed ?? isAllowedSourceUrl)(url)) throw new Error(`Not allowlisted: ${url}`);
+    if (!deps.isAllowed(url)) throw new Error(`Not allowlisted: ${url}`);
     const file = path.join(deps.cacheDir, createHash("sha256").update(url).digest("hex").slice(0, 32) + ".html");
     try {
       const info = await stat(file);

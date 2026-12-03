@@ -4,13 +4,14 @@ import { CHAMPIONSHIPS, createAllowlist } from "./config";
 import { assignSlugs, discover, registryKey, type CuratedName } from "./discover";
 import { createFetcher, defaultDeps } from "./fetcher";
 import { importGroup, removalHash } from "./import";
-import { indexEntry, json, loadStoredGroup, readJson, saveGroup, writeIfChanged } from "./store";
+import { indexEntry, json, loadStoredGroup, readJson, saveGroup, writeDerived, writeIfChanged } from "./store";
 
 /*
  * Import command (ADR-004 amendment 2026-12-01), run by the operator or the scheduled job:
  *   npm run import -- all                 every discovered group (first run ≈ 3.5 h)
  *   npm run import -- <slug> [<slug> …]   only these groups (discovery still runs, cached 24 h)
  *   npm run import -- removal-hash "<name>" "<team>"   entry for src/data/removals.json
+ *   npm run import -- reindex             rebuild index.json, search.json, venue-matches.json (no network)
  */
 const args = process.argv.slice(2);
 if (args[0] === "removal-hash") {
@@ -19,17 +20,22 @@ if (args[0] === "removal-hash") {
   process.exit(0);
 }
 if (!args.length) {
-  console.error("Usage: npm run import -- all | <slug> [<slug> …] | removal-hash <name> <team>");
+  console.error("Usage: npm run import -- all | <slug> [<slug> …] | reindex | removal-hash <name> <team>");
   process.exit(1);
 }
 
 const root = process.cwd();
 const dataDir = path.join(root, "src/data");
 const file = (name: string) => path.join(dataDir, name);
+if (args[0] === "reindex") {
+  void writeDerived(dataDir).then((n) => console.log(`Reindexed ${n} Bewerbe.`));
+} else {
+  void main();
+}
 
 async function main() {
   const allowlist = createAllowlist();
-  const get = createFetcher({ ...defaultDeps(path.join(root, "data/import-cache")), isAllowed: allowlist.isAllowed });
+  const get = createFetcher(defaultDeps(path.join(root, "data/import-cache"), allowlist.isAllowed));
   const runAt = new Date();
 
   const discovery = await discover(get, allowlist);
@@ -84,6 +90,7 @@ async function main() {
   }
   await writeIfChanged(file("venues.json"), json(Object.fromEntries(Object.entries(venues).sort(([a], [b]) => a.localeCompare(b)))));
   await writeIfChanged(file("index.json"), json(indexFileSchema.parse(index)));
+  await writeDerived(dataDir);
 
   console.log(`Done: ${fresh.size} groups imported, ${failed.length} failed, ${changedFiles} files changed, ${requests} source pages read.`);
   if (failed.length || unknown.length || discovery.failed.length) {
@@ -92,4 +99,3 @@ async function main() {
   }
 }
 
-void main();

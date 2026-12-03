@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { normalize, search } from "./search";
+import { isYouth, normalize, search, suggestions } from "./search";
 
 describe("search", () => {
   it("finds Traun teams in both competitions", () => {
@@ -21,8 +21,25 @@ describe("search", () => {
   });
 
   it("finds Bewerbe by name and Verband", () => {
-    expect(search("landes").competitions).toEqual([{ competitionId: "landesliga-ooe" }]);
-    expect(search("handballbund").competitions).toEqual([{ competitionId: "hla-challenge-west" }]);
+    expect(search("landes").competitions.map((e) => e.slug)).toEqual(["landesliga-ooe"]);
+    expect(search("handballbund").competitions.map((e) => e.slug)).toEqual(["hla-challenge-west"]);
+    expect(search("oberösterreich").competitions.map((e) => e.slug)).toEqual(["landesliga-ooe"]);
+  });
+
+  it("suggests at most 8 entries, Bewerbe first", () => {
+    const s = suggestions("tr");
+    expect(s.length).toBeLessThanOrEqual(8);
+    expect(suggestions("landes")[0]).toMatchObject({ kind: "Bewerb", label: "Landesliga OÖ", href: "/landesliga-ooe" });
+  });
+
+  it("puts adult Bewerbe before youth", () => {
+    const e = (heading: string, area = "OÖHV 26/27") => ({ heading, championship: area }) as never;
+    expect(isYouth(e("männliche Jugend U16"))).toBe(true);
+    expect(isYouth(e("StHV MJU18", "StHV 26/27"))).toBe(true);
+    expect(isYouth(e("Mixed U10", "THV 26/27"))).toBe(true);
+    expect(isYouth(e("Männer"))).toBe(false);
+    expect(isYouth(e("HLA, HLA2, RLM", "ÖHB 26/27"))).toBe(false);
+    expect(isYouth(e("Männliche Jugend U18", "ÖMS 2027"))).toBe(true);
   });
 
   it("finds a team by its official Verein name, hyphen or not", () => {

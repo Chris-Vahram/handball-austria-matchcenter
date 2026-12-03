@@ -1,18 +1,22 @@
-import { COMPETITIONS, COMPETITION_IDS, getDataset, type CompetitionId } from "../data";
-import type { Dataset } from "../domain/schema";
+import { areaOf, getEntry, getIndex, getSearchIndex, hasNoMatches, type CompetitionId } from "../data";
+import type { Dataset, IndexEntry } from "../domain/schema";
+import { displayName } from "./format";
+import { teamSlug } from "./teams";
 
-export type CompetitionHit = { competitionId: CompetitionId };
 export type TeamHit = { team: string; competitionId: CompetitionId };
 export type PlayerHit = { name: string; team: string; competitionId: CompetitionId };
+export type Suggestion = { label: string; sub: string; href: string; kind: "Bewerb" | "Team" | "Spieler" };
 
 export const MIN_QUERY = 2;
-const LIMIT = 50;
+/** Hits per kind on the results page before "Weitere anzeigen". */
+export const PAGE = 20;
+export const MAX_SUGGESTIONS = 8;
 
 /** Case-, diacritic- and hyphen-insensitive ("Jäger" = "jager", "SK-Handball" = "sk handball"). */
 export const normalize = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().replace(/-/g, " ");
 
 /** Official club ("Verein") names that the nuLiga rankings attribute to each team, e.g. "SK-Handball Traun". */
-export function clubAliases(data: Dataset): Map<string, string[]> {
+export function clubAliases(data: Pick<Dataset, "stats">): Map<string, string[]> {
   const out = new Map<string, string[]>();
   for (const rows of Object.values(data.stats)) for (const r of rows) {
     if (!r.club || !r.team || r.club === r.team) continue;
@@ -23,35 +27,41 @@ export function clubAliases(data: Dataset): Map<string, string[]> {
   return out;
 }
 
-/** Text a competition is found by: name, full name and Verband. */
-export const competitionTerms = (id: CompetitionId) => [COMPETITIONS[id].name, COMPETITIONS[id].fullName, COMPETITIONS[id].association].join(" ");
+/** Text a Bewerb is found by: short, long and nuLiga name, category heading and Verband. */
+export const competitionTerms = (e: IndexEntry) => [e.name, e.fullName, e.nuligaName, e.heading, areaOf(e).code, areaOf(e).label].join(" ");
+
+// ponytail: youth is read from nuLiga's category heading and the ÖMS area (all youth); a per-group category field if this misfires.
+const YOUTH = /jugend|\bu ?\d{1,2}\b|[mw]j?u\d{1,2}|minis|sch(ü|u)ler|schul|laz|future cup|nachwuchs/i;
+export const isYouth = (e: IndexEntry) => areaOf(e).slug === "oems" || YOUTH.test(e.heading);
+const adultFirst = (id: CompetitionId) => (isYouth(getEntry(id)!) ? 1 : 0);
 
 /**
- * Bewerbe first, then teams (by name or Verein alias), then players from the nuLiga player rankings
- * (ADR-005 amendments 2026-10-31 and 2026-11-06: rankings as source, youth like adult).
+ * Bewerbe, teams (by name or Verein alias) and players from the nuLiga player rankings
+ * (ADR-005 amendments: rankings as source, youth like adult), Erwachsene before Jugend.
  */
-export function search(query: string): { competitions: CompetitionHit[]; teams: TeamHit[]; players: PlayerHit[] } {
+export function search(query: string): { competitions: IndexEntry[]; teams: TeamHit[]; players: PlayerHit[] } {
   const terms = normalize(query.trim()).split(/\s+/).filter(Boolean);
   if (terms.join("").length < MIN_QUERY) return { competitions: [], teams: [], players: [] };
   const match = (text: string) => { const n = normalize(text); return terms.every((t) => n.includes(t)); };
-  const competitions: CompetitionHit[] = [];
-  const teams: TeamHit[] = [];
-  const players = new Map<string, PlayerHit>();
-  for (const competitionId of COMPETITION_IDS) {
-    if (match(competitionTerms(competitionId))) competitions.push({ competitionId });
-    const data = getDataset(competitionId);
-    if (!data) continue;
-    const aliases = clubAliases(data);
-    for (const s of data.standings) {
-      if (match(s.team) || (aliases.get(s.team) ?? []).some(match)) teams.push({ team: s.team, competitionId });
-    }
-    for (const rows of Object.values(data.stats)) for (const r of rows) {
-      if (match(r.name)) players.set(`${competitionId}|${r.team}|${r.name}`, { name: r.name, team: r.team, competitionId });
-    }
-  }
+  const index = getSearchIndex();
+  const competitions = getIndex().filter((e) => match(competitionTerms(e)));
+  const teams = index.teams.filter((t) => match(t.team) || t.aliases.some(match)).map((t) => ({ team: t.team, competitionId: t.slug }));
+  const players = index.players.filter((p) => match(p.name)).map((p) => ({ name: p.name, team: p.team, competitionId: p.slug }));
   return {
-    competitions,
-    teams: teams.slice(0, LIMIT),
-    players: [...players.values()].sort((a, b) => a.name.localeCompare(b.name, "de")).slice(0, LIMIT)
+    competitions: competitions.sort((a, b) => adultFirst(a.slug) - adultFirst(b.slug)),
+    teams: teams.sort((a, b) => adultFirst(a.competitionId) - adultFirst(b.competitionId)),
+    players: players.sort((a, b) => adultFirst(a.competitionId) - adultFirst(b.competitionId) || a.name.localeCompare(b.name, "de"))
   };
+}
+
+/** At most 8 suggestions while typing, filtered on the server: Bewerbe, then teams, then players. */
+export function suggestions(query: string): Suggestion[] {
+  const { competitions, teams, players } = search(query);
+  const teamPath = (id: string, team: string) => `/${id}/team/${teamSlug(team)}`;
+  const name = (id: string) => getEntry(id)!.name;
+  return [
+    ...competitions.map((e): Suggestion => ({ label: e.name, sub: hasNoMatches(e) ? `${areaOf(e).code} · keine Spiele` : `${areaOf(e).code} · ${e.heading}`, href: `/${e.slug}`, kind: "Bewerb" })),
+    ...teams.map((t): Suggestion => ({ label: t.team, sub: name(t.competitionId), href: teamPath(t.competitionId, t.team), kind: "Team" })),
+    ...players.map((p): Suggestion => ({ label: displayName(p.name), sub: `${p.team} · ${name(p.competitionId)}`, href: `${teamPath(p.competitionId, p.team)}#h-players`, kind: "Spieler" }))
+  ].slice(0, MAX_SUGGESTIONS);
 }

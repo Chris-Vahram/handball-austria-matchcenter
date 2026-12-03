@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { FollowStar } from "@ui/client/favorites";
 import { FixtureRow, PendingNote } from "@ui/schedule";
 import { Footer, SubHeader } from "@ui/shell";
-import { COMPETITIONS, COMPETITION_IDS, getDataset, isCompetitionId } from "@/data";
+import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import { mapsUrl, resinRule, teamKey, venueOf } from "@/lib/dashboard";
 import { lastFive } from "@/lib/form";
 import { displayName, formatDay, formatDiff } from "@/lib/format";
@@ -17,7 +17,7 @@ type Props = { params: Promise<{ competition: string; slug: string }> };
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return COMPETITION_IDS.flatMap((competition) =>
+  return curatedIds().flatMap((competition) =>
     (getDataset(competition)?.standings ?? []).map((s) => ({ competition, slug: teamSlug(s.team) })));
 }
 
@@ -31,7 +31,7 @@ function load(competition: string, slug: string) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition, slug } = await params;
   const x = load(competition, slug);
-  return x ? { title: `${x.row.team} – ${COMPETITIONS[x.competition].name}` } : {};
+  return x ? { title: `${x.row.team} – ${getEntry(x.competition)!.name}` } : {};
 }
 
 const RESULT = { S: "Sieg", U: "Unentschieden", N: "Niederlage" } as const;
@@ -41,7 +41,7 @@ export default async function TeamPage({ params }: Props) {
   const x = load(competition, slug);
   if (!x) notFound();
   const { data, row } = x;
-  const c = COMPETITIONS[x.competition];
+  const c = getEntry(x.competition)!;
   const team = row.team;
   const form = lastFive(data.matches, team);
   const { home, away } = homeAway(data, team);

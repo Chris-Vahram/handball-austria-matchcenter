@@ -16,55 +16,43 @@ export const STAT_KINDS = {
 } as const;
 export type StatKind = keyof typeof STAT_KINDS;
 
-export const COMPETITIONS = {
-  "hla-challenge-west": {
-    championship: "ÖHB 26/27",
-    group: "218583",
-    name: "HLA Challenge West",
-    fullName: "MEHRLEBEN HLA CHALLENGE West",
-    association: "ÖHB – Österreichischer Handballbund",
-    phase: "Hauptrunde",
-    season: "2026/27",
-    category: "adult"
-  },
-  "landesliga-ooe": {
-    championship: "OÖHV 26/27",
-    group: "218721",
-    name: "Landesliga OÖ",
-    fullName: "OÖHV Landesliga Männer",
-    association: "OÖHV – Oberösterreichischer Handballverband",
-    phase: "Grunddurchgang",
-    season: "2026/27",
-    category: "adult"
-  }
-} as const satisfies Record<string, {
-  championship: string; group: string; name: string; fullName: string; association: string; phase: string;
-  season: string; category: "adult" | "youth";
-}>;
-
-export type CompetitionId = keyof typeof COMPETITIONS;
-export const COMPETITION_IDS = Object.keys(COMPETITIONS) as CompetitionId[];
-
 /**
- * ADR-004 amendment 2026-12-01: the 13 configured championships. `federation` addresses
- * courtInfo; `slug` prefixes Bewerb slugs. Everything else is discovered from leaguePage.
+ * ADR-004 amendment 2026-12-01: the 13 configured championships, in nuLiga's navigation order
+ * (ÖHB, Landesverbände, then ÖMS and International). `federation` addresses courtInfo (codes
+ * checked against each championship's schedule links 2026-12-04), `slug` prefixes Bewerb slugs,
+ * `area` groups championships on /bewerbe (both ÖMS seasons share one area).
  */
 export const CHAMPIONSHIPS = [
-  { championship: "ÖHB 26/27", federation: "ÖHB", slug: "oehb" },
-  { championship: "WHV 26/27", federation: "WHV", slug: "whv" },
-  { championship: "NÖHV 26/27", federation: "NÖHV", slug: "noehv" },
-  { championship: "HVB 26/27", federation: "HVB", slug: "hvb" },
-  { championship: "OÖHV 26/27", federation: "OÖHV", slug: "ooehv" },
-  { championship: "SHV 26/27", federation: "SHV", slug: "shv" },
-  // courtInfo federation codes checked against each championship's schedule links 2026-12-04 (StHV uses "STHV").
-  { championship: "StHV 26/27", federation: "STHV", slug: "sthv" },
-  { championship: "KHV 26/27", federation: "KHV", slug: "khv" },
-  { championship: "THV 26/27", federation: "THV", slug: "thv" },
-  { championship: "VHV 26/27", federation: "VHV", slug: "vhv" },
-  { championship: "ÖMS 2027", federation: "ÖHB", slug: "oems-2027" },
-  { championship: "ÖMS 2026", federation: "ÖHB", slug: "oems-2026" },
-  { championship: "International 2026/27", federation: "ÖHB", slug: "international" }
+  { championship: "ÖHB 26/27", federation: "ÖHB", slug: "oehb", area: "oehb" },
+  { championship: "WHV 26/27", federation: "WHV", slug: "whv", area: "whv" },
+  { championship: "NÖHV 26/27", federation: "NÖHV", slug: "noehv", area: "noehv" },
+  { championship: "OÖHV 26/27", federation: "OÖHV", slug: "ooehv", area: "ooehv" },
+  { championship: "StHV 26/27", federation: "STHV", slug: "sthv", area: "sthv" },
+  { championship: "KHV 26/27", federation: "KHV", slug: "khv", area: "khv" },
+  { championship: "SHV 26/27", federation: "SHV", slug: "shv", area: "shv" },
+  { championship: "THV 26/27", federation: "THV", slug: "thv", area: "thv" },
+  { championship: "VHV 26/27", federation: "VHV", slug: "vhv", area: "vhv" },
+  { championship: "HVB 26/27", federation: "HVB", slug: "hvb", area: "hvb" },
+  { championship: "ÖMS 2027", federation: "ÖHB", slug: "oems-2027", area: "oems" },
+  { championship: "ÖMS 2026", federation: "ÖHB", slug: "oems-2026", area: "oems" },
+  { championship: "International 2026/27", federation: "ÖHB", slug: "international", area: "international" }
 ] as const;
+
+/** Display label per area: code + Bundesland as nuLiga's navigation names it. */
+export const AREAS: { slug: string; code: string; label: string }[] = [
+  { slug: "oehb", code: "ÖHB", label: "Österreichischer Handballbund" },
+  { slug: "whv", code: "WHV", label: "Wien" },
+  { slug: "noehv", code: "NÖHV", label: "Niederösterreich" },
+  { slug: "ooehv", code: "OÖHV", label: "Oberösterreich" },
+  { slug: "sthv", code: "StHV", label: "Steiermark" },
+  { slug: "khv", code: "KHV", label: "Kärnten" },
+  { slug: "shv", code: "SHV", label: "Salzburg" },
+  { slug: "thv", code: "THV", label: "Tirol" },
+  { slug: "vhv", code: "VHV", label: "Vorarlberg" },
+  { slug: "hvb", code: "HVB", label: "Burgenland" },
+  { slug: "oems", code: "ÖMS", label: "Österreichische Meisterschaften" },
+  { slug: "international", code: "International", label: "Internationale Bewerbe" }
+];
 export const championshipOf = (name: string | null) => CHAMPIONSHIPS.find((c) => c.championship === name);
 
 export const USER_AGENT = "handball-austria-matchcenter-import/1.0 (+https://github.com/Chris-Vahram/handball-austria-matchcenter)";
@@ -138,5 +126,3 @@ export function createAllowlist(seed: GroupRef[] = []) {
   };
 }
 
-/** Allowlist with only the two curated v3 groups (current import path until the per-group layout ships). */
-export const isAllowedSourceUrl = createAllowlist(Object.values(COMPETITIONS)).isAllowed;

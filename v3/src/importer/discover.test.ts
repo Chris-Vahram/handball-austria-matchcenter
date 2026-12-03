@@ -117,7 +117,7 @@ describe("slug registry", () => {
 
   it("builds new slugs from the curated or nuLiga name", () => {
     const reg = assignSlugs({}, [g("1", "mU16 - GD"), g("2", "WHV-MU16 Gr.A", "WHV 26/27"), g("3", "x", "ÖMS 2026")], { "ÖMS 2026|3": { name: "Schülerliga Finale" } });
-    expect(reg).toEqual({ "OÖHV 26/27|1": "ooehv-mu16-gd", "WHV 26/27|2": "whv-whv-mu16-gr-a", "ÖMS 2026|3": "oems-2026-schuelerliga-finale" });
+    expect(reg).toEqual({ "OÖHV 26/27|1": "ooehv-mu16-gd", "WHV 26/27|2": "whv-mu16-gr-a", "ÖMS 2026|3": "oems-2026-schuelerliga-finale" });
   });
 
   it("never changes a slug when nuLiga renames the group", () => {

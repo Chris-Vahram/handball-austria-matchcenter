@@ -11,8 +11,8 @@ test.describe("Startseite", () => {
       await expect(page.locator("input[type=search]:visible")).toHaveCount(1);
       await expect(page.locator("input[type=checkbox]")).toHaveCount(0);
       const verbaende = page.locator("section[aria-labelledby=h-verbaende] .comp-list a");
-      await expect(verbaende).toHaveCount(2);
-      await expect(verbaende.first()).toHaveAttribute("href", "/bewerbe#oehb");
+      await expect(verbaende).toHaveCount(12);
+      await expect(verbaende.first()).toHaveAttribute("href", "/bewerbe/oehb");
       await expect(page.getByText("HLA Challenge West")).toHaveCount(0);
     });
   }
@@ -80,12 +80,15 @@ test.describe("Favoriten-Markierung", () => {
     await page.locator(".tabs").getByRole("link", { name: "Statistik" }).click();
     await expect(page.locator("table.compare tr.me")).toContainText("SK Konstant Traun / Edelweiss");
     await page.locator(".tabs").getByRole("link", { name: "Spielplan" }).click();
+    await expect(page).toHaveURL(/\/spielplan$/);
+    // Back via client history (the round picker is a native GET form whose history entries race; tested last).
+    await page.goBack();
+    await expect(page).toHaveURL(/\/statistik$/);
+    await expect(page.locator("table.compare tr.me")).toHaveCount(1);
+    await page.goForward();
     await page.selectOption("#runde", "7");
     await expect(page).toHaveURL(/runde=7/);
     await expect(page.locator("#spielplan .t.me")).toHaveText("SK Konstant Traun / Edelweiss");
-    await page.goBack();
-    await page.goBack();
-    await expect(page.locator("table.compare tr.me")).toHaveCount(1);
   });
 });
 

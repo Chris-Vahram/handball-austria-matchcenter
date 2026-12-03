@@ -1,8 +1,9 @@
 import { mkdir, readFile, readdir, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { groupFileSchema, reportSchema, type GroupFile, type IndexEntry } from "../domain/schema";
+import { groupFileSchema, indexFileSchema, reportSchema, type GroupFile, type IndexEntry, type SearchFile } from "../domain/schema";
+import { clubAliases } from "../lib/search";
 import { currentRound, roundsOf } from "../lib/rounds";
-import { championshipOf } from "./config";
+import { CHAMPIONSHIPS, championshipOf } from "./config";
 import { seasonOf, shortName, type CuratedName, type DiscoveredGroup } from "./discover";
 import type { StoredGroup } from "./import";
 
@@ -58,7 +59,7 @@ export async function saveGroup(dataDir: string, slug: string, group: GroupFile,
 export function indexEntry(slug: string, d: DiscoveredGroup, group: GroupFile, curated: CuratedName | undefined, checkedAt: string): IndexEntry {
   const teams = group.standings.length ? group.standings.map((s) => s.team) : [...new Set(group.matches.flatMap((m) => [m.home, m.away]))].sort();
   return {
-    slug, championship: d.championship, verband: championshipOf(d.championship)!.slug, heading: d.heading, grouping: d.grouping,
+    slug, championship: d.championship, verband: championshipOf(d.championship)!.area, heading: d.heading, grouping: d.grouping,
     name: curated?.name ?? shortName(d.name), fullName: curated?.fullName ?? d.name, nuligaName: d.name,
     season: seasonOf(d.championship), phase: curated?.phase ?? null,
     round: group.matches.length ? currentRound(group.matches) : 0, rounds: roundsOf(group.matches).length,
@@ -67,4 +68,44 @@ export function indexEntry(slug: string, d: DiscoveredGroup, group: GroupFile, c
     hasStats: Object.values(group.stats).some((rows) => rows.length > 0),
     importedAt: group.source.importedAt, checkedAt
   };
+}
+
+/**
+ * Rebuilds everything derived from the stored groups, without network: index.json (curated
+ * names and areas re-applied, nuLiga meta and checkedAt kept), search.json and venue-matches.json.
+ * Runs at the end of every import and via `npm run import -- reindex`.
+ */
+export async function writeDerived(dataDir: string) {
+  const file = (name: string) => path.join(dataDir, name);
+  const previous = indexFileSchema.parse(await readJson(file("index.json"), []));
+  const names = await readJson<Record<string, CuratedName>>(file("names.json"), {});
+  const registry = await readJson<Record<string, string>>(file("registry.json"), {});
+  const keyOf = new Map(Object.entries(registry).map(([k, slug]) => [slug, k]));
+  const order = (e: IndexEntry) => CHAMPIONSHIPS.findIndex((c) => c.championship === e.championship);
+
+  const index: IndexEntry[] = [];
+  const search: SearchFile = { teams: [], players: [] };
+  const venueMatches: Record<string, { slug: string; number: number }[]> = {};
+  for (const [i, e] of [...previous.entries()].sort(([ia, a], [ib, b]) => order(a) - order(b) || ia - ib)) {
+    const key = keyOf.get(e.slug);
+    if (!key) throw new Error(`${e.slug} missing in registry.json`);
+    const group = groupFileSchema.parse(JSON.parse(await readFile(path.join(groupDir(dataDir, e.slug), "group.json"), "utf8")));
+    const d: DiscoveredGroup = { championship: e.championship, group: key.split("|")[1], name: e.nuligaName, heading: e.heading, grouping: e.grouping, order: i };
+    const entry = indexEntry(e.slug, d, group, names[key], e.checkedAt);
+    index.push(entry);
+
+    const aliases = clubAliases(group);
+    for (const team of entry.teams) search.teams.push({ team, slug: e.slug, aliases: aliases.get(team) ?? [] });
+    const seen = new Set<string>();
+    for (const rows of Object.values(group.stats)) for (const r of rows) {
+      if (seen.has(`${r.team}|${r.name}`)) continue;
+      seen.add(`${r.team}|${r.name}`);
+      search.players.push({ name: r.name, team: r.team, slug: e.slug });
+    }
+    for (const m of group.matches) if (m.venueId) (venueMatches[m.venueId] ??= []).push({ slug: e.slug, number: m.number });
+  }
+  await writeIfChanged(file("index.json"), json(indexFileSchema.parse(index)));
+  await writeIfChanged(file("search.json"), json(search));
+  await writeIfChanged(file("venue-matches.json"), json(Object.fromEntries(Object.entries(venueMatches).sort(([a], [b]) => a.localeCompare(b)))));
+  return index.length;
 }

@@ -45,13 +45,20 @@ describe("home lists", () => {
 
   it("lists the Bewerb of a favorite team once with the favorite rows", () => {
     const l = myLists(teams, comps, ["a|Eins", "a|Zwei"], ["a"]);
-    expect(l.bewerbe).toEqual([{ id: "a", name: "Liga A", rows: [
+    expect(l.bewerbe).toEqual([{ id: "a", name: "Liga A", href: "/a", rows: [
       { team: "Eins", rank: 1, points: 10, favorite: true }, { team: "Zwei", rank: 2, points: 8, favorite: true }] }]);
   });
 
   it("falls back to the leader when no favorite team plays in a followed Bewerb; ignores unknown keys", () => {
     const l = myLists(teams, comps, ["gone|Team"], ["b", "unknown"]);
-    expect(l.bewerbe).toEqual([{ id: "b", name: "Liga B", rows: [{ team: "Drei", rank: 1, points: 4, favorite: false }] }]);
+    expect(l.bewerbe).toEqual([{ id: "b", name: "Liga B", href: "/b", rows: [{ team: "Drei", rank: 1, points: 4, favorite: false }] }]);
     expect(l.next).toEqual([]);
+  });
+
+  it("a favorite team in a Bewerb without table: row without rank, no leader, link to the Spielplan", () => {
+    const cup: HomeCompetition = { id: "c", name: "Cup", standings: [] };
+    const l = myLists([team("c|Vier", "c", "2026-12-06")], [cup], ["c|Vier"], []);
+    expect(l.bewerbe).toEqual([{ id: "c", name: "Cup", href: "/c/spielplan", rows: [{ team: "Vier", rank: null, points: null, favorite: true }] }]);
+    expect(l.next.map((t) => t.team)).toEqual(["Vier"]);
   });
 });

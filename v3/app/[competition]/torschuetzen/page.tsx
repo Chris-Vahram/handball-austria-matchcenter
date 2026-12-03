@@ -6,7 +6,7 @@ import { AutoSubmitSelect } from "@ui/client/auto-submit";
 import { displayName } from "@/lib/format";
 import { Footer, SubHeader } from "@ui/shell";
 import { ThinData } from "@ui/thin-data";
-import { COMPETITIONS, COMPETITION_IDS, getDataset, isCompetitionId } from "@/data";
+import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import type { StatKind } from "@/importer/config";
 
 /** nuLiga ranks suspensions and cards by the per-game value, so that value leads those lists. */
@@ -27,18 +27,18 @@ type Props = { params: Promise<{ competition: string }>; searchParams: Promise<{
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return COMPETITION_IDS.map((competition) => ({ competition }));
+  return curatedIds().map((competition) => ({ competition }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition } = await params;
-  return isCompetitionId(competition) ? { title: `${COMPETITIONS[competition].name} – Ranglisten` } : {};
+  return isCompetitionId(competition) ? { title: `${getEntry(competition)!.name} – Ranglisten` } : {};
 }
 
 export default async function StatsPage({ params, searchParams }: Props) {
   const { competition } = await params;
   if (!isCompetitionId(competition)) notFound();
-  const c = COMPETITIONS[competition];
+  const c = getEntry(competition)!;
   const data = getDataset(competition);
   const { liste, team: teamParam } = await searchParams;
   const list = LISTS.find((l) => l.kind === liste) ?? LISTS[0];

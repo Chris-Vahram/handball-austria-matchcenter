@@ -3,28 +3,32 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 
-type Entry = { label: string; sub: string; href: string; kind: "Bewerb" | "Team" | "Spieler"; key: string };
-
-const normalize = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().replace(/-/g, " ");
-let cache: Promise<Entry[]> | null = null;
-const loadIndex = () => (cache ??= fetch("/suche/index.json").then((r) => (r.ok ? r.json() : [])).catch(() => []));
+type Entry = { label: string; sub: string; href: string; kind: "Bewerb" | "Team" | "Spieler" };
 
 /**
- * Header search: a plain GET form to /suche (works without JS) that suggests teams and players
- * while typing (ARIA combobox). The index is a static JSON file, loaded on first focus.
+ * Header search: a plain GET form to /suche (works without JS) that suggests Bewerbe, teams and
+ * players while typing (ARIA combobox). Suggestions are filtered on the server (/suche/vorschlaege, ≤ 8).
  */
 export function SearchBox({ initial = "", placeholder = "Team oder Spieler", className = "search" }: { initial?: string; placeholder?: string; className?: string }) {
   const router = useRouter();
   const [q, setQ] = useState(initial);
-  const [index, setIndex] = useState<Entry[]>([]);
+  const [hits, setHits] = useState<Entry[]>([]);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
   const listId = useId();
   const inputId = `${listId}-q`;
   const box = useRef<HTMLFormElement>(null);
 
-  const terms = normalize(q.trim()).split(/\s+/).filter(Boolean);
-  const hits = terms.join("").length < 2 ? [] : index.filter((e) => terms.every((t) => e.key.includes(t))).slice(0, 8);
+  useEffect(() => {
+    const query = q.trim();
+    if (query.length < 2) { setHits([]); return; }
+    const ctrl = new AbortController();
+    const t = setTimeout(() => {
+      fetch(`/suche/vorschlaege?q=${encodeURIComponent(query)}`, { signal: ctrl.signal })
+        .then((r) => (r.ok ? r.json() : [])).then(setHits).catch(() => { /* aborted or offline: keep the form usable */ });
+    }, 120);
+    return () => { clearTimeout(t); ctrl.abort(); };
+  }, [q]);
 
   useEffect(() => {
     const close = (e: MouseEvent) => { if (!box.current?.contains(e.target as Node)) setOpen(false); };
@@ -42,7 +46,7 @@ export function SearchBox({ initial = "", placeholder = "Team oder Spieler", cla
       <input id={inputId} name="q" type="search" placeholder={placeholder} autoComplete="off" value={q} minLength={2} required
         role="combobox" aria-expanded={open && hits.length > 0} aria-controls={listId} aria-autocomplete="list"
         aria-activedescendant={active >= 0 ? `${listId}-${active}` : undefined}
-        onFocus={() => { loadIndex().then(setIndex); setOpen(true); }}
+        onFocus={() => setOpen(true)}
         onChange={(e) => { setQ(e.target.value); setActive(-1); setOpen(true); }}
         onKeyDown={(e) => {
           if (e.key === "ArrowDown") { e.preventDefault(); setOpen(true); setActive((a) => Math.min(a + 1, hits.length - 1)); }

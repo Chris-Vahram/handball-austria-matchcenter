@@ -2,7 +2,7 @@ import { mkdtemp, readFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { COMPETITIONS, isAllowedSourceUrl, sourceUrls } from "./config";
+import { createAllowlist, sourceUrls } from "./config";
 import { createFetcher } from "./fetcher";
 import { parseGroupStats, parseReport, parseSchedule, parseStandings, parseStats, parseVenue } from "./parse";
 import { assignRounds, currentRound } from "../lib/rounds";
@@ -10,13 +10,16 @@ import { teamResolver } from "./import";
 
 const fixture = (name: string) => readFile(path.join(__dirname, "__fixtures__", name), "utf8");
 const B = "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa";
+const HLA = { championship: "ÖHB 26/27", group: "218583" };
+const LLM = { championship: "OÖHV 26/27", group: "218721" };
+const isAllowedSourceUrl = createAllowlist([HLA, LLM]).isAllowed;
 
 describe("allowlist (ADR-004)", () => {
   it("accepts configured pages and subpages", () => {
-    expect(isAllowedSourceUrl(sourceUrls.groupPage(COMPETITIONS["hla-challenge-west"]))).toBe(true);
-    expect(isAllowedSourceUrl(sourceUrls.schedule(COMPETITIONS["landesliga-ooe"]))).toBe(true);
+    expect(isAllowedSourceUrl(sourceUrls.groupPage(HLA))).toBe(true);
+    expect(isAllowedSourceUrl(sourceUrls.schedule(LLM))).toBe(true);
     expect(isAllowedSourceUrl(`${B}/groupMeetingReport?meeting=93135&championship=%C3%96HB+26%2F27&group=218583`)).toBe(true);
-    expect(isAllowedSourceUrl(sourceUrls.stats(COMPETITIONS["hla-challenge-west"], "tore"))).toBe(true);
+    expect(isAllowedSourceUrl(sourceUrls.stats(HLA, "tore"))).toBe(true);
   });
   it("rejects unconfigured groups, foreign hosts and other pages", () => {
     expect(isAllowedSourceUrl(`${B}/groupPage?championship=%C3%96HB+26%2F27&group=218631`)).toBe(false);
@@ -28,13 +31,14 @@ describe("allowlist (ADR-004)", () => {
 });
 
 describe("fetcher", () => {
-  const url = sourceUrls.groupPage(COMPETITIONS["hla-challenge-west"]);
+  const url = sourceUrls.groupPage(HLA);
   const setup = async (transport: (u: string) => Promise<string>) => {
     let clock = 0;
     const sleeps: number[] = [];
     const calls: string[] = [];
     const get = createFetcher({
       cacheDir: await mkdtemp(path.join(tmpdir(), "v3-cache-")),
+      isAllowed: isAllowedSourceUrl,
       now: () => clock,
       sleep: async (ms) => { sleeps.push(ms); clock += ms; },
       transport: async (u) => { calls.push(u); return transport(u); }
@@ -53,7 +57,7 @@ describe("fetcher", () => {
     await s.get(url);
     await s.get(url);
     expect(s.calls).toHaveLength(1);
-    await s.get(sourceUrls.schedule(COMPETITIONS["hla-challenge-west"]));
+    await s.get(sourceUrls.schedule(HLA));
     expect(s.sleeps).toEqual([1500]);
   });
 
@@ -172,7 +176,7 @@ describe("group and team statistics", () => {
     expect(teams.find((t) => t.name === "Bregenz Handball FT")).toMatchObject({ games: 6, goals: 180, spectators: 621, homeWins: 2, awayWins: 1 });
   });
   it("is allowlisted", () => {
-    expect(isAllowedSourceUrl(sourceUrls.groupStats(COMPETITIONS["hla-challenge-west"]))).toBe(true);
+    expect(isAllowedSourceUrl(sourceUrls.groupStats(HLA))).toBe(true);
   });
 });
 
@@ -191,7 +195,7 @@ describe("venues and timeline (improve-v3-usability)", () => {
   });
 
   it("allowlists court pages of configured championships only", () => {
-    expect(isAllowedSourceUrl(sourceUrls.venue(COMPETITIONS["hla-challenge-west"], "18346"))).toBe(true);
+    expect(isAllowedSourceUrl(sourceUrls.venue(HLA, "18346"))).toBe(true);
     expect(isAllowedSourceUrl(`${B}/courtInfo?federation=%C3%96HB&roundTyp=0&championship=%C3%96HB+25%2F26&location=18346`)).toBe(false);
     expect(isAllowedSourceUrl(`${B}/courtInfo?federation=%C3%96HB&roundTyp=0&championship=%C3%96HB+26%2F27&location=18346&month=Mai`)).toBe(false);
   });
@@ -226,9 +230,9 @@ describe("hardening", () => {
 
   it("refuses redirects", async () => {
     const { createFetcher } = await import("./fetcher");
-    const get = createFetcher({ cacheDir: await mkdtemp(path.join(tmpdir(), "v3-redir-")), now: () => 0, sleep: async () => {},
+    const get = createFetcher({ cacheDir: await mkdtemp(path.join(tmpdir(), "v3-redir-")), isAllowed: isAllowedSourceUrl, now: () => 0, sleep: async () => {},
       transport: async () => { throw new Error("Redirect refused (302)"); } });
-    await expect(get(sourceUrls.groupPage(COMPETITIONS["hla-challenge-west"]))).rejects.toThrow(/3 attempts/);
+    await expect(get(sourceUrls.groupPage(HLA))).rejects.toThrow(/3 attempts/);
   });
 
   it("does not resolve ambiguous names by iteration order", async () => {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { Footer, SubHeader } from "@ui/shell";
-import { COMPETITION_IDS, getDataset, isCompetitionId } from "@/data";
+import { curatedIds, getDataset, isCompetitionId } from "@/data";
 import { mapsUrl, resinRule, venueOf } from "@/lib/dashboard";
 import { teamKey } from "@/lib/favorites";
 import { displayName, formatDay, formatShortDate } from "@/lib/format";
@@ -16,7 +16,7 @@ export const revalidate = 3600;
 const RESULT = { S: "Sieg", U: "Unentschieden", N: "Niederlage" } as const;
 
 export function generateStaticParams() {
-  return COMPETITION_IDS.flatMap((competition) =>
+  return curatedIds().flatMap((competition) =>
     (getDataset(competition)?.matches ?? []).filter((m) => !m.reportId).map((m) => ({ competition, nummer: String(m.number) })));
 }
 

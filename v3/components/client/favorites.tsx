@@ -1,6 +1,5 @@
 "use client";
 
-import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { COMPETITIONS_KEY, FAVORITES_EVENT, TEAMS, readList, toggle, writeList } from "@/lib/favorites";
 
@@ -35,14 +34,20 @@ export function FollowStar({ kind, id, label }: { kind: "team" | "competition"; 
   );
 }
 
-/** Marks every `[data-team]` element of a favorite team with `.me`; re-runs on favorites and route/query changes. */
+/**
+ * Marks every `[data-team]` element of a favorite team with `.me`, including content that appears later
+ * (client navigation, back/forward, rows fetched on the home page): a MutationObserver re-marks on DOM inserts.
+ */
 export function FavoriteHighlighter() {
   const [teams] = useFavorites(TEAMS);
-  const path = usePathname();
-  const params = useSearchParams();
   useEffect(() => {
     const set = new Set(teams);
-    document.querySelectorAll<HTMLElement>("[data-team]").forEach((el) => el.classList.toggle("me", set.has(el.dataset.team!)));
-  }, [teams, path, params]);
+    const mark = () => document.querySelectorAll<HTMLElement>("[data-team]").forEach((el) => el.classList.toggle("me", set.has(el.dataset.team!)));
+    mark();
+    // Only childList is observed, so toggling the class never re-triggers the observer.
+    const observer = new MutationObserver(mark);
+    observer.observe(document.body, { childList: true, subtree: true });
+    return () => observer.disconnect();
+  }, [teams]);
   return null;
 }

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Chevron, LEFT } from "@ui/chevron";
 import { Footer, SubHeader } from "@ui/shell";
-import { COMPETITIONS, COMPETITION_IDS, getDataset, isCompetitionId } from "@/data";
+import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import type { ReportTeam, TimelineEvent } from "@/domain/schema";
 import { mapsUrl } from "@/lib/dashboard";
 import { displayName, formatDay } from "@/lib/format";
@@ -16,7 +16,7 @@ type Props = { params: Promise<{ competition: string; meeting: string }> };
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return COMPETITION_IDS.flatMap((competition) =>
+  return curatedIds().flatMap((competition) =>
     Object.keys(getDataset(competition)?.reports ?? {}).map((meeting) => ({ competition, meeting })));
 }
 
