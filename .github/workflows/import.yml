@@ -1,0 +1,70 @@
+# Nightly nuLiga import (ADR-004 amendment 2026-12-01, change expand-v3-austria).
+# Kill switch: repository variable IMPORT_ENABLED. Anything but "true" skips the whole job:
+# no request to nuLiga, no commit, no issue. Set it in Settings → Secrets and variables → Actions → Variables.
+name: nuLiga import
+
+on:
+  schedule:
+    - cron: "15 2 * * *" # 03:15 CET / 04:15 CEST
+  workflow_dispatch:
+
+concurrency:
+  group: nuliga-import
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  import:
+    if: vars.IMPORT_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    defaults:
+      run:
+        working-directory: v3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: v3/package-lock.json
+      - run: npm ci
+
+      - name: Import
+        id: import
+        # Failed groups keep their stored files; the job still commits the others and reports them.
+        run: |
+          set +e
+          npm run import -- all 2>&1 | tee import.log
+          echo "status=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+          { echo "failed<<EOF"; grep -E "import failed|discovery failed|Failed groups|Unknown" import.log | head -50; echo "EOF"; } >> "$GITHUB_OUTPUT"
+
+      - name: Validate
+        id: validate
+        run: npm test && npm run typecheck
+
+      - name: Commit data
+        if: steps.validate.outcome == 'success'
+        run: |
+          git config user.name "nuliga-import[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data
+          if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
+          git commit -m "data(v3): nuLiga import $(TZ=Europe/Vienna date +%F)"
+          git push
+
+      - name: Report failures
+        if: always() && (steps.import.outputs.status != '0' || steps.validate.outcome != 'success')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FAILED: ${{ steps.import.outputs.failed }}
+          VALIDATE: ${{ steps.validate.outcome }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="nuLiga-Import fehlgeschlagen"
+          body=$(printf 'Lauf: %s\n\nTests/Typecheck: %s (bei Fehler: kein Daten-Commit)\n\nFehlgeschlagene Gruppen (behalten ihre letzten Daten):\n```\n%s\n```\n' "$RUN" "$VALIDATE" "$FAILED")
+          number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then gh issue comment "$number" --body "$body"; else gh issue create --title "$title" --body "$body"; fi

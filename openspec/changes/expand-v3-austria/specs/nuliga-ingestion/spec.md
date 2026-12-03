@@ -96,11 +96,15 @@ Groups whose source has no table or no statistics (tournament days, knockout cup
 - **THEN** the group's import fails, its stored files stay unchanged and the failure names the group
 
 ### Requirement: Scheduled automated import
-A scheduled job SHALL run the import nightly, then schema validation, privacy checks and unit tests, and commit the changed data to `main` only if all pass. On failure it MUST keep the last valid data and report the failure in one open issue. A repository setting MUST be able to disable the job without a code change.
+A scheduled job SHALL run the import nightly, then schema validation, privacy checks and unit tests, and commit the changed data to `main` only if the tests and typecheck pass. A group that fails to import MUST keep its last valid files while the other groups' changes are committed, and every failure MUST be reported in one open issue. A repository setting MUST be able to disable the job without a code change.
 
-#### Scenario: Failed validation
-- **WHEN** a parser change at nuLiga makes a group's standings invalid
-- **THEN** no data commit is made, the site keeps the previous data and the failure issue names the group
+#### Scenario: Failed validation of one group
+- **WHEN** a parser change at nuLiga makes one group's standings invalid
+- **THEN** that group's files stay unchanged (the site keeps its previous data), the other groups are committed, and the failure issue names the group
+
+#### Scenario: Failed tests
+- **WHEN** the unit tests or the typecheck fail after the import
+- **THEN** no data commit is made and the failure issue says so
 
 #### Scenario: Kill switch
 - **WHEN** the operator sets the import switch to off

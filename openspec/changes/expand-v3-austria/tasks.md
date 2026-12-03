@@ -20,25 +20,25 @@ Prerequisite: `declutter-v3-first-glance` merged.
 
 - [x] 3.1 New layout (`index.json`, `venues.json`, `snapshots/<slug>/group.json`, `reports/<meeting>.json`) + Zod schemas; tolerate missing standings/stats (`hasTable`, `hasStats`)
 - [x] 3.2 Incremental rules: approved reports/venues never refetched, stats only on schedule/standings change, byte-identical output for quiet groups; per-group error isolation with summary (stats rule = played results changed; venue refresh dropped, see design 5 notes)
-- [ ] 3.3 Write `index.json` and `search.json` at the end of every run — `index.json` done (without season/phase, open question); `search.json` moved to 4.5 (no consumer before that)
-- [ ] 3.4 One-time migration of the two existing snapshots; delete old files after migration — migrated 2026-12-02 (`snapshots/<slug>/…`, `venues.json`, `index.json`, curated names in `names.json`); deleting `snapshots/hla-challenge-west.json` + `landesliga-ooe.json` waits for owner OK (CLAUDE.md rm rule)
-- [ ] 3.5 Suppression list `removals.json` (hashes only) applied to reports, rankings, timelines, search index; operations doc: removal steps incl. optional history rewrite — done except search index (with 4.5); `npm run import -- removal-hash`
+- [x] 3.3 Write `index.json` and `search.json` at the end of every run (+ `venue-matches.json`; `npm run import -- reindex` rebuilds them without network)
+- [x] 3.4 One-time migration of the two existing snapshots; delete old files after migration (deleted 2026-12-04 on owner OK; frozen copy kept as test data in `src/test-data`)
+- [x] 3.5 Suppression list `removals.json` (hashes only) applied to reports, rankings, timelines, search index (search.json is built from the filtered files); `npm run import -- removal-hash`
 - [ ] 3.6 Unit tests: removed player not restored by re-import, quiet group no diff, approved report skipped, unapproved refetched, Minis group without table imports, youth report keeps allowed player fields only — all done (`incremental.test.ts`) except the youth report test: no youth report fixture yet (add in 6.1)
 
 ## 4. App at scale
 
 - [x] 4.1 `src/data/index.ts`: fs-based loader with React `cache`; `outputFileTracingIncludes` for `src/data/**` (per-process memo instead of React `cache`: React 18.3 stable has no `cache`, and vitest/e2e share the loader)
-- [ ] 4.2 Replace full `generateStaticParams` with index-level + curated pages; `dynamicParams = true`, `revalidate = 3600`
-- [ ] 4.3 `/bewerbe` Verband rows + `/bewerbe/[verband]` with headings; `/bewerbe#slug` ids kept; coverage/freshness line; update declutter Verband links
-- [ ] 4.4 Tabs from `hasTable`/`hasStats`; `/<slug>` → Spielplan redirect without table; title from curated name or nuLiga name
-- [ ] 4.5 Search: server-filtered `/suche/vorschlaege?q=` (max 8), results capped at 20 per kind with "Weitere anzeigen", Erwachsene before Jugend; remove `/suche/index.json`
-- [ ] 4.6 Home: `/<slug>/home.json` per followed Bewerb/team; team rows from match participants when no standings; Bewerb row → Spielplan without rank/leader; e2e with a followed tournament team + Bewerb; remove ponytail "ships everything" note
-- [ ] 4.7 Venue pages from `venues.json` + match index instead of scanning all competitions
+- [x] 4.2 Replace full `generateStaticParams` with index-level + curated pages; `dynamicParams = true`, `revalidate = 3600`
+- [x] 4.3 `/bewerbe` Verband rows + `/bewerbe/[verband]` with headings; `/bewerbe#slug` ids kept; coverage/freshness line; update declutter Verband links
+- [x] 4.4 Tabs from `hasTable`/`hasStats`; `/<slug>` → Spielplan redirect without table; title from curated name or nuLiga name
+- [x] 4.5 Search: server-filtered `/suche/vorschlaege?q=` (max 8), results capped at 20 per kind with "Weitere anzeigen", Erwachsene before Jugend; remove `/suche/index.json`
+- [x] 4.6 Home: `/<slug>/home.json` per followed Bewerb/team; team rows from match participants when no standings; Bewerb row → Spielplan without rank/leader; e2e with a followed tournament team + Bewerb; remove ponytail "ships everything" note
+- [x] 4.7 Venue pages from `venues.json` + match index instead of scanning all competitions
 
 ## 5. Automation
 
-- [ ] 5.1 `.github/workflows/import.yml`: nightly cron + manual dispatch, kill switch as job-level `if: vars.IMPORT_ENABLED == 'true'` (skipped job → no request, commit or issue), concurrency group, import → test → typecheck → commit `v3/src/data/**` only
-- [ ] 5.2 Failure path: no commit, create/update one issue listing failed groups
+- [x] 5.1 `.github/workflows/import.yml`: nightly cron + manual dispatch, kill switch as job-level `if: vars.IMPORT_ENABLED == 'true'` (skipped job → no request, commit or issue), concurrency group, import → test → typecheck → commit `v3/src/data/**` only
+- [x] 5.2 Failure path: no commit, create/update one issue listing failed groups (changed 2026-12-04: failed groups keep their files, others commit; failing tests/typecheck block the commit — spec + design 5)
 - [ ] 5.3 Dry run via `workflow_dispatch` on the branch with `IMPORT_ENABLED=true` set only for that run (owner present)
 
 ## 6. Verify
