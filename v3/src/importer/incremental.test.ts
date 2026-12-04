@@ -160,3 +160,12 @@ describe("reports and rankings met in the first full import (2026-12-04)", () =>
     expect(parseGroupStats(await fixture("stats-empty.html"))).toBeNull();
   });
 });
+
+describe("cup schedules (2026-12-04)", () => {
+  it("skips round headings and byes, keeps every numbered match with a date", async () => {
+    const matches = parseSchedule(await fixture("schedule-cup.html"));
+    expect(matches.length).toBeGreaterThan(0);
+    expect(matches.every((m) => m.number >= 1 && /^\d{4}-\d{2}-\d{2}$/.test(m.date) && m.home && m.away)).toBe(true);
+    expect(matches.some((m) => /Runde|Finale|Freilos/.test(m.home + m.away))).toBe(false);
+  });
+});
