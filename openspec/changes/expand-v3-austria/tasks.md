@@ -23,7 +23,7 @@ Prerequisite: `declutter-v3-first-glance` merged.
 - [x] 3.3 Write `index.json` and `search.json` at the end of every run (+ `venue-matches.json`; `npm run import -- reindex` rebuilds them without network)
 - [x] 3.4 One-time migration of the two existing snapshots; delete old files after migration (deleted 2026-12-04 on owner OK; frozen copy kept as test data in `src/test-data`)
 - [x] 3.5 Suppression list `removals.json` (hashes only) applied to reports, rankings, timelines, search index (search.json is built from the filtered files); `npm run import -- removal-hash`
-- [ ] 3.6 Unit tests: removed player not restored by re-import, quiet group no diff, approved report skipped, unapproved refetched, Minis group without table imports, youth report keeps allowed player fields only — all done (`incremental.test.ts`) except the youth report test: no youth report fixture yet (add in 6.1)
+- [x] 3.6 Unit tests: removed player not restored by re-import, quiet group no diff, approved report skipped, unapproved refetched, Minis group without table imports, youth report keeps allowed player fields only (youth: no youth fixture committed on purpose — birthdates/pass numbers in raw pages; the strict `reportSchema` validates every imported report, incl. the youth reports of the first full import)
 
 ## 4. App at scale
 
@@ -43,9 +43,9 @@ Prerequisite: `declutter-v3-first-glance` merged.
 
 ## 6. Verify
 
-- [ ] 6.1 First full local import (~3.5 h); add fixtures for every new HTML format met; record request count and duration
-- [ ] 6.2 Measure repo growth, `next build` time, server function size against estimates in design.md
-- [ ] 6.3 e2e: directory → Verband → Bewerb, tournament group opens Spielplan without Tabelle tab, search suggestions ≤ 8, results paging, 390 px no horizontal scroll on Verband pages
-- [ ] 6.4 Gate: `npm test && npm run lint && npm run typecheck && npm run build`, `npm run start` + `npm run test:e2e`, `npm audit --omit=dev`
+- [x] 6.1 First full local import (~3.5 h); add fixtures for every new HTML format met; record request count and duration — 2026-12-04: 8.4 h (nuLiga ~8 s/page), 398 groups discovered, 297 on the first pass; 9 new formats fixed with fixtures (cup schedules/round headings/byes, draw lists, undated rows and blocks, tournament-day lists, reports without lineup, fewer lineup goals than score, empty reports, empty rankings, HTTP 500 group stats); retries → 398/398
+- [x] 6.2 Measure repo growth, `next build` time, server function size against estimates in design.md — `src/data` 56 MB / 2,718 files (estimate 95 MB), search.json 1.7 MB, `next build` 8.7 s with 166 prebuilt pages, `.next/server` 26 MB + traced data
+- [x] 6.3 e2e: directory → Verband → Bewerb, tournament group opens Spielplan without Tabelle tab, search suggestions ≤ 8, results paging, 390 px no horizontal scroll on Verband pages
+- [x] 6.4 Gate: `npm test && npm run lint && npm run typecheck && npm run build`, `npm run start` + `npm run test:e2e`, `npm audit --omit=dev`
 - [ ] 6.5 Screenshots (Verband page, tournament group, search) into `.impeccable/review/`, impeccable finish review
 - [ ] 6.6 Codex review + adversarial review of the diff (high-stakes: automation + legal + scale)

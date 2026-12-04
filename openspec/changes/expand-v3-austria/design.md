@@ -61,11 +61,13 @@ Who uses nuLiga AT (checked 2026-11-21): public pages serve players, parents, co
 - **[Legal / relationship risk]** Nightly automated mirroring of all public nuLiga data without permission; ÖHB or nu may object or block. → ADR-004 amendment records the owner's decision; kill switch stops it without deploy; rate limits unchanged; recommended (not required): enable the schedule only after wave-2 outreach is sent, so nu/ÖHB hear about it from the owner first.
 - **[Privacy exposure]** Searchable player names grow from ~30 adult teams to all Austrian teams incl. youth (owner decision ADR-005 amendment 2026-11-06 stands; no youth gate proposed). Minis/U10 tournament reports usually carry no player rows. Never-stored list unchanged. → Keep the public-launch legal/privacy review on the checklist; this change does not make the site public.
 - **[nuLiga HTML variance]** 400 groups will expose formats the two fixtures never had (cups, tournament days, groupings). → Parser tolerates missing tables/stats (spec), per-group failures do not block other groups, failure issue lists the groups; add fixtures for each new format met during the first full run.
-- **[Repo size]** ~95 MB/season, more per season. → Accepted by owner; revisit (season folders, `git lfs`, or Blob) when the second season starts.
+- **[Repo size]** ~95 MB/season estimated; measured 2026-12-04: 56 MB / 2,718 files for 398 Bewerbe. → Accepted by owner; revisit (season folders, `git lfs`, or Blob) when the second season starts.
 - **[Vercel function size]** Traced data ~100 MB inside the 250 MB limit. → Measure after first full import; fallback: trace only `group.json` into page functions and load reports per route.
 - **[Build time]** ISR keeps builds short; first visit of a cold page renders on demand (~100–300 ms).
 - **[Removal undone by re-import]** → Decision 12 (suppression list applied on every run).
 - **[Unattended commits to main]** → Only `v3/src/data/**` touched, gated by validation + tests; Vercel deploys preview per commit as today.
+
+- **[Run time]** First full run took 8.4 h locally (nuLiga answered ~8 s per page). Nightly runs only read 2 pages per group plus changed results (~1,000 pages ≈ 2–3 h), inside the 350-minute job limit; watch the first scheduled runs.
 
 ## Migration Plan
 

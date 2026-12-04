@@ -41,4 +41,22 @@ test.describe("Bewerbe at national scale (expand-v3-austria)", () => {
     expect(list.length).toBeLessThanOrEqual(8);
     expect((await request.get("/suche/index.json")).status()).toBe(404);
   });
+
+  test("a cup without table opens on its Spielplan, without Tabelle tab", async ({ page }) => {
+    await page.goto("/oehb-cup-maenner");
+    await expect(page).toHaveURL(/\/oehb-cup-maenner\/spielplan$/);
+    await expect(page.locator(".tabs a")).not.toContainText(["Tabelle"]);
+    await expect(page.locator(".tabs a").first()).toHaveText("Spielplan");
+    await expect(page.locator("#spielplan .match").first()).toBeVisible();
+  });
+
+  test("a tournament day without matches is listed and says so (owner 1a)", async ({ page }) => {
+    await page.goto("/bewerbe/ooehv");
+    const row = page.locator("#ooehv-s2-08-11-2026");
+    await expect(row).toContainText("S2 - 08.11.2026");
+    await expect(row).toContainText("Keine Spiele auf nuLiga veröffentlicht");
+    await row.getByRole("link").click();
+    await expect(page).toHaveURL(/\/ooehv-s2-08-11-2026\/spielplan$/);
+    await expect(page.locator("#spielplan .empty")).toHaveText("Keine Spiele auf nuLiga veröffentlicht.");
+  });
 });

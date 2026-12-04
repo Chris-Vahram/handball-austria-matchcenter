@@ -169,3 +169,29 @@ describe("cup schedules (2026-12-04)", () => {
     expect(matches.some((m) => /Runde|Finale|Freilos/.test(m.home + m.away))).toBe(false);
   });
 });
+
+describe("undated blocks and tournament-day lists (2026-12-04)", () => {
+  it("rows below 'nicht terminiert' are skipped with it; dated matches keep their dates", async () => {
+    const matches = parseSchedule(await fixture("schedule-undated-block.html"));
+    expect(matches.every((m) => /^\d{4}-\d{2}-\d{2}$/.test(m.date) && m.number >= 1)).toBe(true);
+  });
+
+  it("a list of tournament days without match numbers is an empty schedule, not an error", async () => {
+    expect(parseSchedule(await fixture("schedule-tournament-days.html"))).toEqual([]);
+  });
+});
+
+describe("source errors", () => {
+  it("HTTP 500 on the group statistics page means no group statistics; other failures still fail the group", async () => {
+    const pages = await hlaPages();
+    const s = await site(HLA, pages);
+    const failing = (cause: string) => async (url: string) => {
+      if (url.includes("groupAndTeams")) throw new Error(`Failed after 3 attempts: ${url}`, { cause: new Error(cause) });
+      return s.get(url);
+    };
+    const r = await importGroup(HLA, failing(`HTTP 500 for x`), null, new Set(), new Set());
+    expect(r.group.groupStats).toBeNull();
+    expect(r.group.standings).toHaveLength(8);
+    await expect(importGroup(HLA, failing("fetch failed"), null, new Set(), new Set())).rejects.toThrow(/3 attempts/);
+  });
+});

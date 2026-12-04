@@ -22,8 +22,9 @@ describe("search", () => {
 
   it("finds Bewerbe by name and Verband", () => {
     expect(search("landes").competitions.map((e) => e.slug)).toEqual(["landesliga-ooe"]);
-    expect(search("handballbund").competitions.map((e) => e.slug)).toEqual(["hla-challenge-west"]);
-    expect(search("oberösterreich").competitions.map((e) => e.slug)).toEqual(["landesliga-ooe"]);
+    expect(search("handballbund").competitions.map((e) => e.slug)).toEqual(["hla-challenge-west", "oehb-cup-maenner"]);
+    // Erwachsene before Jugend.
+    expect(search("oberösterreich").competitions.map((e) => e.slug)).toEqual(["landesliga-ooe", "ooehv-s2-08-11-2026"]);
   });
 
   it("suggests at most 8 entries, Bewerbe first", () => {

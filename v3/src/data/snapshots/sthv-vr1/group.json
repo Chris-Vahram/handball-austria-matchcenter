@@ -1,0 +1,570 @@
+{
+  "source": {
+    "urls": [
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=StHV+26%2F27&group=219251",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=StHV+26%2F27&group=219251",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93913&championship=StHV+26%2F27&group=219251",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93914&championship=StHV+26%2F27&group=219251",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=StHV+26%2F27&group=219251",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=StHV+26%2F27&group=219251",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=StHV+26%2F27&group=219251",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=StHV+26%2F27&group=219251",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=StHV+26%2F27&group=219251",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=StHV+26%2F27&group=219251"
+    ],
+    "importedAt": "2026-12-04T07:51:26.040Z"
+  },
+  "standings": [
+    {
+      "rank": 1,
+      "team": "HIB Handball Graz",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "goalsFor": 78,
+      "goalsAgainst": 61,
+      "goalDiff": 17,
+      "points": 4
+    },
+    {
+      "rank": 2,
+      "team": "Handball Sportunion Leoben",
+      "played": 2,
+      "won": 0,
+      "drawn": 0,
+      "lost": 2,
+      "goalsFor": 61,
+      "goalsAgainst": 78,
+      "goalDiff": -17,
+      "points": 0
+    }
+  ],
+  "matches": [
+    {
+      "number": 2,
+      "round": 2,
+      "date": "2026-11-07",
+      "time": "15:00",
+      "venue": "Sporthalle Leoben/Donawitz",
+      "venueId": "18662",
+      "home": "Handball Sportunion Leoben",
+      "away": "HIB Handball Graz",
+      "status": "played",
+      "score": {
+        "home": 32,
+        "away": 43
+      },
+      "halftime": {
+        "home": 15,
+        "away": 21
+      },
+      "reportId": "93914",
+      "reportApproved": true,
+      "note": null
+    },
+    {
+      "number": 1,
+      "round": 1,
+      "date": "2026-10-03",
+      "time": "14:00",
+      "venue": "ASVÖ Halle Graz",
+      "venueId": "18649",
+      "home": "HIB Handball Graz",
+      "away": "Handball Sportunion Leoben",
+      "status": "played",
+      "score": {
+        "home": 35,
+        "away": 29
+      },
+      "halftime": {
+        "home": 18,
+        "away": 13
+      },
+      "reportId": "93913",
+      "reportApproved": true,
+      "note": null
+    }
+  ],
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Holec, Hynek",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 36,
+        "games": 2,
+        "attempts": null,
+        "perGame": 18
+      },
+      {
+        "rank": 2,
+        "name": "HINTERMANN, Lukas",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 18,
+        "games": 2,
+        "attempts": null,
+        "perGame": 9
+      },
+      {
+        "rank": 3,
+        "name": "MOUSAVI, Salek",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 13,
+        "games": 2,
+        "attempts": null,
+        "perGame": 6.5
+      },
+      {
+        "rank": 4,
+        "name": "EHAMMER, Julian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 10,
+        "games": 1,
+        "attempts": null,
+        "perGame": 10
+      },
+      {
+        "rank": 5,
+        "name": "SCHWARZ, Maximilian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 10,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 6,
+        "name": "Bruncko, Alexander",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 7,
+        "name": "Mauthner, Sven Emanuel",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 8,
+        "name": "YOUSSFI, Youssef",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 9,
+        "name": "HÜTTER, Theo",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 10,
+        "name": "HERBST, Julian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 11,
+        "name": "Koch, Valentin",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 12,
+        "name": "PEIN, Xaver",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 13,
+        "name": "Stüfler, Alexander",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 14,
+        "name": "Donossa, Matthias",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 15,
+        "name": "KLEINHAGAUER, Matteo",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 16,
+        "name": "SCHNEIDER, Valentin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 17,
+        "name": "Vauti, Luca Florian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 18,
+        "name": "Bachkönig, Luca",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 19,
+        "name": "TIGANJ, Benjamin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 20,
+        "name": "Plattner, Nico",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "Holec, Hynek",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 6,
+        "games": null,
+        "attempts": 6,
+        "perGame": 3
+      },
+      {
+        "rank": 2,
+        "name": "HINTERMANN, Lukas",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 5,
+        "games": null,
+        "attempts": 5,
+        "perGame": 2.5
+      },
+      {
+        "rank": 3,
+        "name": "EHAMMER, Julian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "MOUSAVI, Salek",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
+      },
+      {
+        "rank": 5,
+        "name": "SCHWARZ, Maximilian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "Marktl, Florian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 2,
+        "name": "YOUSSFI, Youssef",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 3,
+        "name": "Bachkönig, Luca",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Bruncko, Alexander",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 5,
+        "name": "Mauthner, Sven Emanuel",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 6,
+        "name": "EHAMMER, Julian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 7,
+        "name": "PEIN, Xaver",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 8,
+        "name": "Prinz, Nico",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 9,
+        "name": "Donossa, Matthias",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 10,
+        "name": "HINTERMANN, Lukas",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 11,
+        "name": "MOUSAVI, Salek",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 12,
+        "name": "SCHNEIDER, Valentin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 13,
+        "name": "SCHWARZ, Maximilian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "Mauthner, Sven Emanuel",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 2,
+        "name": "MOUSAVI, Salek",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 3,
+        "name": "SCHNEIDER, Valentin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ],
+    "rot": [
+      {
+        "rank": 1,
+        "name": "Mauthner, Sven Emanuel",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ]
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 2,
+      "scheduled": 2,
+      "goals": 139,
+      "sevenMAttempts": 17,
+      "sevenMGoals": 14,
+      "twoMin": 19,
+      "yellow": 3,
+      "red": 1,
+      "spectators": null,
+      "homeWins": 1,
+      "awayWins": 1,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "Handball Sportunion Leoben",
+        "games": 2,
+        "scheduled": 2,
+        "goals": 61,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 6,
+        "twoMin": 10,
+        "yellow": 1,
+        "red": 1,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "HIB Handball Graz",
+        "games": 2,
+        "scheduled": 2,
+        "goals": 78,
+        "sevenMAttempts": 11,
+        "sevenMGoals": 8,
+        "twoMin": 9,
+        "yellow": 2,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 1,
+        "draws": 0
+      }
+    ]
+  }
+}

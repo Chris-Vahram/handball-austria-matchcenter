@@ -95,7 +95,11 @@ export async function importGroup(
       const rows = parseStats(await fetch(sourceUrls.stats(ref, kind)), STAT_VALUE_HEADER[kind]);
       stats[kind] = rows.map((row) => ({ ...row, team: teamOf(row, rows) }));
     }
-    groupStats = parseGroupStats(await fetch(sourceUrls.groupStats(ref)));
+    groupStats = await fetch(sourceUrls.groupStats(ref)).then(parseGroupStats, (error: unknown) => {
+      // nuLiga answers some groups' statistics page with HTTP 500 (ÖMS 2026 group 216971, 2026-12-04): no group statistics.
+      if (error instanceof Error && error.cause instanceof Error && /^HTTP 500 /.test(error.cause.message)) return null;
+      throw error;
+    });
   }
 
   const venues: Record<string, Venue> = {};

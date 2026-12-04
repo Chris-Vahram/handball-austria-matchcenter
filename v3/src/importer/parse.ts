@@ -83,17 +83,21 @@ export function parseSchedule(html: string): RawMatch[] {
   const [dateCol, timeCol, venueCol, nrCol, homeCol, awayCol, scoreCol] =
     ["Datum", "Zeit", "Ort", "Nr.", "Heimmannschaft", "Gastmannschaft", "Tore"].map(col);
   let date = "";
+  let dataRows = 0;
   const out: RawMatch[] = [];
   for (const tr of table.querySelectorAll("tr")) {
     // Expand colspan so column indexes stay aligned ("Termin offen" spans Tag + Datum).
     const tds = tr.querySelectorAll("td").flatMap((td) => Array<HTMLElement>(Math.max(1, Number(td.getAttribute("colspan")) || 1)).fill(td));
     if (tds.length <= scoreCol) continue;
+    dataRows++;
     const d = text(tds[dateCol]);
     // A match row has a positive "Nr." and an empty (same day) or real date. Skipped (2026-12-04 import):
     // round headings ("2. Runde", "Finale"), byes ("Freilose"), undated fixtures ("Termin offen",
     // "nicht terminiert") and tournament-day lists without match numbers (NÖ U9 "alle Termine").
     // ponytail: undated fixtures stay hidden until nuLiga sets a date; a nullable date if they must show.
-    if (!(int(text(tds[nrCol])) > 0) || (d && !/^\d{2}\.\d{2}\.\d{4}$/.test(d))) continue;
+    // Rows below an undated row inherit "no date" and are skipped with it.
+    if (d && !/^\d{2}\.\d{2}\.\d{4}$/.test(d)) { date = ""; continue; }
+    if (!(int(text(tds[nrCol])) > 0) || (!d && !date)) continue;
     if (d) date = isoDate(d);
     const scoreCell = tds[scoreCol];
     const score = pair(text(scoreCell).replace(/\s/g, ""));
@@ -118,7 +122,8 @@ export function parseSchedule(html: string): RawMatch[] {
       note: rowAlts.some((a) => a.startsWith("verlegt")) ? "verlegt" : rowAlts.includes("Heimrecht getauscht") ? "Heimrecht getauscht" : null
     });
   }
-  if (!out.length) throw new Error("Schedule table has no matches");
+  // A table without any data row is broken markup; rows that are all non-matches (tournament-day lists) are real.
+  if (!dataRows) throw new Error("Schedule table has no matches");
   return out;
 }
 
