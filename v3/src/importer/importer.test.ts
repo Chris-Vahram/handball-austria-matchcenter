@@ -170,7 +170,7 @@ describe("all five rankings read their own value column", () => {
 
 describe("group and team statistics", () => {
   it("reads group totals and one block per team", async () => {
-    const { group, teams } = parseGroupStats(await fixture("group-stats.html"));
+    const { group, teams } = parseGroupStats(await fixture("group-stats.html"))!;
     expect(group).toMatchObject({ games: 23, scheduled: 56, goals: 1351, sevenMAttempts: 219, sevenMGoals: 158, twoMin: 200, yellow: 12, red: 12, spectators: 1836, homeWins: 17, awayWins: 6, draws: 0 });
     expect(teams).toHaveLength(8);
     expect(teams.find((t) => t.name === "Bregenz Handball FT")).toMatchObject({ games: 6, goals: 180, spectators: 621, homeWins: 2, awayWins: 1 });
@@ -218,7 +218,7 @@ describe("venues and timeline (improve-v3-usability)", () => {
 describe("hardening", () => {
   it("rejects a report whose lineup lost a row", async () => {
     const html = (await fixture("report-93135.html")).replace(/(<td>9<\/td>[\s\S]*?)<\/tr>/, "$1");
-    expect(() => parseReport(html, "93135")).toThrow(/lineup goals/);
+    expect(() => parseReport(html, "93135")).toThrow(/lineup/);
   });
 
   it("rejects an empty schedule and a missing statistics table", async () => {

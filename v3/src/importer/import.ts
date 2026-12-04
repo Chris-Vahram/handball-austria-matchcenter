@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { groupFileSchema, reportSchema, venueSchema, type GroupFile, type Match, type Report, type StatRow, type Venue } from "../domain/schema";
 import { assignRounds } from "../lib/rounds";
 import { STAT_KINDS, sourceUrls, type GroupRef, type StatKind } from "./config";
-import { STAT_VALUE_HEADER, parseGroupStats, parseReport, parseSchedule, parseStandings, parseStats, parseVenue } from "./parse";
+import { STAT_VALUE_HEADER, isEmptyReport, parseGroupStats, parseReport, parseSchedule, parseStandings, parseStats, parseVenue } from "./parse";
 
 /**
  * nuLiga statistics name a player's Verein ("SK-Handball Traun"), the table names the
@@ -79,7 +79,11 @@ export async function importGroup(
   for (const m of matches) {
     if (!m.reportId) continue;
     const kept = stored?.reports[m.reportId];
-    reports[m.reportId] = kept?.approved ? kept : parseReport(await fetch(sourceUrls.report(ref, m.reportId)), m.reportId);
+    if (kept?.approved) { reports[m.reportId] = kept; continue; }
+    const html = await fetch(sourceUrls.report(ref, m.reportId));
+    // A linked but empty report counts as no report until nuLiga fills it.
+    if (isEmptyReport(html)) { m.reportId = null; m.reportApproved = null; continue; }
+    reports[m.reportId] = parseReport(html, m.reportId);
   }
 
   let stats = stored?.group.stats ?? {};

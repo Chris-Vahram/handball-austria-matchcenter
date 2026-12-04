@@ -4,7 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { createAllowlist, type GroupRef } from "./config";
 import { applyRemovalsToReport, importGroup, removalHash, type StoredGroup } from "./import";
-import { parseSchedule, parseStandings } from "./parse";
+import { isEmptyReport, parseGroupStats, parseReport, parseSchedule, parseStandings, parseStats } from "./parse";
 import { indexEntry, loadStoredGroup, saveGroup } from "./store";
 
 const fixture = (name: string) => readFile(path.join(__dirname, "__fixtures__", name), "utf8");
@@ -129,5 +129,34 @@ describe("nuLiga formats met in the first full import (2026-12-04)", () => {
     const matches = parseSchedule(await fixture("schedule-termin-offen.html"));
     expect(matches.length).toBeGreaterThan(0);
     expect(matches.every((m) => m.number >= 1 && /^\d{4}-\d{2}-\d{2}$/.test(m.date))).toBe(true);
+  });
+});
+
+describe("reports and rankings met in the first full import (2026-12-04)", () => {
+  it("keeps a report without lineups (result set by the federation)", async () => {
+    const r = parseReport(await fixture("report-no-lineup.html"), "93486");
+    expect(r.home.players).toEqual([]);
+    expect(r.away.players).toEqual([]);
+    expect(r.score).toEqual({ home: 27, away: 27 });
+  });
+
+  it("accepts fewer lineup goals than the score (unattributed goal), rejects more", async () => {
+    const html = await fixture("report-93135.html");
+    const r = parseReport(html, "93135");
+    const scorer = r.away.players.find((p) => p.goals > 0 && p.shirt === "3")!;
+    // Report 93135: away shirt 3 scored 12; one goal fewer in the lineup is real nuLiga data elsewhere.
+    expect(scorer.goals).toBe(12);
+    expect(() => parseReport(html.replace(/(<td>\s*3\s*<\/td>[\s\S]*?<td[^>]*>\s*)12(\s*<\/td>)/, "$111$2"), "93135")).not.toThrow();
+    expect(() => parseReport(html.replace(/(<td>\s*3\s*<\/td>[\s\S]*?<td[^>]*>\s*)12(\s*<\/td>)/, "$199$2"), "93135")).toThrow(/lineup goals/);
+  });
+
+  it("an empty linked report counts as no report", async () => {
+    expect(isEmptyReport(await fixture("report-empty.html"))).toBe(true);
+    expect(isEmptyReport(await fixture("report-93135.html"))).toBe(false);
+  });
+
+  it("an empty ranking page is an empty ranking", async () => {
+    expect(parseStats(await fixture("stats-empty.html"), "Tore")).toEqual([]);
+    expect(parseGroupStats(await fixture("stats-empty.html"))).toBeNull();
   });
 });
