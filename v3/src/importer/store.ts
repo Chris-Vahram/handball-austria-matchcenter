@@ -5,7 +5,7 @@ import { clubAliases } from "../lib/search";
 import { currentRound, roundsOf } from "../lib/rounds";
 import { CHAMPIONSHIPS, championshipOf } from "./config";
 import { seasonOf, shortName, type CuratedName, type DiscoveredGroup } from "./discover";
-import type { StoredGroup } from "./import";
+import { applyRemovalsToReport, applyRemovalsToStats, removalHash, type StoredGroup } from "./import";
 
 /*
  * expand-v3-austria file layout under src/data (design decision 4):
@@ -48,12 +48,15 @@ export async function loadStoredGroup(dataDir: string, slug: string): Promise<St
   return { group, reports };
 }
 
-/** Writes group.json and one file per report; returns how many files changed. */
+/**
+ * Writes one file per report, then group.json last: group.json only ever references reports that are
+ * already on disk, so a failed write leaves the previous group.json (and unreferenced extra reports). Returns changed files.
+ */
 export async function saveGroup(dataDir: string, slug: string, group: GroupFile, reports: StoredGroup["reports"]): Promise<number> {
   const dir = groupDir(dataDir, slug);
-  let changed = Number(await writeIfChanged(path.join(dir, "group.json"), json(group)));
+  let changed = 0;
   for (const [id, r] of Object.entries(reports)) changed += Number(await writeIfChanged(path.join(dir, "reports", `${id}.json`), json(r)));
-  return changed;
+  return changed + Number(await writeIfChanged(path.join(dir, "group.json"), json(group)));
 }
 
 export function indexEntry(slug: string, d: DiscoveredGroup, group: GroupFile, curated: CuratedName | undefined, checkedAt: string): IndexEntry {
@@ -82,6 +85,7 @@ export async function writeDerived(dataDir: string) {
   const registry = await readJson<Record<string, string>>(file("registry.json"), {});
   const keyOf = new Map(Object.entries(registry).map(([k, slug]) => [slug, k]));
   const order = (e: IndexEntry) => CHAMPIONSHIPS.findIndex((c) => c.championship === e.championship);
+  const removed = new Set(await readJson<string[]>(file("removals.json"), []));
 
   const index: IndexEntry[] = [];
   const search: SearchFile = { teams: [], players: [] };
@@ -89,7 +93,10 @@ export async function writeDerived(dataDir: string) {
   for (const [i, e] of [...previous.entries()].sort(([ia, a], [ib, b]) => order(a) - order(b) || ia - ib)) {
     const key = keyOf.get(e.slug);
     if (!key) throw new Error(`${e.slug} missing in registry.json`);
-    const group = groupFileSchema.parse(JSON.parse(await readFile(path.join(groupDir(dataDir, e.slug), "group.json"), "utf8")));
+    // Removals apply offline to every stored group, also to groups whose refresh failed this run.
+    const stored = (await loadStoredGroup(dataDir, e.slug))!;
+    const group = { ...stored.group, stats: applyRemovalsToStats(stored.group.stats, removed) };
+    await saveGroup(dataDir, e.slug, group, Object.fromEntries(Object.entries(stored.reports).map(([id, r]) => [id, applyRemovalsToReport(r, removed)])));
     const d: DiscoveredGroup = { championship: e.championship, group: key.split("|")[1], name: e.nuligaName, heading: e.heading, grouping: e.grouping, order: i };
     const entry = indexEntry(e.slug, d, group, names[key], e.checkedAt);
     index.push(entry);
@@ -108,4 +115,51 @@ export async function writeDerived(dataDir: string) {
   await writeIfChanged(file("search.json"), json(search));
   await writeIfChanged(file("venue-matches.json"), json(Object.fromEntries(Object.entries(venueMatches).sort(([a], [b]) => a.localeCompare(b)))));
   return index.length;
+}
+
+/**
+ * Pre-commit check for the scheduled job (`npm run import -- verify`): every indexed Bewerb has a valid
+ * group.json, every referenced report exists and parses, and no suppressed player remains anywhere.
+ */
+export async function verifyData(dataDir: string): Promise<string[]> {
+  const problems: string[] = [];
+  const removed = new Set(await readJson<string[]>(path.join(dataDir, "removals.json"), []));
+  const suppressed = (name: string | null, team: string) => name !== null && removed.has(removalHash(name, team));
+  for (const e of indexFileSchema.parse(await readJson(path.join(dataDir, "index.json"), []))) {
+    try {
+      const { group, reports } = (await loadStoredGroup(dataDir, e.slug)) ?? { group: null, reports: {} };
+      if (!group) { problems.push(`${e.slug}: group.json missing`); continue; }
+      for (const m of group.matches) if (m.reportId && !reports[m.reportId]) problems.push(`${e.slug}: report ${m.reportId} missing`);
+      for (const rows of Object.values(group.stats)) for (const r of rows) if (suppressed(r.name, r.team)) problems.push(`${e.slug}: suppressed player in rankings`);
+      for (const r of Object.values(reports)) {
+        for (const side of ["home", "away"] as const) {
+          if (r[side].players.some((p) => suppressed(p.name, r[side].name))) problems.push(`${e.slug}: suppressed player in report ${r.id}`);
+        }
+        if (r.timeline.some((t) => suppressed(t.name, r[t.side].name))) problems.push(`${e.slug}: suppressed player in report ${r.id} timeline`);
+      }
+    } catch (error) {
+      problems.push(`${e.slug}: ${error instanceof Error ? error.message.split("\n")[0] : String(error)}`);
+    }
+  }
+  const search = await readJson<{ players: { name: string; team: string }[] }>(path.join(dataDir, "search.json"), { players: [] });
+  if (search.players.some((p) => suppressed(p.name, p.team))) problems.push("search.json: suppressed player");
+  return problems;
+}
+
+/**
+ * Index order = championship order, then nuLiga order. When a championship's discovery was incomplete
+ * (its leaguePage or a grouping page failed), its previously indexed Bewerbe that were not rediscovered
+ * stay listed: a timeout never unpublishes a Bewerb.
+ */
+export function buildIndex(discovered: { championship: string; slug: string }[], fresh: Map<string, IndexEntry>, previous: Map<string, IndexEntry>, incomplete: Set<string | null>) {
+  const index: IndexEntry[] = [];
+  for (const c of CHAMPIONSHIPS) {
+    const found = discovered.filter((d) => d.championship === c.championship)
+      .map((d) => fresh.get(d.slug) ?? previous.get(d.slug)).filter((e): e is IndexEntry => !!e);
+    index.push(...found);
+    if (incomplete.has(c.championship)) {
+      index.push(...[...previous.values()].filter((e) => e.championship === c.championship && !found.some((f) => f.slug === e.slug)));
+    }
+  }
+  return index;
 }

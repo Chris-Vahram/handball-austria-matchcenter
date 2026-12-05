@@ -54,6 +54,15 @@ export function search(query: string): { competitions: IndexEntry[]; teams: Team
   };
 }
 
+/**
+ * Player link: the team page when the ranking's team is a team of that Bewerb, else the Bewerb itself
+ * (nuLiga rankings may name a Verein that matches no participant, e.g. in cups).
+ */
+export function playerHref(p: PlayerHit) {
+  const teams = getSearchIndex().teams;
+  return teams.some((t) => t.slug === p.competitionId && t.team === p.team) ? `/${p.competitionId}/team/${teamSlug(p.team)}#h-players` : `/${p.competitionId}`;
+}
+
 /** At most 8 suggestions while typing, filtered on the server: Bewerbe, then teams, then players. */
 export function suggestions(query: string): Suggestion[] {
   const { competitions, teams, players } = search(query);
@@ -62,6 +71,6 @@ export function suggestions(query: string): Suggestion[] {
   return [
     ...competitions.map((e): Suggestion => ({ label: e.name, sub: hasNoMatches(e) ? `${areaOf(e).code} · keine Spiele` : `${areaOf(e).code} · ${e.heading}`, href: `/${e.slug}`, kind: "Bewerb" })),
     ...teams.map((t): Suggestion => ({ label: t.team, sub: name(t.competitionId), href: teamPath(t.competitionId, t.team), kind: "Team" })),
-    ...players.map((p): Suggestion => ({ label: displayName(p.name), sub: `${p.team} · ${name(p.competitionId)}`, href: `${teamPath(p.competitionId, p.team)}#h-players`, kind: "Spieler" }))
+    ...players.map((p): Suggestion => ({ label: displayName(p.name), sub: `${p.team} · ${name(p.competitionId)}`, href: playerHref(p), kind: "Spieler" }))
   ].slice(0, MAX_SUGGESTIONS);
 }

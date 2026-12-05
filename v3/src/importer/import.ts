@@ -44,7 +44,7 @@ export function applyRemovalsToReport(report: Report, removed: Set<string>): Rep
   };
 }
 
-const applyRemovalsToStats = (stats: Record<string, StatRow[]>, removed: Set<string>) => !removed.size ? stats :
+export const applyRemovalsToStats = (stats: Record<string, StatRow[]>, removed: Set<string>) => !removed.size ? stats :
   Object.fromEntries(Object.entries(stats).map(([k, rows]) => [k, rows.filter((r) => !removed.has(removalHash(r.name, r.team)))]));
 
 export interface StoredGroup { group: GroupFile; reports: Record<string, Report> }

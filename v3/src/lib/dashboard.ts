@@ -1,7 +1,7 @@
 import { curatedIds, getDataset, getEntry, getVenueMatches, getVenues, type CompetitionId } from "../data";
 import type { Dataset, Match, Venue } from "../domain/schema";
 import type { HomeCompetition, HomeTeam } from "./favorites";
-import { nextMatch, teamMatches } from "./teams";
+import { nextMatch, teamMatches, teamsOf } from "./teams";
 
 export type VenueRef = { id: string; name: string; address: string[]; resin: string | null } | null;
 
@@ -25,8 +25,7 @@ export function bewerbHome(competitionId: CompetitionId, today?: string): { comp
   const data = getDataset(competitionId);
   if (!data) return null;
   const competition = getEntry(competitionId)!.name;
-  const names = data.standings.length ? data.standings.map((s) => s.team) : [...new Set(data.matches.flatMap((m) => [m.home, m.away]))].sort();
-  const teams = names.map((team): HomeTeam => {
+  const teams = teamsOf(data).map((team): HomeTeam => {
     const next = nextMatch(data, team, today);
     const last = [...teamMatches(data, team)].reverse().find((m) => m.score);
     const atHome = (m: Match) => m.home === team;

@@ -24,14 +24,14 @@ export function generateStaticParams() {
 function load(competition: string, slug: string) {
   if (!isCompetitionId(competition)) return null;
   const data = getDataset(competition);
-  const row = data ? teamBySlug(data, slug) : null;
-  return data && row ? { competition, data, row } : null;
+  const hit = data ? teamBySlug(data, slug) : null;
+  return data && hit ? { competition, data, team: hit.team, row: hit.row } : null;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition, slug } = await params;
   const x = load(competition, slug);
-  return x ? { title: `${x.row.team} – ${getEntry(x.competition)!.name}` } : {};
+  return x ? { title: `${x.team} – ${getEntry(x.competition)!.name}` } : {};
 }
 
 const RESULT = { S: "Sieg", U: "Unentschieden", N: "Niederlage" } as const;
@@ -40,9 +40,8 @@ export default async function TeamPage({ params }: Props) {
   const { competition, slug } = await params;
   const x = load(competition, slug);
   if (!x) notFound();
-  const { data, row } = x;
+  const { data, row, team } = x;
   const c = getEntry(x.competition)!;
-  const team = row.team;
   const form = lastFive(data.matches, team);
   const { home, away } = homeAway(data, team);
   const next = nextMatch(data, team);
@@ -64,9 +63,11 @@ export default async function TeamPage({ params }: Props) {
       <main className="page team">
         <section className="panel team-head" aria-labelledby="h-team">
           <div className="title-row"><h1 id="h-team" data-team={teamKey(x.competition, team)}>{team}</h1><FollowStar kind="team" id={teamKey(x.competition, team)} label={team} /></div>
-          <p className="team-line">
-            <strong>{row.rank}. Platz</strong> · {row.points} Punkte · {row.won}-{row.drawn}-{row.lost} · {row.goalsFor}:{row.goalsAgainst} ({formatDiff(row.goalDiff)})
-          </p>
+          {row && (
+            <p className="team-line">
+              <strong>{row.rank}. Platz</strong> · {row.points} Punkte · {row.won}-{row.drawn}-{row.lost} · {row.goalsFor}:{row.goalsAgainst} ({formatDiff(row.goalDiff)})
+            </p>
+          )}
           <dl className="team-facts">
             <div><dt>Form</dt><dd className="form-chips">
               <span className="sr-only">{form.map((f) => RESULT[f]).join(", ") || "noch keine Spiele"}</span>

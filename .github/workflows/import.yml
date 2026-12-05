@@ -44,7 +44,8 @@ jobs:
 
       - name: Validate
         id: validate
-        run: npm test && npm run typecheck
+        # verify: every referenced report exists and parses, no suppressed player remains (blocks the commit).
+        run: npm run import -- verify && npm test && npm run typecheck
 
       - name: Commit data
         if: steps.validate.outcome == 'success'

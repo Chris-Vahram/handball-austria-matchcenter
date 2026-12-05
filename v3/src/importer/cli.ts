@@ -4,7 +4,7 @@ import { CHAMPIONSHIPS, createAllowlist } from "./config";
 import { assignSlugs, discover, registryKey, type CuratedName } from "./discover";
 import { createFetcher, defaultDeps } from "./fetcher";
 import { importGroup, removalHash } from "./import";
-import { indexEntry, json, loadStoredGroup, readJson, saveGroup, writeDerived, writeIfChanged } from "./store";
+import { buildIndex, indexEntry, json, loadStoredGroup, readJson, saveGroup, verifyData, writeDerived, writeIfChanged } from "./store";
 
 /*
  * Import command (ADR-004 amendment 2026-12-01), run by the operator or the scheduled job:
@@ -12,6 +12,7 @@ import { indexEntry, json, loadStoredGroup, readJson, saveGroup, writeDerived, w
  *   npm run import -- <slug> [<slug> …]   only these groups (discovery still runs, cached 24 h)
  *   npm run import -- removal-hash "<name>" "<team>"   entry for src/data/removals.json
  *   npm run import -- reindex             rebuild index.json, search.json, venue-matches.json (no network)
+ *   npm run import -- verify              pre-commit check: referenced reports exist, no suppressed player remains
  */
 const args = process.argv.slice(2);
 if (args[0] === "removal-hash") {
@@ -29,6 +30,12 @@ const dataDir = path.join(root, "src/data");
 const file = (name: string) => path.join(dataDir, name);
 if (args[0] === "reindex") {
   void writeDerived(dataDir).then((n) => console.log(`Reindexed ${n} Bewerbe.`));
+} else if (args[0] === "verify") {
+  void verifyData(dataDir).then((problems) => {
+    for (const p of problems) console.error(p);
+    console.log(problems.length ? `${problems.length} problem(s).` : "Data OK.");
+    process.exitCode = problems.length ? 1 : 0;
+  });
 } else {
   void main();
 }
@@ -40,8 +47,8 @@ async function main() {
 
   const discovery = await discover(get, allowlist);
   for (const f of discovery.failed) console.error(`discovery failed: ${f.url}: ${f.error}`);
-  const failedLeague = new Set(discovery.failed.filter((f) => f.url.includes("/leaguePage?"))
-    .map((f) => new URL(f.url).searchParams.get("championship")));
+  // Any failed discovery page (leaguePage or a grouping page) makes that championship's discovery incomplete.
+  const incomplete = new Set(discovery.failed.map((f) => new URL(f.url).searchParams.get("championship")));
 
   const names = await readJson<Record<string, CuratedName>>(file("names.json"), {});
   const stored = await readJson<Record<string, string>>(file("registry.json"), {});
@@ -79,15 +86,7 @@ async function main() {
     }
   }
 
-  // Index order = championship order, then nuLiga order. A championship whose leaguePage failed keeps its previous entries.
-  const index: IndexEntry[] = [];
-  for (const c of CHAMPIONSHIPS) {
-    if (failedLeague.has(c.championship)) { index.push(...[...previous.values()].filter((e) => e.championship === c.championship)); continue; }
-    for (const g of discovery.groups.filter((d) => d.championship === c.championship)) {
-      const entry = fresh.get(slugOf(g)) ?? previous.get(slugOf(g));
-      if (entry) index.push(entry);
-    }
-  }
+  const index = buildIndex(discovery.groups.map((g) => ({ championship: g.championship, slug: slugOf(g) })), fresh, previous, incomplete);
   await writeIfChanged(file("venues.json"), json(Object.fromEntries(Object.entries(venues).sort(([a], [b]) => a.localeCompare(b)))));
   await writeIfChanged(file("index.json"), json(indexFileSchema.parse(index)));
   await writeDerived(dataDir);

@@ -48,4 +48,4 @@ Prerequisite: `declutter-v3-first-glance` merged.
 - [x] 6.3 e2e: directory → Verband → Bewerb, tournament group opens Spielplan without Tabelle tab, search suggestions ≤ 8, results paging, 390 px no horizontal scroll on Verband pages
 - [x] 6.4 Gate: `npm test && npm run lint && npm run typecheck && npm run build`, `npm run start` + `npm run test:e2e`, `npm audit --omit=dev`
 - [ ] 6.5 Screenshots (Verband page, tournament group, search) into `.impeccable/review/`, impeccable finish review
-- [ ] 6.6 Codex review + adversarial review of the diff (high-stakes: automation + legal + scale)
+- [x] 6.6 Codex review + adversarial review of the diff (high-stakes: automation + legal + scale) — `/codex:review` refused focus text; adversarial review 2026-12-05 "needs-attention", 4 findings fixed: partial discovery keeps Bewerbe (`buildIndex`), reports written before group.json + `import -- verify` before the nightly commit, removals applied offline to all stored files, cup team pages/player links resolve
