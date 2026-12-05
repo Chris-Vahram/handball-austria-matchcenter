@@ -57,6 +57,8 @@ Who uses nuLiga AT (checked 2026-11-21): public pages serve players, parents, co
     - Names: **"passt"** — season derived from the championship string; `names.json` entries are `{ name, fullName?, phase? }`; phone shows the short name, desktop the long name ("wenn auf Handy zu lang ist der Langname, passt auch Kürzel, dynamisch auf Desktop"). Uncurated short name = nuLiga name without "powered by …"; no abbreviation is expanded by guessing — curated long names for adult leagues come from the owner's review (task 2.5).
     - Old two-file snapshots deleted; "debloat … was nicht mehr nötig ist" (owner); first full import: "go"; commit/push/merge allowed without asking.
 
+17. **Owner answer 2026-12-05 (task 2.5):** names review list accepted **"So übernehmen"** — no further curated names; short name = nuLiga name without "powered by …", long name = full nuLiga name.
+
 ## Risks / Trade-offs
 
 - **[Legal / relationship risk]** Nightly automated mirroring of all public nuLiga data without permission; ÖHB or nu may object or block. → ADR-004 amendment records the owner's decision; kill switch stops it without deploy; rate limits unchanged; recommended (not required): enable the schedule only after wave-2 outreach is sent, so nu/ÖHB hear about it from the owner first.

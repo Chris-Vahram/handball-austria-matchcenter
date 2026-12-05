@@ -1,5 +1,7 @@
 # Kuratierte Namen – Erwachsenen-Bewerbe (Task 2.5)
 
+**Erledigt 2026-12-05:** Owner „So übernehmen“ – Liste unverändert übernommen, keine weiteren kuratierten Namen.
+
 Owner-Entscheidung 2026-11-21/12-04: „Alle Erwachsenen-Ligen“ bekommen kuratierte Namen. Bitte **Kurzname** (Handy) und optional **Langname** (Desktop) und **Phase** eintragen; leer = nuLiga-Name bleibt. Ich habe nichts erfunden: Vorbelegt ist nur der nuLiga-Name ohne „powered by …“. Abkürzungen wie „LLM-GD“ kann nur der Verband/du sicher auflösen.
 
 74 Gruppen (Liste aus der Discovery vom 2026-12-04; Jugend/ÖMS ausgenommen).
