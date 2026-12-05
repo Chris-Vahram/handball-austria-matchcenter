@@ -14,7 +14,7 @@ Prerequisite: `declutter-v3-first-glance` merged.
 - [x] 2.2 Parser `parseLeaguePage` (headings, groupPage + groupsGroupingPage links, order, skip empty headings) and `parseGroupingPage`; fixtures from OÖHV, WHV, ÖHB leaguePages + one grouping page
 - [x] 2.3 `isAllowedSourceUrl` driven by discovery result; tests: unconfigured championship, unknown group, login/club/person URLs, `regionMeetingFilter` rejected
 - [x] 2.4 Registry (append-only slugs, collision suffix, seeds `hla-challenge-west`/`landesliga-ooe`) + `names.json` overrides; unit tests for rename and collision
-- [ ] 2.5 After first full import: draft curated names for all adult leagues in `names.json`, owner reviews the list — before `registry.json` is committed, since slugs are fixed at first commit
+- [ ] 2.5 After first full import: draft curated names for all adult leagues in `names.json`, owner reviews the list — list drafted in `names-review.md` (74 groups, nothing invented); waits for the owner. Note: `registry.json` was committed with the first national import (2026-12-04), so slugs come from nuLiga names; curated names change display names only (slugs can still be reassigned before a public launch)
 
 ## 3. Incremental import and storage
 
