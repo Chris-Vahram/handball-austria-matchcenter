@@ -1,0 +1,925 @@
+{
+  "source": {
+    "urls": [
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89961&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89962&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89963&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89964&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89965&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89966&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2026&group=216760",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2026&group=216760"
+    ],
+    "importedAt": "2026-12-03T23:10:26.493Z"
+  },
+  "standings": [
+    {
+      "rank": 1,
+      "team": "HC Fivers WAT Margareten",
+      "played": 3,
+      "won": 2,
+      "drawn": 1,
+      "lost": 0,
+      "goalsFor": 68,
+      "goalsAgainst": 49,
+      "goalDiff": 19,
+      "points": 5
+    },
+    {
+      "rank": 2,
+      "team": "ULZ Sparkasse Schwaz Handball Tirol",
+      "played": 3,
+      "won": 2,
+      "drawn": 0,
+      "lost": 1,
+      "goalsFor": 69,
+      "goalsAgainst": 64,
+      "goalDiff": 5,
+      "points": 4
+    },
+    {
+      "rank": 3,
+      "team": "HC LINZ AG / Neue Heimat",
+      "played": 3,
+      "won": 1,
+      "drawn": 1,
+      "lost": 1,
+      "goalsFor": 72,
+      "goalsAgainst": 74,
+      "goalDiff": -2,
+      "points": 3
+    },
+    {
+      "rank": 4,
+      "team": "SG Kärnten",
+      "played": 3,
+      "won": 0,
+      "drawn": 0,
+      "lost": 3,
+      "goalsFor": 61,
+      "goalsAgainst": 83,
+      "goalDiff": -22,
+      "points": 0
+    }
+  ],
+  "matches": [
+    {
+      "number": 1,
+      "round": 1,
+      "date": "2026-06-06",
+      "time": "10:50",
+      "venue": "Ballspielhalle Klagenfurt - Viktring",
+      "venueId": "18487",
+      "home": "SG Kärnten",
+      "away": "HC LINZ AG / Neue Heimat",
+      "status": "played",
+      "score": {
+        "home": 27,
+        "away": 28
+      },
+      "halftime": {
+        "home": 17,
+        "away": 14
+      },
+      "reportId": "89963",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 2,
+      "round": 1,
+      "date": "2026-06-06",
+      "time": "11:45",
+      "venue": "Ballspielhalle Klagenfurt - Viktring",
+      "venueId": "18487",
+      "home": "HC Fivers WAT Margareten",
+      "away": "ULZ Sparkasse Schwaz Handball Tirol",
+      "status": "played",
+      "score": {
+        "home": 21,
+        "away": 14
+      },
+      "halftime": {
+        "home": 9,
+        "away": 8
+      },
+      "reportId": "89966",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 3,
+      "round": 2,
+      "date": "2026-06-06",
+      "time": "14:30",
+      "venue": "Ballspielhalle Klagenfurt - Viktring",
+      "venueId": "18487",
+      "home": "SG Kärnten",
+      "away": "HC Fivers WAT Margareten",
+      "status": "played",
+      "score": {
+        "home": 14,
+        "away": 26
+      },
+      "halftime": {
+        "home": 6,
+        "away": 14
+      },
+      "reportId": "89962",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 4,
+      "round": 2,
+      "date": "2026-06-06",
+      "time": "15:25",
+      "venue": "Ballspielhalle Klagenfurt - Viktring",
+      "venueId": "18487",
+      "home": "ULZ Sparkasse Schwaz Handball Tirol",
+      "away": "HC LINZ AG / Neue Heimat",
+      "status": "played",
+      "score": {
+        "home": 26,
+        "away": 23
+      },
+      "halftime": {
+        "home": 14,
+        "away": 11
+      },
+      "reportId": "89964",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 5,
+      "round": 3,
+      "date": "2026-06-06",
+      "time": "18:10",
+      "venue": "Ballspielhalle Klagenfurt - Viktring",
+      "venueId": "18487",
+      "home": "SG Kärnten",
+      "away": "ULZ Sparkasse Schwaz Handball Tirol",
+      "status": "played",
+      "score": {
+        "home": 20,
+        "away": 29
+      },
+      "halftime": {
+        "home": 9,
+        "away": 13
+      },
+      "reportId": "89965",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 6,
+      "round": 3,
+      "date": "2026-06-06",
+      "time": "19:05",
+      "venue": "Ballspielhalle Klagenfurt - Viktring",
+      "venueId": "18487",
+      "home": "HC Fivers WAT Margareten",
+      "away": "HC LINZ AG / Neue Heimat",
+      "status": "played",
+      "score": {
+        "home": 21,
+        "away": 21
+      },
+      "halftime": {
+        "home": 11,
+        "away": 9
+      },
+      "reportId": "89961",
+      "reportApproved": false,
+      "note": null
+    }
+  ],
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "DUKANOVIC, Nikola",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 35,
+        "games": 3,
+        "attempts": null,
+        "perGame": 11.67
+      },
+      {
+        "rank": 2,
+        "name": "Dauber, Tobias",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 22,
+        "games": 3,
+        "attempts": null,
+        "perGame": 7.33
+      },
+      {
+        "rank": 3,
+        "name": "PRÄPROST, Nikita",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 19,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6.33
+      },
+      {
+        "rank": 4,
+        "name": "Pirolt, Tobias",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 14,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.67
+      },
+      {
+        "rank": 5,
+        "name": "Jauernik, Karl",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 12,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 6,
+        "name": "MARKOVIC, Andrej",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 12,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 7,
+        "name": "Obermair, Jakob",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 12,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 8,
+        "name": "SCRIDON, Ian",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 12,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 9,
+        "name": "WEIß, Isaak",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 10,
+        "name": "Banhegyi, Alexander",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 11,
+        "name": "DJENO, Ivan",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 12,
+        "name": "Klocker, Moritz",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 13,
+        "name": "KREIDLER, Lionel",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 14,
+        "name": "Scheiber, Vincent",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 15,
+        "name": "Ben Zouitine, Noah",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 16,
+        "name": "DJENO, Matej",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 17,
+        "name": "KERESZTURY, Marton",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 18,
+        "name": "PRENDINGER, Gabriel",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 19,
+        "name": "SCHEFFKNECHT, Bruno",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 20,
+        "name": "THIMLER, Noah",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 21,
+        "name": "Aigner, Peter",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 22,
+        "name": "KLEINOSCHEG, Jonah",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 23,
+        "name": "SATTLEGGER, Lukas",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 24,
+        "name": "VADNJAL, Lukas",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 25,
+        "name": "Wagner, David",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 26,
+        "name": "OLACE, Abraham Harrison Imadyi",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 27,
+        "name": "WOHLFAHRT, Dorian",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 28,
+        "name": "JANKOVIC, Nikola",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 29,
+        "name": "Kurz, Peter",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 30,
+        "name": "OHLENSCHLÄGER, Moritz",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 31,
+        "name": "SPULLER, Laurenz",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 32,
+        "name": "WENNINGER, Jakob Levi",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 33,
+        "name": "DWORAK, Simon",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 34,
+        "name": "Gruber, Valentin",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 35,
+        "name": "HABERMANN, Raphael",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 36,
+        "name": "KENT, George Efe",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 37,
+        "name": "KOVAC, Lucas",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 38,
+        "name": "POSCHL, Philipp",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 39,
+        "name": "Schiestel, Philip",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 40,
+        "name": "STANDKE, Valentin",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "PRÄPROST, Nikita",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 5,
+        "games": null,
+        "attempts": 5,
+        "perGame": 1.67
+      },
+      {
+        "rank": 2,
+        "name": "Jauernik, Karl",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 5,
+        "games": null,
+        "attempts": 6,
+        "perGame": 1.67
+      },
+      {
+        "rank": 3,
+        "name": "DUKANOVIC, Nikola",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 4,
+        "games": null,
+        "attempts": 6,
+        "perGame": 1.33
+      },
+      {
+        "rank": 4,
+        "name": "DJENO, Ivan",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.67
+      },
+      {
+        "rank": 5,
+        "name": "SCHEFFKNECHT, Bruno",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 6,
+        "name": "Aigner, Peter",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "Dauber, Tobias",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
+        "name": "DUKANOVIC, Nikola",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 3,
+        "name": "Gruber, Valentin",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 4,
+        "name": "HABERMANN, Raphael",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 5,
+        "name": "PRÄPROST, Nikita",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 6,
+        "name": "SCRIDON, Ian",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 7,
+        "name": "Ben Zouitine, Noah",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 8,
+        "name": "DJENO, Matej",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 9,
+        "name": "KENT, George Efe",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 10,
+        "name": "Klocker, Moritz",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 11,
+        "name": "POSCHL, Philipp",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 12,
+        "name": "PRENDINGER, Gabriel",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 13,
+        "name": "Wagner, David",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 14,
+        "name": "WENNINGER, Jakob Levi",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 15,
+        "name": "WOHLFAHRT, Dorian",
+        "club": "KAC Handball",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      }
+    ],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "PRENDINGER, Gabriel",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC Fivers WAT Margareten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 2,
+        "name": "Ben Zouitine, Noah",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG / Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      }
+    ],
+    "rot": []
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 6,
+      "scheduled": 6,
+      "goals": 270,
+      "sevenMAttempts": 24,
+      "sevenMGoals": 18,
+      "twoMin": 22,
+      "yellow": 3,
+      "red": 0,
+      "spectators": null,
+      "homeWins": 2,
+      "awayWins": 3,
+      "draws": 1
+    },
+    "teams": [
+      {
+        "name": "HC Fivers WAT Margareten",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 68,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 3,
+        "twoMin": 5,
+        "yellow": 2,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 1,
+        "draws": 1
+      },
+      {
+        "name": "HC LINZ AG / Neue Heimat",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 72,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 4,
+        "twoMin": 5,
+        "yellow": 1,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 1,
+        "draws": 1
+      },
+      {
+        "name": "SG Kärnten",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 61,
+        "sevenMAttempts": 5,
+        "sevenMGoals": 5,
+        "twoMin": 6,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "ULZ Sparkasse Schwaz Handball Tirol",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 69,
+        "sevenMAttempts": 9,
+        "sevenMGoals": 6,
+        "twoMin": 6,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 1,
+        "draws": 0
+      }
+    ]
+  }
+}

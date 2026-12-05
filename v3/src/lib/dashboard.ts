@@ -1,7 +1,7 @@
-import { COMPETITIONS, COMPETITION_IDS, getDataset, type CompetitionId } from "../data";
+import { curatedIds, getDataset, getEntry, getVenueMatches, getVenues, type CompetitionId } from "../data";
 import type { Dataset, Match, Venue } from "../domain/schema";
 import type { HomeCompetition, HomeTeam } from "./favorites";
-import { nextMatch, teamMatches } from "./teams";
+import { nextMatch, teamMatches, teamsOf } from "./teams";
 
 export type VenueRef = { id: string; name: string; address: string[]; resin: string | null } | null;
 
@@ -17,34 +17,35 @@ export function mapsUrl(address: string[], name: string) {
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent([name, ...address].join(", "))}`;
 }
 
-/** Per team: next match and last result; per competition: standings. The client picks the favorites (`myLists`). */
-export function homeData(today?: string): { teams: HomeTeam[]; competitions: HomeCompetition[] } {
-  const teams: HomeTeam[] = [];
-  const competitions: HomeCompetition[] = [];
-  for (const competitionId of COMPETITION_IDS) {
-    const data = getDataset(competitionId);
-    if (!data) continue;
-    const competition = COMPETITIONS[competitionId].name;
-    competitions.push({ id: competitionId, name: competition, standings: data.standings.map((s) => ({ key: teamKey(competitionId, s.team), team: s.team, rank: s.rank, points: s.points })) });
-    for (const s of data.standings) {
-      const next = nextMatch(data, s.team, today);
-      const last = [...teamMatches(data, s.team)].reverse().find((m) => m.score);
-      const atHome = (m: Match) => m.home === s.team;
-      teams.push({
-        key: teamKey(competitionId, s.team),
-        team: s.team,
-        competitionId,
-        competition,
-        next: next ? { date: next.date, time: next.time, home: next.home, away: next.away, href: `/${competitionId}/vorschau/${next.number}` } : null,
-        last: last?.score ? (() => {
-          const own = atHome(last) ? last.score.home : last.score.away;
-          const other = atHome(last) ? last.score.away : last.score.home;
-          return { opponent: atHome(last) ? last.away : last.home, home: atHome(last), own, other, result: own > other ? "S" : own < other ? "N" : "U", href: last.reportId ? `/${competitionId}/spiel/${last.reportId}` : null };
-        })() : null
-      });
-    }
-  }
-  return { teams, competitions };
+/**
+ * Home data of one Bewerb (served per favorite as /<slug>/home.json): per team next match and last
+ * result, plus the standings. Teams come from the table, else from the match participants.
+ */
+export function bewerbHome(competitionId: CompetitionId, today?: string): { competition: HomeCompetition; teams: HomeTeam[] } | null {
+  const data = getDataset(competitionId);
+  if (!data) return null;
+  const competition = getEntry(competitionId)!.name;
+  const teams = teamsOf(data).map((team): HomeTeam => {
+    const next = nextMatch(data, team, today);
+    const last = [...teamMatches(data, team)].reverse().find((m) => m.score);
+    const atHome = (m: Match) => m.home === team;
+    return {
+      key: teamKey(competitionId, team),
+      team,
+      competitionId,
+      competition,
+      next: next ? { date: next.date, time: next.time, home: next.home, away: next.away, href: `/${competitionId}/vorschau/${next.number}` } : null,
+      last: last?.score ? (() => {
+        const own = atHome(last) ? last.score.home : last.score.away;
+        const other = atHome(last) ? last.score.away : last.score.home;
+        return { opponent: atHome(last) ? last.away : last.home, home: atHome(last), own, other, result: own > other ? "S" : own < other ? "N" : "U", href: last.reportId ? `/${competitionId}/spiel/${last.reportId}` : null };
+      })() : null
+    };
+  });
+  return {
+    competition: { id: competitionId, name: competition, standings: data.standings.map((s) => ({ key: teamKey(competitionId, s.team), team: s.team, rank: s.rank, points: s.points })) },
+    teams
+  };
 }
 
 /** Resin text as published, split into the rule and an optional note ("Besonderes Haftmittel: …"). */
@@ -54,18 +55,16 @@ export function resinRule(resin: string | null): { rule: string; note: string | 
   return i < 0 ? { rule: resin, note: null } : { rule: resin.slice(0, i).trim(), note: resin.slice(i).replace("Besonderes Haftmittel:", "").trim() };
 }
 
-/** All venues of all competitions, with the matches played there. */
-export function allVenues() {
-  const venues = new Map<string, { venue: Venue; matches: { competitionId: CompetitionId; match: Match }[] }>();
-  for (const competitionId of COMPETITION_IDS) {
-    const data = getDataset(competitionId);
-    if (!data) continue;
-    for (const m of data.matches) {
-      if (!m.venueId || !data.venues[m.venueId]) continue;
-      const entry = venues.get(m.venueId) ?? { venue: data.venues[m.venueId], matches: [] };
-      entry.matches.push({ competitionId, match: m });
-      venues.set(m.venueId, entry);
-    }
-  }
-  return venues;
+/** A venue with the matches played there (venue-matches.json), or null. */
+export function venueWithMatches(id: string) {
+  const venue = getVenues()[id];
+  if (!venue) return null;
+  const matches = (getVenueMatches()[id] ?? []).flatMap(({ slug, number }) => {
+    const match = getDataset(slug)?.matches.find((m) => m.number === number);
+    return match ? [{ competitionId: slug, match }] : [];
+  });
+  return { venue, matches };
 }
+
+/** Venues of the prebuilt (curated) Bewerbe; all others render on first visit. */
+export const curatedVenueIds = () => [...new Set(curatedIds().flatMap((id) => (getDataset(id)?.matches ?? []).map((m) => m.venueId).filter((v): v is string => v !== null)))];

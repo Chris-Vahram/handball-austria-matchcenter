@@ -1,35 +1,100 @@
-import { rename, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { COMPETITION_IDS, type CompetitionId } from "./config";
+import { indexFileSchema, venuesFileSchema, type IndexEntry, type Venue } from "../domain/schema";
+import { CHAMPIONSHIPS, createAllowlist } from "./config";
+import { assignSlugs, discover, registryKey, type CuratedName } from "./discover";
 import { createFetcher, defaultDeps } from "./fetcher";
-import { importCompetition } from "./import";
+import { importGroup, removalHash } from "./import";
+import { buildIndex, indexEntry, json, loadStoredGroup, readJson, saveGroup, verifyData, writeDerived, writeIfChanged } from "./store";
 
-// Operator CLI (ADR-004): npm run import -- <competition|all>
-const arg = process.argv[2] ?? "all";
-const ids: CompetitionId[] = arg === "all" ? COMPETITION_IDS : COMPETITION_IDS.filter((id) => id === arg);
-if (!ids.length) {
-  console.error(`Unknown competition "${arg}". Use one of: all, ${COMPETITION_IDS.join(", ")}`);
+/*
+ * Import command (ADR-004 amendment 2026-12-01), run by the operator or the scheduled job:
+ *   npm run import -- all                 every discovered group (first run ≈ 3.5 h)
+ *   npm run import -- <slug> [<slug> …]   only these groups (discovery still runs, cached 24 h)
+ *   npm run import -- removal-hash "<name>" "<team>"   entry for src/data/removals.json
+ *   npm run import -- reindex             rebuild index.json, search.json, venue-matches.json (no network)
+ *   npm run import -- verify              pre-commit check: referenced reports exist, no suppressed player remains
+ */
+const args = process.argv.slice(2);
+if (args[0] === "removal-hash") {
+  if (args.length !== 3) { console.error('Usage: npm run import -- removal-hash "<name>" "<team>"'); process.exit(1); }
+  console.log(removalHash(args[1], args[2]));
+  process.exit(0);
+}
+if (!args.length) {
+  console.error("Usage: npm run import -- all | <slug> [<slug> …] | reindex | removal-hash <name> <team>");
   process.exit(1);
 }
 
 const root = process.cwd();
-const get = createFetcher(defaultDeps(path.join(root, "data/import-cache")));
+const dataDir = path.join(root, "src/data");
+const file = (name: string) => path.join(dataDir, name);
+if (args[0] === "reindex") {
+  void writeDerived(dataDir).then((n) => console.log(`Reindexed ${n} Bewerbe.`));
+} else if (args[0] === "verify") {
+  void verifyData(dataDir).then((problems) => {
+    for (const p of problems) console.error(p);
+    console.log(problems.length ? `${problems.length} problem(s).` : "Data OK.");
+    process.exitCode = problems.length ? 1 : 0;
+  });
+} else {
+  void main();
+}
 
 async function main() {
-  for (const id of ids) {
+  const allowlist = createAllowlist();
+  const get = createFetcher(defaultDeps(path.join(root, "data/import-cache"), allowlist.isAllowed));
+  const runAt = new Date();
+
+  const discovery = await discover(get, allowlist);
+  for (const f of discovery.failed) console.error(`discovery failed: ${f.url}: ${f.error}`);
+  // Any failed discovery page (leaguePage or a grouping page) makes that championship's discovery incomplete.
+  const incomplete = new Set(discovery.failed.map((f) => new URL(f.url).searchParams.get("championship")));
+
+  const names = await readJson<Record<string, CuratedName>>(file("names.json"), {});
+  const stored = await readJson<Record<string, string>>(file("registry.json"), {});
+  const registry = assignSlugs(stored, discovery.groups, names);
+
+  const all = args[0] === "all";
+  const slugOf = (g: (typeof discovery.groups)[number]) => registry[registryKey(g)];
+  const targets = all ? discovery.groups : discovery.groups.filter((g) => args.includes(slugOf(g)));
+  const unknown = all ? [] : args.filter((a) => !targets.some((g) => slugOf(g) === a));
+  if (unknown.length) console.error(`Unknown or undiscovered slug(s): ${unknown.join(", ")}`);
+  // Slugs are permanent once committed: only a full run (or an imported group) adds new ones.
+  const persisted = all ? registry : { ...stored, ...Object.fromEntries(targets.map((g) => [registryKey(g), slugOf(g)])) };
+  await writeIfChanged(file("registry.json"), json(persisted));
+
+  const removed = new Set(await readJson<string[]>(file("removals.json"), []));
+  const venues: Record<string, Venue> = venuesFileSchema.parse(await readJson(file("venues.json"), {}));
+  const previous = new Map(indexFileSchema.parse(await readJson(file("index.json"), [])).map((e) => [e.slug, e]));
+  const fresh = new Map<string, IndexEntry>();
+  const failed: string[] = [];
+  let requests = 0, changedFiles = 0;
+
+  for (const g of targets) {
+    const slug = slugOf(g);
     try {
-      const dataset = await importCompetition(id, get);
-      const file = path.join(root, "src/data/snapshots", `${id}.json`);
-      // Atomic replace: a failed write never leaves a half-written snapshot.
-      await writeFile(`${file}.tmp`, JSON.stringify(dataset, null, 2) + "\n");
-      await rename(`${file}.tmp`, file);
-      console.log(`${id}: ${dataset.standings.length} teams, ${dataset.matches.length} matches, ${Object.keys(dataset.reports).length} reports → ${path.relative(root, file)}`);
+      const result = await importGroup(g, get, await loadStoredGroup(dataDir, slug), new Set(Object.keys(venues)), removed, runAt);
+      Object.assign(venues, result.venues);
+      changedFiles += await saveGroup(dataDir, slug, result.group, result.reports);
+      fresh.set(slug, indexEntry(slug, g, result.group, names[registryKey(g)], runAt.toISOString()));
+      requests += result.requests;
+      console.log(`${slug}: ${result.group.standings.length} teams, ${result.group.matches.length} matches, ${Object.keys(result.reports).length} reports, ${result.requests} requests`);
     } catch (error) {
-      // Last validated snapshot stays untouched.
-      console.error(`${id}: import failed, snapshot unchanged.`, error instanceof Error ? error.message : error);
-      process.exitCode = 1;
+      // Per-group isolation: the stored files of this group stay untouched.
+      failed.push(slug);
+      console.error(`${slug}: import failed, stored data unchanged.`, error instanceof Error ? error.message : error);
     }
+  }
+
+  const index = buildIndex(discovery.groups.map((g) => ({ championship: g.championship, slug: slugOf(g) })), fresh, previous, incomplete);
+  await writeIfChanged(file("venues.json"), json(Object.fromEntries(Object.entries(venues).sort(([a], [b]) => a.localeCompare(b)))));
+  await writeIfChanged(file("index.json"), json(indexFileSchema.parse(index)));
+  await writeDerived(dataDir);
+
+  console.log(`Done: ${fresh.size} groups imported, ${failed.length} failed, ${changedFiles} files changed, ${requests} source pages read.`);
+  if (failed.length || unknown.length || discovery.failed.length) {
+    if (failed.length) console.error(`Failed groups: ${failed.join(", ")}`);
+    process.exitCode = 1;
   }
 }
 
-void main();

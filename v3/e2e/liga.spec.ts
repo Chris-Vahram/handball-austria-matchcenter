@@ -35,9 +35,12 @@ test.describe("Tabelle", () => {
     await page.goto("/hla-challenge-west");
     await expect(page.locator(".tabs a")).toHaveText(["Tabelle", "Spielplan", "Statistik"]);
     await page.locator(".verband").getByRole("link", { name: "ÖHB" }).click();
-    await expect(page).toHaveURL(/\/bewerbe#oehb$/);
-    await page.locator("#ooehv").getByRole("link", { name: /Landesliga OÖ/ }).click();
-    await expect(page.locator("h1")).toHaveText("Landesliga OÖ");
+    await expect(page).toHaveURL(/\/bewerbe\/oehb$/);
+    await expect(page.locator("#hla-challenge-west")).toBeVisible();
+    await page.goto("/bewerbe#ooehv");
+    await page.locator("#ooehv").getByRole("link").click();
+    await page.locator("#landesliga-ooe").getByRole("link").click();
+    await expect(page.locator("h1 .n-short, h1 .n-long").filter({ visible: true })).toHaveText(/Landesliga OÖ|OÖHV Landesliga Männer/);
     expect((await page.goto("/hla-challenge-west/torschuetzen"))?.status()).toBe(200);
     expect((await page.goto("/u18-irgendwas"))?.status()).toBe(404);
   });

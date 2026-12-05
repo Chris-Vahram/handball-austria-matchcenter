@@ -24,6 +24,14 @@ function resultTables(html: string) {
   return parse(html).querySelectorAll("table.result-set");
 }
 
+/**
+ * nuLiga renders a group without table or schedule (youth tournament days, "Teilnehmer"
+ * lists) as an empty content area: #content-row2 present, no result-set table
+ * (fixtures minis-group.html, minis-schedule.html, 2026-12-01). Anything else without a
+ * table is treated as broken markup.
+ */
+const isEmptyGroupPage = (html: string) => !!parse(html).querySelector("#content-row2") && resultTables(html).length === 0;
+
 function headerIndex(table: HTMLElement) {
   const headers = table.querySelectorAll("th").map((th) => text(th));
   return (name: string) => {
@@ -34,10 +42,19 @@ function headerIndex(table: HTMLElement) {
   };
 }
 
-/** Standings from a groupPage (first result-set table). */
+const headersOf = (table: HTMLElement) => table.querySelectorAll("th").map((th) => text(th));
+
+/**
+ * Standings from a groupPage: the first result-set table with "Rang" and "Punkte" columns.
+ * Cups and knockout groups show their matches (fixture cup-group.html) or a draw list
+ * (ehf-group.html) there instead; those have no table.
+ */
 export function parseStandings(html: string): StandingRow[] {
-  const table = resultTables(html)[0];
-  if (!table) throw new Error("Standings table not found");
+  if (isEmptyGroupPage(html)) return [];
+  const tables = resultTables(html);
+  if (!tables.length) throw new Error("Standings table not found");
+  const table = tables.find((tb) => { const h = headersOf(tb); return h.includes("Rang") && h.includes("Punkte"); });
+  if (!table) return [];
   const col = headerIndex(table);
   const [rank, team, played, won, drawn, lost, goals, diff, points] =
     ["Rang", "Mannschaft", "Begegnungen", "S", "U", "N", "Tore", "+/-", "Punkte"].map(col);
@@ -59,17 +76,28 @@ type RawMatch = Omit<Match, "round">;
 
 /** Full-season schedule from groupPage?displayTyp=vorrunde&displayDetail=meetings. */
 export function parseSchedule(html: string): RawMatch[] {
+  if (isEmptyGroupPage(html)) return [];
   const table = resultTables(html)[0];
   if (!table) throw new Error("Schedule table not found");
   const col = headerIndex(table);
   const [dateCol, timeCol, venueCol, nrCol, homeCol, awayCol, scoreCol] =
     ["Datum", "Zeit", "Ort", "Nr.", "Heimmannschaft", "Gastmannschaft", "Tore"].map(col);
   let date = "";
+  let dataRows = 0;
   const out: RawMatch[] = [];
   for (const tr of table.querySelectorAll("tr")) {
-    const tds = tr.querySelectorAll("td");
+    // Expand colspan so column indexes stay aligned ("Termin offen" spans Tag + Datum).
+    const tds = tr.querySelectorAll("td").flatMap((td) => Array<HTMLElement>(Math.max(1, Number(td.getAttribute("colspan")) || 1)).fill(td));
     if (tds.length <= scoreCol) continue;
+    dataRows++;
     const d = text(tds[dateCol]);
+    // A match row has a positive "Nr." and an empty (same day) or real date. Skipped (2026-12-04 import):
+    // round headings ("2. Runde", "Finale"), byes ("Freilose"), undated fixtures ("Termin offen",
+    // "nicht terminiert") and tournament-day lists without match numbers (NÖ U9 "alle Termine").
+    // ponytail: undated fixtures stay hidden until nuLiga sets a date; a nullable date if they must show.
+    // Rows below an undated row inherit "no date" and are skipped with it.
+    if (d && !/^\d{2}\.\d{2}\.\d{4}$/.test(d)) { date = ""; continue; }
+    if (!(int(text(tds[nrCol])) > 0) || (!d && !date)) continue;
     if (d) date = isoDate(d);
     const scoreCell = tds[scoreCol];
     const score = pair(text(scoreCell).replace(/\s/g, ""));
@@ -94,9 +122,13 @@ export function parseSchedule(html: string): RawMatch[] {
       note: rowAlts.some((a) => a.startsWith("verlegt")) ? "verlegt" : rowAlts.includes("Heimrecht getauscht") ? "Heimrecht getauscht" : null
     });
   }
-  if (!out.length) throw new Error("Schedule table has no matches");
+  // A table without any data row is broken markup; rows that are all non-matches (tournament-day lists) are real.
+  if (!dataRows) throw new Error("Schedule table has no matches");
   return out;
 }
+
+/** nuLiga links some reports that have no content yet (report 94927, StHV, 2026-12-04): heading only, no table. */
+export const isEmptyReport = (html: string) => resultTables(html).length === 0;
 
 /** Public match report. Reads only match info, player rows (allowed columns), team totals. */
 export function parseReport(html: string, id: string): Report {
@@ -118,6 +150,8 @@ export function parseReport(html: string, id: string): Report {
   let t = 0;
   for (const r of rows) {
     if (t > 1) break;
+    // A lineup row starts with a shirt number and has exactly 12 cells; anything else is broken markup.
+    if (/^\d{1,3}$/.test(r[0]) && r.length !== 12) throw new Error(`Report ${id}: malformed lineup row (${r.length} cells)`);
     if (r.length === 12 && /^\d{1,3}$/.test(r[0])) {
       const [g7, a7] = r[5].split("/").map(int);
       teams[t].players.push({
@@ -143,12 +177,21 @@ export function parseReport(html: string, id: string): Report {
   const result = /^(\d+:\d+)(?:\s*\((\d+:\d+)\))?/.exec(after("Ergebnis"));
   const score = result ? pair(result[1]) : null;
   if (!score) throw new Error(`Report ${id}: no result`);
+  // More lineup goals than the score means misread columns. Fewer is real nuLiga data (an unattributed goal,
+  // or no lineup at all for a result set by the federation: reports 83798, 93486 in the 2026-12-04 import).
   for (const [team, goals] of [[teams[0], score.home], [teams[1], score.away]] as const) {
     const sum = team.players.reduce((s, p) => s + p.goals, 0);
-    if (sum !== goals) throw new Error(`Report ${id}: ${team.name} lineup goals ${sum} ≠ score ${goals} (malformed lineup?)`);
+    if (sum > goals) throw new Error(`Report ${id}: ${team.name} lineup goals ${sum} > score ${goals} (malformed lineup?)`);
   }
   const dateCell = after("Datum");
   const timeline = parseTimeline(rows);
+  // Cross-check: every shirt in the Spielverlauf must be in that team's lineup (a lost lineup row shows up here).
+  for (const e of timeline) {
+    const team = e.side === "home" ? teams[0] : teams[1];
+    if (e.shirt && team.players.length && !team.players.some((p) => p.shirt === e.shirt)) {
+      throw new Error(`Report ${id}: ${team.name} lineup misses shirt ${e.shirt} from the Spielverlauf (malformed lineup?)`);
+    }
+  }
   return {
     id,
     number: int(after("Spielnummer")),
@@ -187,6 +230,7 @@ export const STAT_VALUE_HEADER = { tore: "Tore", "7m": "7m-Tore", zeitstrafen: "
 
 /** Player ranking from groupMeetingStatistics. Portrait links and person IDs are dropped. */
 export function parseStats(html: string, valueHeader: string): Omit<StatRow, "team">[] {
+  if (isEmptyGroupPage(html)) return [];
   const table = resultTables(html)[0];
   if (!table) throw new Error("Statistics table not found");
   const headers = table.querySelectorAll("th").map((th) => text(th));
@@ -211,7 +255,8 @@ export function parseStats(html: string, valueHeader: string): Omit<StatRow, "te
 }
 
 /** "Gruppen- und Mannschaftsstatistik": one table per block, first the group, then each team. Aggregates only. */
-export function parseGroupStats(html: string): { group: TeamStats; teams: TeamStats[] } {
+export function parseGroupStats(html: string): { group: TeamStats; teams: TeamStats[] } | null {
+  if (isEmptyGroupPage(html)) return null;
   const blocks = resultTables(html).map((table) => {
     const head = /^(.+?) \((\d+)\/(\d+) Spiele\)$/.exec(text(table.querySelector("th")));
     if (!head) return null;

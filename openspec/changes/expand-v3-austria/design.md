@@ -9,19 +9,19 @@ Who uses nuLiga AT (checked 2026-11-21): public pages serve players, parents, co
 ## Goals / Non-Goals
 
 **Goals**
-- All groups of the 12 current championships with full data, refreshed nightly without manual work.
+- All groups of the 12 current championships plus the finished ÖMS 2026 with full data, refreshed nightly without manual work.
 - Same pages and privacy rules as today; no runtime calls to nuLiga.
 - Repo, build and request cost stay bounded at ~400 groups / ~5,000 reports.
 
 **Non-Goals**
-- Season archive (ÖMS 2026, earlier seasons) — separate change, needs its own allowlist decision.
+- Season archive (earlier seasons, season switch UI) — separate change, needs its own allowlist decision. ÖMS 2026 is the one exception (decision 15).
 - Login areas, club admin, Spielberechtigungen, result entry, live scores.
 - Backend/database (project rule); Vercel Blob (owner chose files in Git).
 - Redesign of Bewerb pages beyond "tabs follow available data".
 
 ## Decisions
 
-1. **Discovery from `leaguePage`.** Config shrinks to a list of 12 championship strings + federation code. Discovery parses headings and `groupPage`/`groupsGroupingPage` links in order. Groupings are expanded one level. Output: `discovered.json` (championship, group, name, heading, order). Alternative (hand-maintained list of 400 groups) rejected: breaks every season.
+1. **Discovery from `leaguePage`.** Config shrinks to a list of 13 championship strings + federation code. Discovery parses headings and `groupPage`/`groupsGroupingPage` links in order. Groupings are expanded one level. Output: `discovered.json` (championship, group, name, heading, order). Alternative (hand-maintained list of 400 groups) rejected: breaks every season.
 2. **Allowlist by discovery, not by pattern.** `isAllowedSourceUrl` accepts a group URL only if the group id is in the current discovery result for that championship; parameters stay exact-key-checked as today. Unknown championships, `regionMeetingFilter`, login (`hbat-id.liga.nu`), club and person pages stay rejected.
 3. **Registry for slugs.** `v3/src/data/registry.json`: `{ "<championship>|<group>": "<slug>" }`, append-only, committed. Slug = `<federation-slug>-<slugified curated or nuLiga name>`, suffix `-2…` on collision. Seeded with `hla-challenge-west` (218583) and `landesliga-ooe` (218721). Curated display names/ordering in `v3/src/data/names.json` (optional per group).
 4. **File layout.**
@@ -40,21 +40,35 @@ Who uses nuLiga AT (checked 2026-11-21): public pages serve players, parents, co
 8. **Home per favorite.** Building on `declutter-v3-first-glance`: the client requests `/<slug>/home.json` (ISR route, compact rows for that Bewerb) for each followed Bewerb and each favorite team's Bewerb. Removes the ponytail "ships everything" ceiling.
 9. **Directory.** `/bewerbe` = Verbände rows (name, count); `/bewerbe/<verband>` = headings + Bewerbe rows. `/bewerbe#<slug>` keeps working by rendering the Verband rows with matching ids (spec "Old anchor link"). Declutter's first-visit Verband rows switch their links to `/bewerbe/<verband>`.
 10. **Tabs follow data.** `index.json` carries `hasTable`/`hasStats`; `Header` renders only available tabs; `/<slug>` redirects to `/<slug>/spielplan` when `hasTable` is false.
-11. **GitHub Action.** `.github/workflows/import.yml`: `schedule: cron "15 2 * * *"` (UTC ≈ 03:15/04:15 Vienna) + `workflow_dispatch`; job-level `if: vars.IMPORT_ENABLED == 'true'` on the import job (kill switch: the whole job is skipped, so no request, commit or failure issue; a step-level early exit would let later steps run — Codex adversarial review 2026-11-22); `npm ci`, `npm run import -- all`, `npm test`, `npm run typecheck`; commit only `v3/src/data/**` with `GITHUB_TOKEN` (`contents: write`, `issues: write`); on failure create/update one issue "nuLiga-Import fehlgeschlagen". Concurrency group prevents overlapping runs. User-Agent identifies the project without personal contact data (privacy rule) — generic project name + repo URL only if owner agrees (open question).
+11. **GitHub Action.** `.github/workflows/import.yml`: `schedule: cron "15 2 * * *"` (UTC ≈ 03:15/04:15 Vienna) + `workflow_dispatch`; job-level `if: vars.IMPORT_ENABLED == 'true'` on the import job (kill switch: the whole job is skipped, so no request, commit or failure issue; a step-level early exit would let later steps run — Codex adversarial review 2026-11-22); `npm ci`, `npm run import -- all`, `npm test`, `npm run typecheck`; commit only `v3/src/data/**` with `GITHUB_TOKEN` (`contents: write`, `issues: write`); on failure create/update one issue "nuLiga-Import fehlgeschlagen". Concurrency group prevents overlapping runs. User-Agent identifies the project without personal contact data (privacy rule): project name + public repo URL (decision 15).
 12. **Removal on request (ADR-005) survives imports.** `v3/src/data/removals.json` holds `sha256(normalize(name) + "|" + normalize(team))` entries only. The importer drops matching players from reports, rankings, timelines (event kept without name) and the search index on every run; a unit test re-imports a fixture containing a removed player. Git history keeps earlier copies: removal requests are answered by also rewriting history of the affected files only if the requester insists (manual operator step, documented in the operations doc), otherwise the site no longer shows the name. (Codex adversarial review 2026-11-22.)
 13. **Favorites in groups without a table.** Home rows for a team come from match participants when standings are absent; its Bewerb row links to the Spielplan and omits rank/leader. Requires the declutter `myLists` helper to treat rank/points as optional. (Codex adversarial review 2026-11-22.)
 14. **Migration.** One-time script converts the two existing snapshots into the new layout under their existing slugs; e2e `data.ts` reads from the new loader.
+    *Implementation notes 2026-12-02:* statistics are refetched only when the played results (number, score, report id) differ from the stored ones — a group without results never requests statistics. Venues are fetched once (spec "Incremental import"); the 30-day venue refresh is dropped. An unchanged group keeps `source.importedAt` (time of last content change) so `group.json` stays byte-identical; `index.json` carries `checkedAt` (last successful run), and the app's "Stand"/"veraltet" uses `checkedAt`. An empty nuLiga page (`#content-row2` without result table — real for Minis tournament days) imports as empty; if the group had stored data, the import of that group fails instead (protects against markup changes).
+15. **Owner answers 2026-12-01.**
+    - User-Agent: "Name + Repo-URL" → `handball-austria-matchcenter-import/1.0 (+https://github.com/Chris-Vahram/handball-austria-matchcenter)`; no personal e-mail. Repo is public.
+    - ÖMS 2026: "Jetzt mit" → 13th configured championship. Finished season: all reports approved, so after the first run it costs only leaguePage + 2 requests per group per night. Listed in the ÖMS area with its season in the name; no season switch UI.
+    - Curated names: "Alle Erwachsenen-Ligen" → every adult (Männer/Frauen) league group gets a curated display name in `names.json`; youth/tournament groups keep nuLiga names. Draft list after the first full import, owner reviews it (task 2.5).
+
+    *Failure path (2026-12-04):* the first full import showed groups that fail permanently until a parser fix (new nuLiga formats). "No commit on any failure" would freeze all 398 groups, so the job commits every successfully imported group, leaves failed groups untouched and lists them in the issue; failing tests/typecheck still block the commit.
+    *Codex adversarial review 2026-12-05:* (a) a failed grouping page made its children vanish from the index → any failed discovery page marks the championship incomplete and its previous Bewerbe stay listed; (b) group.json could reference reports not yet written → reports are written first, and `npm run import -- verify` (referenced reports exist and parse, no suppressed player anywhere) gates the nightly commit; (c) removals only ran on refreshed groups → applied offline to every stored group in `writeDerived`; (d) team pages resolved only table teams → teams of a Bewerb are its table or its match participants, player hits link to the Bewerb when their ranking team is no participant.
+16. **Owner answers 2026-12-04.**
+    - Empty groups (Minis/U10 days without schedule, "Teilnehmer", "KEIN BEWERB"): **"1a"** — listed on the Verband page and in search with "Keine Spiele auf nuLiga veröffentlicht"; the Bewerb opens on its Spielplan with that note.
+    - Names: **"passt"** — season derived from the championship string; `names.json` entries are `{ name, fullName?, phase? }`; phone shows the short name, desktop the long name ("wenn auf Handy zu lang ist der Langname, passt auch Kürzel, dynamisch auf Desktop"). Uncurated short name = nuLiga name without "powered by …"; no abbreviation is expanded by guessing — curated long names for adult leagues come from the owner's review (task 2.5).
+    - Old two-file snapshots deleted; "debloat … was nicht mehr nötig ist" (owner); first full import: "go"; commit/push/merge allowed without asking.
 
 ## Risks / Trade-offs
 
 - **[Legal / relationship risk]** Nightly automated mirroring of all public nuLiga data without permission; ÖHB or nu may object or block. → ADR-004 amendment records the owner's decision; kill switch stops it without deploy; rate limits unchanged; recommended (not required): enable the schedule only after wave-2 outreach is sent, so nu/ÖHB hear about it from the owner first.
 - **[Privacy exposure]** Searchable player names grow from ~30 adult teams to all Austrian teams incl. youth (owner decision ADR-005 amendment 2026-11-06 stands; no youth gate proposed). Minis/U10 tournament reports usually carry no player rows. Never-stored list unchanged. → Keep the public-launch legal/privacy review on the checklist; this change does not make the site public.
 - **[nuLiga HTML variance]** 400 groups will expose formats the two fixtures never had (cups, tournament days, groupings). → Parser tolerates missing tables/stats (spec), per-group failures do not block other groups, failure issue lists the groups; add fixtures for each new format met during the first full run.
-- **[Repo size]** ~95 MB/season, more per season. → Accepted by owner; revisit (season folders, `git lfs`, or Blob) when the second season starts.
+- **[Repo size]** ~95 MB/season estimated; measured 2026-12-04: 56 MB / 2,718 files for 398 Bewerbe. → Accepted by owner; revisit (season folders, `git lfs`, or Blob) when the second season starts.
 - **[Vercel function size]** Traced data ~100 MB inside the 250 MB limit. → Measure after first full import; fallback: trace only `group.json` into page functions and load reports per route.
 - **[Build time]** ISR keeps builds short; first visit of a cold page renders on demand (~100–300 ms).
 - **[Removal undone by re-import]** → Decision 12 (suppression list applied on every run).
 - **[Unattended commits to main]** → Only `v3/src/data/**` touched, gated by validation + tests; Vercel deploys preview per commit as today.
+
+- **[Run time]** First full run took 8.4 h locally (nuLiga answered ~8 s per page). Nightly runs only read 2 pages per group plus changed results (~1,000 pages ≈ 2–3 h), inside the 350-minute job limit; watch the first scheduled runs.
 
 ## Migration Plan
 
@@ -65,6 +79,4 @@ Who uses nuLiga AT (checked 2026-11-21): public pages serve players, parents, co
 
 ## Open Questions
 
-- User-Agent string: generic project name only, or include the public repo URL? (No personal e-mail per privacy rule.)
-- Include ÖMS 2026 (finished season) now or with the season-archive change? Default here: later.
-- Curated display names: which Bewerbe beyond HLA Challenge West and Landesliga OÖ get nicer names than nuLiga's codes (e.g. "LLM-GD")? Default: top league per Verband, owner reviews list after first import.
+Resolved 2026-12-01 → decision 15. Resolved 2026-12-04 → decision 16.

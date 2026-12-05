@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Footer, Header } from "@ui/shell";
 import { ThinData } from "@ui/thin-data";
-import { COMPETITIONS, COMPETITION_IDS, getDataset, isCompetitionId } from "@/data";
+import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import type { TeamStats } from "@/domain/schema";
 import { displayName } from "@/lib/format";
 import { teamSlug } from "@/lib/teams";
@@ -16,12 +16,12 @@ type Props = { params: Promise<{ competition: string }> };
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return COMPETITION_IDS.map((competition) => ({ competition }));
+  return curatedIds().map((competition) => ({ competition }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition } = await params;
-  return isCompetitionId(competition) ? { title: `${COMPETITIONS[competition].name} – Statistik` } : {};
+  return isCompetitionId(competition) ? { title: `${getEntry(competition)!.name} – Statistik` } : {};
 }
 
 const dec = (n: number) => n.toFixed(1).replace(".", ",");
@@ -31,7 +31,7 @@ const rate = (t: TeamStats) => (t.sevenMAttempts ? `${Math.round((100 * t.sevenM
 export default async function StatsOverview({ params }: Props) {
   const { competition } = await params;
   if (!isCompetitionId(competition)) notFound();
-  const c = COMPETITIONS[competition];
+  const c = getEntry(competition)!;
   const data = getDataset(competition);
   const gs = data?.groupStats ?? null;
   const g = gs?.group;

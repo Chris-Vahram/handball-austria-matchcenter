@@ -50,3 +50,20 @@ describe("player table reconciles with nuLiga team statistics", () => {
     }
   });
 });
+
+describe("teams of a Bewerb without table (Codex review 2026-12-05)", () => {
+  it("a cup participant resolves to its team page without a table row", async () => {
+    const { getDataset } = await import("../data");
+    const { teamBySlug, teamsOf, teamSlug } = await import("./teams");
+    const cup = getDataset("oehb-cup-maenner")!;
+    expect(cup.standings).toEqual([]);
+    const team = teamsOf(cup)[0];
+    expect(teamBySlug(cup, teamSlug(team))).toEqual({ team, row: null });
+  });
+
+  it("search links a ranked player to the team page only when the team is a participant", async () => {
+    const { playerHref } = await import("./search");
+    expect(playerHref({ name: "X", team: "SK Konstant Traun / Edelweiss", competitionId: "hla-challenge-west" })).toBe("/hla-challenge-west/team/sk-konstant-traun-edelweiss#h-players");
+    expect(playerHref({ name: "X", team: "Irgendein Verein", competitionId: "oehb-cup-maenner" })).toBe("/oehb-cup-maenner");
+  });
+});

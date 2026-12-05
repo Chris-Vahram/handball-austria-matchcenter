@@ -4,8 +4,14 @@ import { normalize } from "./search";
 
 export const teamSlug = (team: string) => normalize(team).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-export function teamBySlug(data: Dataset, slug: string) {
-  return data.standings.find((s) => teamSlug(s.team) === slug) ?? null;
+/** Teams of a Bewerb: the table, else the match participants (cups and tournaments have no table). */
+export const teamsOf = (data: Dataset) =>
+  data.standings.length ? data.standings.map((s) => s.team) : [...new Set(data.matches.flatMap((m) => [m.home, m.away]))].sort();
+
+/** Team by URL slug with its table row when the Bewerb has a table. */
+export function teamBySlug(data: Dataset, slug: string): { team: string; row: Dataset["standings"][number] | null } | null {
+  const team = teamsOf(data).find((t) => teamSlug(t) === slug);
+  return team ? { team, row: data.standings.find((s) => s.team === team) ?? null } : null;
 }
 
 const byTime = (a: Match, b: Match) => (a.date + (a.time ?? "")).localeCompare(b.date + (b.time ?? "")) || a.number - b.number;

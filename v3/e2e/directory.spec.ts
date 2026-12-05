@@ -1,0 +1,62 @@
+import { expect, test } from "@playwright/test";
+
+test.describe("Bewerbe at national scale (expand-v3-austria)", () => {
+  test("directory → Verband → Bewerb; coverage line; empty Verband says so", async ({ page }) => {
+    await page.goto("/bewerbe");
+    await expect(page.locator(".scope")).toContainText(/\d+ Bewerbe aus nuLiga/);
+    await expect(page.locator(".comp-list li")).toHaveCount(12);
+    await page.locator("#ooehv a").click();
+    await expect(page).toHaveURL(/\/bewerbe\/ooehv$/);
+    await expect(page.locator("h1")).toHaveText("OÖHV – Oberösterreich");
+    await expect(page.locator("h2").first()).toHaveText("Männer");
+    await page.goto("/bewerbe/shv");
+    await expect(page.locator(".empty")).toContainText("keine Bewerbe");
+    expect((await page.goto("/bewerbe/xyz"))?.status()).toBe(404);
+  });
+
+  test("short name on the phone, long name on desktop", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/hla-challenge-west");
+    await expect(page.locator("h1 .n-short")).toBeVisible();
+    await expect(page.locator("h1 .n-short")).toHaveText("HLA Challenge West");
+    await expect(page.locator("h1 .n-long")).toBeHidden();
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await expect(page.locator("h1 .n-long")).toHaveText("MEHRLEBEN HLA CHALLENGE West");
+    await expect(page.locator("h1 .n-short")).toBeHidden();
+  });
+
+  test("Verband page fits 390 px without horizontal scroll", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    for (const path of ["/bewerbe", "/bewerbe/oehb", "/bewerbe/ooehv"]) {
+      await page.goto(path);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+    }
+  });
+
+  test("suggestions come from the server, at most 8", async ({ request }) => {
+    const res = await request.get("/suche/vorschlaege?q=tr");
+    const list = await res.json();
+    expect(Array.isArray(list)).toBe(true);
+    expect(list.length).toBeGreaterThan(0);
+    expect(list.length).toBeLessThanOrEqual(8);
+    expect((await request.get("/suche/index.json")).status()).toBe(404);
+  });
+
+  test("a cup without table opens on its Spielplan, without Tabelle tab", async ({ page }) => {
+    await page.goto("/oehb-cup-maenner");
+    await expect(page).toHaveURL(/\/oehb-cup-maenner\/spielplan$/);
+    await expect(page.locator(".tabs a")).not.toContainText(["Tabelle"]);
+    await expect(page.locator(".tabs a").first()).toHaveText("Spielplan");
+    await expect(page.locator("#spielplan .match").first()).toBeVisible();
+  });
+
+  test("a tournament day without matches is listed and says so (owner 1a)", async ({ page }) => {
+    await page.goto("/bewerbe/ooehv");
+    const row = page.locator("#ooehv-s2-08-11-2026");
+    await expect(row).toContainText("S2 - 08.11.2026");
+    await expect(row).toContainText("Keine Spiele auf nuLiga veröffentlicht");
+    await row.getByRole("link").click();
+    await expect(page).toHaveURL(/\/ooehv-s2-08-11-2026\/spielplan$/);
+    await expect(page.locator("#spielplan .empty")).toHaveText("Keine Spiele auf nuLiga veröffentlicht.");
+  });
+});

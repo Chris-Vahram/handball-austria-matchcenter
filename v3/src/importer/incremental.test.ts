@@ -1,0 +1,197 @@
+import { mkdtemp, readFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import { createAllowlist, type GroupRef } from "./config";
+import { applyRemovalsToReport, importGroup, removalHash, type StoredGroup } from "./import";
+import { isEmptyReport, parseGroupStats, parseReport, parseSchedule, parseStandings, parseStats } from "./parse";
+import { indexEntry, loadStoredGroup, saveGroup } from "./store";
+
+const fixture = (name: string) => readFile(path.join(__dirname, "__fixtures__", name), "utf8");
+const HLA: GroupRef = { championship: "ÖHB 26/27", group: "218583" };
+const MINIS: GroupRef = { championship: "OÖHV 26/27", group: "218746" };
+const PARTICIPANTS: GroupRef = { championship: "OÖHV 26/27", group: "218754" };
+const meta = (ref: GroupRef, name: string, heading: string) => ({ ...ref, name, heading, grouping: null, order: 0 });
+
+/**
+ * Fake nuLiga from the 31.10./01.12.2026 fixtures. Report 93135 is the real unapproved report;
+ * every other meeting gets the same report marked approved. Unlisted URLs fail the test.
+ */
+async function site(ref: GroupRef, pages: Record<string, string>) {
+  const report = await fixture("report-93135.html");
+  const approvedReport = report.replace("(noch nicht genehmigt)", "");
+  const { isAllowed } = createAllowlist([ref]);
+  const requested: string[] = [];
+  const get = async (url: string) => {
+    if (!isAllowed(url)) throw new Error(`Not allowlisted: ${url}`);
+    requested.push(url);
+    if (url.includes("groupMeetingReport")) return url.includes("meeting=93135") ? report : approvedReport;
+    if (url.includes("courtInfo")) return fixture("court-18346.html");
+    const key = Object.keys(pages).find((k) => url.includes(k));
+    if (!key) throw new Error(`no fixture for ${url}`);
+    return pages[key];
+  };
+  return { get, requested };
+}
+
+const hlaPages = async () => ({
+  "displayType=playerGoals": await fixture("stats-goals.html"),
+  "displayType=playerSevenMeterGoals": await fixture("stats-7m.html"),
+  "displayType=playerSuspensions": await fixture("stats-suspensions.html"),
+  "displayType=playerYellowCards": await fixture("stats-yellow.html"),
+  "displayType=playerRedCards": await fixture("stats-red.html"),
+  "displayType=groupAndTeams": await fixture("group-stats.html"),
+  "displayDetail=meetings": await fixture("schedule.html"),
+  "groupPage?championship": await fixture("group-page.html")
+});
+
+async function importTwice(removed = new Set<string>()) {
+  const dir = await mkdtemp(path.join(tmpdir(), "v3-data-"));
+  const first = await site(HLA, await hlaPages());
+  const r1 = await importGroup(HLA, first.get, null, new Set(), removed, new Date("2026-11-01T03:00:00Z"));
+  await saveGroup(dir, "hla-challenge-west", r1.group, r1.reports);
+  const stored = (await loadStoredGroup(dir, "hla-challenge-west"))!;
+  const second = await site(HLA, await hlaPages());
+  const r2 = await importGroup(HLA, second.get, stored, new Set(Object.keys(r1.venues)), removed, new Date("2026-11-02T03:00:00Z"));
+  const changed = await saveGroup(dir, "hla-challenge-west", r2.group, r2.reports);
+  return { r1, r2, first, second, changed, stored };
+}
+
+describe("incremental import (expand-v3-austria)", () => {
+  it("first run reads everything once", async () => {
+    const { r1, first } = await importTwice();
+    expect(r1.group.standings).toHaveLength(8);
+    expect(Object.keys(r1.reports)).toHaveLength(23);
+    expect(first.requested.filter((u) => u.includes("groupMeetingStatistics"))).toHaveLength(6);
+    expect(Object.keys(r1.venues).length).toBeGreaterThan(0);
+  });
+
+  it("quiet group: approved reports, venues and statistics are not fetched again and no file changes", async () => {
+    const { r1, r2, second, changed } = await importTwice();
+    expect(second.requested.filter((u) => u.includes("groupMeetingReport"))).toEqual([expect.stringContaining("meeting=93135")]);
+    expect(second.requested.some((u) => u.includes("groupMeetingStatistics") || u.includes("courtInfo"))).toBe(false);
+    expect(r2.group.source.importedAt).toBe(r1.group.source.importedAt);
+    expect(changed).toBe(0);
+  });
+
+  it("a removed player is not restored by a re-import", async () => {
+    const plain = await importTwice();
+    const team = plain.r1.reports["93135"].away.name;
+    const removed = new Set([removalHash("strauch,  tore ", team)]);
+    const { r2 } = await importTwice(removed);
+    expect(JSON.stringify(r2)).not.toContain("STRAUCH");
+    expect(r2.reports["93135"].timeline.some((e) => e.side === "away" && e.shirt === "3" && e.name === null)).toBe(true);
+  });
+
+  it("removal list entries are hashes, not names", () => {
+    expect(removalHash("STRAUCH, Tore", "SK Konstant Traun / Edelweiss")).toMatch(/^[0-9a-f]{64}$/);
+  });
+
+  it("removal leaves other players untouched", async () => {
+    const { r1 } = await importTwice();
+    const r = r1.reports["93135"];
+    expect(applyRemovalsToReport(r, new Set(["x"]))).toEqual(r);
+  });
+
+  it("a Minis tournament day without table and schedule imports empty", async () => {
+    const s = await site(MINIS, { "displayDetail=meetings": await fixture("minis-schedule.html"), "groupPage?championship": await fixture("minis-group.html") });
+    const r = await importGroup(MINIS, s.get, null, new Set(), new Set());
+    expect(r.group).toMatchObject({ standings: [], matches: [], stats: {}, groupStats: null });
+    expect(s.requested).toHaveLength(2);
+    const e = indexEntry("ooehv-s2-08-11-2026", meta(MINIS, "S2 - 08.11.2026", "gemischte Jugend Minis"), r.group, undefined, "2026-12-01T03:00:00.000Z");
+    expect(e).toMatchObject({ hasTable: false, hasStats: false, round: 0, rounds: 0, teams: [], leader: null });
+  });
+
+  it("a participants list imports its table without matches", async () => {
+    const s = await site(PARTICIPANTS, { "displayDetail=meetings": await fixture("minis-schedule.html"), "groupPage?championship": await fixture("participants-group.html") });
+    const r = await importGroup(PARTICIPANTS, s.get, null, new Set(), new Set());
+    expect(r.group.standings[0]).toMatchObject({ rank: 1, team: "SK-Handball Traun", played: 0, points: 0 });
+    expect(r.group.matches).toEqual([]);
+  });
+
+  it("keeps stored data when a page suddenly comes back empty", async () => {
+    const { stored } = await importTwice();
+    const s = await site(HLA, { "displayDetail=meetings": await fixture("minis-schedule.html"), "groupPage?championship": await fixture("minis-group.html") });
+    await expect(importGroup(HLA, s.get, stored as StoredGroup, new Set(), new Set())).rejects.toThrow(/keeping the stored data/);
+  });
+});
+
+describe("nuLiga formats met in the first full import (2026-12-04)", () => {
+  it("a cup page shows matches instead of a table: no standings", async () => {
+    expect(parseStandings(await fixture("cup-group.html"))).toEqual([]);
+  });
+
+  it("a European cup draw list is not a table", async () => {
+    expect(parseStandings(await fixture("ehf-group.html"))).toEqual([]);
+  });
+
+  it("skips 'Termin offen' rows and keeps the numbers of all dated matches", async () => {
+    const matches = parseSchedule(await fixture("schedule-termin-offen.html"));
+    expect(matches.length).toBeGreaterThan(0);
+    expect(matches.every((m) => m.number >= 1 && /^\d{4}-\d{2}-\d{2}$/.test(m.date))).toBe(true);
+  });
+});
+
+describe("reports and rankings met in the first full import (2026-12-04)", () => {
+  it("keeps a report without lineups (result set by the federation)", async () => {
+    const r = parseReport(await fixture("report-no-lineup.html"), "93486");
+    expect(r.home.players).toEqual([]);
+    expect(r.away.players).toEqual([]);
+    expect(r.score).toEqual({ home: 27, away: 27 });
+  });
+
+  it("accepts fewer lineup goals than the score (unattributed goal), rejects more", async () => {
+    const html = await fixture("report-93135.html");
+    const r = parseReport(html, "93135");
+    const scorer = r.away.players.find((p) => p.goals > 0 && p.shirt === "3")!;
+    // Report 93135: away shirt 3 scored 12; one goal fewer in the lineup is real nuLiga data elsewhere.
+    expect(scorer.goals).toBe(12);
+    expect(() => parseReport(html.replace(/(<td>\s*3\s*<\/td>[\s\S]*?<td[^>]*>\s*)12(\s*<\/td>)/, "$111$2"), "93135")).not.toThrow();
+    expect(() => parseReport(html.replace(/(<td>\s*3\s*<\/td>[\s\S]*?<td[^>]*>\s*)12(\s*<\/td>)/, "$199$2"), "93135")).toThrow(/lineup goals/);
+  });
+
+  it("an empty linked report counts as no report", async () => {
+    expect(isEmptyReport(await fixture("report-empty.html"))).toBe(true);
+    expect(isEmptyReport(await fixture("report-93135.html"))).toBe(false);
+  });
+
+  it("an empty ranking page is an empty ranking", async () => {
+    expect(parseStats(await fixture("stats-empty.html"), "Tore")).toEqual([]);
+    expect(parseGroupStats(await fixture("stats-empty.html"))).toBeNull();
+  });
+});
+
+describe("cup schedules (2026-12-04)", () => {
+  it("skips round headings and byes, keeps every numbered match with a date", async () => {
+    const matches = parseSchedule(await fixture("schedule-cup.html"));
+    expect(matches.length).toBeGreaterThan(0);
+    expect(matches.every((m) => m.number >= 1 && /^\d{4}-\d{2}-\d{2}$/.test(m.date) && m.home && m.away)).toBe(true);
+    expect(matches.some((m) => /Runde|Finale|Freilos/.test(m.home + m.away))).toBe(false);
+  });
+});
+
+describe("undated blocks and tournament-day lists (2026-12-04)", () => {
+  it("rows below 'nicht terminiert' are skipped with it; dated matches keep their dates", async () => {
+    const matches = parseSchedule(await fixture("schedule-undated-block.html"));
+    expect(matches.every((m) => /^\d{4}-\d{2}-\d{2}$/.test(m.date) && m.number >= 1)).toBe(true);
+  });
+
+  it("a list of tournament days without match numbers is an empty schedule, not an error", async () => {
+    expect(parseSchedule(await fixture("schedule-tournament-days.html"))).toEqual([]);
+  });
+});
+
+describe("source errors", () => {
+  it("HTTP 500 on the group statistics page means no group statistics; other failures still fail the group", async () => {
+    const pages = await hlaPages();
+    const s = await site(HLA, pages);
+    const failing = (cause: string) => async (url: string) => {
+      if (url.includes("groupAndTeams")) throw new Error(`Failed after 3 attempts: ${url}`, { cause: new Error(cause) });
+      return s.get(url);
+    };
+    const r = await importGroup(HLA, failing(`HTTP 500 for x`), null, new Set(), new Set());
+    expect(r.group.groupStats).toBeNull();
+    expect(r.group.standings).toHaveLength(8);
+    await expect(importGroup(HLA, failing("fetch failed"), null, new Set(), new Set())).rejects.toThrow(/3 attempts/);
+  });
+});

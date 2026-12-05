@@ -54,3 +54,25 @@ If source markup, fetching, or validation fails:
 3. Review ignored raw snapshot locally.
 4. Update parser fixtures and tests before retrying.
 5. Fall back to committed curated pilot data if no validated cache exists.
+
+## v3 nuLiga importer (`v3/src/importer/`, change `expand-v3-austria`)
+
+Governed by the ADR-004 amendment 2026-12-01 (13 championships, discovery from
+`leaguePage`, nightly GitHub Action). The sections above describe the root v1
+importer only.
+
+- Manual run: `cd v3 && npm run import -- <slug> [<slug> …]` (e.g.
+  `hla-challenge-west landesliga-ooe`) or `-- all` (every discovered group, first
+  run ≈ 3.5 h). Review `git diff v3/src/data/`, commit as `data(v3): nuLiga import <date>`.
+  Do not commit new `registry.json` slugs before curated names exist (slugs are permanent).
+- Scheduled run: `.github/workflows/import.yml`, active only while repository
+  variable `IMPORT_ENABLED` is `true`. Stop: set it to `false` (no deploy needed).
+- Failure: failed groups keep their last files, the others are committed; one
+  GitHub issue "nuLiga-Import fehlgeschlagen" lists failed groups. Failing tests or
+  typecheck → no data commit at all.
+- Rebuild derived files without network: `npm run import -- reindex`.
+- Tests (unit + e2e) use the frozen data in `v3/src/test-data`; e2e: `npm run build:e2e`,
+  `npm run start:e2e`, `npm run test:e2e`.
+- Removal request: `npm run import -- removal-hash "<name>" "<team>"`, add the
+  printed hash to `v3/src/data/removals.json`, run the import, commit. Rewrite Git history of
+  the affected files only if the requester insists.

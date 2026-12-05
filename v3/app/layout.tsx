@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow, Barlow_Condensed } from "next/font/google";
-import { Suspense } from "react";
 import { FavoriteHighlighter } from "@ui/client/favorites";
 import "./globals.css";
 
@@ -17,7 +16,7 @@ export const viewport: Viewport = { themeColor: "#c8102e", width: "device-width"
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="de-AT" className={`${text.variable} ${display.variable}`}>
-      <body>{children}<Suspense fallback={null}><FavoriteHighlighter /></Suspense></body>
+      <body>{children}<FavoriteHighlighter /></body>
     </html>
   );
 }

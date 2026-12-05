@@ -1,0 +1,935 @@
+{
+  "source": {
+    "urls": [
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89927&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89928&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89929&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89930&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89931&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=89932&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2026&group=216738",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2026&group=216738"
+    ],
+    "importedAt": "2026-12-03T23:10:26.493Z"
+  },
+  "standings": [
+    {
+      "rank": 1,
+      "team": "Bregenz Handball",
+      "played": 3,
+      "won": 3,
+      "drawn": 0,
+      "lost": 0,
+      "goalsFor": 70,
+      "goalsAgainst": 53,
+      "goalDiff": 17,
+      "points": 6
+    },
+    {
+      "rank": 2,
+      "team": "Handball WEST WIEN",
+      "played": 3,
+      "won": 2,
+      "drawn": 0,
+      "lost": 1,
+      "goalsFor": 85,
+      "goalsAgainst": 50,
+      "goalDiff": 35,
+      "points": 4
+    },
+    {
+      "rank": 3,
+      "team": "SG HC LINZ AG/Neue Heimat",
+      "played": 3,
+      "won": 1,
+      "drawn": 0,
+      "lost": 2,
+      "goalsFor": 51,
+      "goalsAgainst": 66,
+      "goalDiff": -15,
+      "points": 2
+    },
+    {
+      "rank": 4,
+      "team": "SG Kärnten",
+      "played": 3,
+      "won": 0,
+      "drawn": 0,
+      "lost": 3,
+      "goalsFor": 40,
+      "goalsAgainst": 77,
+      "goalDiff": -37,
+      "points": 0
+    }
+  ],
+  "matches": [
+    {
+      "number": 1,
+      "round": 1,
+      "date": "2026-06-06",
+      "time": "12:00",
+      "venue": "SH Atzgersdorf - Hans-Lackner-Halle",
+      "venueId": "18373",
+      "home": "Bregenz Handball",
+      "away": "Handball WEST WIEN",
+      "status": "played",
+      "score": {
+        "home": 21,
+        "away": 20
+      },
+      "halftime": {
+        "home": 11,
+        "away": 8
+      },
+      "reportId": "89931",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 2,
+      "round": 1,
+      "date": "2026-06-06",
+      "time": "13:10",
+      "venue": "SH Atzgersdorf - Hans-Lackner-Halle",
+      "venueId": "18373",
+      "home": "SG HC LINZ AG/Neue Heimat",
+      "away": "SG Kärnten",
+      "status": "played",
+      "score": {
+        "home": 18,
+        "away": 11
+      },
+      "halftime": {
+        "home": 10,
+        "away": 4
+      },
+      "reportId": "89929",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 3,
+      "round": 2,
+      "date": "2026-06-06",
+      "time": "14:40",
+      "venue": "SH Atzgersdorf - Hans-Lackner-Halle",
+      "venueId": "18373",
+      "home": "Handball WEST WIEN",
+      "away": "SG HC LINZ AG/Neue Heimat",
+      "status": "played",
+      "score": {
+        "home": 29,
+        "away": 16
+      },
+      "halftime": {
+        "home": 12,
+        "away": 10
+      },
+      "reportId": "89927",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 4,
+      "round": 2,
+      "date": "2026-06-06",
+      "time": "15:50",
+      "venue": "SH Atzgersdorf - Hans-Lackner-Halle",
+      "venueId": "18373",
+      "home": "SG Kärnten",
+      "away": "Bregenz Handball",
+      "status": "played",
+      "score": {
+        "home": 16,
+        "away": 23
+      },
+      "halftime": {
+        "home": 7,
+        "away": 10
+      },
+      "reportId": "89930",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 5,
+      "round": 3,
+      "date": "2026-06-06",
+      "time": "17:20",
+      "venue": "SH Atzgersdorf - Hans-Lackner-Halle",
+      "venueId": "18373",
+      "home": "SG Kärnten",
+      "away": "Handball WEST WIEN",
+      "status": "played",
+      "score": {
+        "home": 13,
+        "away": 36
+      },
+      "halftime": {
+        "home": 5,
+        "away": 16
+      },
+      "reportId": "89928",
+      "reportApproved": false,
+      "note": null
+    },
+    {
+      "number": 6,
+      "round": 3,
+      "date": "2026-06-06",
+      "time": "18:30",
+      "venue": "SH Atzgersdorf - Hans-Lackner-Halle",
+      "venueId": "18373",
+      "home": "SG HC LINZ AG/Neue Heimat",
+      "away": "Bregenz Handball",
+      "status": "played",
+      "score": {
+        "home": 17,
+        "away": 26
+      },
+      "halftime": {
+        "home": 9,
+        "away": 14
+      },
+      "reportId": "89932",
+      "reportApproved": false,
+      "note": null
+    }
+  ],
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Ancevski, Jonas",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 31,
+        "games": 3,
+        "attempts": null,
+        "perGame": 10.33
+      },
+      {
+        "rank": 2,
+        "name": "Kriessler, Ben",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 15,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 3,
+        "name": "Piljevic, Momir",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 14,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.67
+      },
+      {
+        "rank": 4,
+        "name": "Hinterreiter, Fabian",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 13,
+        "games": 2,
+        "attempts": null,
+        "perGame": 6.5
+      },
+      {
+        "rank": 5,
+        "name": "AHM, Lorenz",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 13,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.33
+      },
+      {
+        "rank": 6,
+        "name": "GREINER, Laurenz",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 7,
+        "name": "ARTUNJAK, David",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 8,
+        "name": "Distl, Leo",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 9,
+        "name": "Trestl, Theodor",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 10,
+        "name": "GACIC, Mustafa",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 11,
+        "name": "Mandl, Benjamin",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 12,
+        "name": "Gschwentner, Gregor",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 8,
+        "games": 1,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 13,
+        "name": "Ellensohn, Moritz",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 14,
+        "name": "Bügl, Maximilian",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 15,
+        "name": "Ruzek, Thomas",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 16,
+        "name": "Fister, Ben",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 17,
+        "name": "Lindenthal, Oskar",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 18,
+        "name": "Pajer, Paul",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 19,
+        "name": "Riemer, Aron",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 20,
+        "name": "Macho, Konstantin",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 21,
+        "name": "Blum, Emilian",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 22,
+        "name": "Hainzl, Theodor",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 23,
+        "name": "HÖLZL, Simon",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 24,
+        "name": "Moyzisch, Maximilian",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 25,
+        "name": "Tyrner, Noah",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 26,
+        "name": "Denk, Felix",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 27,
+        "name": "LANGGNER, Luka",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 28,
+        "name": "Meier, Felix",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 29,
+        "name": "Gülmez, Güney",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 30,
+        "name": "KOGLER, Valentin",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 31,
+        "name": "Mandl, Francis",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 32,
+        "name": "MANOLEV, Matej",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 33,
+        "name": "STULLER, Louis",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 34,
+        "name": "Kneidinger, Matthäus",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 35,
+        "name": "Peregi, Louis",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 36,
+        "name": "Rudakevic, Alexander",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "Ancevski, Jonas",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 6,
+        "games": null,
+        "attempts": 6,
+        "perGame": 2
+      },
+      {
+        "rank": 2,
+        "name": "Piljevic, Momir",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 4,
+        "games": null,
+        "attempts": 4,
+        "perGame": 1.33
+      },
+      {
+        "rank": 3,
+        "name": "Hinterreiter, Fabian",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 3,
+        "games": null,
+        "attempts": 3,
+        "perGame": 1.5
+      },
+      {
+        "rank": 4,
+        "name": "HÖLZL, Simon",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 3,
+        "games": null,
+        "attempts": 3,
+        "perGame": 1
+      },
+      {
+        "rank": 5,
+        "name": "Tyrner, Noah",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 6,
+        "name": "Gschwentner, Gregor",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 1
+      },
+      {
+        "rank": 7,
+        "name": "Trestl, Theodor",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 8,
+        "name": "GACIC, Mustafa",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.33
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "ARTUNJAK, David",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
+        "name": "Bügl, Maximilian",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
+        "name": "Mandl, Benjamin",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Ancevski, Jonas",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 5,
+        "name": "Denk, Felix",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 6,
+        "name": "Ellensohn, Moritz",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 7,
+        "name": "Hainzl, Theodor",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 8,
+        "name": "Huber, Denny",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 9,
+        "name": "Macho, Konstantin",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 10,
+        "name": "Ruzek, Thomas",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 11,
+        "name": "Hinterreiter, Fabian",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 12,
+        "name": "AHM, Lorenz",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 13,
+        "name": "AICHMAYR, Elias",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 14,
+        "name": "Blum, Emilian",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 15,
+        "name": "Fister, Ben",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 16,
+        "name": "GACIC, Mustafa",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 17,
+        "name": "Meier, Felix",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 18,
+        "name": "Piljevic, Momir",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 19,
+        "name": "Riemer, Aron",
+        "club": "Union West-Wien Handball",
+        "team": "Handball WEST WIEN",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      }
+    ],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "VALENT, Julian",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      }
+    ],
+    "rot": []
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 6,
+      "scheduled": 6,
+      "goals": 246,
+      "sevenMAttempts": 25,
+      "sevenMGoals": 20,
+      "twoMin": 32,
+      "yellow": 1,
+      "red": 0,
+      "spectators": null,
+      "homeWins": 3,
+      "awayWins": 3,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "Bregenz Handball",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 70,
+        "sevenMAttempts": 7,
+        "sevenMGoals": 7,
+        "twoMin": 9,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 2,
+        "draws": 0
+      },
+      {
+        "name": "Handball WEST WIEN",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 85,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 5,
+        "twoMin": 9,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 1,
+        "draws": 0
+      },
+      {
+        "name": "SG HC LINZ AG/Neue Heimat",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 51,
+        "sevenMAttempts": 8,
+        "sevenMGoals": 5,
+        "twoMin": 9,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "SG Kärnten",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 40,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 3,
+        "twoMin": 5,
+        "yellow": 1,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      }
+    ]
+  }
+}

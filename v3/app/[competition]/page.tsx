@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { Chevron, RIGHT } from "@ui/chevron";
 import { RoundMatches } from "@ui/schedule";
 import { Footer, Header } from "@ui/shell";
 import { Standings } from "@ui/standings";
-import { COMPETITIONS, COMPETITION_IDS, getDataset, isCompetitionId } from "@/data";
+import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import { currentRound } from "@/lib/rounds";
 import { teamSlug } from "@/lib/teams";
 
@@ -15,18 +15,20 @@ type Props = { params: Promise<{ competition: string }> };
 export const revalidate = 3600;
 
 export function generateStaticParams() {
-  return COMPETITION_IDS.map((competition) => ({ competition }));
+  return curatedIds().map((competition) => ({ competition }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition } = await params;
-  return isCompetitionId(competition) ? { title: `${COMPETITIONS[competition].name} – Tabelle` } : {};
+  return isCompetitionId(competition) ? { title: `${getEntry(competition)!.name} – Tabelle` } : {};
 }
 
 export default async function LigaPage({ params }: Props) {
   const { competition } = await params;
   if (!isCompetitionId(competition)) notFound();
-  const c = COMPETITIONS[competition];
+  const c = getEntry(competition)!;
+  // Tabs follow the data: a Bewerb without table opens on its Spielplan.
+  if (!c.hasTable) redirect(`/${competition}/spielplan`);
   const data = getDataset(competition);
   const round = data ? currentRound(data.matches) : 1;
 

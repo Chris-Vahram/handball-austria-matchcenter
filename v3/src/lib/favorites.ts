@@ -31,7 +31,7 @@ export type HomeTeam = {
   last: { opponent: string; home: boolean; own: number; other: number; result: "S" | "U" | "N"; href: string | null } | null;
 };
 export type HomeCompetition = { id: string; name: string; standings: { key: string; team: string; rank: number; points: number }[] };
-export type BewerbRow = { id: string; name: string; rows: { team: string; rank: number; points: number; favorite: boolean }[] };
+export type BewerbRow = { id: string; name: string; href: string; rows: { team: string; rank: number | null; points: number | null; favorite: boolean }[] };
 
 /**
  * Home lists for the stored favorites: next matches (soonest first, teams without one left out), last results,
@@ -45,9 +45,14 @@ export function myLists(teams: HomeTeam[], competitions: HomeCompetition[], team
   const bewerbe = ids.flatMap((id): BewerbRow[] => {
     const c = competitions.find((x) => x.id === id);
     if (!c) return [];
+    // Bewerb without table (tournament days, cups): favorite rows from the team keys, no rank, no leader; link to the Spielplan.
+    if (!c.standings.length) {
+      const rows = teamKeys.filter((k) => k.startsWith(`${id}|`)).map((k) => ({ team: k.slice(id.length + 1), rank: null, points: null, favorite: true }));
+      return [{ id, name: c.name, href: `/${id}/spielplan`, rows }];
+    }
     const favorites = c.standings.filter((s) => teamKeys.includes(s.key));
     const rows = favorites.length ? favorites : c.standings.slice(0, 1);
-    return [{ id, name: c.name, rows: rows.map((s) => ({ team: s.team, rank: s.rank, points: s.points, favorite: favorites.length > 0 })) }];
+    return [{ id, name: c.name, href: `/${id}`, rows: rows.map((s) => ({ team: s.team, rank: s.rank, points: s.points, favorite: favorites.length > 0 })) }];
   });
   return { next, last, bewerbe };
 }

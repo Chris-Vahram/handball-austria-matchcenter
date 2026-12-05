@@ -5,7 +5,7 @@ export const IMPORT_LIMITS = {
 } as const;
 
 const HOST = "oehb-handball.liga.nu";
-const BASE = `https://${HOST}/cgi-bin/WebObjects/nuLigaHBAT.woa/wa`;
+export const BASE = `https://${HOST}/cgi-bin/WebObjects/nuLigaHBAT.woa/wa`;
 
 export const STAT_KINDS = {
   tore: "playerGoals",
@@ -16,79 +16,113 @@ export const STAT_KINDS = {
 } as const;
 export type StatKind = keyof typeof STAT_KINDS;
 
-export const COMPETITIONS = {
-  "hla-challenge-west": {
-    championship: "ÖHB 26/27",
-    group: "218583",
-    name: "HLA Challenge West",
-    fullName: "MEHRLEBEN HLA CHALLENGE West",
-    association: "ÖHB – Österreichischer Handballbund",
-    phase: "Hauptrunde",
-    season: "2026/27",
-    category: "adult"
-  },
-  "landesliga-ooe": {
-    championship: "OÖHV 26/27",
-    group: "218721",
-    name: "Landesliga OÖ",
-    fullName: "OÖHV Landesliga Männer",
-    association: "OÖHV – Oberösterreichischer Handballverband",
-    phase: "Grunddurchgang",
-    season: "2026/27",
-    category: "adult"
-  }
-} as const satisfies Record<string, {
-  championship: string; group: string; name: string; fullName: string; association: string; phase: string;
-  season: string; category: "adult" | "youth";
-}>;
+/**
+ * ADR-004 amendment 2026-12-01: the 13 configured championships, in nuLiga's navigation order
+ * (ÖHB, Landesverbände, then ÖMS and International). `federation` addresses courtInfo (codes
+ * checked against each championship's schedule links 2026-12-04), `slug` prefixes Bewerb slugs,
+ * `area` groups championships on /bewerbe (both ÖMS seasons share one area).
+ */
+export const CHAMPIONSHIPS = [
+  { championship: "ÖHB 26/27", federation: "ÖHB", slug: "oehb", area: "oehb" },
+  { championship: "WHV 26/27", federation: "WHV", slug: "whv", area: "whv" },
+  { championship: "NÖHV 26/27", federation: "NÖHV", slug: "noehv", area: "noehv" },
+  { championship: "OÖHV 26/27", federation: "OÖHV", slug: "ooehv", area: "ooehv" },
+  { championship: "StHV 26/27", federation: "STHV", slug: "sthv", area: "sthv" },
+  { championship: "KHV 26/27", federation: "KHV", slug: "khv", area: "khv" },
+  { championship: "SHV 26/27", federation: "SHV", slug: "shv", area: "shv" },
+  { championship: "THV 26/27", federation: "THV", slug: "thv", area: "thv" },
+  { championship: "VHV 26/27", federation: "VHV", slug: "vhv", area: "vhv" },
+  { championship: "HVB 26/27", federation: "HVB", slug: "hvb", area: "hvb" },
+  { championship: "ÖMS 2027", federation: "ÖHB", slug: "oems-2027", area: "oems" },
+  { championship: "ÖMS 2026", federation: "ÖHB", slug: "oems-2026", area: "oems" },
+  { championship: "International 2026/27", federation: "ÖHB", slug: "international", area: "international" }
+] as const;
 
-export type CompetitionId = keyof typeof COMPETITIONS;
-export const COMPETITION_IDS = Object.keys(COMPETITIONS) as CompetitionId[];
+/** Display label per area: code + Bundesland as nuLiga's navigation names it. */
+export const AREAS: { slug: string; code: string; label: string }[] = [
+  { slug: "oehb", code: "ÖHB", label: "Österreichischer Handballbund" },
+  { slug: "whv", code: "WHV", label: "Wien" },
+  { slug: "noehv", code: "NÖHV", label: "Niederösterreich" },
+  { slug: "ooehv", code: "OÖHV", label: "Oberösterreich" },
+  { slug: "sthv", code: "StHV", label: "Steiermark" },
+  { slug: "khv", code: "KHV", label: "Kärnten" },
+  { slug: "shv", code: "SHV", label: "Salzburg" },
+  { slug: "thv", code: "THV", label: "Tirol" },
+  { slug: "vhv", code: "VHV", label: "Vorarlberg" },
+  { slug: "hvb", code: "HVB", label: "Burgenland" },
+  { slug: "oems", code: "ÖMS", label: "Österreichische Meisterschaften" },
+  { slug: "international", code: "International", label: "Internationale Bewerbe" }
+];
+export const championshipOf = (name: string | null) => CHAMPIONSHIPS.find((c) => c.championship === name);
 
-/** nuLiga federation of each championship (courtInfo is addressed per federation, not per group). */
-const FEDERATION: Record<CompetitionId, string> = { "hla-challenge-west": "ÖHB", "landesliga-ooe": "OÖHV" };
+export const USER_AGENT = "handball-austria-matchcenter-import/1.0 (+https://github.com/Chris-Vahram/handball-austria-matchcenter)";
 
-const query = (id: CompetitionId) => {
-  const c = COMPETITIONS[id];
-  return `championship=${encodeURIComponent(c.championship).replace(/%20/g, "+")}&group=${c.group}`;
-};
+/** A nuLiga group: championship string as shown in URLs ("ÖHB 26/27") + numeric group id. */
+export interface GroupRef { championship: string; group: string }
+
+const enc = (s: string) => encodeURIComponent(s).replace(/%20/g, "+");
+const query = (g: GroupRef) => `championship=${enc(g.championship)}&group=${g.group}`;
 
 export const sourceUrls = {
-  groupPage: (id: CompetitionId) => `${BASE}/groupPage?${query(id)}`,
-  schedule: (id: CompetitionId) => `${BASE}/groupPage?displayTyp=vorrunde&displayDetail=meetings&${query(id)}`,
-  report: (id: CompetitionId, meeting: string) => `${BASE}/groupMeetingReport?meeting=${meeting}&${query(id)}`,
-  stats: (id: CompetitionId, kind: StatKind) => `${BASE}/groupMeetingStatistics?displayType=${STAT_KINDS[kind]}&${query(id)}`,
-  groupStats: (id: CompetitionId) => `${BASE}/groupMeetingStatistics?displayType=groupAndTeams&${query(id)}`,
-  venue: (id: CompetitionId, location: string) => `${BASE}/courtInfo?federation=${encodeURIComponent(FEDERATION[id])}&roundTyp=0&${query(id).replace(/&group=\d+$/, "")}&location=${location}`
+  leaguePage: (championship: string) => `${BASE}/leaguePage?championship=${enc(championship)}`,
+  groupPage: (g: GroupRef) => `${BASE}/groupPage?${query(g)}`,
+  schedule: (g: GroupRef) => `${BASE}/groupPage?displayTyp=vorrunde&displayDetail=meetings&${query(g)}`,
+  report: (g: GroupRef, meeting: string) => `${BASE}/groupMeetingReport?meeting=${meeting}&${query(g)}`,
+  stats: (g: GroupRef, kind: StatKind) => `${BASE}/groupMeetingStatistics?displayType=${STAT_KINDS[kind]}&${query(g)}`,
+  groupStats: (g: GroupRef) => `${BASE}/groupMeetingStatistics?displayType=groupAndTeams&${query(g)}`,
+  venue: (g: GroupRef, location: string) =>
+    `${BASE}/courtInfo?federation=${enc(championshipOf(g.championship)!.federation)}&roundTyp=0&championship=${enc(g.championship)}&location=${location}`
 };
 
-/** ADR-004 (2026/27 section): only configured groups and their listed subpages. */
-export function isAllowedSourceUrl(raw: string): boolean {
-  let url: URL;
-  try { url = new URL(raw); } catch { return false; }
-  if (url.protocol !== "https:" || url.hostname !== HOST) return false;
-  const page = url.pathname.replace("/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/", "");
-  const p = url.searchParams;
-  if (page === "courtInfo") {
-    // Venue facts (ADR-004 addendum 2026-11-01): one location of a configured championship.
+/**
+ * ADR-004 amendment 2026-12-01: leaguePages of configured championships, grouping pages
+ * linked from them, and subpages of groups discovered from either. Discovery calls
+ * allowGrouping/allowGroup as it parses; nothing else is ever fetched.
+ */
+export function createAllowlist(seed: GroupRef[] = []) {
+  const groups = new Set(seed.map((g) => `${g.championship}|${g.group}`));
+  const groupings = new Set<string>();
+  const groupingKey = (p: URLSearchParams) => `${p.get("championship")}|${p.get("league")}|${p.get("leagueMatrixGrouping")}`;
+
+  function isAllowed(raw: string): boolean {
+    let url: URL;
+    try { url = new URL(raw); } catch { return false; }
+    if (url.protocol !== "https:" || url.hostname !== HOST) return false;
+    const page = url.pathname.replace("/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/", "");
+    const p = url.searchParams;
     const keys = [...p.keys()].sort().join(",");
-    return keys === "championship,federation,location,roundTyp" && p.get("roundTyp") === "0" && /^\d+$/.test(p.get("location") ?? "") &&
-      COMPETITION_IDS.some((id) => COMPETITIONS[id].championship === p.get("championship") && FEDERATION[id] === p.get("federation"));
+    const configured = championshipOf(p.get("championship"));
+    if (!configured) return false;
+    switch (page) {
+      case "leaguePage":
+        return keys === "championship";
+      case "groupsGroupingPage":
+        return keys === "championship,league,leagueMatrixGrouping" && groupings.has(groupingKey(p));
+      case "courtInfo":
+        // Venue facts: one location of a configured championship.
+        return keys === "championship,federation,location,roundTyp" && p.get("roundTyp") === "0" &&
+          /^\d+$/.test(p.get("location") ?? "") && configured.federation === p.get("federation");
+    }
+    if (!groups.has(`${p.get("championship")}|${p.get("group")}`)) return false;
+    switch (page) {
+      case "groupPage":
+        return keys === "championship,group" ||
+          (keys === "championship,displayDetail,displayTyp,group" && p.get("displayTyp") === "vorrunde" && p.get("displayDetail") === "meetings");
+      case "groupMeetingReport":
+        return keys === "championship,group,meeting" && /^\d+$/.test(p.get("meeting") ?? "");
+      case "groupMeetingStatistics":
+        return keys === "championship,displayType,group" &&
+          (p.get("displayType") === "groupAndTeams" || Object.values(STAT_KINDS).includes(p.get("displayType") as never));
+      default:
+        return false;
+    }
   }
-  const competition = COMPETITION_IDS.find((id) =>
-    COMPETITIONS[id].group === p.get("group") && COMPETITIONS[id].championship === p.get("championship"));
-  if (!competition) return false;
-  const keys = [...p.keys()].sort().join(",");
-  switch (page) {
-    case "groupPage":
-      return keys === "championship,group" ||
-        (keys === "championship,displayDetail,displayTyp,group" && p.get("displayTyp") === "vorrunde" && p.get("displayDetail") === "meetings");
-    case "groupMeetingReport":
-      return keys === "championship,group,meeting" && /^\d+$/.test(p.get("meeting") ?? "");
-    case "groupMeetingStatistics":
-      return keys === "championship,displayType,group" &&
-        (p.get("displayType") === "groupAndTeams" || Object.values(STAT_KINDS).includes(p.get("displayType") as never));
-    default:
-      return false;
-  }
+
+  return {
+    isAllowed,
+    allowGroup: (g: GroupRef) => { groups.add(`${g.championship}|${g.group}`); },
+    /** Only grouping links found on a configured leaguePage. */
+    allowGrouping: (raw: string) => { groupings.add(groupingKey(new URL(raw).searchParams)); }
+  };
 }
+

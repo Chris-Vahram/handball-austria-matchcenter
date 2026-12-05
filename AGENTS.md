@@ -8,7 +8,7 @@
 # Qualitaet
 
 - Jede Kernlogik braucht Tests mit Jest und Supertest.
-- Vor Abschluss: `npm test`, Lint und Typecheck ausfuehren, falls TypeScript
+- Vor Abschluss (in `v3/`): `npm test`, Lint und Typecheck ausfuehren, falls TypeScript
   verwendet wird. Ergebnisse melden.
 - Fehlermeldungen und Edge Cases sauber behandeln.
 

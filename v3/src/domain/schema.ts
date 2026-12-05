@@ -105,7 +105,7 @@ export const teamStatsSchema = z.object({
 export const datasetSchema = z.object({
   competitionId: z.string().min(1),
   source: z.object({ urls: z.array(z.url()).min(1), importedAt: z.iso.datetime() }).strict(),
-  standings: z.array(standingRowSchema).min(2),
+  standings: z.array(standingRowSchema),
   matches: z.array(matchSchema),
   reports: z.record(z.string(), reportSchema),
   stats: z.record(z.string(), z.array(statRowSchema)),
@@ -113,6 +113,59 @@ export const datasetSchema = z.object({
   venues: z.record(z.string(), venueSchema)
 }).strict();
 
+/*
+ * expand-v3-austria layout: snapshots/<slug>/group.json + reports/<meeting>.json, shared
+ * venues.json, index.json. Groups without a table or schedule (youth tournament days)
+ * have empty arrays, never missing fields.
+ */
+export const groupFileSchema = z.object({
+  /** Time the content last changed; unchanged groups keep it so their file stays byte-identical. */
+  source: z.object({ urls: z.array(z.url()).min(1), importedAt: z.iso.datetime() }).strict(),
+  standings: z.array(standingRowSchema),
+  matches: z.array(matchSchema),
+  stats: z.record(z.string(), z.array(statRowSchema)),
+  groupStats: z.object({ group: teamStatsSchema, teams: z.array(teamStatsSchema) }).strict().nullable()
+}).strict();
+
+export const venuesFileSchema = z.record(z.string(), venueSchema);
+
+export const indexEntrySchema = z.object({
+  slug: z.string().regex(/^[a-z0-9-]+$/),
+  championship: z.string().min(1),
+  verband: z.string().min(1),
+  heading: z.string().min(1),
+  grouping: z.string().nullable(),
+  /** Short name (phone): curated or nuLiga name without sponsor suffix. */
+  name: z.string().min(1),
+  /** Long name (desktop): curated or full nuLiga name. */
+  fullName: z.string().min(1),
+  nuligaName: z.string().min(1),
+  season: z.string().min(1),
+  phase: z.string().nullable(),
+  round: count,
+  rounds: count,
+  leader: z.string().nullable(),
+  teams: z.array(z.string().min(1)),
+  hasTable: z.boolean(),
+  hasStats: z.boolean(),
+  importedAt: z.iso.datetime(),
+  /** Last successful import run for this group (drives "Stand"/"veraltet"). */
+  checkedAt: z.iso.datetime()
+}).strict();
+export const indexFileSchema = z.array(indexEntrySchema);
+
+/** search.json: teams (with Verein aliases from the rankings) and ranked players of every Bewerb. */
+export const searchFileSchema = z.object({
+  teams: z.array(z.object({ team: z.string().min(1), slug: z.string().min(1), aliases: z.array(z.string()) }).strict()),
+  players: z.array(z.object({ name: z.string().min(1), team: z.string().min(1), slug: z.string().min(1) }).strict())
+}).strict();
+
+/** venue-matches.json: venue id → matches played there (Bewerb slug + match number). */
+export const venueMatchesFileSchema = z.record(z.string(), z.array(z.object({ slug: z.string().min(1), number: z.number().int().min(1) }).strict()));
+
+export type GroupFile = z.infer<typeof groupFileSchema>;
+export type SearchFile = z.infer<typeof searchFileSchema>;
+export type IndexEntry = z.infer<typeof indexEntrySchema>;
 export type StandingRow = z.infer<typeof standingRowSchema>;
 export type Match = z.infer<typeof matchSchema>;
 export type Report = z.infer<typeof reportSchema>;
