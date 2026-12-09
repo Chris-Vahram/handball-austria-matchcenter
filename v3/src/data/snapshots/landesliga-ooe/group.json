@@ -11,6 +11,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93320&championship=O%C3%96HV+26%2F27&group=218721",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93325&championship=O%C3%96HV+26%2F27&group=218721",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93327&championship=O%C3%96HV+26%2F27&group=218721",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93330&championship=O%C3%96HV+26%2F27&group=218721",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93331&championship=O%C3%96HV+26%2F27&group=218721",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93333&championship=O%C3%96HV+26%2F27&group=218721",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93341&championship=O%C3%96HV+26%2F27&group=218721",
@@ -21,7 +22,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=O%C3%96HV+26%2F27&group=218721",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=O%C3%96HV+26%2F27&group=218721"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
@@ -50,6 +51,18 @@
     },
     {
       "rank": 3,
+      "team": "HC Eferding",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 191,
+      "goalsAgainst": 198,
+      "goalDiff": -7,
+      "points": 5
+    },
+    {
+      "rank": 4,
       "team": "SG HC LINZ AG/Neue Heimat",
       "played": 4,
       "won": 2,
@@ -61,28 +74,16 @@
       "points": 4
     },
     {
-      "rank": 4,
-      "team": "HC Eferding",
-      "played": 5,
-      "won": 2,
-      "drawn": 0,
-      "lost": 3,
-      "goalsFor": 166,
-      "goalsAgainst": 173,
-      "goalDiff": -7,
-      "points": 4
-    },
-    {
       "rank": 5,
       "team": "ASKÖ HC Urfahr",
-      "played": 4,
+      "played": 5,
       "won": 1,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 3,
-      "goalsFor": 119,
-      "goalsAgainst": 128,
+      "goalsFor": 144,
+      "goalsAgainst": 153,
       "goalDiff": -9,
-      "points": 2
+      "points": 3
     }
   ],
   "matches": [
@@ -337,11 +338,17 @@
       "venueId": "18386",
       "home": "HC Eferding",
       "away": "ASKÖ HC Urfahr",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 25,
+        "away": 25
+      },
+      "halftime": {
+        "home": 13,
+        "away": 12
+      },
+      "reportId": "93330",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -800,10 +807,10 @@
         "name": "ANDEXLINGER, Roman",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
-        "value": 42,
-        "games": 5,
+        "value": 50,
+        "games": 6,
         "attempts": null,
-        "perGame": 8.4
+        "perGame": 8.33
       },
       {
         "rank": 2,
@@ -827,6 +834,16 @@
       },
       {
         "rank": 4,
+        "name": "Mertens, Florian",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 32,
+        "games": 5,
+        "attempts": null,
+        "perGame": 6.4
+      },
+      {
+        "rank": 5,
         "name": "GOLUBOVIC, Dejan",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -836,7 +853,7 @@
         "perGame": 6.75
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "LEHNER, Florian",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
@@ -846,20 +863,10 @@
         "perGame": 8.67
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Ben Abid, Maher",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
-        "value": 26,
-        "games": 4,
-        "attempts": null,
-        "perGame": 6.5
-      },
-      {
-        "rank": 7,
-        "name": "Mertens, Florian",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
         "value": 26,
         "games": 4,
         "attempts": null,
@@ -877,26 +884,36 @@
       },
       {
         "rank": 9,
-        "name": "WIESINGER, Johannes",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
-        "value": 25,
-        "games": 4,
-        "attempts": null,
-        "perGame": 6.25
-      },
-      {
-        "rank": 10,
         "name": "PETZOLD, Paul",
         "club": "HC LINZ AG",
         "team": "ASKÖ HC Urfahr",
-        "value": 23,
-        "games": 4,
+        "value": 26,
+        "games": 5,
         "attempts": null,
-        "perGame": 5.75
+        "perGame": 5.2
+      },
+      {
+        "rank": 10,
+        "name": "WIESINGER, Johannes",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 26,
+        "games": 5,
+        "attempts": null,
+        "perGame": 5.2
       },
       {
         "rank": 11,
+        "name": "ROITHMAIR, Christoph",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 23,
+        "games": 6,
+        "attempts": null,
+        "perGame": 3.83
+      },
+      {
+        "rank": 12,
         "name": "HINTERREITER, Moritz",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -906,7 +923,7 @@
         "perGame": 7.33
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "PETRISIC, David",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -916,7 +933,7 @@
         "perGame": 7
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "STALTNER, Jonas",
         "club": "HC LINZ AG",
         "team": "ASKÖ HC Urfahr",
@@ -924,16 +941,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 5.25
-      },
-      {
-        "rank": 14,
-        "name": "ROITHMAIR, Christoph",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
-        "value": 19,
-        "games": 5,
-        "attempts": null,
-        "perGame": 3.8
       },
       {
         "rank": 15,
@@ -947,6 +954,16 @@
       },
       {
         "rank": 16,
+        "name": "KOLB, Jonathan Navin",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 18,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.6
+      },
+      {
+        "rank": 17,
         "name": "FINK, Robert",
         "club": "HC LINZ AG",
         "team": "ASKÖ HC Urfahr",
@@ -956,7 +973,7 @@
         "perGame": 4.25
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "GEORGIOU, Kyriakos",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -966,7 +983,7 @@
         "perGame": 8
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "WÖß, Florian",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -976,7 +993,7 @@
         "perGame": 4
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Vogel, David",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -986,17 +1003,17 @@
         "perGame": 3.75
       },
       {
-        "rank": 20,
-        "name": "KOLB, Jonathan Navin",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
-        "value": 13,
-        "games": 4,
+        "rank": 21,
+        "name": "Weinmann, Lorenz",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 15,
+        "games": 6,
         "attempts": null,
-        "perGame": 3.25
+        "perGame": 2.5
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "MAREK, David",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1006,7 +1023,7 @@
         "perGame": 12
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "NIEDERMÜLLER, Philipp",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1016,7 +1033,7 @@
         "perGame": 6
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "PAVLOVIC, Patrik",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1026,7 +1043,7 @@
         "perGame": 6
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "SEMMELMAYER, Christoph",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1036,7 +1053,7 @@
         "perGame": 4
       },
       {
-        "rank": 25,
+        "rank": 26,
         "name": "MEIRINGER, David",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1046,7 +1063,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 26,
+        "rank": 27,
         "name": "EYBL, Tim",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1054,16 +1071,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 5
-      },
-      {
-        "rank": 27,
-        "name": "Weinmann, Lorenz",
-        "club": "Sportunion Wels Handball",
-        "team": "HSC Wels",
-        "value": 10,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2
       },
       {
         "rank": 28,
@@ -1117,6 +1124,16 @@
       },
       {
         "rank": 33,
+        "name": "HINTERHÖLZL, Stefan",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 9,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.8
+      },
+      {
+        "rank": 34,
         "name": "MISLIMOSKI, Nait",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1126,7 +1143,17 @@
         "perGame": 4
       },
       {
-        "rank": 34,
+        "rank": 35,
+        "name": "Weller, Tom",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 36,
         "name": "DUDLAK, Michael Justin",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1136,7 +1163,7 @@
         "perGame": 2
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "Eid, Hussain",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1146,7 +1173,7 @@
         "perGame": 2
       },
       {
-        "rank": 36,
+        "rank": 38,
         "name": "GRÜNBERGER, Yannick",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1156,7 +1183,17 @@
         "perGame": 2
       },
       {
-        "rank": 37,
+        "rank": 39,
+        "name": "BACHMANN, Maximilian",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 8,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.6
+      },
+      {
+        "rank": 40,
         "name": "FLOßMANN, Tarek",
         "club": "HC LINZ AG",
         "team": "ASKÖ HC Urfahr",
@@ -1166,7 +1203,7 @@
         "perGame": 7
       },
       {
-        "rank": 38,
+        "rank": 41,
         "name": "COUFAL, Jan",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1176,7 +1213,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 39,
+        "rank": 42,
         "name": "STACHELBERGER, Nick",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1186,7 +1223,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 40,
+        "rank": 43,
         "name": "BALIC, Kenan",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1196,7 +1233,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 41,
+        "rank": 44,
         "name": "VAHRAM, Chris Martin",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1206,17 +1243,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 42,
-        "name": "HINTERHÖLZL, Stefan",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
-        "value": 6,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 43,
+        "rank": 45,
         "name": "NADAREVIC, Eldar",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1226,7 +1253,27 @@
         "perGame": 1.5
       },
       {
-        "rank": 44,
+        "rank": 46,
+        "name": "ANDEXLINGER, Stephan",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 47,
+        "name": "MADER, Yannick",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 48,
         "name": "SINZINGER, Yanik",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1236,17 +1283,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 45,
-        "name": "BACHMANN, Maximilian",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
-        "value": 5,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.25
-      },
-      {
-        "rank": 46,
+        "rank": 49,
         "name": "LETIC, Milos",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1256,7 +1293,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 47,
+        "rank": 50,
         "name": "Hötzel, Moritz",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
@@ -1266,17 +1303,7 @@
         "perGame": 1
       },
       {
-        "rank": 48,
-        "name": "ANDEXLINGER, Stephan",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 49,
+        "rank": 51,
         "name": "HRNCIC, Armin",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1286,7 +1313,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 50,
+        "rank": 52,
         "name": "Reinwein, Manuel",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1296,27 +1323,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 51,
-        "name": "Weller, Tom",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 52,
+        "rank": 53,
         "name": "HÖLZL, Paul",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
         "value": 3,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.6
+        "perGame": 0.5
       },
       {
-        "rank": 53,
+        "rank": 54,
         "name": "GAHURA, Daniel",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1326,17 +1343,17 @@
         "perGame": 2
       },
       {
-        "rank": 54,
-        "name": "MADER, Yannick",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
+        "rank": 55,
+        "name": "MEIRINGER, David",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
         "value": 2,
-        "games": 2,
+        "games": 1,
         "attempts": null,
-        "perGame": 1
+        "perGame": 2
       },
       {
-        "rank": 55,
+        "rank": 56,
         "name": "DAN, Lucas Mihai",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1346,7 +1363,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 56,
+        "rank": 57,
         "name": "ODRI, Istvan",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1356,20 +1373,10 @@
         "perGame": 0.67
       },
       {
-        "rank": 57,
+        "rank": 58,
         "name": "SMUTNY, Philipp",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 58,
-        "name": "SULZBACHER, Elmar",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -1397,6 +1404,16 @@
       },
       {
         "rank": 61,
+        "name": "SULZBACHER, Elmar",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 62,
         "name": "Weinmann, Lorenz",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1406,7 +1423,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 62,
+        "rank": 63,
         "name": "DONNABAUER, Moritz",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1416,7 +1433,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 63,
+        "rank": 64,
         "name": "Schinagl, Levin",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1426,7 +1443,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 64,
+        "rank": 65,
         "name": "WAGNER, Fabian",
         "club": "HC LINZ AG",
         "team": "ASKÖ HC Urfahr",
@@ -1436,20 +1453,10 @@
         "perGame": 0.33
       },
       {
-        "rank": 65,
+        "rank": 66,
         "name": "MÜHLEDER, Michael",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 66,
-        "name": "ZINNER, Markus",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -1460,6 +1467,16 @@
         "name": "Mair, Tobias",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 68,
+        "name": "ZINNER, Markus",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -1479,6 +1496,16 @@
       },
       {
         "rank": 2,
+        "name": "Mertens, Florian",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 9,
+        "games": null,
+        "attempts": 15,
+        "perGame": 1.8
+      },
+      {
+        "rank": 3,
         "name": "Bosnjak, Gabriel",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1486,16 +1513,6 @@
         "games": null,
         "attempts": 8,
         "perGame": 4
-      },
-      {
-        "rank": 3,
-        "name": "Mertens, Florian",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
-        "value": 7,
-        "games": null,
-        "attempts": 12,
-        "perGame": 1.75
       },
       {
         "rank": 4,
@@ -1539,16 +1556,6 @@
       },
       {
         "rank": 8,
-        "name": "WIESINGER, Johannes",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.5
-      },
-      {
-        "rank": 9,
         "name": "HERZOG, Luca",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1558,7 +1565,37 @@
         "perGame": 0.4
       },
       {
+        "rank": 9,
+        "name": "PETZOLD, Paul",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.4
+      },
+      {
         "rank": 10,
+        "name": "WIESINGER, Johannes",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.4
+      },
+      {
+        "rank": 11,
+        "name": "ROITHMAIR, Christoph",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.33
+      },
+      {
+        "rank": 12,
         "name": "Ben Abid, Maher",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
@@ -1568,7 +1605,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "COUFAL, Jan",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1578,7 +1615,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "GEORGIOU, Kyriakos",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1588,7 +1625,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "SCHILDE, Tim",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1598,7 +1635,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "WÖß, Florian",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1608,17 +1645,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "HÖLZL, Paul",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.2
+        "perGame": 0.17
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "DAN, Lucas Mihai",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1628,27 +1665,17 @@
         "perGame": 0.33
       },
       {
-        "rank": 17,
-        "name": "PETZOLD, Paul",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.25
-      },
-      {
-        "rank": 18,
+        "rank": 19,
         "name": "ANDEXLINGER, Roman",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.2
+        "perGame": 0.17
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "PAVLOVIC, Patrik",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1674,23 +1701,13 @@
         "name": "BACHMANN, Maximilian",
         "club": "HC LINZ AG",
         "team": "ASKÖ HC Urfahr",
-        "value": 8,
-        "games": 4,
+        "value": 10,
+        "games": 5,
         "attempts": null,
         "perGame": 2
       },
       {
         "rank": 3,
-        "name": "WIESINGER, Johannes",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
-        "value": 6,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 4,
         "name": "DURIC, Milanko",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1698,6 +1715,16 @@
         "games": 2,
         "attempts": null,
         "perGame": 1.5
+      },
+      {
+        "rank": 4,
+        "name": "WIESINGER, Johannes",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 7,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.4
       },
       {
         "rank": 5,
@@ -1751,6 +1778,16 @@
       },
       {
         "rank": 10,
+        "name": "ZINNER, Markus",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 4,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.8
+      },
+      {
+        "rank": 11,
         "name": "FINK, Robert",
         "club": "HC LINZ AG",
         "team": "ASKÖ HC Urfahr",
@@ -1760,7 +1797,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "VIKTOR, Ivo",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1770,7 +1807,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "BALIC, Kenan",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1780,7 +1817,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "HINTERREITER, Moritz",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -1790,7 +1827,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "PETRISIC, David",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1800,30 +1837,20 @@
         "perGame": 0.66667
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "ANDEXLINGER, Roman",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
         "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 16,
-        "name": "Eid, Hussain",
-        "club": "Sportunion Wels Handball",
-        "team": "HSC Wels",
-        "value": 2,
-        "games": 4,
+        "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
       {
         "rank": 17,
-        "name": "KOLB, Jonathan Navin",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
+        "name": "Eid, Hussain",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
         "value": 2,
         "games": 4,
         "attempts": null,
@@ -1851,26 +1878,6 @@
       },
       {
         "rank": 20,
-        "name": "ZINNER, Markus",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 21,
-        "name": "ANDEXLINGER, Stephan",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 22,
         "name": "EYBL, Tim",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1880,7 +1887,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 23,
+        "rank": 21,
         "name": "GEORGIOU, Kyriakos",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1890,7 +1897,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 24,
+        "rank": 22,
         "name": "Kukla, Andreas Jr.",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1900,7 +1907,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 25,
+        "rank": 23,
         "name": "PAVLOVIC, Patrik",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1910,7 +1917,37 @@
         "perGame": 0.5
       },
       {
+        "rank": 24,
+        "name": "HINTERHÖLZL, Stefan",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 25,
+        "name": "KOLB, Jonathan Navin",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
         "rank": 26,
+        "name": "ANDEXLINGER, Stephan",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 27,
         "name": "DUDLAK, Michael Justin",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1920,7 +1957,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 27,
+        "rank": 28,
         "name": "GHENT, Leon-Pawel",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1930,20 +1967,10 @@
         "perGame": 0.25
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "GOLUBOVIC, Dejan",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 29,
-        "name": "HINTERHÖLZL, Stefan",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -1961,16 +1988,6 @@
       },
       {
         "rank": 31,
-        "name": "Mertens, Florian",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 32,
         "name": "NADAREVIC, Eldar",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1980,7 +1997,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 33,
+        "rank": 32,
         "name": "SCHILDE, Tim",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -1990,7 +2007,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 34,
+        "rank": 33,
         "name": "VAHRAM, Chris Martin",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -2000,7 +2017,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 35,
+        "rank": 34,
         "name": "Vogel, David",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -2010,7 +2027,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 36,
+        "rank": 35,
         "name": "WÖß, Florian",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -2018,6 +2035,16 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 36,
+        "name": "Mertens, Florian",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ],
     "gelb": [
@@ -2075,16 +2102,6 @@
       },
       {
         "rank": 4,
-        "name": "BACHMANN, Maximilian",
-        "club": "HC LINZ AG",
-        "team": "ASKÖ HC Urfahr",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 5,
         "name": "Ben Abid, Maher",
         "club": "Sportunion Wels Handball",
         "team": "HC Eferding",
@@ -2094,20 +2111,30 @@
         "perGame": 0.25
       },
       {
-        "rank": 6,
-        "name": "WIESINGER, Johannes",
-        "club": "Sportunion Wels Handball",
-        "team": "HC Eferding",
+        "rank": 5,
+        "name": "BACHMANN, Maximilian",
+        "club": "HC LINZ AG",
+        "team": "ASKÖ HC Urfahr",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "HERZOG, Luca",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 7,
+        "name": "WIESINGER, Johannes",
+        "club": "Sportunion Wels Handball",
+        "team": "HC Eferding",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -2118,49 +2145,49 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 11,
+      "games": 12,
       "scheduled": 40,
-      "goals": 727,
-      "sevenMAttempts": 78,
-      "sevenMGoals": 58,
-      "twoMin": 79,
+      "goals": 777,
+      "sevenMAttempts": 86,
+      "sevenMGoals": 63,
+      "twoMin": 85,
       "yellow": 3,
       "red": 7,
       "spectators": null,
       "homeWins": 7,
       "awayWins": 4,
-      "draws": 0
+      "draws": 1
     },
     "teams": [
       {
         "name": "ASKÖ HC Urfahr",
-        "games": 4,
+        "games": 5,
         "scheduled": 16,
-        "goals": 119,
-        "sevenMAttempts": 21,
-        "sevenMGoals": 14,
-        "twoMin": 18,
+        "goals": 144,
+        "sevenMAttempts": 25,
+        "sevenMGoals": 17,
+        "twoMin": 22,
         "yellow": 0,
         "red": 1,
         "spectators": null,
         "homeWins": 1,
         "awayWins": 0,
-        "draws": 0
+        "draws": 1
       },
       {
         "name": "HC Eferding",
-        "games": 5,
+        "games": 6,
         "scheduled": 16,
-        "goals": 166,
-        "sevenMAttempts": 16,
-        "sevenMGoals": 12,
-        "twoMin": 17,
+        "goals": 191,
+        "sevenMAttempts": 20,
+        "sevenMGoals": 14,
+        "twoMin": 19,
         "yellow": 0,
         "red": 2,
         "spectators": null,
         "homeWins": 1,
         "awayWins": 1,
-        "draws": 0
+        "draws": 1
       },
       {
         "name": "HSC Wels",

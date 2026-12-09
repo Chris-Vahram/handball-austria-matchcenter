@@ -5,6 +5,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91485&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91486&championship=N%C3%96HV+26%2F27&group=218681",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91487&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91488&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91491&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91492&championship=N%C3%96HV+26%2F27&group=218681",
@@ -19,7 +20,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218681"
     ],
-    "importedAt": "2026-12-04T07:40:21.514Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
@@ -267,11 +268,17 @@
       "venueId": "18374",
       "home": "UHC Tulln 2 (a.K.)",
       "away": "Union Tigers Korneuburg",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 11,
+        "away": 23
+      },
+      "halftime": {
+        "home": 6,
+        "away": 14
+      },
+      "reportId": "91487",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -1046,7 +1053,7 @@
     "group": {
       "name": "Gruppenstatistik",
       "games": 9,
-      "scheduled": 12,
+      "scheduled": 11,
       "goals": 405,
       "sevenMAttempts": 34,
       "sevenMGoals": 20,
@@ -1092,7 +1099,7 @@
       {
         "name": "UHC Tulln 2",
         "games": 4,
-        "scheduled": 6,
+        "scheduled": 5,
         "goals": 46,
         "sevenMAttempts": 4,
         "sevenMGoals": 3,
@@ -1107,7 +1114,7 @@
       {
         "name": "Union Tigers Korneuburg",
         "games": 3,
-        "scheduled": 6,
+        "scheduled": 5,
         "goals": 63,
         "sevenMAttempts": 5,
         "sevenMGoals": 2,

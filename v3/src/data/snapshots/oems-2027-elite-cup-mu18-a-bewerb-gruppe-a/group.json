@@ -9,10 +9,12 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93429&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93430&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93431&championship=%C3%96MS+2027&group=218534",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93432&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93434&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93435&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93436&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93437&championship=%C3%96MS+2027&group=218534",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93438&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93439&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93440&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96MS+2027&group=218534",
@@ -22,55 +24,55 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218534",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218534"
     ],
-    "importedAt": "2026-12-04T07:40:21.514Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HC FIVERS WAT Margareten",
-      "played": 5,
+      "played": 6,
       "won": 4,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 1,
-      "goalsFor": 162,
-      "goalsAgainst": 131,
+      "goalsFor": 194,
+      "goalsAgainst": 163,
       "goalDiff": 31,
-      "points": 8
+      "points": 9
     },
     {
       "rank": 2,
-      "team": "concircle WEST WIEN",
-      "played": 4,
-      "won": 3,
+      "team": "HST Handball",
+      "played": 6,
+      "won": 4,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 145,
-      "goalsAgainst": 107,
-      "goalDiff": 38,
-      "points": 6
+      "lost": 2,
+      "goalsFor": 171,
+      "goalsAgainst": 173,
+      "goalDiff": -2,
+      "points": 8
     },
     {
       "rank": 3,
-      "team": "HST Handball",
+      "team": "concircle WEST WIEN",
       "played": 5,
       "won": 3,
-      "drawn": 0,
-      "lost": 2,
-      "goalsFor": 144,
-      "goalsAgainst": 151,
-      "goalDiff": -7,
-      "points": 6
+      "drawn": 1,
+      "lost": 1,
+      "goalsFor": 177,
+      "goalsAgainst": 139,
+      "goalDiff": 38,
+      "points": 7
     },
     {
       "rank": 4,
       "team": "BT Füchse",
-      "played": 5,
+      "played": 6,
       "won": 2,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 144,
-      "goalsAgainst": 158,
-      "goalDiff": -14,
+      "lost": 4,
+      "goalsFor": 166,
+      "goalsAgainst": 185,
+      "goalDiff": -19,
       "points": 4
     },
     {
@@ -360,11 +362,17 @@
       "venueId": "18475",
       "home": "HST Handball",
       "away": "BT Füchse",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 27,
+        "away": 22
+      },
+      "halftime": {
+        "home": 12,
+        "away": 10
+      },
+      "reportId": "93432",
+      "reportApproved": true,
       "note": null
     },
     {
@@ -376,11 +384,17 @@
       "venueId": "18366",
       "home": "HC FIVERS WAT Margareten",
       "away": "concircle WEST WIEN",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 32,
+        "away": 32
+      },
+      "halftime": {
+        "home": 14,
+        "away": 15
+      },
+      "reportId": "93438",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -471,20 +485,20 @@
         "name": "Pajer, Max",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
-        "value": 59,
-        "games": 4,
+        "value": 70,
+        "games": 5,
         "attempts": null,
-        "perGame": 14.75
+        "perGame": 14
       },
       {
         "rank": 2,
         "name": "Milicevic, Josip",
         "club": "BT Füchse",
         "team": "BT Füchse",
-        "value": 50,
-        "games": 5,
+        "value": 56,
+        "games": 6,
         "attempts": null,
-        "perGame": 10
+        "perGame": 9.33
       },
       {
         "rank": 3,
@@ -498,36 +512,66 @@
       },
       {
         "rank": 4,
-        "name": "UGRENOVIKJ, Andreja",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
-        "value": 31,
-        "games": 4,
-        "attempts": null,
-        "perGame": 7.75
-      },
-      {
-        "rank": 5,
         "name": "Ogris, Daniele",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
-        "value": 29,
-        "games": 4,
+        "value": 34,
+        "games": 5,
         "attempts": null,
-        "perGame": 7.25
+        "perGame": 6.8
+      },
+      {
+        "rank": 5,
+        "name": "UGRENOVIKJ, Andreja",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 33,
+        "games": 5,
+        "attempts": null,
+        "perGame": 6.6
       },
       {
         "rank": 6,
         "name": "KOTIK, David",
         "club": "UHC Stockerau",
         "team": "HST Handball",
-        "value": 28,
-        "games": 4,
+        "value": 31,
+        "games": 5,
         "attempts": null,
-        "perGame": 7
+        "perGame": 6.2
       },
       {
         "rank": 7,
+        "name": "HAUCK, Simon",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 30,
+        "games": 6,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 8,
+        "name": "RANFTLER, Felix",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 30,
+        "games": 6,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 9,
+        "name": "WANEK, Leander",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 26,
+        "games": 5,
+        "attempts": null,
+        "perGame": 5.2
+      },
+      {
+        "rank": 10,
         "name": "ZELGER, Jonathan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -537,37 +581,27 @@
         "perGame": 5.2
       },
       {
-        "rank": 8,
-        "name": "RANFTLER, Felix",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
+        "rank": 11,
+        "name": "GROSSBERGER, Fabian",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
         "value": 25,
         "games": 5,
         "attempts": null,
         "perGame": 5
       },
       {
-        "rank": 9,
-        "name": "GROSSBERGER, Fabian",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
+        "rank": 12,
+        "name": "Taurer, Dorian",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 23,
-        "games": 4,
+        "games": 6,
         "attempts": null,
-        "perGame": 5.75
+        "perGame": 3.83
       },
       {
-        "rank": 10,
-        "name": "WANEK, Leander",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
-        "value": 22,
-        "games": 4,
-        "attempts": null,
-        "perGame": 5.5
-      },
-      {
-        "rank": 11,
+        "rank": 13,
         "name": "LUTZ, Marlon",
         "club": "UHC Stockerau",
         "team": "HST Handball",
@@ -577,57 +611,47 @@
         "perGame": 10
       },
       {
-        "rank": 12,
-        "name": "HAUCK, Simon",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
-        "value": 20,
-        "games": 5,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 13,
-        "name": "Taurer, Dorian",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 20,
-        "games": 5,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
         "rank": 14,
-        "name": "Gareis, Livio",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 17,
-        "games": 4,
-        "attempts": null,
-        "perGame": 4.25
-      },
-      {
-        "rank": 15,
-        "name": "Strobl, Maximilian",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 16,
-        "games": 4,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 16,
         "name": "Garabetian, Stephan",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
-        "value": 15,
-        "games": 4,
+        "value": 19,
+        "games": 5,
         "attempts": null,
-        "perGame": 3.75
+        "perGame": 3.8
+      },
+      {
+        "rank": 15,
+        "name": "Gareis, Livio",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 19,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.8
+      },
+      {
+        "rank": 16,
+        "name": "Strobl, Maximilian",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 18,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.6
       },
       {
         "rank": 17,
+        "name": "HANOUN, Marten",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 16,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 18,
         "name": "KOCH, Simon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -637,27 +661,77 @@
         "perGame": 2.8
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "Schablas, Philipp",
         "club": "BT Füchse",
         "team": "BT Füchse",
-        "value": 13,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.25
-      },
-      {
-        "rank": 19,
-        "name": "HANOUN, Marten",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
-        "value": 11,
+        "value": 14,
         "games": 5,
         "attempts": null,
-        "perGame": 2.2
+        "perGame": 2.8
       },
       {
         "rank": 20,
+        "name": "Adenstedt, Peo",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 13,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.6
+      },
+      {
+        "rank": 21,
+        "name": "SCHMÖLZ, Luca",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 12,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 22,
+        "name": "RADMAN, Josip",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 12,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.4
+      },
+      {
+        "rank": 23,
+        "name": "Feier, Felix",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 12,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 24,
+        "name": "LAMEI, Laurenz",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 12,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 25,
+        "name": "Kurdali, Marcel",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 11,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.75
+      },
+      {
+        "rank": 26,
         "name": "RADONJIC, Maximilian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -667,47 +741,27 @@
         "perGame": 2.2
       },
       {
-        "rank": 21,
-        "name": "SCHMÖLZ, Luca",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
-        "value": 10,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 22,
-        "name": "Adenstedt, Peo",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 10,
-        "games": 4,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 23,
+        "rank": 27,
         "name": "SZCZECH, Adrian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
-        "value": 10,
-        "games": 4,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 24,
-        "name": "Feier, Felix",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 10,
+        "value": 11,
         "games": 5,
         "attempts": null,
-        "perGame": 2
+        "perGame": 2.2
       },
       {
-        "rank": 25,
+        "rank": 28,
+        "name": "Hirn, Antonio",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 11,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.83
+      },
+      {
+        "rank": 29,
         "name": "Höfer, Joel",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -717,7 +771,17 @@
         "perGame": 2
       },
       {
-        "rank": 26,
+        "rank": 30,
+        "name": "Eschenberger, Paul",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 10,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 31,
         "name": "FALKNER, Elias",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -727,17 +791,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 27,
-        "name": "Kurdali, Marcel",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 9,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 28,
+        "rank": 32,
         "name": "Schnabl, Maximilian",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -747,37 +801,37 @@
         "perGame": 2.25
       },
       {
-        "rank": 29,
-        "name": "Eschenberger, Paul",
+        "rank": 33,
+        "name": "Trumler, Maximilian",
         "club": "BT Füchse",
         "team": "BT Füchse",
         "value": 9,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.8
+        "perGame": 2.25
       },
       {
-        "rank": 30,
+        "rank": 34,
         "name": "BIBA, Christoph",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
-        "value": 8,
-        "games": 5,
+        "value": 9,
+        "games": 6,
         "attempts": null,
-        "perGame": 1.6
+        "perGame": 1.5
       },
       {
-        "rank": 31,
-        "name": "BINDER, Elias",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
+        "rank": 35,
+        "name": "Brkic, Filip",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 8,
-        "games": 5,
+        "games": 1,
         "attempts": null,
-        "perGame": 1.6
+        "perGame": 8
       },
       {
-        "rank": 32,
+        "rank": 36,
         "name": "KARL, Alexander",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -787,8 +841,8 @@
         "perGame": 1.6
       },
       {
-        "rank": 33,
-        "name": "LAMEI, Laurenz",
+        "rank": 37,
+        "name": "TEUFER, Simon",
         "club": "UHC Stockerau",
         "team": "HST Handball",
         "value": 8,
@@ -797,37 +851,37 @@
         "perGame": 1.6
       },
       {
-        "rank": 34,
-        "name": "RADMAN, Josip",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
+        "rank": 38,
+        "name": "BINDER, Elias",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 8,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 39,
+        "name": "Kraschitzer, Tobias",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 7,
         "games": 4,
         "attempts": null,
         "perGame": 1.75
       },
       {
-        "rank": 35,
+        "rank": 40,
         "name": "SCHATZINGER, Bastian Nico",
         "club": "UHC Stockerau",
         "team": "HST Handball",
         "value": 7,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 1.75
+        "perGame": 1.4
       },
       {
-        "rank": 36,
-        "name": "Trumler, Maximilian",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 6,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 37,
+        "rank": 41,
         "name": "WEBER, Julian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -837,37 +891,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 38,
-        "name": "Hirn, Antonio",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
+        "rank": 42,
+        "name": "Ambrosch, Paul",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 6,
         "games": 5,
         "attempts": null,
         "perGame": 1.2
       },
       {
-        "rank": 39,
-        "name": "GERSCH, Philipp",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 40,
-        "name": "DRUCKS, Timo Maximilian",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 41,
+        "rank": 43,
         "name": "DUCHEK, Felix",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -877,18 +911,8 @@
         "perGame": 1.67
       },
       {
-        "rank": 42,
-        "name": "Kraschitzer, Tobias",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 43,
-        "name": "Kulacs, Keve",
+        "rank": 44,
+        "name": "GERSCH, Philipp",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
         "value": 5,
@@ -897,7 +921,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "SONNECK, Tristan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -907,7 +931,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 45,
+        "rank": 46,
         "name": "Weisz, Robert",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -917,37 +941,37 @@
         "perGame": 1.67
       },
       {
-        "rank": 46,
-        "name": "TEUFER, Simon",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
+        "rank": 47,
+        "name": "DRUCKS, Timo Maximilian",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
         "value": 5,
         "games": 4,
         "attempts": null,
         "perGame": 1.25
       },
       {
-        "rank": 47,
+        "rank": 48,
+        "name": "Kulacs, Keve",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 49,
         "name": "ERNST, Jan",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 5,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.83
       },
       {
-        "rank": 48,
-        "name": "Ambrosch, Paul",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 4,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 49,
+        "rank": 50,
         "name": "KOPT, Jonathan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -957,7 +981,17 @@
         "perGame": 1
       },
       {
-        "rank": 50,
+        "rank": 51,
+        "name": "Köck, Felix",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 52,
         "name": "BOIRA CESAR, Sebastian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -967,7 +1001,17 @@
         "perGame": 0.8
       },
       {
-        "rank": 51,
+        "rank": 53,
+        "name": "SCHARM, Julian",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 54,
         "name": "Huber, Niklas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -977,37 +1021,27 @@
         "perGame": 1.5
       },
       {
-        "rank": 52,
+        "rank": 55,
         "name": "REDER, Immo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 3,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
-        "rank": 53,
+        "rank": 56,
         "name": "IVANOVIC, Angelo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 3,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.6
+        "perGame": 0.5
       },
       {
-        "rank": 54,
-        "name": "SCHARM, Julian",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 55,
+        "rank": 57,
         "name": "LANGS, Sebastian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1017,28 +1051,8 @@
         "perGame": 2
       },
       {
-        "rank": 56,
-        "name": "PLANK, Lukas",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 57,
-        "name": "Köck, Felix",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
         "rank": 58,
-        "name": "RAUSCHKA, David",
+        "name": "PLANK, Lukas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
         "value": 2,
@@ -1058,6 +1072,16 @@
       },
       {
         "rank": 60,
+        "name": "RAUSCHKA, David",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 61,
         "name": "MÜLLER, Alexander",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1067,7 +1091,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 61,
+        "rank": 62,
         "name": "FUCIK, Fabian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1077,7 +1101,17 @@
         "perGame": 1
       },
       {
-        "rank": 62,
+        "rank": 63,
+        "name": "TIKVIC, Philip",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 64,
         "name": "Mandl, Simon",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1087,7 +1121,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 63,
+        "rank": 65,
         "name": "NIEBAUER, Niclas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1097,24 +1131,24 @@
         "perGame": 0.5
       },
       {
-        "rank": 64,
+        "rank": 66,
         "name": "Eisenbock, Noah",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 65,
+        "rank": 67,
         "name": "HASIBEDER, Jonas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ],
     "7m": [
@@ -1123,33 +1157,43 @@
         "name": "Pajer, Max",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
-        "value": 18,
+        "value": 23,
         "games": null,
-        "attempts": 19,
-        "perGame": 4.5
+        "attempts": 26,
+        "perGame": 4.6
       },
       {
         "rank": 2,
         "name": "Milicevic, Josip",
         "club": "BT Füchse",
         "team": "BT Füchse",
-        "value": 12,
+        "value": 13,
         "games": null,
-        "attempts": 13,
-        "perGame": 2.4
+        "attempts": 15,
+        "perGame": 2.17
       },
       {
         "rank": 3,
         "name": "RANFTLER, Felix",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
-        "value": 8,
+        "value": 10,
         "games": null,
-        "attempts": 9,
-        "perGame": 1.6
+        "attempts": 12,
+        "perGame": 1.67
       },
       {
         "rank": 4,
+        "name": "HAUCK, Simon",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 7,
+        "games": null,
+        "attempts": 8,
+        "perGame": 1.17
+      },
+      {
+        "rank": 5,
         "name": "LUTZ, Marlon",
         "club": "UHC Stockerau",
         "team": "HST Handball",
@@ -1157,16 +1201,6 @@
         "games": null,
         "attempts": 7,
         "perGame": 3
-      },
-      {
-        "rank": 5,
-        "name": "HAUCK, Simon",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
-        "value": 6,
-        "games": null,
-        "attempts": 7,
-        "perGame": 1.2
       },
       {
         "rank": 6,
@@ -1186,7 +1220,7 @@
         "value": 4,
         "games": null,
         "attempts": 5,
-        "perGame": 2
+        "perGame": 1.33
       },
       {
         "rank": 8,
@@ -1220,29 +1254,29 @@
       },
       {
         "rank": 11,
+        "name": "Brkic, Filip",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 12,
         "name": "Köck, Felix",
         "club": "BT Füchse",
         "team": "BT Füchse",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
-      },
-      {
-        "rank": 12,
-        "name": "Trumler, Maximilian",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
         "rank": 13,
-        "name": "KOTIK, David",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
+        "name": "Trumler, Maximilian",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -1250,23 +1284,23 @@
       },
       {
         "rank": 14,
+        "name": "KOTIK, David",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 15,
         "name": "Ogris, Daniele",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.25
-      },
-      {
-        "rank": 15,
-        "name": "Schablas, Philipp",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 16,
@@ -1276,7 +1310,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.2
+        "perGame": 0.17
       },
       {
         "rank": 17,
@@ -1290,23 +1324,33 @@
       },
       {
         "rank": 18,
+        "name": "Schablas, Philipp",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.2
+      },
+      {
+        "rank": 19,
         "name": "GROSSBERGER, Fabian",
         "club": "UHC Stockerau",
         "team": "HST Handball",
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "UGRENOVIKJ, Andreja",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ],
     "zeitstrafen": [
@@ -1315,10 +1359,10 @@
         "name": "SCHATZINGER, Bastian Nico",
         "club": "UHC Stockerau",
         "team": "HST Handball",
-        "value": 4,
-        "games": 4,
+        "value": 6,
+        "games": 5,
         "attempts": null,
-        "perGame": 1
+        "perGame": 1.2
       },
       {
         "rank": 2,
@@ -1332,6 +1376,16 @@
       },
       {
         "rank": 3,
+        "name": "Brkic, Filip",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
         "name": "FUCIK, Fabian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1341,54 +1395,44 @@
         "perGame": 1
       },
       {
-        "rank": 4,
-        "name": "Feier, Felix",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
+        "rank": 5,
+        "name": "TIKVIC, Philip",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 6,
+        "name": "ERNST, Jan",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 5,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.83333
+      },
+      {
+        "rank": 7,
+        "name": "KOTIK, David",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
         "value": 4,
         "games": 5,
         "attempts": null,
         "perGame": 0.8
       },
       {
-        "rank": 5,
-        "name": "KOTIK, David",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 6,
-        "name": "RAUSCHKA, David",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 2,
-        "games": 3,
+        "rank": 8,
+        "name": "Feier, Felix",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 4,
+        "games": 6,
         "attempts": null,
         "perGame": 0.66667
-      },
-      {
-        "rank": 7,
-        "name": "ERNST, Jan",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 8,
-        "name": "HAUCK, Simon",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
       },
       {
         "rank": 9,
@@ -1422,29 +1466,29 @@
       },
       {
         "rank": 12,
-        "name": "Ambrosch, Paul",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 2,
-        "games": 4,
+        "name": "HAUCK, Simon",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 3,
+        "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
       {
         "rank": 13,
-        "name": "Garabetian, Stephan",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 2,
-        "games": 4,
+        "name": "Taurer, Dorian",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 3,
+        "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
       {
         "rank": 14,
-        "name": "GROSSBERGER, Fabian",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
+        "name": "RAUSCHKA, David",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 2,
         "games": 4,
         "attempts": null,
@@ -1502,16 +1546,26 @@
       },
       {
         "rank": 20,
-        "name": "SCHMÖLZ, Luca",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
-        "value": 1,
-        "games": 2,
+        "name": "Adenstedt, Peo",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 2,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.4
       },
       {
         "rank": 21,
+        "name": "Ambrosch, Paul",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 22,
         "name": "BOIRA CESAR, Sebastian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1521,20 +1575,10 @@
         "perGame": 0.4
       },
       {
-        "rank": 22,
-        "name": "Eschenberger, Paul",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
         "rank": 23,
-        "name": "Hirn, Antonio",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
+        "name": "Garabetian, Stephan",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 2,
         "games": 5,
         "attempts": null,
@@ -1542,9 +1586,9 @@
       },
       {
         "rank": 24,
-        "name": "IVANOVIC, Angelo",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
+        "name": "GROSSBERGER, Fabian",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
         "value": 2,
         "games": 5,
         "attempts": null,
@@ -1552,9 +1596,9 @@
       },
       {
         "rank": 25,
-        "name": "Taurer, Dorian",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
+        "name": "Strobl, Maximilian",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 2,
         "games": 5,
         "attempts": null,
@@ -1562,39 +1606,39 @@
       },
       {
         "rank": 26,
-        "name": "DRUCKS, Timo Maximilian",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
-        "value": 1,
-        "games": 3,
+        "name": "Eschenberger, Paul",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 2,
+        "games": 6,
         "attempts": null,
         "perGame": 0.33333
       },
       {
         "rank": 27,
-        "name": "Eisenbock, Noah",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 1,
-        "games": 3,
+        "name": "Hirn, Antonio",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 2,
+        "games": 6,
         "attempts": null,
         "perGame": 0.33333
       },
       {
         "rank": 28,
-        "name": "Kraschitzer, Tobias",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 1,
-        "games": 3,
+        "name": "IVANOVIC, Angelo",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 2,
+        "games": 6,
         "attempts": null,
         "perGame": 0.33333
       },
       {
         "rank": 29,
-        "name": "Köck, Felix",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
+        "name": "SCHMÖLZ, Luca",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -1602,17 +1646,7 @@
       },
       {
         "rank": 30,
-        "name": "Adenstedt, Peo",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 31,
-        "name": "Ogris, Daniele",
+        "name": "DRUCKS, Timo Maximilian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 1,
@@ -1621,8 +1655,18 @@
         "perGame": 0.25
       },
       {
+        "rank": 31,
+        "name": "Eisenbock, Noah",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
         "rank": 32,
-        "name": "Schablas, Philipp",
+        "name": "Kraschitzer, Tobias",
         "club": "BT Füchse",
         "team": "BT Füchse",
         "value": 1,
@@ -1632,6 +1676,26 @@
       },
       {
         "rank": 33,
+        "name": "Kulacs, Keve",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 34,
+        "name": "Köck, Felix",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 35,
         "name": "Schnabl, Maximilian",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1641,30 +1705,10 @@
         "perGame": 0.25
       },
       {
-        "rank": 34,
-        "name": "Strobl, Maximilian",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 35,
-        "name": "UGRENOVIKJ, Andreja",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
         "rank": 36,
-        "name": "WANEK, Leander",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
+        "name": "Trumler, Maximilian",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -1672,16 +1716,6 @@
       },
       {
         "rank": 37,
-        "name": "BIBA, Christoph",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 38,
         "name": "KOCH, Simon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1691,28 +1725,8 @@
         "perGame": 0.2
       },
       {
-        "rank": 39,
-        "name": "LAMEI, Laurenz",
-        "club": "UHC Stockerau",
-        "team": "HST Handball",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 40,
-        "name": "Milicevic, Josip",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 41,
-        "name": "RANFTLER, Felix",
+        "rank": 38,
+        "name": "Ogris, Daniele",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 1,
@@ -1721,14 +1735,84 @@
         "perGame": 0.2
       },
       {
-        "rank": 42,
-        "name": "SCHARM, Julian",
+        "rank": 39,
+        "name": "Schablas, Philipp",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 40,
+        "name": "UGRENOVIKJ, Andreja",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 41,
+        "name": "WANEK, Leander",
         "club": "UHC Stockerau",
         "team": "HST Handball",
         "value": 1,
         "games": 5,
         "attempts": null,
         "perGame": 0.2
+      },
+      {
+        "rank": 42,
+        "name": "BIBA, Christoph",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 43,
+        "name": "LAMEI, Laurenz",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 44,
+        "name": "Milicevic, Josip",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 45,
+        "name": "RANFTLER, Felix",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 46,
+        "name": "SCHARM, Julian",
+        "club": "UHC Stockerau",
+        "team": "HST Handball",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       }
     ],
     "gelb": [
@@ -1738,9 +1822,9 @@
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 2,
@@ -1748,9 +1832,9 @@
         "club": "UHC Stockerau",
         "team": "HST Handball",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 3,
@@ -1758,9 +1842,9 @@
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
         "rank": 4,
@@ -1768,9 +1852,9 @@
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
         "rank": 5,
@@ -1778,9 +1862,9 @@
         "club": "BT Füchse",
         "team": "BT Füchse",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       }
     ],
     "rot": [
@@ -1790,9 +1874,9 @@
         "club": "UHC Stockerau",
         "team": "HST Handball",
         "value": 2,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.4
+        "perGame": 0.33333
       },
       {
         "rank": 2,
@@ -1800,37 +1884,37 @@
         "club": "UHC Stockerau",
         "team": "HST Handball",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 12,
+      "games": 14,
       "scheduled": 20,
-      "goals": 726,
-      "sevenMAttempts": 95,
-      "sevenMGoals": 75,
-      "twoMin": 72,
-      "yellow": 10,
+      "goals": 839,
+      "sevenMAttempts": 110,
+      "sevenMGoals": 85,
+      "twoMin": 84,
+      "yellow": 11,
       "red": 3,
       "spectators": null,
-      "homeWins": 6,
+      "homeWins": 7,
       "awayWins": 6,
-      "draws": 0
+      "draws": 1
     },
     "teams": [
       {
         "name": "BT Füchse",
-        "games": 5,
+        "games": 6,
         "scheduled": 8,
-        "goals": 144,
-        "sevenMAttempts": 19,
-        "sevenMGoals": 18,
-        "twoMin": 18,
+        "goals": 166,
+        "sevenMAttempts": 22,
+        "sevenMGoals": 19,
+        "twoMin": 20,
         "yellow": 1,
         "red": 0,
         "spectators": null,
@@ -1840,46 +1924,46 @@
       },
       {
         "name": "concircle WEST WIEN",
-        "games": 4,
+        "games": 5,
         "scheduled": 8,
-        "goals": 145,
-        "sevenMAttempts": 22,
-        "sevenMGoals": 18,
-        "twoMin": 9,
+        "goals": 177,
+        "sevenMAttempts": 30,
+        "sevenMGoals": 24,
+        "twoMin": 13,
         "yellow": 2,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
         "awayWins": 2,
-        "draws": 0
+        "draws": 1
       },
       {
         "name": "HC FIVERS WAT Margareten",
-        "games": 5,
+        "games": 6,
         "scheduled": 8,
-        "goals": 162,
-        "sevenMAttempts": 19,
-        "sevenMGoals": 14,
-        "twoMin": 15,
+        "goals": 194,
+        "sevenMAttempts": 22,
+        "sevenMGoals": 16,
+        "twoMin": 18,
         "yellow": 4,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
         "awayWins": 3,
-        "draws": 0
+        "draws": 1
       },
       {
         "name": "HST Handball",
-        "games": 5,
+        "games": 6,
         "scheduled": 8,
-        "goals": 144,
-        "sevenMAttempts": 18,
-        "sevenMGoals": 14,
-        "twoMin": 18,
-        "yellow": 3,
+        "goals": 171,
+        "sevenMAttempts": 19,
+        "sevenMGoals": 15,
+        "twoMin": 21,
+        "yellow": 4,
         "red": 3,
         "spectators": null,
-        "homeWins": 2,
+        "homeWins": 3,
         "awayWins": 1,
         "draws": 0
       },

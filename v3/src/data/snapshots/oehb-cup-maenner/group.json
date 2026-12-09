@@ -15,11 +15,14 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95900&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96321&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96401&championship=%C3%96HB+26%2F27&group=219450",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96402&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96403&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96404&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96405&championship=%C3%96HB+26%2F27&group=219450",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96406&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96407&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96408&championship=%C3%96HB+26%2F27&group=219450",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96409&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96411&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=%C3%96HB+26%2F27&group=219450",
@@ -28,7 +31,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96HB+26%2F27&group=219450",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96HB+26%2F27&group=219450"
     ],
-    "importedAt": "2026-12-04T07:51:26.040Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [],
   "matches": [
@@ -195,11 +198,17 @@
       "venueId": "21608",
       "home": "HC Lustenau",
       "away": "Sparkasse Schwaz Handball Tirol",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 20,
+        "away": 46
+      },
+      "halftime": {
+        "home": 12,
+        "away": 20
+      },
+      "reportId": "96409",
+      "reportApproved": true,
       "note": null
     },
     {
@@ -211,11 +220,17 @@
       "venueId": "20668",
       "home": "UHC Salzburg",
       "away": "Bregenz Handball",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 23,
+        "away": 34
+      },
+      "halftime": {
+        "home": 13,
+        "away": 19
+      },
+      "reportId": "96406",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -227,11 +242,17 @@
       "venueId": "18366",
       "home": "HC FIVERS WAT Margareten 3",
       "away": "Koppensteiner WAT Fünfhaus",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 28,
+        "away": 34
+      },
+      "halftime": {
+        "home": 17,
+        "away": 17
+      },
+      "reportId": "96402",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -497,6 +518,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "STAUDINGER, Jonas",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 20,
+        "games": 2,
+        "attempts": null,
+        "perGame": 10
+      },
+      {
+        "rank": 2,
         "name": "GAYDUSEK, Marc",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -506,7 +537,7 @@
         "perGame": 9.5
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "NANA AGYAPONG, Bryan",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG",
@@ -516,7 +547,7 @@
         "perGame": 8.5
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "AUß, Tobias",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -526,7 +557,27 @@
         "perGame": 8
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "name": "RIECKE, Jonas",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 16,
+        "games": 2,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 6,
+        "name": "ERHARD, Benjamin",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 14,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 7,
         "name": "Jaszai, Filip",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG",
@@ -536,7 +587,17 @@
         "perGame": 7
       },
       {
-        "rank": 5,
+        "rank": 8,
+        "name": "Ujdur, Mladen",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 14,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 9,
         "name": "KOVACECH, Marek",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -546,7 +607,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 6,
+        "rank": 10,
         "name": "KREUTZWIESNER, Andreas",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -556,7 +617,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 7,
+        "rank": 11,
         "name": "DAMJANOSKI, Borjan",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -566,7 +627,7 @@
         "perGame": 6
       },
       {
-        "rank": 8,
+        "rank": 12,
         "name": "KUHN, Thomas",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -576,7 +637,7 @@
         "perGame": 6
       },
       {
-        "rank": 9,
+        "rank": 13,
         "name": "PARZER, Tobias",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -586,7 +647,7 @@
         "perGame": 6
       },
       {
-        "rank": 10,
+        "rank": 14,
         "name": "WIESBAUER, Stephan",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -596,37 +657,7 @@
         "perGame": 6
       },
       {
-        "rank": 11,
-        "name": "ERHARD, Benjamin",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 11,
-        "games": 1,
-        "attempts": null,
-        "perGame": 11
-      },
-      {
-        "rank": 12,
-        "name": "RIECKE, Jonas",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 11,
-        "games": 1,
-        "attempts": null,
-        "perGame": 11
-      },
-      {
-        "rank": 13,
-        "name": "STAUDINGER, Jonas",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 11,
-        "games": 1,
-        "attempts": null,
-        "perGame": 11
-      },
-      {
-        "rank": 14,
+        "rank": 15,
         "name": "BÖHM, Elmar",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG",
@@ -636,7 +667,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "Kosi, Tilen",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -646,7 +677,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "Lantos, Kornel Bela",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -656,7 +687,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "LORENZ, Fabian",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -666,7 +697,7 @@
         "perGame": 10
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "PIEBER, Bastian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -676,7 +707,7 @@
         "perGame": 10
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Androsch, Fabian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -686,7 +717,27 @@
         "perGame": 5
       },
       {
-        "rank": 20,
+        "rank": 21,
+        "name": "FRITSCH, Simon",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 10,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 22,
+        "name": "KRITZINGER, Robin",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 10,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 23,
         "name": "Markusic, Dorian",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -696,7 +747,7 @@
         "perGame": 5
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "Zeisler, Maximilian",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -706,7 +757,7 @@
         "perGame": 9
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "MARASPIN, Luca",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -716,7 +767,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 23,
+        "rank": 26,
         "name": "SYKORA, Johannes",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -726,7 +777,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 24,
+        "rank": 27,
         "name": "THIMLER, Jonas",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -736,7 +787,17 @@
         "perGame": 4.5
       },
       {
-        "rank": 25,
+        "rank": 28,
+        "name": "AUFHAUSER, Sebastian",
+        "club": "Union Handballclub Salzburg",
+        "team": "UHC Salzburg",
+        "value": 8,
+        "games": 1,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 29,
         "name": "Kirchhoff, Jannis",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -746,7 +807,27 @@
         "perGame": 8
       },
       {
-        "rank": 26,
+        "rank": 30,
+        "name": "KROPF, Elias",
+        "club": "WAT Fünfhaus Handball",
+        "team": "Koppensteiner WAT Fünfhaus",
+        "value": 8,
+        "games": 1,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 31,
+        "name": "LAMPERT, Severin",
+        "club": "WAT Fünfhaus Handball",
+        "team": "Koppensteiner WAT Fünfhaus",
+        "value": 8,
+        "games": 1,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 32,
         "name": "LORENZ, Manuel",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -756,7 +837,7 @@
         "perGame": 8
       },
       {
-        "rank": 27,
+        "rank": 33,
         "name": "MAROUSCHEK, Niklas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN LV",
@@ -766,7 +847,17 @@
         "perGame": 8
       },
       {
-        "rank": 28,
+        "rank": 34,
+        "name": "MOSSGÖLLER, Matthias",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 3",
+        "value": 8,
+        "games": 1,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 35,
         "name": "Schablas, Philipp",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -776,7 +867,7 @@
         "perGame": 8
       },
       {
-        "rank": 29,
+        "rank": 36,
         "name": "STAUDINGER, Lukas",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -786,7 +877,7 @@
         "perGame": 8
       },
       {
-        "rank": 30,
+        "rank": 37,
         "name": "WASTL, Philip",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -796,7 +887,17 @@
         "perGame": 8
       },
       {
-        "rank": 31,
+        "rank": 38,
+        "name": "Astthorsson, Gudmundur Bragi",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 8,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 39,
         "name": "GAL, Kristof",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -806,7 +907,7 @@
         "perGame": 4
       },
       {
-        "rank": 32,
+        "rank": 40,
         "name": "LICHTBLAU, Lorin Lukas",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -816,7 +917,7 @@
         "perGame": 4
       },
       {
-        "rank": 33,
+        "rank": 41,
         "name": "NEUHOLD, Christoph",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -826,7 +927,7 @@
         "perGame": 4
       },
       {
-        "rank": 34,
+        "rank": 42,
         "name": "PRATSCHNER, Julian",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -836,7 +937,7 @@
         "perGame": 4
       },
       {
-        "rank": 35,
+        "rank": 43,
         "name": "PROVIN, Jonathan",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -846,7 +947,7 @@
         "perGame": 4
       },
       {
-        "rank": 36,
+        "rank": 44,
         "name": "VELIC, Tarik",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG",
@@ -856,7 +957,7 @@
         "perGame": 4
       },
       {
-        "rank": 37,
+        "rank": 45,
         "name": "WINKLER, Jakob",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -866,7 +967,7 @@
         "perGame": 4
       },
       {
-        "rank": 38,
+        "rank": 46,
         "name": "FALTHANSL-SCHEINECKER, Florian",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -876,7 +977,7 @@
         "perGame": 7
       },
       {
-        "rank": 39,
+        "rank": 47,
         "name": "JURIC, Antonio",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -886,7 +987,7 @@
         "perGame": 7
       },
       {
-        "rank": 40,
+        "rank": 48,
         "name": "KOWATSCH, Harald",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/Weiz",
@@ -896,7 +997,7 @@
         "perGame": 7
       },
       {
-        "rank": 41,
+        "rank": 49,
         "name": "SCHAFLER, Leonard",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -906,7 +1007,7 @@
         "perGame": 7
       },
       {
-        "rank": 42,
+        "rank": 50,
         "name": "STRUGGL, Daniel",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/Weiz",
@@ -916,17 +1017,7 @@
         "perGame": 7
       },
       {
-        "rank": 43,
-        "name": "Ujdur, Mladen",
-        "club": "Bregenz Handball",
-        "team": "Bregenz Handball",
-        "value": 7,
-        "games": 1,
-        "attempts": null,
-        "perGame": 7
-      },
-      {
-        "rank": 44,
+        "rank": 51,
         "name": "Wagner, Thomas",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -936,7 +1027,7 @@
         "perGame": 7
       },
       {
-        "rank": 45,
+        "rank": 52,
         "name": "WILFLING, Clemens",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol LL",
@@ -946,7 +1037,7 @@
         "perGame": 7
       },
       {
-        "rank": 46,
+        "rank": 53,
         "name": "ARSENOVSKI, Filip",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -956,7 +1047,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 47,
+        "rank": 54,
         "name": "BRYSLAWSKI, Fabian",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG",
@@ -966,7 +1057,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 48,
+        "rank": 55,
         "name": "EDEGGER, Adrian",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -976,7 +1067,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 49,
+        "rank": 56,
         "name": "Fizuleto, Lucijan",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG",
@@ -986,7 +1077,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 50,
+        "rank": 57,
         "name": "HALMER, Benjamin",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -996,7 +1087,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 51,
+        "rank": 58,
         "name": "HINTERREITER, Paul",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1006,7 +1097,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 52,
+        "rank": 59,
         "name": "IRLACHER, Felix",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1016,7 +1107,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 53,
+        "rank": 60,
         "name": "PAJER, Philipp",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1026,7 +1117,17 @@
         "perGame": 3.5
       },
       {
-        "rank": 54,
+        "rank": 61,
+        "name": "PETRUSIC, Emanuel",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 62,
         "name": "RABENSEIFER, Philipp",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1036,7 +1137,17 @@
         "perGame": 3.5
       },
       {
-        "rank": 55,
+        "rank": 63,
+        "name": "SVECAK, Claudio",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 64,
         "name": "Tsakouridis, Christoforos",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1046,7 +1157,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 56,
+        "rank": 65,
         "name": "WEISS, Paul",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1056,7 +1167,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 57,
+        "rank": 66,
         "name": "BRUCKNER, Matthias",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1066,7 +1177,7 @@
         "perGame": 6
       },
       {
-        "rank": 58,
+        "rank": 67,
         "name": "FRANK, Tobias",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
@@ -1076,7 +1187,7 @@
         "perGame": 6
       },
       {
-        "rank": 59,
+        "rank": 68,
         "name": "Grömling, Tyler",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -1086,17 +1197,27 @@
         "perGame": 6
       },
       {
-        "rank": 60,
-        "name": "KRITZINGER, Robin",
-        "club": "HC Lustenau",
-        "team": "HC Lustenau",
+        "rank": 69,
+        "name": "GVERIC, Mate",
+        "club": "Union Handballclub Salzburg",
+        "team": "UHC Salzburg",
         "value": 6,
         "games": 1,
         "attempts": null,
         "perGame": 6
       },
       {
-        "rank": 61,
+        "rank": 70,
+        "name": "MISKOVEZ, Michael",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 6,
+        "games": 1,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 71,
         "name": "SCHMID, Daniel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN LV",
@@ -1106,7 +1227,7 @@
         "perGame": 6
       },
       {
-        "rank": 62,
+        "rank": 72,
         "name": "SCHOBERT, Moritz",
         "club": "#1Team Handballsportverein",
         "team": "#1Team Handball SV",
@@ -1116,7 +1237,7 @@
         "perGame": 6
       },
       {
-        "rank": 63,
+        "rank": 73,
         "name": "TOMASINI, Nico",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -1126,7 +1247,7 @@
         "perGame": 6
       },
       {
-        "rank": 64,
+        "rank": 74,
         "name": "BERTO, Oskar",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1136,7 +1257,7 @@
         "perGame": 3
       },
       {
-        "rank": 65,
+        "rank": 75,
         "name": "FÜRST, Moritz",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1146,7 +1267,7 @@
         "perGame": 3
       },
       {
-        "rank": 66,
+        "rank": 76,
         "name": "JAVOR, Alan",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1156,7 +1277,17 @@
         "perGame": 3
       },
       {
-        "rank": 67,
+        "rank": 77,
+        "name": "KOFLER, Samuel",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 78,
         "name": "MOSER, Lukas",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1166,7 +1297,7 @@
         "perGame": 3
       },
       {
-        "rank": 68,
+        "rank": 79,
         "name": "SCHWEIGER, Marian",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1176,7 +1307,7 @@
         "perGame": 3
       },
       {
-        "rank": 69,
+        "rank": 80,
         "name": "SIMIC, Ante",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1186,7 +1317,7 @@
         "perGame": 3
       },
       {
-        "rank": 70,
+        "rank": 81,
         "name": "WOLFGER, Christoph",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1196,7 +1327,7 @@
         "perGame": 3
       },
       {
-        "rank": 71,
+        "rank": 82,
         "name": "ARNOLD, Simon",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
@@ -1206,17 +1337,7 @@
         "perGame": 5
       },
       {
-        "rank": 72,
-        "name": "BLECHSCHMIDT, Tim",
-        "club": "HC Lustenau",
-        "team": "HC Lustenau",
-        "value": 5,
-        "games": 1,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 73,
+        "rank": 83,
         "name": "Brkic, Filip",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1226,7 +1347,7 @@
         "perGame": 5
       },
       {
-        "rank": 74,
+        "rank": 84,
         "name": "DOLINAR, David",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1236,17 +1357,7 @@
         "perGame": 5
       },
       {
-        "rank": 75,
-        "name": "FRITSCH, Simon",
-        "club": "HC Lustenau",
-        "team": "HC Lustenau",
-        "value": 5,
-        "games": 1,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 76,
+        "rank": 85,
         "name": "FRITZ, Florian",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -1256,7 +1367,7 @@
         "perGame": 5
       },
       {
-        "rank": 77,
+        "rank": 86,
         "name": "HENZL, Johannes",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
@@ -1266,7 +1377,7 @@
         "perGame": 5
       },
       {
-        "rank": 78,
+        "rank": 87,
         "name": "HÖFER, Markus",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1276,7 +1387,7 @@
         "perGame": 5
       },
       {
-        "rank": 79,
+        "rank": 88,
         "name": "HÜBNER, Jan",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1286,7 +1397,7 @@
         "perGame": 5
       },
       {
-        "rank": 80,
+        "rank": 89,
         "name": "JURANIC, Jura Egon",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1296,7 +1407,17 @@
         "perGame": 5
       },
       {
-        "rank": 81,
+        "rank": 90,
+        "name": "KÜPPER, Alexander",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 3",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 91,
         "name": "OFFNER, Paul",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1306,17 +1427,7 @@
         "perGame": 5
       },
       {
-        "rank": 82,
-        "name": "PETRUSIC, Emanuel",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 5,
-        "games": 1,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 83,
+        "rank": 92,
         "name": "STRUGGL, Lukas",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/Weiz",
@@ -1326,7 +1437,7 @@
         "perGame": 5
       },
       {
-        "rank": 84,
+        "rank": 93,
         "name": "Bachmann, Tobias",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1336,7 +1447,27 @@
         "perGame": 2.5
       },
       {
-        "rank": 85,
+        "rank": 94,
+        "name": "BLECHSCHMIDT, Tim",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 95,
+        "name": "Dumcius, Mindaugas",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 96,
         "name": "HAUCK, Simon",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1346,7 +1477,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 86,
+        "rank": 97,
+        "name": "Hiemstra, Jelte",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 98,
         "name": "HOHENECKER, Jakob",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1356,7 +1497,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 87,
+        "rank": 99,
         "name": "KELICH, Max",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1366,7 +1507,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 88,
+        "rank": 100,
         "name": "LOVRIC, David",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -1374,126 +1515,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 2.5
-      },
-      {
-        "rank": 89,
-        "name": "NANA AGYAPONG, Marques",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 90,
-        "name": "STEVANOVIC, Nikola",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 91,
-        "name": "TRNINIC, Mislav",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 92,
-        "name": "WEBER, Linus Luka",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 93,
-        "name": "Wiegrefe, Bela",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 94,
-        "name": "ARZMÜLLER, Marcus",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN LV",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 95,
-        "name": "BAVLNKA, Luis",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils/JAGS",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 96,
-        "name": "BELOS, Nemanja",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 97,
-        "name": "COPONY, Aurelio",
-        "club": "Bregenz Handball",
-        "team": "Bregenz Handball",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 98,
-        "name": "DOBIAS, Florian",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf LV",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 99,
-        "name": "DOBRIC, Marko",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 100,
-        "name": "GAREIS, Luca",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
       }
     ],
     "7m": [
@@ -1519,6 +1540,16 @@
       },
       {
         "rank": 3,
+        "name": "KROPF, Elias",
+        "club": "WAT Fünfhaus Handball",
+        "team": "Koppensteiner WAT Fünfhaus",
+        "value": 5,
+        "games": null,
+        "attempts": 5,
+        "perGame": 5
+      },
+      {
+        "rank": 4,
         "name": "AUß, Tobias",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -1528,7 +1559,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "name": "KRITZINGER, Robin",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 5,
+        "games": null,
+        "attempts": 7,
+        "perGame": 2.5
+      },
+      {
+        "rank": 6,
         "name": "MAJER, Matthias",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf LV",
@@ -1538,7 +1579,7 @@
         "perGame": 4
       },
       {
-        "rank": 5,
+        "rank": 7,
         "name": "MARASPIN, Luca",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1548,7 +1589,7 @@
         "perGame": 2
       },
       {
-        "rank": 6,
+        "rank": 8,
         "name": "GAREIS, Luca",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1558,7 +1599,7 @@
         "perGame": 3
       },
       {
-        "rank": 7,
+        "rank": 9,
         "name": "OFFNER, Paul",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1568,7 +1609,7 @@
         "perGame": 3
       },
       {
-        "rank": 8,
+        "rank": 10,
         "name": "PETRAS, Jaroslav",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
@@ -1578,7 +1619,7 @@
         "perGame": 3
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "Runarsson, Tumi",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1588,7 +1629,7 @@
         "perGame": 3
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "EDEGGER, Adrian",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1598,7 +1639,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "WEBER, Linus Luka",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1608,7 +1649,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "Kirchhoff, Jannis",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1618,17 +1659,7 @@
         "perGame": 3
       },
       {
-        "rank": 13,
-        "name": "KRITZINGER, Robin",
-        "club": "HC Lustenau",
-        "team": "HC Lustenau",
-        "value": 3,
-        "games": null,
-        "attempts": 4,
-        "perGame": 3
-      },
-      {
-        "rank": 14,
+        "rank": 15,
         "name": "AUTHERITH, Maximilian",
         "club": "#1Team Handballsportverein",
         "team": "#1Team Handball SV",
@@ -1638,7 +1669,17 @@
         "perGame": 3
       },
       {
-        "rank": 15,
+        "rank": 16,
+        "name": "AUFHAUSER, Sebastian",
+        "club": "Union Handballclub Salzburg",
+        "team": "UHC Salzburg",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 2
+      },
+      {
+        "rank": 17,
         "name": "Fenkart, Benedikt",
         "club": "HC Hohenems",
         "team": "HC Hohenems",
@@ -1648,7 +1689,7 @@
         "perGame": 2
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "FRITZ, Florian",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -1658,7 +1699,7 @@
         "perGame": 2
       },
       {
-        "rank": 17,
+        "rank": 19,
         "name": "MAROUSCHEK, Niklas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN LV",
@@ -1668,7 +1709,17 @@
         "perGame": 2
       },
       {
-        "rank": 18,
+        "rank": 20,
+        "name": "MISKOVEZ, Michael",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 2
+      },
+      {
+        "rank": 21,
         "name": "SIUTZ, Aaron",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/Weiz",
@@ -1678,7 +1729,7 @@
         "perGame": 2
       },
       {
-        "rank": 19,
+        "rank": 22,
         "name": "STAUDINGER, Lukas",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -1688,7 +1739,7 @@
         "perGame": 2
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "TIEFENBACHER, Valentin",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1698,7 +1749,7 @@
         "perGame": 2
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "WILFLING, Clemens",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol LL",
@@ -1708,7 +1759,7 @@
         "perGame": 2
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "FÜRST, Moritz",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1718,7 +1769,7 @@
         "perGame": 1
       },
       {
-        "rank": 23,
+        "rank": 26,
         "name": "PRATSCHNER, Julian",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1728,7 +1779,7 @@
         "perGame": 1
       },
       {
-        "rank": 24,
+        "rank": 27,
         "name": "Scheer, Julian",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1738,7 +1789,7 @@
         "perGame": 1
       },
       {
-        "rank": 25,
+        "rank": 28,
         "name": "SCHOBERT, Moritz",
         "club": "#1Team Handballsportverein",
         "team": "#1Team Handball SV",
@@ -1748,7 +1799,7 @@
         "perGame": 2
       },
       {
-        "rank": 26,
+        "rank": 29,
         "name": "STAUDINGER, Mathias",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
@@ -1758,7 +1809,17 @@
         "perGame": 2
       },
       {
-        "rank": 27,
+        "rank": 30,
+        "name": "Astthorsson, Gudmundur Bragi",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 1
+      },
+      {
+        "rank": 31,
         "name": "HÖFLE, Markus",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1768,7 +1829,7 @@
         "perGame": 1
       },
       {
-        "rank": 28,
+        "rank": 32,
         "name": "KLÖTZEL, Felix",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -1778,7 +1839,7 @@
         "perGame": 1
       },
       {
-        "rank": 29,
+        "rank": 33,
         "name": "KOWATSCH, Harald",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/Weiz",
@@ -1788,7 +1849,7 @@
         "perGame": 1
       },
       {
-        "rank": 30,
+        "rank": 34,
         "name": "LANG, Tobias",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -1798,7 +1859,7 @@
         "perGame": 1
       },
       {
-        "rank": 31,
+        "rank": 35,
         "name": "LORENZ, Fabian",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1808,7 +1869,7 @@
         "perGame": 1
       },
       {
-        "rank": 32,
+        "rank": 36,
         "name": "LORENZ, Manuel",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1818,7 +1879,7 @@
         "perGame": 1
       },
       {
-        "rank": 33,
+        "rank": 37,
         "name": "SCHMID, Daniel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN LV",
@@ -1828,7 +1889,7 @@
         "perGame": 1
       },
       {
-        "rank": 34,
+        "rank": 38,
         "name": "SEEWALD, David",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -1838,7 +1899,7 @@
         "perGame": 1
       },
       {
-        "rank": 35,
+        "rank": 39,
         "name": "STRUGGL, Daniel",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/Weiz",
@@ -1848,7 +1909,7 @@
         "perGame": 1
       },
       {
-        "rank": 36,
+        "rank": 40,
         "name": "TOMASINI, Nico",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -1858,7 +1919,17 @@
         "perGame": 1
       },
       {
-        "rank": 37,
+        "rank": 41,
+        "name": "Dumcius, Mindaugas",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 42,
         "name": "Fizuleto, Lucijan",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG",
@@ -1868,7 +1939,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 38,
+        "rank": 43,
         "name": "HOHENECKER, Jakob",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1878,7 +1949,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 39,
+        "rank": 44,
+        "name": "Peric, Filip",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 45,
         "name": "PROVIN, Jonathan",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -1888,7 +1969,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 40,
+        "rank": 46,
         "name": "SYKORA, Johannes",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1898,7 +1979,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 41,
+        "rank": 47,
         "name": "STAUDINGER, Elias",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -1908,7 +1989,7 @@
         "perGame": 1
       },
       {
-        "rank": 42,
+        "rank": 48,
         "name": "WALLNER, Benedikt",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1918,7 +1999,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 43,
+        "rank": 49,
         "name": "WINKLER, Jakob",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1941,6 +2022,16 @@
       },
       {
         "rank": 2,
+        "name": "AUER, Alexander",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 3",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 3,
         "name": "BOJIC, Anis",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1950,7 +2041,7 @@
         "perGame": 2
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "DIRY, Tim",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -1960,7 +2051,7 @@
         "perGame": 2
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "JURIC, Antonio",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -1970,7 +2061,7 @@
         "perGame": 2
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "MAYER, Matthias",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1980,7 +2071,17 @@
         "perGame": 2
       },
       {
-        "rank": 6,
+        "rank": 7,
+        "name": "MAYR-PRANZENEDER, Georg",
+        "club": "WAT Fünfhaus Handball",
+        "team": "Koppensteiner WAT Fünfhaus",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 8,
         "name": "NAGELMÜLLER, Dominik",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN LV",
@@ -1990,7 +2091,17 @@
         "perGame": 2
       },
       {
-        "rank": 7,
+        "rank": 9,
+        "name": "PFISTER, Moritz",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 3",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 10,
         "name": "Schmid, Simon",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2000,7 +2111,7 @@
         "perGame": 2
       },
       {
-        "rank": 8,
+        "rank": 11,
         "name": "Wögerer, Maximilian",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
@@ -2010,7 +2121,7 @@
         "perGame": 2
       },
       {
-        "rank": 9,
+        "rank": 12,
         "name": "PAJER, Philipp",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2020,7 +2131,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 10,
+        "rank": 13,
         "name": "TYPOLT, Elias",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2030,7 +2141,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 11,
+        "rank": 14,
         "name": "Wiegrefe, Bela",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2040,7 +2151,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 12,
+        "rank": 15,
         "name": "Adenstedt, Peo",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2050,7 +2161,7 @@
         "perGame": 1
       },
       {
-        "rank": 13,
+        "rank": 16,
         "name": "Bachmann, Tobias",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2060,7 +2171,17 @@
         "perGame": 1
       },
       {
-        "rank": 14,
+        "rank": 17,
+        "name": "KRITZINGER, Robin",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 18,
         "name": "MARASPIN, Luca",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2070,7 +2191,7 @@
         "perGame": 1
       },
       {
-        "rank": 15,
+        "rank": 19,
         "name": "PRATSCHNER, Julian",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -2080,7 +2201,7 @@
         "perGame": 1
       },
       {
-        "rank": 16,
+        "rank": 20,
         "name": "Tsakouridis, Christoforos",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -2090,7 +2211,7 @@
         "perGame": 1
       },
       {
-        "rank": 17,
+        "rank": 21,
         "name": "AMANN, Linus",
         "club": "#1Team Handballsportverein",
         "team": "#1Team Handball SV",
@@ -2100,7 +2221,7 @@
         "perGame": 1
       },
       {
-        "rank": 18,
+        "rank": 22,
         "name": "ARNOLD, Simon",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
@@ -2110,7 +2231,7 @@
         "perGame": 1
       },
       {
-        "rank": 19,
+        "rank": 23,
         "name": "BELOS, Nemanja",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -2120,7 +2241,7 @@
         "perGame": 1
       },
       {
-        "rank": 20,
+        "rank": 24,
         "name": "BITTNER, Julian",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
@@ -2130,7 +2251,7 @@
         "perGame": 1
       },
       {
-        "rank": 21,
+        "rank": 25,
         "name": "BREG, Martin",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -2140,7 +2261,7 @@
         "perGame": 1
       },
       {
-        "rank": 22,
+        "rank": 26,
         "name": "Brkic, Filip",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2150,7 +2271,7 @@
         "perGame": 1
       },
       {
-        "rank": 23,
+        "rank": 27,
         "name": "CICHY, Markus",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2160,7 +2281,7 @@
         "perGame": 1
       },
       {
-        "rank": 24,
+        "rank": 28,
         "name": "CZETENYI, Attila",
         "club": "#1Team Handballsportverein",
         "team": "#1Team Handball SV",
@@ -2170,7 +2291,7 @@
         "perGame": 1
       },
       {
-        "rank": 25,
+        "rank": 29,
         "name": "DIJKSTRA, Leon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2180,7 +2301,7 @@
         "perGame": 1
       },
       {
-        "rank": 26,
+        "rank": 30,
         "name": "DOBIAS, Fabian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf LV",
@@ -2190,7 +2311,7 @@
         "perGame": 1
       },
       {
-        "rank": 27,
+        "rank": 31,
         "name": "DOBIAS, Florian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf LV",
@@ -2200,7 +2321,7 @@
         "perGame": 1
       },
       {
-        "rank": 28,
+        "rank": 32,
         "name": "DOBRIC, Marko",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
@@ -2210,7 +2331,7 @@
         "perGame": 1
       },
       {
-        "rank": 29,
+        "rank": 33,
         "name": "ERRATH, Viktor",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg 2",
@@ -2220,7 +2341,7 @@
         "perGame": 1
       },
       {
-        "rank": 30,
+        "rank": 34,
         "name": "FALL, Moritz",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2230,7 +2351,7 @@
         "perGame": 1
       },
       {
-        "rank": 31,
+        "rank": 35,
         "name": "FRANK, Tobias",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
@@ -2240,7 +2361,17 @@
         "perGame": 1
       },
       {
-        "rank": 32,
+        "rank": 36,
+        "name": "FRAUENBERG, Felix",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 3",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 37,
         "name": "FUSCHELBERGER, Hannes",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -2250,7 +2381,17 @@
         "perGame": 1
       },
       {
-        "rank": 33,
+        "rank": 38,
+        "name": "Gislason, Jon Omar",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 39,
         "name": "HAUSER, Fabian",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -2260,17 +2401,7 @@
         "perGame": 1
       },
       {
-        "rank": 34,
-        "name": "Hiemstra, Jelte",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 35,
+        "rank": 40,
         "name": "HOLZHAMMER, Leo",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -2280,17 +2411,17 @@
         "perGame": 1
       },
       {
-        "rank": 36,
-        "name": "KAPIC, Asim",
-        "club": "HC Lustenau",
-        "team": "HC Lustenau",
+        "rank": 41,
+        "name": "IVANOV, Mark",
+        "club": "Union Handballclub Salzburg",
+        "team": "UHC Salzburg",
         "value": 1,
         "games": 1,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 37,
+        "rank": 42,
         "name": "Kerber, Laurenz",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/Weiz",
@@ -2300,7 +2431,7 @@
         "perGame": 1
       },
       {
-        "rank": 38,
+        "rank": 43,
         "name": "KOSTNER, Markus",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol LL",
@@ -2310,17 +2441,7 @@
         "perGame": 1
       },
       {
-        "rank": 39,
-        "name": "KRITZINGER, Robin",
-        "club": "HC Lustenau",
-        "team": "HC Lustenau",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 40,
+        "rank": 44,
         "name": "LAMEI, Laurenz",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -2330,17 +2451,7 @@
         "perGame": 1
       },
       {
-        "rank": 41,
-        "name": "LECHLEITNER, Luca",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 42,
+        "rank": 45,
         "name": "LECHNER, Thomas",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol LL",
@@ -2350,7 +2461,7 @@
         "perGame": 1
       },
       {
-        "rank": 43,
+        "rank": 46,
         "name": "LEITNER, Manuel",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol LL",
@@ -2360,7 +2471,7 @@
         "perGame": 1
       },
       {
-        "rank": 44,
+        "rank": 47,
         "name": "MAREK, David",
         "club": "Sportunion Wels Handball",
         "team": "HSC Wels",
@@ -2370,38 +2481,8 @@
         "perGame": 1
       },
       {
-        "rank": 45,
-        "name": "RATTENSPERGER, Jonas",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Sparkasse Korneuburg",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 46,
-        "name": "ROSENBERGER, Jakob",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 47,
-        "name": "SCHMIED, Florian",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Sparkasse Korneuburg",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
         "rank": 48,
-        "name": "Schweighofer, Leo",
+        "name": "Moosbrugger, Jona",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
         "value": 1,
@@ -2411,9 +2492,9 @@
       },
       {
         "rank": 49,
-        "name": "STAUDINGER, Jonas",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
+        "name": "MOOSBRUGGER, Morris",
+        "club": "WAT Fünfhaus Handball",
+        "team": "Koppensteiner WAT Fünfhaus",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -2421,6 +2502,66 @@
       },
       {
         "rank": 50,
+        "name": "RATTENSPERGER, Jonas",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Sparkasse Korneuburg",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 51,
+        "name": "ROSENBERGER, Jakob",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 52,
+        "name": "RUFINATSCHA, Axel",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 3",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 53,
+        "name": "SCHMIED, Florian",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Sparkasse Korneuburg",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 54,
+        "name": "SCHNEIDER, Florian",
+        "club": "Union Handballclub Salzburg",
+        "team": "UHC Salzburg",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 55,
+        "name": "Schweighofer, Leo",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 56,
         "name": "TIEFENBACHER, Jakob",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2430,7 +2571,7 @@
         "perGame": 1
       },
       {
-        "rank": 51,
+        "rank": 57,
         "name": "TOMASINI, Nico",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -2440,7 +2581,7 @@
         "perGame": 1
       },
       {
-        "rank": 52,
+        "rank": 58,
         "name": "VOGEL, Roland",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -2450,7 +2591,7 @@
         "perGame": 1
       },
       {
-        "rank": 53,
+        "rank": 59,
         "name": "ZAUNER, Michael",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg 2",
@@ -2460,7 +2601,7 @@
         "perGame": 1
       },
       {
-        "rank": 54,
+        "rank": 60,
         "name": "ZETTEL, Martin",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2470,7 +2611,17 @@
         "perGame": 1
       },
       {
-        "rank": 55,
+        "rank": 61,
+        "name": "Dumcius, Mindaugas",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 62,
         "name": "DÖMÖTÖR, Dominik Csongor",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2480,7 +2631,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 56,
+        "rank": 63,
+        "name": "ERHARD, Benjamin",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 64,
         "name": "FÜRST, Moritz",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -2490,7 +2651,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 57,
+        "rank": 65,
         "name": "GAL, Kristof",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -2500,7 +2661,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 58,
+        "rank": 66,
         "name": "GAYDUSEK, Marc",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -2510,7 +2671,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 59,
+        "rank": 67,
         "name": "HALMER, Benjamin",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2520,7 +2681,27 @@
         "perGame": 0.5
       },
       {
-        "rank": 60,
+        "rank": 68,
+        "name": "Hiemstra, Jelte",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 69,
+        "name": "KAPIC, Asim",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 70,
         "name": "KELICH, Max",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -2530,7 +2711,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 61,
+        "rank": 71,
+        "name": "KOFLER, Samuel",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 72,
         "name": "KOVACECH, Marek",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2540,7 +2731,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 62,
+        "rank": 73,
         "name": "Lantos, Kornel Bela",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2550,7 +2741,27 @@
         "perGame": 0.5
       },
       {
-        "rank": 63,
+        "rank": 74,
+        "name": "LECHLEITNER, Luca",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 75,
+        "name": "Leunissen, Robin",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 76,
         "name": "MITTERRUTZNER, Boris",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG",
@@ -2560,7 +2771,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 64,
+        "rank": 77,
         "name": "PARZER, Tobias",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -2570,7 +2781,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 65,
+        "rank": 78,
         "name": "RABENSEIFER, Philipp",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2580,7 +2791,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 66,
+        "rank": 79,
         "name": "SABAZGIRAEV, Adam",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2590,7 +2801,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 67,
+        "rank": 80,
         "name": "SCHIFFLEITNER, Julian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2600,7 +2811,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 68,
+        "rank": 81,
         "name": "SCHOPP, Benedikt",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2610,7 +2821,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 69,
+        "rank": 82,
         "name": "SCHUH, Georg",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -2620,7 +2831,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 70,
+        "rank": 83,
         "name": "SIMIC, Ante",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -2630,7 +2841,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 71,
+        "rank": 84,
+        "name": "STAUDINGER, Jonas",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 85,
         "name": "Stojanovic, Jadranko",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG",
@@ -2640,10 +2861,20 @@
         "perGame": 0.5
       },
       {
-        "rank": 72,
+        "rank": 86,
         "name": "WEBER, Linus Luka",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 87,
+        "name": "Wäger, Philipp",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -2708,17 +2939,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 18,
+      "games": 21,
       "scheduled": 22,
-      "goals": 1142,
-      "sevenMAttempts": 121,
-      "sevenMGoals": 95,
-      "twoMin": 92,
+      "goals": 1327,
+      "sevenMAttempts": 139,
+      "sevenMGoals": 110,
+      "twoMin": 111,
       "yellow": 6,
       "red": 3,
       "spectators": null,
       "homeWins": 3,
-      "awayWins": 15,
+      "awayWins": 18,
       "draws": 0
     },
     "teams": [
@@ -2754,17 +2985,17 @@
       },
       {
         "name": "Bregenz Handball",
-        "games": 1,
+        "games": 2,
         "scheduled": 2,
-        "goals": 48,
-        "sevenMAttempts": 2,
-        "sevenMGoals": 1,
-        "twoMin": 1,
+        "goals": 82,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 4,
+        "twoMin": 5,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {
@@ -2844,12 +3075,12 @@
       },
       {
         "name": "HC FIVERS WAT Margareten 3",
-        "games": 0,
+        "games": 1,
         "scheduled": 1,
-        "goals": 0,
-        "sevenMAttempts": 0,
+        "goals": 28,
+        "sevenMAttempts": 1,
         "sevenMGoals": 0,
-        "twoMin": 0,
+        "twoMin": 6,
         "yellow": 0,
         "red": 0,
         "spectators": null,
@@ -2889,12 +3120,12 @@
       },
       {
         "name": "HC Lustenau",
-        "games": 1,
+        "games": 2,
         "scheduled": 2,
-        "goals": 29,
-        "sevenMAttempts": 5,
-        "sevenMGoals": 4,
-        "twoMin": 4,
+        "goals": 49,
+        "sevenMAttempts": 8,
+        "sevenMGoals": 6,
+        "twoMin": 5,
         "yellow": 0,
         "red": 0,
         "spectators": null,
@@ -2964,17 +3195,17 @@
       },
       {
         "name": "Koppensteiner WAT Fünfhaus",
-        "games": 0,
+        "games": 1,
         "scheduled": 1,
-        "goals": 0,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 0,
+        "goals": 34,
+        "sevenMAttempts": 5,
+        "sevenMGoals": 5,
+        "twoMin": 3,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       },
       {
@@ -3114,17 +3345,17 @@
       },
       {
         "name": "Sparkasse Schwaz Handball Tirol",
-        "games": 1,
+        "games": 2,
         "scheduled": 2,
-        "goals": 53,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 3,
+        "goals": 99,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 3,
+        "twoMin": 6,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {
@@ -3234,12 +3465,12 @@
       },
       {
         "name": "UHC Salzburg",
-        "games": 0,
+        "games": 1,
         "scheduled": 1,
-        "goals": 0,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 0,
+        "goals": 23,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 2,
+        "twoMin": 2,
         "yellow": 0,
         "red": 0,
         "spectators": null,

@@ -4,8 +4,10 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=N%C3%96HV+26%2F27&group=219012",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=N%C3%96HV+26%2F27&group=219012",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91453&championship=N%C3%96HV+26%2F27&group=219012",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91454&championship=N%C3%96HV+26%2F27&group=219012",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91455&championship=N%C3%96HV+26%2F27&group=219012",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91456&championship=N%C3%96HV+26%2F27&group=219012",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91457&championship=N%C3%96HV+26%2F27&group=219012",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91458&championship=N%C3%96HV+26%2F27&group=219012",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91460&championship=N%C3%96HV+26%2F27&group=219012",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91461&championship=N%C3%96HV+26%2F27&group=219012",
@@ -18,43 +20,43 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=219012",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=219012"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "Hypo NÖ 1",
-      "played": 2,
-      "won": 2,
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 57,
-      "goalsAgainst": 2,
-      "goalDiff": 55,
-      "points": 4
+      "goalsFor": 84,
+      "goalsAgainst": 9,
+      "goalDiff": 75,
+      "points": 6
     },
     {
       "rank": 2,
       "team": "Perchtoldsdorf Devils",
-      "played": 2,
-      "won": 1,
+      "played": 3,
+      "won": 2,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 18,
-      "goalsAgainst": 42,
-      "goalDiff": -24,
-      "points": 2
+      "goalsFor": 33,
+      "goalsAgainst": 52,
+      "goalDiff": -19,
+      "points": 4
     },
     {
       "rank": 3,
       "team": "Roomz JAGS WVB",
-      "played": 2,
+      "played": 4,
       "won": 0,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 15,
-      "goalsAgainst": 46,
-      "goalDiff": -31,
+      "lost": 4,
+      "goalsFor": 32,
+      "goalsAgainst": 88,
+      "goalDiff": -56,
       "points": 0
     }
   ],
@@ -244,11 +246,17 @@
       "venueId": "18371",
       "home": "Roomz JAGS WVB",
       "away": "Perchtoldsdorf Devils",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 10,
+        "away": 15
+      },
+      "halftime": {
+        "home": 6,
+        "away": 6
+      },
+      "reportId": "91454",
+      "reportApproved": true,
       "note": null
     },
     {
@@ -260,11 +268,17 @@
       "venueId": "18466",
       "home": "Roomz JAGS WVB",
       "away": "Hypo NÖ 1",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 7,
+        "away": 27
+      },
+      "halftime": {
+        "home": 6,
+        "away": 15
+      },
+      "reportId": "91457",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -304,17 +318,17 @@
     "tore": [
       {
         "rank": 1,
-        "name": "FRENZL, Linda",
+        "name": "JASAREVIC, Aylin",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ 1",
-        "value": 24,
-        "games": 4,
+        "value": 41,
+        "games": 5,
         "attempts": null,
-        "perGame": 6
+        "perGame": 8.2
       },
       {
         "rank": 2,
-        "name": "JASAREVIC, Aylin",
+        "name": "FRENZL, Linda",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ 1",
         "value": 24,
@@ -354,16 +368,56 @@
       },
       {
         "rank": 6,
-        "name": "STÖFERLE, Ilvie",
+        "name": "LAHEY, Claire",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
-        "value": 12,
-        "games": 4,
+        "value": 14,
+        "games": 3,
         "attempts": null,
-        "perGame": 3
+        "perGame": 4.67
       },
       {
         "rank": 7,
+        "name": "STÖFERLE, Ilvie",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 14,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.8
+      },
+      {
+        "rank": 8,
+        "name": "KRUMPEL, Lina",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 13,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.6
+      },
+      {
+        "rank": 9,
+        "name": "KISSER, Ivy",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 12,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.4
+      },
+      {
+        "rank": 10,
+        "name": "PETZWINKLER, Leonie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 12,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.4
+      },
+      {
+        "rank": 11,
         "name": "BUTKOVIC, Delila",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten 2",
@@ -373,17 +427,7 @@
         "perGame": 2.2
       },
       {
-        "rank": 8,
-        "name": "KRUMPEL, Lina",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 9,
-        "games": 4,
-        "attempts": null,
-        "perGame": 2.25
-      },
-      {
-        "rank": 9,
+        "rank": 12,
         "name": "BLAHA, Felicitas",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten 2",
@@ -393,7 +437,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 10,
+        "rank": 13,
         "name": "GRAF, Josephina",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten 2",
@@ -403,7 +447,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 11,
+        "rank": 14,
         "name": "WETZEL-RAMA, Lea",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten 2",
@@ -413,28 +457,38 @@
         "perGame": 1.8
       },
       {
-        "rank": 12,
-        "name": "KISSER, Ivy",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
+        "rank": 15,
+        "name": "PETROSKI, Sara",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ 1",
         "value": 8,
         "games": 3,
         "attempts": null,
         "perGame": 2.67
       },
       {
-        "rank": 13,
+        "rank": 16,
         "name": "NEVIUS, Kaia",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 8,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.6
       },
       {
-        "rank": 14,
+        "rank": 17,
         "name": "SAVIC, Ana",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ 1",
+        "value": 8,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.6
+      },
+      {
+        "rank": 18,
+        "name": "PETROVIC, Valentina",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ 1",
         "value": 7,
@@ -443,37 +497,27 @@
         "perGame": 1.75
       },
       {
-        "rank": 15,
-        "name": "LAHEY, Claire",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 16,
-        "name": "PETROVIC, Valentina",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ 1",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 17,
-        "name": "PETZWINKLER, Leonie",
+        "rank": 19,
+        "name": "KIRVELIAVICIUS, Lelija",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "Roomz JAGS WVB",
         "value": 5,
-        "games": 3,
+        "games": 5,
         "attempts": null,
-        "perGame": 1.67
+        "perGame": 1
       },
       {
-        "rank": 18,
+        "rank": 20,
+        "name": "RADOVANAC, Emilija",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ 1",
+        "value": 5,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 21,
         "name": "LAHEY, Claire",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ 1",
@@ -483,27 +527,17 @@
         "perGame": 3
       },
       {
-        "rank": 19,
-        "name": "PETROSKI, Sara",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ 1",
+        "rank": 22,
+        "name": "EHRLICH, Emily",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
         "value": 3,
-        "games": 2,
+        "games": 5,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 0.6
       },
       {
-        "rank": 20,
-        "name": "RADOVANAC, Emilija",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ 1",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 21,
+        "rank": 23,
         "name": "AHMETOVIC, Ajla",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten 2",
@@ -513,34 +547,14 @@
         "perGame": 1
       },
       {
-        "rank": 22,
-        "name": "EHRLICH, Emily",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 23,
-        "name": "KIRVELIAVICIUS, Lelija",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
         "rank": 24,
         "name": "KLINGHOFER, Valerie",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 2,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.67
+        "perGame": 0.5
       },
       {
         "rank": 25,
@@ -554,7 +568,7 @@
       },
       {
         "rank": 26,
-        "name": "SODOMKA, Linda",
+        "name": "GAZIBERA-DAJIC, Nahla",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "Roomz JAGS WVB",
         "value": 1,
@@ -564,7 +578,17 @@
       },
       {
         "rank": 27,
-        "name": "KARATAS, Lena",
+        "name": "HOFSTETTER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 28,
+        "name": "SODOMKA, Linda",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "Roomz JAGS WVB",
         "value": 1,
@@ -573,26 +597,36 @@
         "perGame": 0.33
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "KOSTELANIK, Christina",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "Roomz JAGS WVB",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33
+        "perGame": 0.25
+      },
+      {
+        "rank": 30,
+        "name": "KARATAS, Lena",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ],
     "7m": [
       {
         "rank": 1,
-        "name": "RADOVANAC, Emilija",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ 1",
-        "value": 1,
+        "name": "LAHEY, Claire",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 2,
         "games": null,
-        "attempts": 1,
-        "perGame": 0.25
+        "attempts": 4,
+        "perGame": 0.67
       },
       {
         "rank": 2,
@@ -606,16 +640,6 @@
       },
       {
         "rank": 3,
-        "name": "STÖFERLE, Ilvie",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.25
-      },
-      {
-        "rank": 4,
         "name": "BJELIC, Merjem",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten 2",
@@ -625,17 +649,47 @@
         "perGame": 0.2
       },
       {
+        "rank": 4,
+        "name": "KIRVELIAVICIUS, Lelija",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
         "rank": 5,
-        "name": "LAHEY, Claire",
+        "name": "PETZWINKLER, Leonie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 6,
+        "name": "RADOVANAC, Emilija",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ 1",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 7,
+        "name": "STÖFERLE, Ilvie",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 1,
         "games": null,
-        "attempts": 2,
-        "perGame": 0.5
+        "attempts": 1,
+        "perGame": 0.2
       },
       {
-        "rank": 6,
+        "rank": 8,
         "name": "POOR, Katinka",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ 1",
@@ -645,7 +699,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 7,
+        "rank": 9,
         "name": "BUTKOVIC, Delila",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten 2",
@@ -661,10 +715,10 @@
         "name": "PETROSKI, Sara",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ 1",
-        "value": 1,
-        "games": 2,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.66667
       },
       {
         "rank": 2,
@@ -692,61 +746,101 @@
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
         "rank": 5,
+        "name": "EHRLICH, Emily",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 6,
+        "name": "KIRVELIAVICIUS, Lelija",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 7,
+        "name": "KRUMPEL, Lina",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 8,
         "name": "MILKOVIC, Sophie",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "PICHLMAIR, Carla",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
-        "rank": 7,
+        "rank": 10,
         "name": "RADOVANAC, Emilija",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ 1",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
-        "rank": 8,
+        "rank": 11,
         "name": "STÖFERLE, Ilvie",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ],
     "gelb": [
       {
         "rank": 1,
+        "name": "KARATAS, Lena",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 2,
         "name": "KRUMPEL, Lina",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ],
     "rot": []
@@ -754,61 +848,61 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 8,
+      "games": 10,
       "scheduled": 12,
-      "goals": 226,
-      "sevenMAttempts": 15,
-      "sevenMGoals": 7,
-      "twoMin": 9,
-      "yellow": 1,
+      "goals": 285,
+      "sevenMAttempts": 21,
+      "sevenMGoals": 10,
+      "twoMin": 13,
+      "yellow": 2,
       "red": 0,
-      "spectators": 200,
+      "spectators": 302,
       "homeWins": 6,
-      "awayWins": 2,
+      "awayWins": 4,
       "draws": 0
     },
     "teams": [
       {
         "name": "Hypo NÖ 1",
-        "games": 4,
+        "games": 5,
         "scheduled": 6,
-        "goals": 109,
-        "sevenMAttempts": 5,
+        "goals": 136,
+        "sevenMAttempts": 6,
         "sevenMGoals": 3,
-        "twoMin": 2,
+        "twoMin": 3,
         "yellow": 0,
         "red": 0,
-        "spectators": 115,
+        "spectators": 161,
         "homeWins": 3,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {
         "name": "Perchtoldsdorf Devils",
-        "games": 4,
+        "games": 5,
         "scheduled": 6,
-        "goals": 36,
-        "sevenMAttempts": 5,
-        "sevenMGoals": 2,
-        "twoMin": 4,
+        "goals": 51,
+        "sevenMAttempts": 8,
+        "sevenMGoals": 3,
+        "twoMin": 5,
         "yellow": 1,
         "red": 0,
-        "spectators": 70,
+        "spectators": 126,
         "homeWins": 1,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       },
       {
         "name": "Roomz JAGS WVB",
-        "games": 3,
+        "games": 5,
         "scheduled": 6,
-        "goals": 20,
-        "sevenMAttempts": 1,
-        "sevenMGoals": 0,
-        "twoMin": 1,
-        "yellow": 0,
+        "goals": 37,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 2,
+        "twoMin": 3,
+        "yellow": 1,
         "red": 0,
-        "spectators": 70,
+        "spectators": 172,
         "homeWins": 0,
         "awayWins": 0,
         "draws": 0

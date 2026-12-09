@@ -3,6 +3,7 @@
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=WHV+26%2F27&group=218862",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=WHV+26%2F27&group=218862",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95171&championship=WHV+26%2F27&group=218862",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95174&championship=WHV+26%2F27&group=218862",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95176&championship=WHV+26%2F27&group=218862",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95178&championship=WHV+26%2F27&group=218862",
@@ -22,7 +23,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218862",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218862"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
@@ -348,11 +349,17 @@
       "venueId": "18366",
       "home": "MGA Fivers",
       "away": "MADx WAT Atzgersdorf /2ak (a.K.)",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 27,
+        "away": 29
+      },
+      "halftime": {
+        "home": 12,
+        "away": 14
+      },
+      "reportId": "95171",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -1052,7 +1059,7 @@
     "group": {
       "name": "Gruppenstatistik",
       "games": 4,
-      "scheduled": 22,
+      "scheduled": 21,
       "goals": 179,
       "sevenMAttempts": 12,
       "sevenMGoals": 8,
@@ -1113,7 +1120,7 @@
       {
         "name": "MADx WAT Atzgersdorf /2ak",
         "games": 0,
-        "scheduled": 6,
+        "scheduled": 5,
         "goals": 0,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,
@@ -1128,7 +1135,7 @@
       {
         "name": "MGA Fivers",
         "games": 2,
-        "scheduled": 9,
+        "scheduled": 8,
         "goals": 33,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,

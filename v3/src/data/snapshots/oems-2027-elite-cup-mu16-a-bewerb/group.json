@@ -16,6 +16,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90289&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90291&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90292&championship=%C3%96MS+2027&group=218546",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90294&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90297&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90300&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90301&championship=%C3%96MS+2027&group=218546",
@@ -31,7 +32,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218546"
     ],
-    "importedAt": "2026-12-04T07:40:21.514Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
@@ -61,14 +62,14 @@
     {
       "rank": 3,
       "team": "SG HC LINZ AG / Neue Heimat 1",
-      "played": 5,
-      "won": 3,
+      "played": 6,
+      "won": 4,
       "drawn": 0,
       "lost": 2,
-      "goalsFor": 166,
-      "goalsAgainst": 165,
-      "goalDiff": 1,
-      "points": 6
+      "goalsFor": 194,
+      "goalsAgainst": 191,
+      "goalDiff": 3,
+      "points": 8
     },
     {
       "rank": 4,
@@ -85,13 +86,13 @@
     {
       "rank": 5,
       "team": "Roomz JAGS Devils",
-      "played": 6,
+      "played": 7,
       "won": 3,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 164,
-      "goalsAgainst": 179,
-      "goalDiff": -15,
+      "lost": 4,
+      "goalsFor": 190,
+      "goalsAgainst": 207,
+      "goalDiff": -17,
       "points": 6
     },
     {
@@ -603,11 +604,17 @@
       "venueId": "18466",
       "home": "Roomz JAGS Devils",
       "away": "SG HC LINZ AG / Neue Heimat 1",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 26,
+        "away": 28
+      },
+      "halftime": {
+        "home": 13,
+        "away": 12
+      },
+      "reportId": "90294",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -635,22 +642,6 @@
       "venueId": "18377",
       "home": "concircle WEST WIEN 1",
       "away": "BT Füchse",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
-      "note": null
-    },
-    {
-      "number": 26,
-      "round": 9,
-      "date": "2026-12-13",
-      "time": "14:45",
-      "venue": "SH Margareten-Hollgasse",
-      "venueId": "18366",
-      "home": "HC FIVERS WAT Margareten",
-      "away": "HSG XeNTiS Lipizzanerheimat",
       "status": "scheduled",
       "score": null,
       "halftime": null,
@@ -1166,10 +1157,10 @@
         "name": "COUFAL, Jan",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 47,
-        "games": 5,
+        "value": 56,
+        "games": 6,
         "attempts": null,
-        "perGame": 9.4
+        "perGame": 9.33
       },
       {
         "rank": 4,
@@ -1183,6 +1174,16 @@
       },
       {
         "rank": 5,
+        "name": "FISCHER von HOEPFNER, Sebastian",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 44,
+        "games": 7,
+        "attempts": null,
+        "perGame": 6.29
+      },
+      {
+        "rank": 6,
         "name": "HRASSNIG, Ilai",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1190,16 +1191,6 @@
         "games": 6,
         "attempts": null,
         "perGame": 6.67
-      },
-      {
-        "rank": 6,
-        "name": "FISCHER von HOEPFNER, Sebastian",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 35,
-        "games": 6,
-        "attempts": null,
-        "perGame": 5.83
       },
       {
         "rank": 7,
@@ -1233,6 +1224,16 @@
       },
       {
         "rank": 10,
+        "name": "SINZINGER, Yanik",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 34,
+        "games": 6,
+        "attempts": null,
+        "perGame": 5.67
+      },
+      {
+        "rank": 11,
         "name": "Fritz, Arthur",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1242,17 +1243,17 @@
         "perGame": 6
       },
       {
-        "rank": 11,
-        "name": "SINZINGER, Yanik",
+        "rank": 12,
+        "name": "KENT, Jakob Alexander",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 29,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 5.8
+        "perGame": 4.83
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "BINDER, Elias",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -1262,7 +1263,7 @@
         "perGame": 4.67
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "PIKISCH, Matteo",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1272,27 +1273,37 @@
         "perGame": 5.4
       },
       {
-        "rank": 14,
-        "name": "KENT, Jakob Alexander",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 26,
-        "games": 5,
-        "attempts": null,
-        "perGame": 5.2
-      },
-      {
         "rank": 15,
         "name": "MCLACHLAN, Tobey",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
-        "value": 23,
-        "games": 2,
+        "value": 25,
+        "games": 3,
         "attempts": null,
-        "perGame": 11.5
+        "perGame": 8.33
       },
       {
         "rank": 16,
+        "name": "GAHURA, Daniel",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 25,
+        "games": 6,
+        "attempts": null,
+        "perGame": 4.17
+      },
+      {
+        "rank": 17,
+        "name": "AUZINGER, Jonathan",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 24,
+        "games": 6,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 18,
         "name": "Eisenbock, Noah",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1302,17 +1313,17 @@
         "perGame": 4.6
       },
       {
-        "rank": 17,
-        "name": "GAHURA, Daniel",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "rank": 19,
+        "name": "HOFER, Rafael",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
         "value": 23,
-        "games": 5,
+        "games": 7,
         "attempts": null,
-        "perGame": 4.6
+        "perGame": 3.29
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "SCHMÖLZ, Luca",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1322,7 +1333,7 @@
         "perGame": 7.33
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "BAVLNKA, Lino",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1332,7 +1343,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 20,
+        "rank": 22,
         "name": "OGRIS, Michele",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1342,7 +1353,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "GRASSER, Leon",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1352,7 +1363,7 @@
         "perGame": 4.4
       },
       {
-        "rank": 22,
+        "rank": 24,
         "name": "Höfer, Joel",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1362,7 +1373,7 @@
         "perGame": 5.25
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "Kucerak, Samuel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1370,26 +1381,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 4.2
-      },
-      {
-        "rank": 24,
-        "name": "HOFER, Rafael",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 21,
-        "games": 6,
-        "attempts": null,
-        "perGame": 3.5
-      },
-      {
-        "rank": 25,
-        "name": "AUZINGER, Jonathan",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 20,
-        "games": 5,
-        "attempts": null,
-        "perGame": 4
       },
       {
         "rank": 26,
@@ -1476,13 +1467,33 @@
         "name": "KLAMPFL, Thomas",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
+        "value": 14,
+        "games": 7,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 35,
+        "name": "VEIGL, Philip",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 14,
+        "games": 7,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 36,
+        "name": "RODRIGUEZ GERMAN, Dave",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 13,
         "games": 6,
         "attempts": null,
         "perGame": 2.17
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "DORNIEDEN, Niklas",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1492,7 +1503,7 @@
         "perGame": 3
       },
       {
-        "rank": 36,
+        "rank": 38,
         "name": "PRATL, Patrick",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1502,7 +1513,7 @@
         "perGame": 3
       },
       {
-        "rank": 37,
+        "rank": 39,
         "name": "REDER, Immo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1512,7 +1523,7 @@
         "perGame": 3
       },
       {
-        "rank": 38,
+        "rank": 40,
         "name": "Aigner, Kristian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1522,7 +1533,7 @@
         "perGame": 2.4
       },
       {
-        "rank": 39,
+        "rank": 41,
         "name": "TRIEBL, Luis",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1532,7 +1543,7 @@
         "perGame": 2.4
       },
       {
-        "rank": 40,
+        "rank": 42,
         "name": "KOREN, Leo",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1542,7 +1553,7 @@
         "perGame": 2.2
       },
       {
-        "rank": 41,
+        "rank": 43,
         "name": "Eschenberger, Paul",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1552,28 +1563,8 @@
         "perGame": 2
       },
       {
-        "rank": 42,
-        "name": "RODRIGUEZ GERMAN, Dave",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 10,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 43,
-        "name": "WERNICKE, Leopold",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 10,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
         "rank": 44,
-        "name": "VEIGL, Philip",
+        "name": "WERNICKE, Leopold",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
         "value": 10,
@@ -1663,6 +1654,16 @@
       },
       {
         "rank": 53,
+        "name": "MAZAK, Moritz",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 7,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.75
+      },
+      {
+        "rank": 54,
         "name": "MORIN, Yonas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1672,7 +1673,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 54,
+        "rank": 55,
         "name": "Weisz, Robert",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1682,7 +1683,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 55,
+        "rank": 56,
         "name": "NIKODEMUS, Tim",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1692,7 +1693,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 56,
+        "rank": 57,
         "name": "HORVATH, Szabolcs",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -1702,7 +1703,7 @@
         "perGame": 1.17
       },
       {
-        "rank": 57,
+        "rank": 58,
         "name": "FALCHETTO, Aurelio",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1712,7 +1713,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 58,
+        "rank": 59,
         "name": "Köck, Felix",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1722,7 +1723,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 59,
+        "rank": 60,
         "name": "Petrin, Jasper",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1732,7 +1733,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 60,
+        "rank": 61,
         "name": "Bachatz, Noah",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1742,7 +1743,17 @@
         "perGame": 1.2
       },
       {
-        "rank": 61,
+        "rank": 62,
+        "name": "HOFMANN, Felix",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 6,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.2
+      },
+      {
+        "rank": 63,
         "name": "PAPST, Tristan",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1752,7 +1763,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 62,
+        "rank": 64,
         "name": "SORGER, Julius",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1762,7 +1773,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 63,
+        "rank": 65,
         "name": "VEITH, Lorenz",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1772,7 +1783,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 64,
+        "rank": 66,
         "name": "Edlinger, David",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1782,7 +1793,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 65,
+        "rank": 67,
         "name": "Radulov, Hristo",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1792,7 +1803,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 66,
+        "rank": 68,
         "name": "PRESCHAN, Matthias",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1802,7 +1813,7 @@
         "perGame": 1
       },
       {
-        "rank": 67,
+        "rank": 69,
         "name": "MILLMANN, Paul",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -1812,7 +1823,17 @@
         "perGame": 0.83
       },
       {
-        "rank": 68,
+        "rank": 70,
+        "name": "PILLAT, Max",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 5,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.71
+      },
+      {
+        "rank": 71,
         "name": "ZORN, Benedikt",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -1822,7 +1843,7 @@
         "perGame": 2
       },
       {
-        "rank": 69,
+        "rank": 72,
         "name": "GRATZL, Niklas",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1832,7 +1853,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 70,
+        "rank": 73,
         "name": "Kraschitzer, Tobias",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1842,7 +1863,7 @@
         "perGame": 1
       },
       {
-        "rank": 71,
+        "rank": 74,
         "name": "RATTINGER, Markus",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1852,7 +1873,7 @@
         "perGame": 1
       },
       {
-        "rank": 72,
+        "rank": 75,
         "name": "Pusch, Theo",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1862,17 +1883,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 73,
-        "name": "REUß, Nikolaus",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 4,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.8
-      },
-      {
-        "rank": 74,
+        "rank": 76,
         "name": "FORSTHUBER, Gregor",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1882,7 +1893,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 75,
+        "rank": 77,
         "name": "LI, Aaron",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -1892,17 +1903,17 @@
         "perGame": 0.67
       },
       {
-        "rank": 76,
-        "name": "PILLAT, Max",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
+        "rank": 78,
+        "name": "REUß, Nikolaus",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 4,
         "games": 6,
         "attempts": null,
         "perGame": 0.67
       },
       {
-        "rank": 77,
+        "rank": 79,
         "name": "DANHEL, Felix",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1912,7 +1923,7 @@
         "perGame": 3
       },
       {
-        "rank": 78,
+        "rank": 80,
         "name": "KONDIC, Matija",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1922,7 +1933,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 79,
+        "rank": 81,
         "name": "OFNER, Felix",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1932,7 +1943,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 80,
+        "rank": 82,
         "name": "Vabic, Maximilian",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1942,28 +1953,8 @@
         "perGame": 1.5
       },
       {
-        "rank": 81,
-        "name": "MAZAK, Moritz",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 82,
-        "name": "HOFMANN, Felix",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
         "rank": 83,
-        "name": "JELENIK-THEBERY, Istvan",
+        "name": "LASDOCE, Niko Elyjah",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 3,
@@ -1983,9 +1974,9 @@
       },
       {
         "rank": 85,
-        "name": "BÖCK, Laurens",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
+        "name": "JELENIK-THEBERY, Istvan",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 3,
         "games": 5,
         "attempts": null,
@@ -2003,6 +1994,16 @@
       },
       {
         "rank": 87,
+        "name": "BÖCK, Laurens",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 3,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 88,
         "name": "Reinisch, Jakob",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2012,20 +2013,10 @@
         "perGame": 0.5
       },
       {
-        "rank": 88,
+        "rank": 89,
         "name": "GRETZMACHER, Paul",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 89,
-        "name": "LASDOCE, Niko Elyjah",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 2,
         "games": 3,
         "attempts": null,
@@ -2057,9 +2048,9 @@
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
         "value": 2,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.33
+        "perGame": 0.29
       },
       {
         "rank": 93,
@@ -2120,6 +2111,16 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.2
+      },
+      {
+        "rank": 99,
+        "name": "PRIMAVESI, Max",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.17
       }
     ],
     "7m": [
@@ -2145,6 +2146,16 @@
       },
       {
         "rank": 3,
+        "name": "COUFAL, Jan",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 8,
+        "games": null,
+        "attempts": 11,
+        "perGame": 1.33
+      },
+      {
+        "rank": 4,
         "name": "Höfer, Joel",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2154,7 +2165,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "OGRIS, Michele",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -2162,16 +2173,6 @@
         "games": null,
         "attempts": 10,
         "perGame": 1.75
-      },
-      {
-        "rank": 5,
-        "name": "COUFAL, Jan",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 7,
-        "games": null,
-        "attempts": 10,
-        "perGame": 1.4
       },
       {
         "rank": 6,
@@ -2185,6 +2186,16 @@
       },
       {
         "rank": 7,
+        "name": "MCLACHLAN, Tobey",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 5,
+        "games": null,
+        "attempts": 8,
+        "perGame": 1.67
+      },
+      {
+        "rank": 8,
         "name": "PÖSCHL, Paul",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -2194,7 +2205,7 @@
         "perGame": 4
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Schablas, Philipp",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2204,7 +2215,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "MAIER, Jonas",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2214,7 +2225,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Plattner, Clemens",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2224,16 +2235,6 @@
         "perGame": 0.5
       },
       {
-        "rank": 11,
-        "name": "MCLACHLAN, Tobey",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 3,
-        "games": null,
-        "attempts": 4,
-        "perGame": 1.5
-      },
-      {
         "rank": 12,
         "name": "WERNICKE, Leopold",
         "club": "JAGS Vöslau",
@@ -2241,7 +2242,7 @@
         "value": 3,
         "games": null,
         "attempts": 6,
-        "perGame": 0.6
+        "perGame": 0.5
       },
       {
         "rank": 13,
@@ -2271,7 +2272,7 @@
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.33
+        "perGame": 0.29
       },
       {
         "rank": 16,
@@ -2301,7 +2302,7 @@
         "value": 2,
         "games": null,
         "attempts": 4,
-        "perGame": 0.4
+        "perGame": 0.33
       },
       {
         "rank": 19,
@@ -2311,7 +2312,7 @@
         "value": 2,
         "games": null,
         "attempts": 4,
-        "perGame": 0.33
+        "perGame": 0.29
       },
       {
         "rank": 20,
@@ -2321,7 +2322,7 @@
         "value": 2,
         "games": null,
         "attempts": 6,
-        "perGame": 0.4
+        "perGame": 0.33
       },
       {
         "rank": 21,
@@ -2335,36 +2336,6 @@
       },
       {
         "rank": 22,
-        "name": "GAHURA, Daniel",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
-      },
-      {
-        "rank": 23,
-        "name": "RODRIGUEZ GERMAN, Dave",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
-      },
-      {
-        "rank": 24,
-        "name": "SINZINGER, Yanik",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
-      },
-      {
-        "rank": 25,
         "name": "TRIEBL, Luis",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2374,6 +2345,36 @@
         "perGame": 0.2
       },
       {
+        "rank": 23,
+        "name": "GAHURA, Daniel",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 24,
+        "name": "RODRIGUEZ GERMAN, Dave",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 25,
+        "name": "SINZINGER, Yanik",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
         "rank": 26,
         "name": "VEIGL, Philip",
         "club": "JAGS Vöslau",
@@ -2381,7 +2382,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.17
+        "perGame": 0.14
       },
       {
         "rank": 27,
@@ -2457,9 +2458,9 @@
       },
       {
         "rank": 4,
-        "name": "SCHMÖLZ, Luca",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten",
+        "name": "MCLACHLAN, Tobey",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
         "value": 3,
         "games": 3,
         "attempts": null,
@@ -2467,11 +2468,11 @@
       },
       {
         "rank": 5,
-        "name": "MCLACHLAN, Tobey",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 2,
-        "games": 2,
+        "name": "SCHMÖLZ, Luca",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten",
+        "value": 3,
+        "games": 3,
         "attempts": null,
         "perGame": 1
       },
@@ -2497,6 +2498,36 @@
       },
       {
         "rank": 8,
+        "name": "GAHURA, Daniel",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 9,
+        "name": "RODRIGUEZ GERMAN, Dave",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 10,
+        "name": "SINZINGER, Yanik",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 11,
         "name": "GRATZL, Niklas",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -2506,7 +2537,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 9,
+        "rank": 12,
         "name": "Ambrosch, Paul",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2516,7 +2547,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 10,
+        "rank": 13,
         "name": "Fritz, Arthur",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -2526,27 +2557,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 11,
-        "name": "GAHURA, Daniel",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 12,
-        "name": "KENT, Jakob Alexander",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 13,
+        "rank": 14,
         "name": "KOREN, Leo",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2556,20 +2567,10 @@
         "perGame": 0.6
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "Kucerak, Samuel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 15,
-        "name": "RODRIGUEZ GERMAN, Dave",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 3,
         "games": 5,
         "attempts": null,
@@ -2587,19 +2588,19 @@
       },
       {
         "rank": 17,
-        "name": "SINZINGER, Yanik",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 3,
-        "games": 5,
+        "name": "KLAMPFL, Thomas",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 4,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.6
+        "perGame": 0.57143
       },
       {
         "rank": 18,
-        "name": "HOFER, Rafael",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
+        "name": "COUFAL, Jan",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 3,
         "games": 6,
         "attempts": null,
@@ -2617,9 +2618,9 @@
       },
       {
         "rank": 20,
-        "name": "KLAMPFL, Thomas",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
+        "name": "KENT, Jakob Alexander",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 3,
         "games": 6,
         "attempts": null,
@@ -2627,16 +2628,6 @@
       },
       {
         "rank": 21,
-        "name": "PILLAT, Max",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 3,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 22,
         "name": "BAVLNKA, Lino",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -2646,7 +2637,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 23,
+        "rank": 22,
         "name": "DORNIEDEN, Niklas",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -2656,7 +2647,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 24,
+        "rank": 23,
         "name": "Edlinger, David",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2666,17 +2657,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 25,
-        "name": "HOFMANN, Felix",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 26,
+        "rank": 24,
         "name": "OGRIS, Michele",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -2686,7 +2667,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 27,
+        "rank": 25,
         "name": "KONDIC, Matija",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -2694,6 +2675,26 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 26,
+        "name": "HOFER, Rafael",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 3,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.42857
+      },
+      {
+        "rank": 27,
+        "name": "PILLAT, Max",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 3,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.42857
       },
       {
         "rank": 28,
@@ -2707,26 +2708,6 @@
       },
       {
         "rank": 29,
-        "name": "AUZINGER, Jonathan",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 30,
-        "name": "COUFAL, Jan",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 31,
         "name": "Eisenbock, Noah",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -2736,7 +2717,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 32,
+        "rank": 30,
         "name": "GRASSER, Leon",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -2746,7 +2727,17 @@
         "perGame": 0.4
       },
       {
-        "rank": 33,
+        "rank": 31,
+        "name": "HOFMANN, Felix",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 32,
         "name": "Mandl, Simon",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2756,7 +2747,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 34,
+        "rank": 33,
         "name": "NIKODEMUS, Tim",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -2766,7 +2757,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 35,
+        "rank": 34,
         "name": "SAUERMANN, Niklas",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -2776,7 +2767,27 @@
         "perGame": 0.4
       },
       {
+        "rank": 35,
+        "name": "AUZINGER, Jonathan",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
         "rank": 36,
+        "name": "BÖCK, Laurens",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 37,
         "name": "GROSSBERGER, Fabian",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -2786,7 +2797,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 37,
+        "rank": 38,
         "name": "MILLMANN, Paul",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -2796,20 +2807,10 @@
         "perGame": 0.33333
       },
       {
-        "rank": 38,
+        "rank": 39,
         "name": "Ebers, NIls",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 39,
-        "name": "LASDOCE, Niko Elyjah",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -2827,9 +2828,9 @@
       },
       {
         "rank": 41,
-        "name": "JELENIK-THEBERY, Istvan",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 1",
+        "name": "Köck, Felix",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -2837,9 +2838,9 @@
       },
       {
         "rank": 42,
-        "name": "Köck, Felix",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
+        "name": "LASDOCE, Niko Elyjah",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -2897,16 +2898,6 @@
       },
       {
         "rank": 48,
-        "name": "BÖCK, Laurens",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 49,
         "name": "Eschenberger, Paul",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2916,10 +2907,20 @@
         "perGame": 0.2
       },
       {
-        "rank": 50,
+        "rank": 49,
         "name": "GHARAIBEH, Jan",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 50,
+        "name": "JELENIK-THEBERY, Istvan",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -2987,16 +2988,6 @@
       },
       {
         "rank": 57,
-        "name": "FISCHER von HOEPFNER, Sebastian",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 58,
         "name": "FORSTHUBER, Gregor",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -3006,7 +2997,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 59,
+        "rank": 58,
         "name": "KOTIK, David",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -3016,7 +3007,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 60,
+        "rank": 59,
         "name": "LI, Aaron",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -3026,14 +3017,44 @@
         "perGame": 0.16667
       },
       {
-        "rank": 61,
-        "name": "PERISCHA, Marius",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
+        "rank": 60,
+        "name": "PRIMAVESI, Max",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 1",
         "value": 1,
         "games": 6,
         "attempts": null,
         "perGame": 0.16667
+      },
+      {
+        "rank": 61,
+        "name": "FISCHER von HOEPFNER, Sebastian",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 62,
+        "name": "KUHNERT, Andreas",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 63,
+        "name": "PERISCHA, Marius",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
       }
     ],
     "gelb": [
@@ -3073,9 +3094,9 @@
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
         "rank": 5,
@@ -3114,17 +3135,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 21,
+      "games": 22,
       "scheduled": 56,
-      "goals": 1270,
-      "sevenMAttempts": 139,
-      "sevenMGoals": 98,
-      "twoMin": 123,
-      "yellow": 14,
-      "red": 2,
+      "goals": 1324,
+      "sevenMAttempts": 144,
+      "sevenMGoals": 101,
+      "twoMin": 133,
+      "yellow": 15,
+      "red": 3,
       "spectators": null,
       "homeWins": 10,
-      "awayWins": 10,
+      "awayWins": 11,
       "draws": 1
     },
     "teams": [
@@ -3220,14 +3241,14 @@
       },
       {
         "name": "Roomz JAGS Devils",
-        "games": 6,
+        "games": 7,
         "scheduled": 14,
-        "goals": 164,
-        "sevenMAttempts": 28,
-        "sevenMGoals": 17,
-        "twoMin": 19,
-        "yellow": 6,
-        "red": 0,
+        "goals": 190,
+        "sevenMAttempts": 32,
+        "sevenMGoals": 19,
+        "twoMin": 24,
+        "yellow": 7,
+        "red": 1,
         "spectators": null,
         "homeWins": 2,
         "awayWins": 1,
@@ -3235,17 +3256,17 @@
       },
       {
         "name": "SG HC LINZ AG / Neue Heimat 1",
-        "games": 5,
+        "games": 6,
         "scheduled": 14,
-        "goals": 166,
-        "sevenMAttempts": 17,
-        "sevenMGoals": 12,
-        "twoMin": 16,
+        "goals": 194,
+        "sevenMAttempts": 18,
+        "sevenMGoals": 13,
+        "twoMin": 21,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 2,
+        "awayWins": 3,
         "draws": 0
       }
     ]

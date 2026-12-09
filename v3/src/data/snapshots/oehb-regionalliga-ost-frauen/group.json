@@ -6,6 +6,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93367&championship=%C3%96HB+26%2F27&group=218596",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93374&championship=%C3%96HB+26%2F27&group=218596",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93377&championship=%C3%96HB+26%2F27&group=218596",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93381&championship=%C3%96HB+26%2F27&group=218596",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93390&championship=%C3%96HB+26%2F27&group=218596",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93391&championship=%C3%96HB+26%2F27&group=218596",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93397&championship=%C3%96HB+26%2F27&group=218596",
@@ -18,7 +19,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96HB+26%2F27&group=218596",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96HB+26%2F27&group=218596"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
@@ -35,6 +36,18 @@
     },
     {
       "rank": 2,
+      "team": "SG DHC WAT Fünfhaus",
+      "played": 3,
+      "won": 2,
+      "drawn": 0,
+      "lost": 1,
+      "goalsFor": 99,
+      "goalsAgainst": 89,
+      "goalDiff": 10,
+      "points": 4
+    },
+    {
+      "rank": 3,
       "team": "SG WAT Fünfhaus-Brigittenau Handball",
       "played": 2,
       "won": 2,
@@ -46,7 +59,7 @@
       "points": 4
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "Hypo NÖ RLO",
       "played": 2,
       "won": 1,
@@ -55,18 +68,6 @@
       "goalsFor": 56,
       "goalsAgainst": 55,
       "goalDiff": 1,
-      "points": 2
-    },
-    {
-      "rank": 4,
-      "team": "SG DHC WAT Fünfhaus",
-      "played": 2,
-      "won": 1,
-      "drawn": 0,
-      "lost": 1,
-      "goalsFor": 60,
-      "goalsAgainst": 60,
-      "goalDiff": 0,
       "points": 2
     },
     {
@@ -84,13 +85,13 @@
     {
       "rank": 6,
       "team": "Handball Wölfe Wien",
-      "played": 3,
+      "played": 4,
       "won": 0,
       "drawn": 1,
-      "lost": 2,
-      "goalsFor": 64,
-      "goalsAgainst": 82,
-      "goalDiff": -18,
+      "lost": 3,
+      "goalsFor": 93,
+      "goalsAgainst": 121,
+      "goalDiff": -28,
       "points": 1
     }
   ],
@@ -280,11 +281,17 @@
       "venueId": "18372",
       "home": "SG DHC WAT Fünfhaus",
       "away": "Handball Wölfe Wien",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 39,
+        "away": 29
+      },
+      "halftime": {
+        "home": 14,
+        "away": 16
+      },
+      "reportId": "93381",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -628,6 +635,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "Baus, Janine",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 30,
+        "games": 3,
+        "attempts": null,
+        "perGame": 10
+      },
+      {
+        "rank": 2,
         "name": "Graf, Katharina",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -637,7 +654,17 @@
         "perGame": 9.67
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "name": "Fischer Flores, Selena",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 19,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6.33
+      },
+      {
+        "rank": 4,
         "name": "SEER, Christina",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -647,17 +674,7 @@
         "perGame": 6.33
       },
       {
-        "rank": 3,
-        "name": "Baus, Janine",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 18,
-        "games": 2,
-        "attempts": null,
-        "perGame": 9
-      },
-      {
-        "rank": 4,
+        "rank": 5,
         "name": "DONCHEVA, Madlena",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -667,7 +684,27 @@
         "perGame": 9
       },
       {
-        "rank": 5,
+        "rank": 6,
+        "name": "BRUCKNER, Johanna",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 18,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4.5
+      },
+      {
+        "rank": 7,
+        "name": "MAXINEANU, Andra",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 16,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 8,
         "name": "LAUTER, Anna-Maria",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -677,17 +714,27 @@
         "perGame": 5
       },
       {
-        "rank": 6,
-        "name": "MAXINEANU, Andra",
+        "rank": 9,
+        "name": "JANIK, Nayla",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
+        "value": 15,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.75
+      },
+      {
+        "rank": 10,
+        "name": "Matzinger, Julia",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
         "value": 13,
         "games": 3,
         "attempts": null,
         "perGame": 4.33
       },
       {
-        "rank": 7,
+        "rank": 11,
         "name": "MAYER, Stephanie",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -697,27 +744,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 8,
-        "name": "Fischer Flores, Selena",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 12,
-        "games": 2,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 9,
-        "name": "BRUCKNER, Johanna",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 12,
-        "games": 3,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 10,
+        "rank": 12,
         "name": "DOPLER, Nathalie",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -727,17 +754,7 @@
         "perGame": 4
       },
       {
-        "rank": 11,
-        "name": "Matzinger, Julia",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 10,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 12,
+        "rank": 13,
         "name": "KANCSAR, Laura",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -747,7 +764,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "Zimmermann, Selina",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -757,7 +774,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "BRÜCKL, Lisa Marie",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -767,7 +784,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "MUTENTHALER, Amelie",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -777,7 +794,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "PFEIFFER, Anna",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -787,7 +804,7 @@
         "perGame": 8
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "KOVACS, Phibie",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -797,7 +814,17 @@
         "perGame": 4
       },
       {
-        "rank": 18,
+        "rank": 19,
+        "name": "SEPER, Michelle",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 20,
         "name": "VONDRAK, Chanel",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -807,7 +834,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "KASTENHUBER, Sophia",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -817,7 +844,17 @@
         "perGame": 7
       },
       {
-        "rank": 20,
+        "rank": 22,
+        "name": "Flemmer, Lola",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 23,
         "name": "KITTLER, Leeann Zoe",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -827,7 +864,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "BREITSEHER, Bernadette",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -837,7 +874,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "LEUTMEZER, Anna Elizabeth",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -847,7 +884,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 23,
+        "rank": 26,
         "name": "VUKOVIC, Valentina",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -857,7 +894,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 24,
+        "rank": 27,
         "name": "BATARILO, Mirna",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -867,7 +904,7 @@
         "perGame": 3
       },
       {
-        "rank": 25,
+        "rank": 28,
         "name": "CACIUC, Catalina Ioana",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -877,7 +914,7 @@
         "perGame": 3
       },
       {
-        "rank": 26,
+        "rank": 29,
         "name": "PANDZA, Ivana",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -887,7 +924,7 @@
         "perGame": 3
       },
       {
-        "rank": 27,
+        "rank": 30,
         "name": "SELLNER, Evangelia",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -897,7 +934,7 @@
         "perGame": 3
       },
       {
-        "rank": 28,
+        "rank": 31,
         "name": "WULZ, Anna-Elisabeth",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -907,7 +944,7 @@
         "perGame": 3
       },
       {
-        "rank": 29,
+        "rank": 32,
         "name": "HÖLZL, Christina",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -917,7 +954,7 @@
         "perGame": 2
       },
       {
-        "rank": 30,
+        "rank": 33,
         "name": "PÖSCHL, Lisa",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -927,7 +964,7 @@
         "perGame": 2
       },
       {
-        "rank": 31,
+        "rank": 34,
         "name": "BOJIC, Anastasija",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -937,7 +974,17 @@
         "perGame": 5
       },
       {
-        "rank": 32,
+        "rank": 35,
+        "name": "Heuer, Emma",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 36,
         "name": "MUHOVIC, Armina",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -947,7 +994,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 33,
+        "rank": 37,
         "name": "SCHUBERT, Nina",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -957,17 +1004,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 34,
-        "name": "SEPER, Michelle",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 35,
+        "rank": 38,
         "name": "Threm, Lara",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -977,27 +1014,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 36,
-        "name": "Flemmer, Lola",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 4,
-        "games": 1,
+        "rank": 39,
+        "name": "LUIDOLD, Barbara",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 4
+        "perGame": 1.25
       },
       {
-        "rank": 37,
-        "name": "HINTEREGGER, Lina",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 38,
+        "rank": 40,
         "name": "KOPECKY, Lara",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1007,7 +1034,7 @@
         "perGame": 2
       },
       {
-        "rank": 39,
+        "rank": 41,
         "name": "REDER, Ina",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1017,7 +1044,7 @@
         "perGame": 2
       },
       {
-        "rank": 40,
+        "rank": 42,
         "name": "ENGLISCH, Katharina",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1027,7 +1054,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 41,
+        "rank": 43,
+        "name": "HINTEREGGER, Lina",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 44,
         "name": "NEMETH, Nikolett",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1037,7 +1074,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 42,
+        "rank": 45,
         "name": "RERICHA, Livia",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1047,7 +1084,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 43,
+        "rank": 46,
         "name": "RINGSMUTH, Celine",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1057,7 +1094,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 44,
+        "rank": 47,
         "name": "THIEL, Katharina",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1067,7 +1104,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 45,
+        "rank": 48,
         "name": "GAMER, Leonie",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1077,7 +1114,7 @@
         "perGame": 3
       },
       {
-        "rank": 46,
+        "rank": 49,
         "name": "MAHR, Veronika",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1087,7 +1124,7 @@
         "perGame": 3
       },
       {
-        "rank": 47,
+        "rank": 50,
         "name": "WIELANDER, Alexandra",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1097,7 +1134,17 @@
         "perGame": 3
       },
       {
-        "rank": 48,
+        "rank": 51,
+        "name": "Borojevic, Maria",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 52,
         "name": "Gröbeldinger, Sara",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1107,7 +1154,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 49,
+        "rank": 53,
         "name": "KOSTOVSKI, Anastasia",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1117,7 +1164,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 50,
+        "rank": 54,
         "name": "LUCACI, Jazmin",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1127,7 +1174,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 51,
+        "rank": 55,
+        "name": "Rohde, Carlotta",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 56,
         "name": "GERHOLD, Anja",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1137,17 +1194,27 @@
         "perGame": 1
       },
       {
-        "rank": 52,
-        "name": "LUIDOLD, Barbara",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
+        "rank": 57,
+        "name": "KRIEGER, Fiona",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
         "value": 3,
         "games": 3,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 53,
+        "rank": 58,
+        "name": "BINDBERGER, Lena",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 59,
         "name": "GAFGO, Nicole",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1157,7 +1224,7 @@
         "perGame": 2
       },
       {
-        "rank": 54,
+        "rank": 60,
         "name": "HAUPT, Timea Sophie",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1167,7 +1234,7 @@
         "perGame": 2
       },
       {
-        "rank": 55,
+        "rank": 61,
         "name": "HOLZMAYER, Marlene",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1177,17 +1244,7 @@
         "perGame": 2
       },
       {
-        "rank": 56,
-        "name": "Rohde, Carlotta",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 57,
+        "rank": 62,
         "name": "Scharf, Maria",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1197,7 +1254,17 @@
         "perGame": 2
       },
       {
-        "rank": 58,
+        "rank": 63,
+        "name": "STREICHER, Emily",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 64,
         "name": "URAL, Sara",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1207,7 +1274,7 @@
         "perGame": 2
       },
       {
-        "rank": 59,
+        "rank": 65,
         "name": "FISCHER, Emily",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1217,7 +1284,7 @@
         "perGame": 1
       },
       {
-        "rank": 60,
+        "rank": 66,
         "name": "GSCHOSSMANN, Anastasia",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1227,17 +1294,7 @@
         "perGame": 1
       },
       {
-        "rank": 61,
-        "name": "KRIEGER, Fiona",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 62,
+        "rank": 67,
         "name": "ZIESCHE, Patricia",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1247,17 +1304,7 @@
         "perGame": 1
       },
       {
-        "rank": 63,
-        "name": "BINDBERGER, Lena",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 64,
+        "rank": 68,
         "name": "BRKIC, Sara Helena",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1267,7 +1314,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 65,
+        "rank": 69,
         "name": "PFEIFER, Anna Maria",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1277,7 +1324,17 @@
         "perGame": 0.67
       },
       {
-        "rank": 66,
+        "rank": 70,
+        "name": "ZIVANOVIC, Jana",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 71,
         "name": "BERON, Hannah",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1287,17 +1344,7 @@
         "perGame": 1
       },
       {
-        "rank": 67,
-        "name": "Borojevic, Maria",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 68,
+        "rank": 72,
         "name": "BRANDL, Lisa-Marie",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1307,7 +1354,7 @@
         "perGame": 1
       },
       {
-        "rank": 69,
+        "rank": 73,
         "name": "KLINGHOFER, Sophie",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1317,7 +1364,7 @@
         "perGame": 1
       },
       {
-        "rank": 70,
+        "rank": 74,
         "name": "KOVSE, Livia",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1327,7 +1374,7 @@
         "perGame": 1
       },
       {
-        "rank": 71,
+        "rank": 75,
         "name": "POLANSZKY, Magdalena",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1337,7 +1384,7 @@
         "perGame": 1
       },
       {
-        "rank": 72,
+        "rank": 76,
         "name": "Rogalla, Jana",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1347,7 +1394,7 @@
         "perGame": 1
       },
       {
-        "rank": 73,
+        "rank": 77,
         "name": "Sommer, Anastasia",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1357,7 +1404,7 @@
         "perGame": 1
       },
       {
-        "rank": 74,
+        "rank": 78,
         "name": "BANKS, Julia",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1367,7 +1414,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 75,
+        "rank": 79,
         "name": "Calandra, Erika",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1377,7 +1424,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 76,
+        "rank": 80,
         "name": "JANKO, Isabel",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1387,7 +1434,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 77,
+        "rank": 81,
         "name": "LOIDOLT, Doris",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1397,7 +1444,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 78,
+        "rank": 82,
         "name": "NABER, Livia",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1407,7 +1454,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 79,
+        "rank": 83,
         "name": "DAWOD, Sara",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1417,20 +1464,20 @@
         "perGame": 0.33
       },
       {
-        "rank": 80,
-        "name": "JANIK, Nayla",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
-      },
-      {
-        "rank": 81,
+        "rank": 84,
         "name": "LEITGEB, Anika",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 85,
+        "name": "WIELANDER, Daniela",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -1460,6 +1507,16 @@
       },
       {
         "rank": 3,
+        "name": "JANIK, Nayla",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 7,
+        "games": null,
+        "attempts": 9,
+        "perGame": 1.75
+      },
+      {
+        "rank": 4,
         "name": "DONCHEVA, Madlena",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1469,7 +1526,27 @@
         "perGame": 3
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "name": "Baus, Janine",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 5,
+        "games": null,
+        "attempts": 6,
+        "perGame": 1.67
+      },
+      {
+        "rank": 6,
+        "name": "Matzinger, Julia",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 4,
+        "games": null,
+        "attempts": 5,
+        "perGame": 1.33
+      },
+      {
+        "rank": 7,
         "name": "BOJIC, Anastasija",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1479,7 +1556,7 @@
         "perGame": 3
       },
       {
-        "rank": 5,
+        "rank": 8,
         "name": "BRÜCKL, Lisa Marie",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1489,7 +1566,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "PFEIFFER, Anna",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1499,27 +1576,7 @@
         "perGame": 2
       },
       {
-        "rank": 7,
-        "name": "Baus, Janine",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 2,
-        "games": null,
-        "attempts": 3,
-        "perGame": 1
-      },
-      {
-        "rank": 8,
-        "name": "Matzinger, Julia",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 2,
-        "games": null,
-        "attempts": 3,
-        "perGame": 1
-      },
-      {
-        "rank": 9,
+        "rank": 10,
         "name": "HOLZMAYER, Marlene",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1529,7 +1586,7 @@
         "perGame": 1
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "KOPECKY, Lara",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1539,7 +1596,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "LUCACI, Jazmin",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1549,7 +1606,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "SELLNER, Evangelia",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1559,7 +1616,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "HÖLZL, Christina",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1569,7 +1626,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "LAUTER, Anna-Maria",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1579,7 +1636,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "LEUTMEZER, Anna Elizabeth",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1589,7 +1646,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "RINGSMUTH, Celine",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1599,7 +1656,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "MUTENTHALER, Amelie",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1622,16 +1679,26 @@
       },
       {
         "rank": 2,
+        "name": "STREICHER, Emily",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 3,
         "name": "BINDBERGER, Lena",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
         "value": 4,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.33333
+        "perGame": 1
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "PÖSCHL, Lisa",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1641,7 +1708,7 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "RINGSMUTH, Celine",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1651,7 +1718,7 @@
         "perGame": 1
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "KITTLER, Leeann Zoe",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1661,7 +1728,17 @@
         "perGame": 1
       },
       {
-        "rank": 6,
+        "rank": 7,
+        "name": "Rohde, Carlotta",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 8,
         "name": "SCHUBERT, Nina",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1671,7 +1748,7 @@
         "perGame": 1
       },
       {
-        "rank": 7,
+        "rank": 9,
         "name": "KASTENHUBER, Sophia",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1681,7 +1758,7 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 10,
         "name": "KOVSE, Livia",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1691,7 +1768,7 @@
         "perGame": 1
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "MESSNER, Julia",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1701,7 +1778,7 @@
         "perGame": 1
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "PFEIFFER, Anna",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1711,7 +1788,7 @@
         "perGame": 1
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "SCHUBERTH, Elise",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1721,7 +1798,7 @@
         "perGame": 1
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "LEUTMEZER, Anna Elizabeth",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1731,17 +1808,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 13,
-        "name": "LUIDOLD, Barbara",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 14,
+        "rank": 15,
         "name": "MAYER, Stephanie",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1751,7 +1818,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "SEER, Christina",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1761,7 +1828,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "VUKOVIC, Valentina",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1771,7 +1838,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "BRÜCKL, Lisa Marie",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1781,7 +1848,37 @@
         "perGame": 0.5
       },
       {
-        "rank": 18,
+        "rank": 19,
+        "name": "LUIDOLD, Barbara",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 20,
+        "name": "MAXINEANU, Andra",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 21,
+        "name": "Borojevic, Maria",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 22,
         "name": "FISCHER, Emily",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1791,7 +1888,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 19,
+        "rank": 23,
         "name": "Gröbeldinger, Sara",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1801,17 +1898,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 20,
-        "name": "HINTEREGGER, Lina",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 21,
+        "rank": 24,
         "name": "KOVACS, Phibie",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1821,7 +1908,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "MUHOVIC, Armina",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1831,7 +1918,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 23,
+        "rank": 26,
         "name": "PANDZA, Ivana",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ RLO",
@@ -1841,7 +1928,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 24,
+        "rank": 27,
         "name": "BREITSEHER, Bernadette",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1851,7 +1938,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 25,
+        "rank": 28,
         "name": "ENGLISCH, Katharina",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1861,27 +1948,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 26,
-        "name": "JANIK, Nayla",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
+        "rank": 29,
+        "name": "HINTEREGGER, Lina",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
       },
       {
-        "rank": 27,
-        "name": "MAXINEANU, Andra",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 28,
+        "rank": 30,
         "name": "NEMETH, Nikolett",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1891,7 +1968,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 29,
+        "rank": 31,
         "name": "PFEIFER, Anna Maria",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1901,7 +1978,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 30,
+        "rank": 32,
+        "name": "JANIK, Nayla",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 33,
         "name": "LEITGEB, Anika",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois RLO",
@@ -1969,16 +2056,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 8,
+      "games": 9,
       "scheduled": 30,
-      "goals": 435,
-      "sevenMAttempts": 63,
-      "sevenMGoals": 49,
-      "twoMin": 46,
-      "yellow": 5,
+      "goals": 503,
+      "sevenMAttempts": 77,
+      "sevenMGoals": 61,
+      "twoMin": 52,
+      "yellow": 6,
       "red": 1,
       "spectators": null,
-      "homeWins": 3,
+      "homeWins": 4,
       "awayWins": 4,
       "draws": 1
     },
@@ -2000,13 +2087,13 @@
       },
       {
         "name": "Handball Wölfe Wien",
-        "games": 3,
+        "games": 4,
         "scheduled": 10,
-        "goals": 64,
-        "sevenMAttempts": 13,
-        "sevenMGoals": 10,
-        "twoMin": 11,
-        "yellow": 2,
+        "goals": 93,
+        "sevenMAttempts": 22,
+        "sevenMGoals": 17,
+        "twoMin": 14,
+        "yellow": 3,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
@@ -2045,16 +2132,16 @@
       },
       {
         "name": "SG DHC WAT Fünfhaus",
-        "games": 2,
+        "games": 3,
         "scheduled": 10,
-        "goals": 60,
-        "sevenMAttempts": 7,
-        "sevenMGoals": 4,
-        "twoMin": 1,
+        "goals": 99,
+        "sevenMAttempts": 12,
+        "sevenMGoals": 9,
+        "twoMin": 4,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 1,
         "draws": 0
       },

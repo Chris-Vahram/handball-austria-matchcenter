@@ -5,6 +5,8 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=N%C3%96HV+26%2F27&group=218698",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92186&championship=N%C3%96HV+26%2F27&group=218698",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92189&championship=N%C3%96HV+26%2F27&group=218698",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92191&championship=N%C3%96HV+26%2F27&group=218698",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92193&championship=N%C3%96HV+26%2F27&group=218698",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92194&championship=N%C3%96HV+26%2F27&group=218698",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=N%C3%96HV+26%2F27&group=218698",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=N%C3%96HV+26%2F27&group=218698",
@@ -13,31 +15,31 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218698",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218698"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "Hypo NÖ",
-      "played": 2,
-      "won": 2,
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 55,
-      "goalsAgainst": 31,
-      "goalDiff": 24,
-      "points": 4
+      "goalsFor": 80,
+      "goalsAgainst": 50,
+      "goalDiff": 30,
+      "points": 6
     },
     {
       "rank": 2,
       "team": "UNION St. Pölten",
-      "played": 1,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 19,
-      "goalsAgainst": 23,
-      "goalDiff": -4,
+      "lost": 2,
+      "goalsFor": 38,
+      "goalsAgainst": 48,
+      "goalDiff": -10,
       "points": 0
     },
     {
@@ -129,11 +131,17 @@
       "venueId": "18371",
       "home": "Roomz JAGS WVB",
       "away": "HC Linz AG Ladies (a.K.)",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 29,
+        "away": 23
+      },
+      "halftime": {
+        "home": 16,
+        "away": 10
+      },
+      "reportId": "92191",
+      "reportApproved": true,
       "note": null
     },
     {
@@ -145,11 +153,17 @@
       "venueId": "18450",
       "home": "Hypo NÖ",
       "away": "UNION St. Pölten",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 25,
+        "away": 19
+      },
+      "halftime": {
+        "home": 10,
+        "away": 9
+      },
+      "reportId": "92193",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -272,73 +286,123 @@
         "name": "KRENN, Greta",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
-        "value": 12,
-        "games": 2,
+        "value": 17,
+        "games": 3,
         "attempts": null,
-        "perGame": 6
+        "perGame": 5.67
       },
       {
         "rank": 2,
-        "name": "SCHÖNFELDER, Verena",
-        "club": "Union St. Pölten (Frauen)",
-        "team": "UNION St. Pölten",
-        "value": 11,
+        "name": "Korac, Miljana",
+        "club": "HC LINZ AG",
+        "team": "HC Linz AG Ladies",
+        "value": 16,
         "games": 2,
         "attempts": null,
-        "perGame": 5.5
+        "perGame": 8
       },
       {
         "rank": 3,
         "name": "HOXHA, Albiona",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten",
+        "value": 16,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5.33
+      },
+      {
+        "rank": 4,
+        "name": "SCHÖNFELDER, Verena",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 13,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.33
+      },
+      {
+        "rank": 5,
+        "name": "BICO, Ena",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 12,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 6,
+        "name": "SODOMKA, Helena",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 11,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5.5
+      },
+      {
+        "rank": 7,
+        "name": "SUN, Anna",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 8,
+        "name": "STACHELBERGER, Nora",
+        "club": "HC LINZ AG",
+        "team": "HC Linz AG Ladies",
         "value": 10,
         "games": 2,
         "attempts": null,
         "perGame": 5
       },
       {
-        "rank": 4,
-        "name": "Korac, Miljana",
-        "club": "HC LINZ AG",
-        "team": "HC Linz AG Ladies",
-        "value": 9,
-        "games": 1,
-        "attempts": null,
-        "perGame": 9
-      },
-      {
-        "rank": 5,
-        "name": "SUN, Anna",
+        "rank": 9,
+        "name": "MADER, Marlene",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten",
-        "value": 8,
-        "games": 2,
+        "value": 9,
+        "games": 3,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3
       },
       {
-        "rank": 6,
+        "rank": 10,
         "name": "WADITSCHATKA, Helene",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
-        "value": 8,
-        "games": 2,
+        "value": 9,
+        "games": 3,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3
       },
       {
-        "rank": 7,
+        "rank": 11,
         "name": "BURNAR, Gabriela",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten",
-        "value": 7,
-        "games": 2,
+        "value": 8,
+        "games": 3,
         "attempts": null,
-        "perGame": 3.5
+        "perGame": 2.67
       },
       {
-        "rank": 8,
+        "rank": 12,
+        "name": "EGGER, Adele",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 13,
         "name": "PANICI, Maria",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -348,7 +412,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 9,
+        "rank": 14,
         "name": "Öller, Magdalena",
         "club": "HC LINZ AG",
         "team": "HC Linz AG Ladies",
@@ -358,18 +422,28 @@
         "perGame": 6
       },
       {
-        "rank": 10,
-        "name": "HAGER, Arina",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
+        "rank": 15,
+        "name": "KOLAR, Sophia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
         "value": 6,
         "games": 2,
         "attempts": null,
         "perGame": 3
       },
       {
-        "rank": 11,
-        "name": "SODOMKA, Helena",
+        "rank": 16,
+        "name": "HAGER, Arina",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 17,
+        "name": "BANDUR, Annika",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "Roomz JAGS WVB",
         "value": 5,
@@ -378,67 +452,107 @@
         "perGame": 5
       },
       {
-        "rank": 12,
-        "name": "BICO, Ena",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 5,
+        "rank": 18,
+        "name": "LOU, Mia-Saphira",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 4,
         "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 13,
-        "name": "EGGER, Adele",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 14,
-        "name": "MADER, Marlene",
-        "club": "Union St. Pölten (Frauen)",
-        "team": "UNION St. Pölten",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 15,
-        "name": "STACHELBERGER, Nora",
-        "club": "HC LINZ AG",
-        "team": "HC Linz AG Ladies",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 16,
-        "name": "WILCZYNSKI, Laura",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 17,
-        "name": "FALCHETTO, Elia",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 2,
-        "games": 1,
         "attempts": null,
         "perGame": 2
       },
       {
-        "rank": 18,
+        "rank": 19,
+        "name": "PRENDINGER, Emilia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 20,
+        "name": "VOLAREVIC, Lara",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 21,
+        "name": "WILCZYNSKI, Laura",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 22,
+        "name": "BRASNIC, Helena",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 23,
+        "name": "FALCHETTO, Elia",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 24,
+        "name": "GÜTTERSBERGER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 25,
+        "name": "HORAKOVA, Agata",
+        "club": "HC LINZ AG",
+        "team": "HC Linz AG Ladies",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 26,
+        "name": "KRÖNER, Leonie-Sophie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 27,
+        "name": "Steinmetz, Lina",
+        "club": "HC LINZ AG",
+        "team": "HC Linz AG Ladies",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 28,
         "name": "GARLI, Riana",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -448,7 +562,7 @@
         "perGame": 2
       },
       {
-        "rank": 19,
+        "rank": 29,
         "name": "Habring, Hannah",
         "club": "HC LINZ AG",
         "team": "HC Linz AG Ladies",
@@ -458,7 +572,7 @@
         "perGame": 2
       },
       {
-        "rank": 20,
+        "rank": 30,
         "name": "MAIER-HÖDLMOSER, Hanna",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "Roomz JAGS WVB",
@@ -468,48 +582,78 @@
         "perGame": 2
       },
       {
-        "rank": 21,
-        "name": "VOLAREVIC, Lara",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
+        "rank": 31,
+        "name": "Odri, Aliz",
+        "club": "HC LINZ AG",
+        "team": "HC Linz AG Ladies",
         "value": 2,
         "games": 1,
         "attempts": null,
         "perGame": 2
       },
       {
-        "rank": 22,
+        "rank": 32,
+        "name": "KAMMERER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 33,
+        "name": "PFEIFFER, Lara",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 34,
         "name": "MILOSEVIC, Lana",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten",
         "value": 2,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
-        "rank": 23,
+        "rank": 35,
+        "name": "MÜLLER, Patricia",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 36,
         "name": "SCHIESSL, Marla",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten",
         "value": 2,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
-        "rank": 24,
-        "name": "BUTKOVIC, Hanna",
+        "rank": 37,
+        "name": "SEITZ, Lena",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
-        "rank": 25,
-        "name": "HORAKOVA, Agata",
+        "rank": 38,
+        "name": "HARRER, Emma",
         "club": "HC LINZ AG",
         "team": "HC Linz AG Ladies",
         "value": 1,
@@ -518,77 +662,7 @@
         "perGame": 1
       },
       {
-        "rank": 26,
-        "name": "KAMMERER, Marie",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 27,
-        "name": "KOLAR, Sophia",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 28,
-        "name": "KRÖNER, Leonie-Sophie",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 29,
-        "name": "LOU, Mia-Saphira",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 30,
-        "name": "PETROSKI, Sofi",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 31,
-        "name": "PFEIFFER, Lara",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 32,
-        "name": "PRENDINGER, Emilia",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 33,
+        "rank": 39,
         "name": "Trogrlic, Lana",
         "club": "HC LINZ AG",
         "team": "HC Linz AG Ladies",
@@ -598,8 +672,38 @@
         "perGame": 1
       },
       {
-        "rank": 34,
-        "name": "REUTER, Carla",
+        "rank": 40,
+        "name": "BUTKOVIC, Hanna",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 41,
+        "name": "CUBERT, Karin",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 42,
+        "name": "HARRER, Annika",
+        "club": "HC LINZ AG",
+        "team": "HC Linz AG Ladies",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 43,
+        "name": "NEUKIRCHEN, Ida",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
         "value": 1,
@@ -608,60 +712,90 @@
         "perGame": 0.5
       },
       {
-        "rank": 35,
-        "name": "SEITZ, Lena",
-        "club": "Union St. Pölten (Frauen)",
-        "team": "UNION St. Pölten",
+        "rank": 44,
+        "name": "PETROSKI, Sofi",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
         "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 45,
+        "name": "REUTER, Carla",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
       }
     ],
     "7m": [
       {
         "rank": 1,
-        "name": "SODOMKA, Helena",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
-        "value": 3,
+        "name": "BICO, Ena",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 5,
         "games": null,
-        "attempts": 3,
-        "perGame": 3
+        "attempts": 7,
+        "perGame": 1.67
       },
       {
         "rank": 2,
+        "name": "SODOMKA, Helena",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 4,
+        "games": null,
+        "attempts": 4,
+        "perGame": 2
+      },
+      {
+        "rank": 3,
+        "name": "HOXHA, Albiona",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 4,
+        "games": null,
+        "attempts": 6,
+        "perGame": 1.33
+      },
+      {
+        "rank": 4,
+        "name": "BURNAR, Gabriela",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 3,
+        "games": null,
+        "attempts": 3,
+        "perGame": 1
+      },
+      {
+        "rank": 5,
         "name": "SCHÖNFELDER, Verena",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten",
         "value": 3,
         "games": null,
         "attempts": 5,
-        "perGame": 1.5
+        "perGame": 1
       },
       {
-        "rank": 3,
-        "name": "BURNAR, Gabriela",
-        "club": "Union St. Pölten (Frauen)",
-        "team": "UNION St. Pölten",
+        "rank": 6,
+        "name": "KOLAR, Sophia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
         "value": 2,
         "games": null,
         "attempts": 2,
         "perGame": 1
       },
       {
-        "rank": 4,
-        "name": "BICO, Ena",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 2,
-        "games": null,
-        "attempts": 4,
-        "perGame": 1
-      },
-      {
-        "rank": 5,
-        "name": "KOLAR, Sophia",
+        "rank": 7,
+        "name": "BANDUR, Annika",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "Roomz JAGS WVB",
         "value": 1,
@@ -670,7 +804,7 @@
         "perGame": 1
       },
       {
-        "rank": 6,
+        "rank": 8,
         "name": "Öller, Magdalena",
         "club": "HC LINZ AG",
         "team": "HC Linz AG Ladies",
@@ -680,7 +814,7 @@
         "perGame": 1
       },
       {
-        "rank": 7,
+        "rank": 9,
         "name": "MAIER-HÖDLMOSER, Hanna",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "Roomz JAGS WVB",
@@ -690,24 +824,24 @@
         "perGame": 1
       },
       {
-        "rank": 8,
-        "name": "HOXHA, Albiona",
-        "club": "Union St. Pölten (Frauen)",
-        "team": "UNION St. Pölten",
+        "rank": 10,
+        "name": "Korac, Miljana",
+        "club": "HC LINZ AG",
+        "team": "HC Linz AG Ladies",
         "value": 1,
         "games": null,
         "attempts": 2,
         "perGame": 0.5
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "SUN, Anna",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten",
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.5
+        "perGame": 0.33
       }
     ],
     "zeitstrafen": [
@@ -726,26 +860,26 @@
         "name": "WILCZYNSKI, Laura",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
-        "value": 2,
-        "games": 1,
+        "value": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.5
       },
       {
         "rank": 3,
         "name": "MADER, Marlene",
         "club": "Union St. Pölten (Frauen)",
         "team": "UNION St. Pölten",
-        "value": 2,
-        "games": 2,
+        "value": 3,
+        "games": 3,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 4,
-        "name": "CUBERT, Karin",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "Roomz JAGS WVB",
+        "name": "BRASNIC, Helena",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -753,27 +887,7 @@
       },
       {
         "rank": 5,
-        "name": "NEUKIRCHEN, Ida",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 6,
-        "name": "PETROSKI, Sofi",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 7,
-        "name": "STACHELBERGER, Nora",
+        "name": "Handanagic, Alina",
         "club": "HC LINZ AG",
         "team": "HC Linz AG Ladies",
         "value": 1,
@@ -782,10 +896,30 @@
         "perGame": 1
       },
       {
+        "rank": 6,
+        "name": "Odri, Aliz",
+        "club": "HC LINZ AG",
+        "team": "HC Linz AG Ladies",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 7,
+        "name": "CUBERT, Karin",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
         "rank": 8,
-        "name": "BURNAR, Gabriela",
-        "club": "Union St. Pölten (Frauen)",
-        "team": "UNION St. Pölten",
+        "name": "KRÖNER, Leonie-Sophie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "Roomz JAGS WVB",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -793,7 +927,7 @@
       },
       {
         "rank": 9,
-        "name": "EGGER, Adele",
+        "name": "NEUKIRCHEN, Ida",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
         "value": 1,
@@ -813,7 +947,7 @@
       },
       {
         "rank": 11,
-        "name": "REUTER, Carla",
+        "name": "PETROSKI, Sofi",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
         "value": 1,
@@ -823,13 +957,93 @@
       },
       {
         "rank": 12,
-        "name": "SCHIESSL, Marla",
-        "club": "Union St. Pölten (Frauen)",
-        "team": "UNION St. Pölten",
+        "name": "STACHELBERGER, Nora",
+        "club": "HC LINZ AG",
+        "team": "HC Linz AG Ladies",
         "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 13,
+        "name": "VOLAREVIC, Lara",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 14,
+        "name": "BURNAR, Gabriela",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 15,
+        "name": "EGGER, Adele",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 16,
+        "name": "HAGER, Arina",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 17,
+        "name": "HOXHA, Albiona",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 18,
+        "name": "MÜLLER, Patricia",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 19,
+        "name": "REUTER, Carla",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 20,
+        "name": "SCHIESSL, Marla",
+        "club": "Union St. Pölten (Frauen)",
+        "team": "UNION St. Pölten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
       }
     ],
     "gelb": [],
@@ -838,76 +1052,76 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 3,
+      "games": 5,
       "scheduled": 12,
-      "goals": 136,
-      "sevenMAttempts": 30,
-      "sevenMGoals": 15,
-      "twoMin": 15,
+      "goals": 232,
+      "sevenMAttempts": 43,
+      "sevenMGoals": 26,
+      "twoMin": 25,
       "yellow": 0,
       "red": 0,
-      "spectators": 143,
-      "homeWins": 2,
+      "spectators": 203,
+      "homeWins": 4,
       "awayWins": 1,
       "draws": 0
     },
     "teams": [
       {
         "name": "HC Linz AG Ladies",
-        "games": 1,
+        "games": 2,
         "scheduled": 6,
-        "goals": 22,
-        "sevenMAttempts": 2,
-        "sevenMGoals": 1,
-        "twoMin": 1,
+        "goals": 45,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 2,
+        "twoMin": 3,
         "yellow": 0,
         "red": 0,
-        "spectators": 65,
+        "spectators": 95,
         "homeWins": 0,
         "awayWins": 0,
         "draws": 0
       },
       {
         "name": "Hypo NÖ",
-        "games": 2,
+        "games": 3,
         "scheduled": 6,
-        "goals": 55,
-        "sevenMAttempts": 6,
-        "sevenMGoals": 2,
-        "twoMin": 7,
+        "goals": 80,
+        "sevenMAttempts": 9,
+        "sevenMGoals": 5,
+        "twoMin": 11,
         "yellow": 0,
         "red": 0,
-        "spectators": 78,
-        "homeWins": 1,
+        "spectators": 108,
+        "homeWins": 2,
         "awayWins": 1,
         "draws": 0
       },
       {
         "name": "Roomz JAGS WVB",
-        "games": 1,
+        "games": 2,
         "scheduled": 6,
-        "goals": 12,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 5,
-        "twoMin": 3,
+        "goals": 41,
+        "sevenMAttempts": 11,
+        "sevenMGoals": 8,
+        "twoMin": 4,
         "yellow": 0,
         "red": 0,
-        "spectators": 40,
-        "homeWins": 0,
+        "spectators": 70,
+        "homeWins": 1,
         "awayWins": 0,
         "draws": 0
       },
       {
         "name": "UNION St. Pölten",
-        "games": 2,
+        "games": 3,
         "scheduled": 6,
-        "goals": 47,
-        "sevenMAttempts": 14,
-        "sevenMGoals": 7,
-        "twoMin": 4,
+        "goals": 66,
+        "sevenMAttempts": 20,
+        "sevenMGoals": 11,
+        "twoMin": 7,
         "yellow": 0,
         "red": 0,
-        "spectators": 103,
+        "spectators": 133,
         "homeWins": 1,
         "awayWins": 0,
         "draws": 0

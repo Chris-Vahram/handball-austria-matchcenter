@@ -3,8 +3,10 @@
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=WHV+26%2F27&group=218863",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94987&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94993&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94998&championship=WHV+26%2F27&group=218863",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95000&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95002&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95003&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=WHV+26%2F27&group=218863",
@@ -14,20 +16,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218863"
     ],
-    "importedAt": "2026-12-04T07:40:21.514Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "WAT Fünfhaus Handball",
-      "played": 2,
-      "won": 2,
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 58,
-      "goalsAgainst": 47,
-      "goalDiff": 11,
-      "points": 4
+      "goalsFor": 92,
+      "goalsAgainst": 66,
+      "goalDiff": 26,
+      "points": 6
     },
     {
       "rank": 2,
@@ -44,13 +46,13 @@
     {
       "rank": 3,
       "team": "SG Handball Wölfe/Post/WAT20",
-      "played": 1,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 28,
-      "goalsAgainst": 34,
-      "goalDiff": -6,
+      "lost": 2,
+      "goalsFor": 47,
+      "goalsAgainst": 68,
+      "goalDiff": -21,
       "points": 0
     }
   ],
@@ -152,11 +154,17 @@
       "venueId": "18372",
       "home": "WAT Fünfhaus Handball",
       "away": "SG Handball Wölfe/Post/WAT20",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 34,
+        "away": 19
+      },
+      "halftime": {
+        "home": 15,
+        "away": 9
+      },
+      "reportId": "94987",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -168,11 +176,17 @@
       "venueId": "18372",
       "home": "concircle WEST WIEN /2ak (a.K.)",
       "away": "MADx WAT Atzgersdorf",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 35,
+        "away": 36
+      },
+      "halftime": {
+        "home": 18,
+        "away": 15
+      },
+      "reportId": "95000",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -372,6 +386,26 @@
     "tore": [
       {
         "rank": 1,
+        "name": "Odobasic, Mario",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball",
+        "value": 20,
+        "games": 2,
+        "attempts": null,
+        "perGame": 10
+      },
+      {
+        "rank": 2,
+        "name": "Pantelic, Darijo",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball",
+        "value": 19,
+        "games": 2,
+        "attempts": null,
+        "perGame": 9.5
+      },
+      {
+        "rank": 3,
         "name": "PETKOVIC, Filip",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -381,17 +415,27 @@
         "perGame": 7
       },
       {
-        "rank": 2,
-        "name": "Odobasic, Mario",
+        "rank": 4,
+        "name": "Studnitzka, Emil",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
-        "value": 11,
-        "games": 1,
+        "value": 14,
+        "games": 2,
         "attempts": null,
-        "perGame": 11
+        "perGame": 7
       },
       {
-        "rank": 3,
+        "rank": 5,
+        "name": "GROSSE, Oskar",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe/Post/WAT20",
+        "value": 11,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5.5
+      },
+      {
+        "rank": 6,
         "name": "KERNMAYER, Laurenz",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -401,7 +445,7 @@
         "perGame": 5
       },
       {
-        "rank": 4,
+        "rank": 7,
         "name": "MUCK, Jan",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -411,7 +455,7 @@
         "perGame": 5
       },
       {
-        "rank": 5,
+        "rank": 8,
         "name": "TOKALIC, Ammar",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -421,7 +465,7 @@
         "perGame": 5
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "DOROBANTU, Filip Alexandru",
         "club": "Handball Wölfe Wien",
         "team": "SG Handball Wölfe/Post/WAT20",
@@ -431,27 +475,7 @@
         "perGame": 9
       },
       {
-        "rank": 7,
-        "name": "Pantelic, Darijo",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball",
-        "value": 8,
-        "games": 1,
-        "attempts": null,
-        "perGame": 8
-      },
-      {
-        "rank": 8,
-        "name": "Studnitzka, Emil",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball",
-        "value": 8,
-        "games": 1,
-        "attempts": null,
-        "perGame": 8
-      },
-      {
-        "rank": 9,
+        "rank": 10,
         "name": "KNITTEL, Ivo",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -461,37 +485,57 @@
         "perGame": 4
       },
       {
-        "rank": 10,
-        "name": "GROSSE, Oskar",
+        "rank": 11,
+        "name": "MERDANOVIC, Filip",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe/Post/WAT20",
+        "value": 8,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 12,
+        "name": "Föger, Juri",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe/Post/WAT20",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 13,
+        "name": "FILIPCZAK, Oliver",
         "club": "Handball Wölfe Wien",
         "team": "SG Handball Wölfe/Post/WAT20",
         "value": 6,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 6
+        "perGame": 3
       },
       {
-        "rank": 11,
+        "rank": 14,
         "name": "Fenkart, Vincent",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
         "value": 5,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 5
+        "perGame": 2.5
       },
       {
-        "rank": 12,
-        "name": "FILIPCZAK, Oliver",
-        "club": "Handball Wölfe Wien",
-        "team": "SG Handball Wölfe/Post/WAT20",
+        "rank": 15,
+        "name": "Rosenberg, Joris",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball",
         "value": 4,
         "games": 1,
         "attempts": null,
         "perGame": 4
       },
       {
-        "rank": 13,
+        "rank": 16,
         "name": "KOUJAN, Ramsi",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -501,17 +545,17 @@
         "perGame": 2
       },
       {
-        "rank": 14,
-        "name": "Föger, Juri",
-        "club": "Handball Wölfe Wien",
-        "team": "SG Handball Wölfe/Post/WAT20",
+        "rank": 17,
+        "name": "Caesar, Leopold",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball",
         "value": 3,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.5
       },
       {
-        "rank": 15,
+        "rank": 18,
         "name": "PERTHOLD, Konstantin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -521,27 +565,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 16,
-        "name": "Caesar, Leopold",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 17,
-        "name": "Kolroser, Laurenz",
-        "club": "Handball Wölfe Wien",
-        "team": "SG Handball Wölfe/Post/WAT20",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 18,
+        "rank": 19,
         "name": "LUMPLECKER, Wendelin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -551,17 +575,27 @@
         "perGame": 2
       },
       {
-        "rank": 19,
-        "name": "MERDANOVIC, Filip",
+        "rank": 20,
+        "name": "Cvetkovic-Sarkanovic, Bor",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 21,
+        "name": "Kolroser, Laurenz",
         "club": "Handball Wölfe Wien",
         "team": "SG Handball Wölfe/Post/WAT20",
         "value": 2,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1
       },
       {
-        "rank": 20,
+        "rank": 22,
         "name": "ZEDERBAUER, Elias",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -571,7 +605,7 @@
         "perGame": 1
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "GUDINO, Sebastian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -581,7 +615,7 @@
         "perGame": 1
       },
       {
-        "rank": 22,
+        "rank": 24,
         "name": "RAJKOVIC, Amar",
         "club": "Handball Wölfe Wien",
         "team": "SG Handball Wölfe/Post/WAT20",
@@ -591,7 +625,7 @@
         "perGame": 1
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "SCHILLER, Laurenz",
         "club": "Handball Wölfe Wien",
         "team": "SG Handball Wölfe/Post/WAT20",
@@ -599,6 +633,36 @@
         "games": 1,
         "attempts": null,
         "perGame": 1
+      },
+      {
+        "rank": 26,
+        "name": "Kilzer, Simon Valentin",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 27,
+        "name": "Mika, Kolja",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe/Post/WAT20",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 28,
+        "name": "WENZDORFER, Nino",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe/Post/WAT20",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
       }
     ],
     "7m": [
@@ -607,13 +671,23 @@
         "name": "Odobasic, Mario",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
-        "value": 2,
+        "value": 4,
         "games": null,
-        "attempts": 2,
+        "attempts": 4,
         "perGame": 2
       },
       {
         "rank": 2,
+        "name": "GROSSE, Oskar",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe/Post/WAT20",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
         "name": "KERNMAYER, Laurenz",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -623,7 +697,7 @@
         "perGame": 1
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "DOROBANTU, Filip Alexandru",
         "club": "Handball Wölfe Wien",
         "team": "SG Handball Wölfe/Post/WAT20",
@@ -633,7 +707,7 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "KNITTEL, Ivo",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -670,9 +744,9 @@
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 4,
@@ -680,9 +754,9 @@
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 5,
@@ -690,9 +764,9 @@
         "club": "Handball Wölfe Wien",
         "team": "SG Handball Wölfe/Post/WAT20",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 6,
@@ -716,6 +790,16 @@
       },
       {
         "rank": 8,
+        "name": "Pantelic, Darijo",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 9,
         "name": "PETKOVIC, Filip",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -725,7 +809,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "TOKALIC, Ammar",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -735,7 +819,18 @@
         "perGame": 0.5
       }
     ],
-    "gelb": [],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "Studnitzka, Emil",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ],
     "rot": [
       {
         "rank": 1,
@@ -752,16 +847,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 2,
-      "scheduled": 18,
-      "goals": 126,
-      "sevenMAttempts": 8,
-      "sevenMGoals": 6,
-      "twoMin": 12,
-      "yellow": 0,
+      "games": 3,
+      "scheduled": 17,
+      "goals": 179,
+      "sevenMAttempts": 13,
+      "sevenMGoals": 10,
+      "twoMin": 13,
+      "yellow": 1,
       "red": 1,
       "spectators": null,
-      "homeWins": 0,
+      "homeWins": 1,
       "awayWins": 2,
       "draws": 0
     },
@@ -769,7 +864,7 @@
       {
         "name": "concircle WEST WIEN /2ak",
         "games": 0,
-        "scheduled": 6,
+        "scheduled": 5,
         "goals": 0,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,
@@ -799,7 +894,7 @@
       {
         "name": "MADx WAT Atzgersdorf",
         "games": 2,
-        "scheduled": 8,
+        "scheduled": 7,
         "goals": 64,
         "sevenMAttempts": 4,
         "sevenMGoals": 3,
@@ -813,11 +908,11 @@
       },
       {
         "name": "SG Handball Wölfe/Post/WAT20",
-        "games": 1,
+        "games": 2,
         "scheduled": 7,
-        "goals": 28,
-        "sevenMAttempts": 2,
-        "sevenMGoals": 1,
+        "goals": 47,
+        "sevenMAttempts": 5,
+        "sevenMGoals": 3,
         "twoMin": 1,
         "yellow": 0,
         "red": 0,
@@ -828,16 +923,16 @@
       },
       {
         "name": "WAT Fünfhaus Handball",
-        "games": 1,
+        "games": 2,
         "scheduled": 8,
-        "goals": 34,
-        "sevenMAttempts": 2,
-        "sevenMGoals": 2,
-        "twoMin": 2,
-        "yellow": 0,
+        "goals": 68,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 4,
+        "twoMin": 3,
+        "yellow": 1,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 1,
         "draws": 0
       }

@@ -4,6 +4,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=WHV+26%2F27&group=218882",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=WHV+26%2F27&group=218882",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94601&championship=WHV+26%2F27&group=218882",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94603&championship=WHV+26%2F27&group=218882",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94605&championship=WHV+26%2F27&group=218882",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=WHV+26%2F27&group=218882",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=WHV+26%2F27&group=218882",
@@ -12,7 +13,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218882",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218882"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
@@ -106,11 +107,17 @@
       "venueId": "18366",
       "home": "MGA Fivers",
       "away": "SG Post SV (ak) (a.K.)",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 41,
+        "away": 10
+      },
+      "halftime": {
+        "home": 20,
+        "away": 2
+      },
+      "reportId": "94603",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -406,7 +413,7 @@
     "group": {
       "name": "Gruppenstatistik",
       "games": 1,
-      "scheduled": 5,
+      "scheduled": 4,
       "goals": 52,
       "sevenMAttempts": 11,
       "sevenMGoals": 7,
@@ -452,7 +459,7 @@
       {
         "name": "MGA Fivers",
         "games": 0,
-        "scheduled": 3,
+        "scheduled": 2,
         "goals": 0,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,
@@ -467,7 +474,7 @@
       {
         "name": "SG Post SV (ak)",
         "games": 0,
-        "scheduled": 2,
+        "scheduled": 1,
         "goals": 0,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,

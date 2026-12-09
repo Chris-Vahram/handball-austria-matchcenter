@@ -5,9 +5,11 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=WHV+26%2F27&group=218876",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94624&championship=WHV+26%2F27&group=218876",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94626&championship=WHV+26%2F27&group=218876",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94629&championship=WHV+26%2F27&group=218876",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94632&championship=WHV+26%2F27&group=218876",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94636&championship=WHV+26%2F27&group=218876",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94638&championship=WHV+26%2F27&group=218876",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94641&championship=WHV+26%2F27&group=218876",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=WHV+26%2F27&group=218876",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=WHV+26%2F27&group=218876",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=WHV+26%2F27&group=218876",
@@ -15,35 +17,23 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218876",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218876"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "Post SV Wien",
-      "played": 1,
-      "won": 1,
+      "played": 2,
+      "won": 2,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 55,
-      "goalsAgainst": 42,
-      "goalDiff": 13,
-      "points": 2
+      "goalsFor": 120,
+      "goalsAgainst": 73,
+      "goalDiff": 47,
+      "points": 4
     },
     {
       "rank": 2,
-      "team": "SG Handball Wölfe Wien/WAT20",
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
-    },
-    {
-      "rank": 3,
       "team": "SG WAT Fünfhaus-Atzgersdorf",
       "played": 1,
       "won": 0,
@@ -52,6 +42,18 @@
       "goalsFor": 42,
       "goalsAgainst": 55,
       "goalDiff": -13,
+      "points": 0
+    },
+    {
+      "rank": 3,
+      "team": "SG Handball Wölfe Wien/WAT20",
+      "played": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1,
+      "goalsFor": 31,
+      "goalsAgainst": 65,
+      "goalDiff": -34,
       "points": 0
     }
   ],
@@ -175,11 +177,17 @@
       "venueId": "18372",
       "home": "concircle WEST WIEN /2ak (a.K.)",
       "away": "Post SV Wien",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 39,
+        "away": 45
+      },
+      "halftime": {
+        "home": 22,
+        "away": 22
+      },
+      "reportId": "94629",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -191,11 +199,17 @@
       "venueId": "18366",
       "home": "Post SV Wien",
       "away": "SG Handball Wölfe Wien/WAT20",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 65,
+        "away": 31
+      },
+      "halftime": {
+        "home": 29,
+        "away": 14
+      },
+      "reportId": "94641",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -376,7 +390,208 @@
     }
   ],
   "stats": {
-    "tore": [],
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Kolroser, Moritz",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 18,
+        "games": 1,
+        "attempts": null,
+        "perGame": 18
+      },
+      {
+        "rank": 2,
+        "name": "Richter, Severin",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 10,
+        "games": 1,
+        "attempts": null,
+        "perGame": 10
+      },
+      {
+        "rank": 3,
+        "name": "Geuder-Mayrhofer, Bastian",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 9,
+        "games": 1,
+        "attempts": null,
+        "perGame": 9
+      },
+      {
+        "rank": 4,
+        "name": "BRODALLA, Maximilian",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe Wien/WAT20",
+        "value": 8,
+        "games": 1,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 5,
+        "name": "Hielle, Matthias",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 8,
+        "games": 1,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 6,
+        "name": "SZERENYI, Marcell",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe Wien/WAT20",
+        "value": 6,
+        "games": 1,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 7,
+        "name": "DAJIC, Elliot",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe Wien/WAT20",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 8,
+        "name": "HLADIK, Benjamin",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe Wien/WAT20",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 9,
+        "name": "Tammaa, Ilias",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 10,
+        "name": "Fenzl, Luka",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 11,
+        "name": "Föger, Juri",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 12,
+        "name": "SCHMIDT, Florian",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe Wien/WAT20",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 13,
+        "name": "GAMPERL, Louis",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe Wien/WAT20",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 14,
+        "name": "Lang, Phileas",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 15,
+        "name": "Simbiane, Dominik",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 16,
+        "name": "Smole, Anton",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 17,
+        "name": "Bauer, Niko",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe Wien/WAT20",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 18,
+        "name": "MERDANOVIC, Filip",
+        "club": "Handball Wölfe Wien",
+        "team": "SG Handball Wölfe Wien/WAT20",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 19,
+        "name": "Milosavljevic, Lazar",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 20,
+        "name": "Ostertag, Adrian",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
     "7m": [],
     "zeitstrafen": [],
     "gelb": [],
@@ -385,16 +600,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 0,
-      "scheduled": 15,
-      "goals": 0,
+      "games": 1,
+      "scheduled": 14,
+      "goals": 96,
       "sevenMAttempts": 0,
       "sevenMGoals": 0,
       "twoMin": 0,
       "yellow": 0,
       "red": 0,
       "spectators": null,
-      "homeWins": 0,
+      "homeWins": 1,
       "awayWins": 0,
       "draws": 0
     },
@@ -402,7 +617,7 @@
       {
         "name": "concircle WEST WIEN /2ak",
         "games": 0,
-        "scheduled": 7,
+        "scheduled": 6,
         "goals": 0,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,
@@ -431,24 +646,24 @@
       },
       {
         "name": "Post SV Wien",
-        "games": 0,
-        "scheduled": 7,
-        "goals": 0,
+        "games": 1,
+        "scheduled": 6,
+        "goals": 65,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,
         "twoMin": 0,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 0,
         "draws": 0
       },
       {
         "name": "SG Handball Wölfe Wien/WAT20",
-        "games": 0,
+        "games": 1,
         "scheduled": 5,
-        "goals": 0,
+        "goals": 31,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,
         "twoMin": 0,

@@ -6,6 +6,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90601&championship=%C3%96HB+26%2F27&group=218589",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90605&championship=%C3%96HB+26%2F27&group=218589",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90606&championship=%C3%96HB+26%2F27&group=218589",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90612&championship=%C3%96HB+26%2F27&group=218589",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90615&championship=%C3%96HB+26%2F27&group=218589",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90616&championship=%C3%96HB+26%2F27&group=218589",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90618&championship=%C3%96HB+26%2F27&group=218589",
@@ -45,7 +46,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96HB+26%2F27&group=218589",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96HB+26%2F27&group=218589"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
@@ -75,14 +76,14 @@
     {
       "rank": 3,
       "team": "UHC Hollabrunn",
-      "played": 7,
-      "won": 5,
+      "played": 8,
+      "won": 6,
       "drawn": 0,
       "lost": 2,
-      "goalsFor": 180,
-      "goalsAgainst": 192,
-      "goalDiff": -12,
-      "points": 10
+      "goalsFor": 216,
+      "goalsAgainst": 226,
+      "goalDiff": -10,
+      "points": 12
     },
     {
       "rank": 4,
@@ -99,13 +100,13 @@
     {
       "rank": 5,
       "team": "SG TV Gleisdorf/HC Weiz",
-      "played": 7,
+      "played": 8,
       "won": 4,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 217,
-      "goalsAgainst": 207,
-      "goalDiff": 10,
+      "lost": 4,
+      "goalsFor": 251,
+      "goalsAgainst": 243,
+      "goalDiff": 8,
       "points": 8
     },
     {
@@ -949,11 +950,17 @@
       "venueId": "18469",
       "home": "UHC Hollabrunn",
       "away": "SG TV Gleisdorf/HC Weiz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 36,
+        "away": 34
+      },
+      "halftime": {
+        "home": 17,
+        "away": 16
+      },
+      "reportId": "90612",
+      "reportApproved": true,
       "note": null
     },
     {
@@ -1825,6 +1832,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "Wagner, Bright Laeticia",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 66,
+        "games": 8,
+        "attempts": null,
+        "perGame": 8.25
+      },
+      {
+        "rank": 2,
         "name": "Grauer, Juliane",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -1834,7 +1851,7 @@
         "perGame": 9.29
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "KÜFFER, Karoline",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1842,16 +1859,6 @@
         "games": 7,
         "attempts": null,
         "perGame": 7.71
-      },
-      {
-        "rank": 3,
-        "name": "Wagner, Bright Laeticia",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 53,
-        "games": 7,
-        "attempts": null,
-        "perGame": 7.57
       },
       {
         "rank": 4,
@@ -1885,16 +1892,6 @@
       },
       {
         "rank": 7,
-        "name": "BECK, Anna",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 46,
-        "games": 7,
-        "attempts": null,
-        "perGame": 6.57
-      },
-      {
-        "rank": 8,
         "name": "PRAGER, Magdalena",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -1904,7 +1901,37 @@
         "perGame": 6.57
       },
       {
+        "rank": 8,
+        "name": "Winter, Viktoria",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 46,
+        "games": 7,
+        "attempts": null,
+        "perGame": 6.57
+      },
+      {
         "rank": 9,
+        "name": "BECK, Anna",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 46,
+        "games": 8,
+        "attempts": null,
+        "perGame": 5.75
+      },
+      {
+        "rank": 10,
+        "name": "RINGELHAHN, Emma",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 46,
+        "games": 8,
+        "attempts": null,
+        "perGame": 5.75
+      },
+      {
+        "rank": 11,
         "name": "WERNERT, Rita",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1914,7 +1941,7 @@
         "perGame": 6
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "AUGUSTIN, Viktoria",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1924,7 +1951,7 @@
         "perGame": 6.83
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "Dechant, Maja",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -1934,7 +1961,7 @@
         "perGame": 5.86
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "MAUSZ, Lola",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -1944,17 +1971,7 @@
         "perGame": 5.71
       },
       {
-        "rank": 13,
-        "name": "RINGELHAHN, Emma",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 40,
-        "games": 7,
-        "attempts": null,
-        "perGame": 5.71
-      },
-      {
-        "rank": 14,
+        "rank": 15,
         "name": "GRASSL, Amy Sophie",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1962,16 +1979,6 @@
         "games": 6,
         "attempts": null,
         "perGame": 6.5
-      },
-      {
-        "rank": 15,
-        "name": "Winter, Viktoria",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 38,
-        "games": 6,
-        "attempts": null,
-        "perGame": 6.33
       },
       {
         "rank": 16,
@@ -1985,6 +1992,16 @@
       },
       {
         "rank": 17,
+        "name": "DANNER, Caroline",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 32,
+        "games": 8,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 18,
         "name": "MORITZ, Anna",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1994,7 +2011,7 @@
         "perGame": 4.43
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "ROZENFELDE, Annija",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2004,7 +2021,7 @@
         "perGame": 4.43
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "SEITINGER, Mia",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -2014,7 +2031,7 @@
         "perGame": 4
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "WEBER, Daniela",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2024,7 +2041,7 @@
         "perGame": 4
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "Westland, Antonia",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2034,7 +2051,7 @@
         "perGame": 4
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "BRUNNER, Nela",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2044,7 +2061,7 @@
         "perGame": 5.2
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "KOBINGER, Sonja",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2054,7 +2071,17 @@
         "perGame": 3.71
       },
       {
-        "rank": 24,
+        "rank": 25,
+        "name": "CHWOJKA, Carina",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 24,
+        "games": 6,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 26,
         "name": "BINDER, Melanie",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -2064,7 +2091,7 @@
         "perGame": 3.43
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "TRUTSCHNIG, Alexandra",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2074,7 +2101,17 @@
         "perGame": 3.43
       },
       {
-        "rank": 26,
+        "rank": 28,
+        "name": "Schloffer, Zoe Marie",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 24,
+        "games": 8,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 29,
         "name": "Juhasz, Fanni",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2084,17 +2121,7 @@
         "perGame": 3.83
       },
       {
-        "rank": 27,
-        "name": "DANNER, Caroline",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 23,
-        "games": 7,
-        "attempts": null,
-        "perGame": 3.29
-      },
-      {
-        "rank": 28,
+        "rank": 30,
         "name": "GLIBUSIC, Andela",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2104,7 +2131,7 @@
         "perGame": 3.29
       },
       {
-        "rank": 29,
+        "rank": 31,
         "name": "AL-KHAFFAF, Myriam",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2114,7 +2141,7 @@
         "perGame": 4.4
       },
       {
-        "rank": 30,
+        "rank": 32,
         "name": "MAK, Sofia",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2124,7 +2151,17 @@
         "perGame": 3.33
       },
       {
-        "rank": 31,
+        "rank": 33,
+        "name": "MILIC, Lea",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 20,
+        "games": 8,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 34,
         "name": "Levchenko, Yevheniia",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2134,7 +2171,7 @@
         "perGame": 4.75
       },
       {
-        "rank": 32,
+        "rank": 35,
         "name": "Popp, Fiona",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2144,7 +2181,7 @@
         "perGame": 3.8
       },
       {
-        "rank": 33,
+        "rank": 36,
         "name": "Stadler, Lisa",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2154,7 +2191,7 @@
         "perGame": 3.17
       },
       {
-        "rank": 34,
+        "rank": 37,
         "name": "DRAGANIĆ, Kristina",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -2164,7 +2201,7 @@
         "perGame": 2.71
       },
       {
-        "rank": 35,
+        "rank": 38,
         "name": "STEYRER, Mirijam",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2174,7 +2211,7 @@
         "perGame": 2.71
       },
       {
-        "rank": 36,
+        "rank": 39,
         "name": "BREIT, Maili",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2184,17 +2221,17 @@
         "perGame": 3
       },
       {
-        "rank": 37,
-        "name": "Schloffer, Zoe Marie",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
+        "rank": 40,
+        "name": "RINGELHAHN, Felicia",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
         "value": 18,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 2.57
+        "perGame": 2.25
       },
       {
-        "rank": 38,
+        "rank": 41,
         "name": "MOSER, Sophie",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -2204,17 +2241,7 @@
         "perGame": 4.25
       },
       {
-        "rank": 39,
-        "name": "CHWOJKA, Carina",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 17,
-        "games": 5,
-        "attempts": null,
-        "perGame": 3.4
-      },
-      {
-        "rank": 40,
+        "rank": 42,
         "name": "GRIESSLER, Laura",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2224,17 +2251,7 @@
         "perGame": 2.83
       },
       {
-        "rank": 41,
-        "name": "MILIC, Lea",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 17,
-        "games": 7,
-        "attempts": null,
-        "perGame": 2.43
-      },
-      {
-        "rank": 42,
+        "rank": 43,
         "name": "NENADIC, Ariana",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2244,7 +2261,7 @@
         "perGame": 2.43
       },
       {
-        "rank": 43,
+        "rank": 44,
         "name": "Pandza, Karla",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2254,7 +2271,7 @@
         "perGame": 2.43
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "KLJUCANIN, Amina",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2264,20 +2281,10 @@
         "perGame": 2.67
       },
       {
-        "rank": 45,
+        "rank": 46,
         "name": "ERTL, Anja",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
-        "value": 16,
-        "games": 7,
-        "attempts": null,
-        "perGame": 2.29
-      },
-      {
-        "rank": 46,
-        "name": "RINGELHAHN, Felicia",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
         "value": 16,
         "games": 7,
         "attempts": null,
@@ -2315,6 +2322,16 @@
       },
       {
         "rank": 50,
+        "name": "SCHINDL, Kerstin",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 14,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 51,
         "name": "KOBER, Barbara",
         "club": "HC Weiz",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2324,7 +2341,7 @@
         "perGame": 2
       },
       {
-        "rank": 51,
+        "rank": 52,
         "name": "POPIC, Julia",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2334,7 +2351,17 @@
         "perGame": 2
       },
       {
-        "rank": 52,
+        "rank": 53,
+        "name": "HAUSER, Hanna",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 14,
+        "games": 8,
+        "attempts": null,
+        "perGame": 1.75
+      },
+      {
+        "rank": 54,
         "name": "REITH, Katharina",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2344,7 +2371,7 @@
         "perGame": 2.17
       },
       {
-        "rank": 53,
+        "rank": 55,
         "name": "ARZTMANN, Nina",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2354,7 +2381,7 @@
         "perGame": 1.86
       },
       {
-        "rank": 54,
+        "rank": 56,
         "name": "CEGAR, Anastasia",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2364,7 +2391,7 @@
         "perGame": 1.86
       },
       {
-        "rank": 55,
+        "rank": 57,
         "name": "Paul, Rebecca",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2374,7 +2401,7 @@
         "perGame": 1.86
       },
       {
-        "rank": 56,
+        "rank": 58,
         "name": "SIEGL, Paula",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -2384,7 +2411,7 @@
         "perGame": 1.86
       },
       {
-        "rank": 57,
+        "rank": 59,
         "name": "Zoppel, Hannah",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2394,7 +2421,7 @@
         "perGame": 1.86
       },
       {
-        "rank": 58,
+        "rank": 60,
         "name": "BÖHM, Pia",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2404,7 +2431,7 @@
         "perGame": 2.4
       },
       {
-        "rank": 59,
+        "rank": 61,
         "name": "LOZO, Leonie",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2414,7 +2441,7 @@
         "perGame": 2
       },
       {
-        "rank": 60,
+        "rank": 62,
         "name": "WILDHACK, Nina",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2424,7 +2451,7 @@
         "perGame": 2
       },
       {
-        "rank": 61,
+        "rank": 63,
         "name": "Götze, Laura",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2434,17 +2461,27 @@
         "perGame": 1.71
       },
       {
-        "rank": 62,
+        "rank": 64,
         "name": "SCHNEIDER, Laurena",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
         "value": 12,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 1.71
+        "perGame": 1.5
       },
       {
-        "rank": 63,
+        "rank": 65,
+        "name": "Wostal, Johanna",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 12,
+        "games": 8,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 66,
         "name": "BRUNNER, Julia Elisabeth",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2454,7 +2491,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 64,
+        "rank": 67,
         "name": "WALKA, Hannah",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2464,7 +2501,7 @@
         "perGame": 2.2
       },
       {
-        "rank": 65,
+        "rank": 68,
         "name": "GANYOVICSOVA, Miriam",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -2474,17 +2511,7 @@
         "perGame": 1.57
       },
       {
-        "rank": 66,
-        "name": "HAUSER, Hanna",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 11,
-        "games": 7,
-        "attempts": null,
-        "perGame": 1.57
-      },
-      {
-        "rank": 67,
+        "rank": 69,
         "name": "KASCHNIG, Konstanze",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2494,7 +2521,7 @@
         "perGame": 1.57
       },
       {
-        "rank": 68,
+        "rank": 70,
         "name": "MÜLLER, Lea",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -2504,7 +2531,7 @@
         "perGame": 1.57
       },
       {
-        "rank": 69,
+        "rank": 71,
         "name": "MÜLLER, Rosa",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -2514,7 +2541,7 @@
         "perGame": 1.57
       },
       {
-        "rank": 70,
+        "rank": 72,
         "name": "PILLWAX, Hannah",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2524,7 +2551,7 @@
         "perGame": 1.57
       },
       {
-        "rank": 71,
+        "rank": 73,
         "name": "Spescha, Hannah",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2534,17 +2561,7 @@
         "perGame": 1.57
       },
       {
-        "rank": 72,
-        "name": "Wostal, Johanna",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 11,
-        "games": 7,
-        "attempts": null,
-        "perGame": 1.57
-      },
-      {
-        "rank": 73,
+        "rank": 74,
         "name": "GRÜNSTEIDL, Kathrin",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -2554,7 +2571,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 74,
+        "rank": 75,
         "name": "ROSSMANN, Hannah",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2564,7 +2581,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 75,
+        "rank": 76,
         "name": "RITTER, Judith",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2574,7 +2591,7 @@
         "perGame": 1.43
       },
       {
-        "rank": 76,
+        "rank": 77,
         "name": "SCHWEIGHOFER, Franziska",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2584,7 +2601,7 @@
         "perGame": 1.43
       },
       {
-        "rank": 77,
+        "rank": 78,
         "name": "Wolf, Anna Sophie",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2594,7 +2611,7 @@
         "perGame": 1.43
       },
       {
-        "rank": 78,
+        "rank": 79,
         "name": "FITZINGER, Petra",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2604,7 +2621,7 @@
         "perGame": 3
       },
       {
-        "rank": 79,
+        "rank": 80,
         "name": "MIESBICHLER, Ines",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2614,7 +2631,7 @@
         "perGame": 3
       },
       {
-        "rank": 80,
+        "rank": 81,
         "name": "HAJNAL, Nika",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2624,7 +2641,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 81,
+        "rank": 82,
         "name": "Pandza, Danijela",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2634,7 +2651,17 @@
         "perGame": 2.25
       },
       {
-        "rank": 82,
+        "rank": 83,
+        "name": "FAHRNER, Katharina",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 9,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.8
+      },
+      {
+        "rank": 84,
         "name": "HELMER, Anna",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -2644,7 +2671,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 83,
+        "rank": 85,
         "name": "ZENK, Theresa",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2654,7 +2681,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 84,
+        "rank": 86,
         "name": "Ivany, Lena",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2664,7 +2691,7 @@
         "perGame": 1.29
       },
       {
-        "rank": 85,
+        "rank": 87,
         "name": "KAIMBERGER, Elina Sophie",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2674,7 +2701,7 @@
         "perGame": 1.29
       },
       {
-        "rank": 86,
+        "rank": 88,
         "name": "KUSTURA, Stefani",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2684,7 +2711,7 @@
         "perGame": 1.29
       },
       {
-        "rank": 87,
+        "rank": 89,
         "name": "Sieber, Alyssa",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2694,7 +2721,7 @@
         "perGame": 1.29
       },
       {
-        "rank": 88,
+        "rank": 90,
         "name": "DJUKIC, Lea",
         "club": "HC Weiz",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2704,17 +2731,7 @@
         "perGame": 2
       },
       {
-        "rank": 89,
-        "name": "FAHRNER, Katharina",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 8,
-        "games": 4,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 90,
+        "rank": 91,
         "name": "Klu, Chanel Audrey",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2724,7 +2741,7 @@
         "perGame": 2
       },
       {
-        "rank": 91,
+        "rank": 92,
         "name": "Petrovic, Leonie",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2734,20 +2751,10 @@
         "perGame": 2
       },
       {
-        "rank": 92,
+        "rank": 93,
         "name": "ALKIC, Ajla",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
-        "value": 8,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.6
-      },
-      {
-        "rank": 93,
-        "name": "SCHINDL, Kerstin",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
         "value": 8,
         "games": 5,
         "attempts": null,
@@ -2785,6 +2792,16 @@
       },
       {
         "rank": 97,
+        "name": "Windisch, Emma Kristin",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 8,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.14
+      },
+      {
+        "rank": 98,
         "name": "KRAFT, Vanessa",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2794,7 +2811,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 98,
+        "rank": 99,
         "name": "STURZ, Anna Maria",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2802,16 +2819,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 1.4
-      },
-      {
-        "rank": 99,
-        "name": "Windisch, Emma Kristin",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 7,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.17
       },
       {
         "rank": 100,
@@ -2837,6 +2844,16 @@
       },
       {
         "rank": 2,
+        "name": "RINGELHAHN, Emma",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 22,
+        "games": null,
+        "attempts": 33,
+        "perGame": 2.75
+      },
+      {
+        "rank": 3,
         "name": "WERNERT, Rita",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -2846,7 +2863,17 @@
         "perGame": 3
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "name": "Wagner, Bright Laeticia",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 20,
+        "games": null,
+        "attempts": 25,
+        "perGame": 2.5
+      },
+      {
+        "rank": 5,
         "name": "KLEPATSCH, Verena",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2856,17 +2883,7 @@
         "perGame": 3.17
       },
       {
-        "rank": 4,
-        "name": "RINGELHAHN, Emma",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 18,
-        "games": null,
-        "attempts": 26,
-        "perGame": 2.57
-      },
-      {
-        "rank": 5,
+        "rank": 6,
         "name": "KÜFFER, Karoline",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2876,7 +2893,7 @@
         "perGame": 2.43
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "LOVRINOVIC, Christina",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -2886,7 +2903,7 @@
         "perGame": 1.86
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "GRASSL, Amy Sophie",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2894,16 +2911,6 @@
         "games": null,
         "attempts": 14,
         "perGame": 2
-      },
-      {
-        "rank": 8,
-        "name": "Wagner, Bright Laeticia",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 12,
-        "games": null,
-        "attempts": 17,
-        "perGame": 1.71
       },
       {
         "rank": 9,
@@ -2933,7 +2940,7 @@
         "value": 8,
         "games": null,
         "attempts": 12,
-        "perGame": 1.14
+        "perGame": 1
       },
       {
         "rank": 12,
@@ -3329,16 +3336,26 @@
       },
       {
         "rank": 8,
-        "name": "Wagner, Bright Laeticia",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 6,
-        "games": 7,
+        "name": "HAUSER, Hanna",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 0.85714
+        "perGame": 0.875
       },
       {
         "rank": 9,
+        "name": "Wagner, Bright Laeticia",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 7,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.875
+      },
+      {
+        "rank": 10,
         "name": "JURIC, Veronika",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -3348,7 +3365,7 @@
         "perGame": 0.83333
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "ALKIC, Ajla",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -3356,16 +3373,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.8
-      },
-      {
-        "rank": 11,
-        "name": "FAHRNER, Katharina",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
       },
       {
         "rank": 12,
@@ -3399,16 +3406,6 @@
       },
       {
         "rank": 15,
-        "name": "HAUSER, Hanna",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 5,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.71429
-      },
-      {
-        "rank": 16,
         "name": "KAIMBERGER, Elina Sophie",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -3418,7 +3415,7 @@
         "perGame": 0.71429
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "NENADIC, Ariana",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -3428,7 +3425,7 @@
         "perGame": 0.71429
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "PILLWAX, Hannah",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3438,7 +3435,7 @@
         "perGame": 0.71429
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "AUGUSTIN, Viktoria",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -3448,7 +3445,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "KATIC, Marija",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -3458,10 +3455,20 @@
         "perGame": 0.66667
       },
       {
-        "rank": 21,
+        "rank": 20,
         "name": "BRUNNER, Nela",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 21,
+        "name": "FAHRNER, Katharina",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
         "value": 3,
         "games": 5,
         "attempts": null,
@@ -3619,16 +3626,6 @@
       },
       {
         "rank": 37,
-        "name": "Wostal, Johanna",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 3,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.42857
-      },
-      {
-        "rank": 38,
         "name": "KUMPITSCH, Clara",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -3638,7 +3635,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 39,
+        "rank": 38,
         "name": "STURZ, Anna Maria",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3646,6 +3643,16 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.4
+      },
+      {
+        "rank": 39,
+        "name": "Wostal, Johanna",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 3,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.375
       },
       {
         "rank": 40,
@@ -3739,16 +3746,6 @@
       },
       {
         "rank": 49,
-        "name": "SEIDLER, Magdalena",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 50,
         "name": "SRAMEK, Victoria",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -3758,7 +3755,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 51,
+        "rank": 50,
         "name": "Brocic, Stella",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -3768,7 +3765,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 52,
+        "rank": 51,
         "name": "CERU, Amelie",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3778,7 +3775,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 53,
+        "rank": 52,
         "name": "Cil, Ecrin",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -3788,7 +3785,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 54,
+        "rank": 53,
         "name": "MARTL, Sandra",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -3798,7 +3795,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 55,
+        "rank": 54,
         "name": "MIESBICHLER, Ines",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3808,7 +3805,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 56,
+        "rank": 55,
         "name": "PRÜTZ, Judith",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -3818,7 +3815,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 57,
+        "rank": 56,
         "name": "SCHMID, Nika",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -3828,7 +3825,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 58,
+        "rank": 57,
         "name": "WOTTAWA, Raphaela",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -3838,17 +3835,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 59,
-        "name": "BECK, Anna",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 2,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.28571
-      },
-      {
-        "rank": 60,
+        "rank": 58,
         "name": "Dechant, Maja",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -3858,10 +3845,30 @@
         "perGame": 0.28571
       },
       {
-        "rank": 61,
+        "rank": 59,
+        "name": "Dornhofer, Magdalena",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 60,
         "name": "ERTL, Anja",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 61,
+        "name": "FÜHRER, Anna",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
         "value": 2,
         "games": 7,
         "attempts": null,
@@ -3919,16 +3926,6 @@
       },
       {
         "rank": 67,
-        "name": "MILIC, Lea",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 2,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.28571
-      },
-      {
-        "rank": 68,
         "name": "MORITZ, Anna",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -3938,7 +3935,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 69,
+        "rank": 68,
         "name": "MÜLLER, Lea",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -3948,7 +3945,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 70,
+        "rank": 69,
         "name": "PRAGER, Magdalena",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -3958,27 +3955,17 @@
         "perGame": 0.28571
       },
       {
+        "rank": 70,
+        "name": "SEIDLER, Magdalena",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
         "rank": 71,
-        "name": "RINGELHAHN, Felicia",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 2,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.28571
-      },
-      {
-        "rank": 72,
-        "name": "RINGELHAHN, Lilith",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 2,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.28571
-      },
-      {
-        "rank": 73,
         "name": "Sieber, Alyssa",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -3988,7 +3975,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 74,
+        "rank": 72,
         "name": "WEBER, Daniela",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -3998,7 +3985,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 75,
+        "rank": 73,
         "name": "Westland, Antonia",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -4008,7 +3995,57 @@
         "perGame": 0.28571
       },
       {
+        "rank": 74,
+        "name": "BECK, Anna",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 2,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 75,
+        "name": "MILIC, Lea",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 2,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
         "rank": 76,
+        "name": "RINGELHAHN, Felicia",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 2,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 77,
+        "name": "RINGELHAHN, Lilith",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 2,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 78,
+        "name": "Schloffer, Zoe Marie",
+        "club": "HC Weiz",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 2,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 79,
         "name": "Daden, Mathilde",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -4018,7 +4055,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 77,
+        "rank": 80,
         "name": "GRÜNSTEIDL, Kathrin",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -4028,7 +4065,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 78,
+        "rank": 81,
         "name": "Levchenko, Yevheniia",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -4038,7 +4075,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 79,
+        "rank": 82,
         "name": "ZEBA, Katharina",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -4048,7 +4085,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 80,
+        "rank": 83,
         "name": "AL-KHAFFAF, Myriam",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -4058,7 +4095,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 81,
+        "rank": 84,
         "name": "FAHRNER, Philippa E. M.",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -4068,7 +4105,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 82,
+        "rank": 85,
         "name": "LATTACHER, Zoe - Valentina",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -4078,7 +4115,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 83,
+        "rank": 86,
         "name": "Popp, Fiona",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -4088,17 +4125,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 84,
-        "name": "SCHINDL, Kerstin",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 85,
+        "rank": 87,
         "name": "WALKA, Hannah",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -4108,7 +4135,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 86,
+        "rank": 88,
         "name": "WINTER, Pia",
         "club": "HC Weiz",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -4118,30 +4145,10 @@
         "perGame": 0.2
       },
       {
-        "rank": 87,
+        "rank": 89,
         "name": "BREIT, Maili",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 88,
-        "name": "Dornhofer, Magdalena",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 89,
-        "name": "FÜHRER, Anna",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -4169,9 +4176,9 @@
       },
       {
         "rank": 92,
-        "name": "VOITH, Hanna",
-        "club": "UHC Graz",
-        "team": "UHC Graz",
+        "name": "SCHINDL, Kerstin",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -4179,9 +4186,9 @@
       },
       {
         "rank": 93,
-        "name": "Winter, Viktoria",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
+        "name": "VOITH, Hanna",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -4219,16 +4226,6 @@
       },
       {
         "rank": 97,
-        "name": "DANNER, Caroline",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14286
-      },
-      {
-        "rank": 98,
         "name": "DOSTANIC, Nina",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -4238,7 +4235,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 99,
+        "rank": 98,
         "name": "Götze, Laura",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -4248,10 +4245,20 @@
         "perGame": 0.14286
       },
       {
-        "rank": 100,
+        "rank": 99,
         "name": "Ivany, Lena",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 100,
+        "name": "KUSTURA, Stefani",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 1,
         "games": 7,
         "attempts": null,
@@ -4325,9 +4332,9 @@
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
         "value": 1,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 0.14286
+        "perGame": 0.125
       }
     ],
     "rot": [
@@ -4366,16 +4373,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 35,
+      "games": 36,
       "scheduled": 90,
-      "goals": 2056,
-      "sevenMAttempts": 356,
-      "sevenMGoals": 255,
-      "twoMin": 249,
+      "goals": 2126,
+      "sevenMAttempts": 371,
+      "sevenMGoals": 267,
+      "twoMin": 255,
       "yellow": 15,
       "red": 3,
       "spectators": null,
-      "homeWins": 20,
+      "homeWins": 21,
       "awayWins": 14,
       "draws": 1
     },
@@ -4427,12 +4434,12 @@
       },
       {
         "name": "SG TV Gleisdorf/HC Weiz",
-        "games": 7,
+        "games": 8,
         "scheduled": 18,
-        "goals": 217,
-        "sevenMAttempts": 29,
-        "sevenMGoals": 20,
-        "twoMin": 26,
+        "goals": 251,
+        "sevenMAttempts": 37,
+        "sevenMGoals": 28,
+        "twoMin": 30,
         "yellow": 1,
         "red": 1,
         "spectators": null,
@@ -4502,16 +4509,16 @@
       },
       {
         "name": "UHC Hollabrunn",
-        "games": 7,
+        "games": 8,
         "scheduled": 18,
-        "goals": 180,
-        "sevenMAttempts": 29,
-        "sevenMGoals": 21,
-        "twoMin": 20,
+        "goals": 216,
+        "sevenMAttempts": 36,
+        "sevenMGoals": 25,
+        "twoMin": 22,
         "yellow": 2,
         "red": 0,
         "spectators": null,
-        "homeWins": 3,
+        "homeWins": 4,
         "awayWins": 2,
         "draws": 0
       },

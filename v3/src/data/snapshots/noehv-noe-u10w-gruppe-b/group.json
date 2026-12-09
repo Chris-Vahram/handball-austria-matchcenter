@@ -6,9 +6,11 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91413&championship=N%C3%96HV+26%2F27&group=219011",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91414&championship=N%C3%96HV+26%2F27&group=219011",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91415&championship=N%C3%96HV+26%2F27&group=219011",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91416&championship=N%C3%96HV+26%2F27&group=219011",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91418&championship=N%C3%96HV+26%2F27&group=219011",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91419&championship=N%C3%96HV+26%2F27&group=219011",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91420&championship=N%C3%96HV+26%2F27&group=219011",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91421&championship=N%C3%96HV+26%2F27&group=219011",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91423&championship=N%C3%96HV+26%2F27&group=219011",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91424&championship=N%C3%96HV+26%2F27&group=219011",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=N%C3%96HV+26%2F27&group=219011",
@@ -18,31 +20,31 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=219011",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=219011"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "UHC Tulln",
-      "played": 3,
-      "won": 2,
+      "played": 4,
+      "won": 3,
       "drawn": 1,
       "lost": 0,
-      "goalsFor": 71,
-      "goalsAgainst": 38,
-      "goalDiff": 33,
-      "points": 5
+      "goalsFor": 96,
+      "goalsAgainst": 56,
+      "goalDiff": 40,
+      "points": 7
     },
     {
       "rank": 2,
       "team": "Union Korneuburg Damen",
-      "played": 3,
+      "played": 4,
       "won": 1,
       "drawn": 1,
-      "lost": 1,
-      "goalsFor": 46,
-      "goalsAgainst": 53,
-      "goalDiff": -7,
+      "lost": 2,
+      "goalsFor": 64,
+      "goalsAgainst": 78,
+      "goalDiff": -14,
       "points": 3
     },
     {
@@ -260,11 +262,17 @@
       "venueId": "19648",
       "home": "UHC Tulln",
       "away": "Union Korneuburg Damen",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 25,
+        "away": 18
+      },
+      "halftime": {
+        "home": 11,
+        "away": 6
+      },
+      "reportId": "91421",
+      "reportApproved": true,
       "note": null
     },
     {
@@ -276,11 +284,17 @@
       "venueId": "18471",
       "home": "Union Korneuburg Damen",
       "away": "GKL Krems - Langenlois 2 (a.K.)",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 29,
+        "away": 18
+      },
+      "halftime": {
+        "home": 15,
+        "away": 7
+      },
+      "reportId": "91416",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -307,23 +321,33 @@
         "name": "MLAKIC, Matea",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln",
-        "value": 43,
-        "games": 5,
+        "value": 49,
+        "games": 6,
         "attempts": null,
-        "perGame": 8.6
+        "perGame": 8.17
       },
       {
         "rank": 2,
         "name": "NEUBAUER, Emilia",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln",
-        "value": 37,
-        "games": 5,
+        "value": 42,
+        "games": 6,
         "attempts": null,
-        "perGame": 7.4
+        "perGame": 7
       },
       {
         "rank": 3,
+        "name": "ZALAC, Viola",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 31,
+        "games": 4,
+        "attempts": null,
+        "perGame": 7.75
+      },
+      {
+        "rank": 4,
         "name": "KEPLINGER, Julia",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -333,17 +357,37 @@
         "perGame": 4.6
       },
       {
-        "rank": 4,
-        "name": "ZALAC, Viola",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 18,
-        "games": 3,
+        "rank": 5,
+        "name": "EICHBERGER, Lea Sophie",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln",
+        "value": 19,
+        "games": 6,
         "attempts": null,
-        "perGame": 6
+        "perGame": 3.17
       },
       {
-        "rank": 5,
+        "rank": 6,
+        "name": "HOLECZ, Nike",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln",
+        "value": 17,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4.25
+      },
+      {
+        "rank": 7,
+        "name": "PINTER, Luisa",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 16,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.2
+      },
+      {
+        "rank": 8,
         "name": "BONELLI, Sophia",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -353,17 +397,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 6,
-        "name": "EICHBERGER, Lea Sophie",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln",
-        "value": 14,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.8
-      },
-      {
-        "rank": 7,
+        "rank": 9,
         "name": "HOFBAUER, Magdalena",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -373,27 +407,17 @@
         "perGame": 3.25
       },
       {
-        "rank": 8,
-        "name": "PINTER, Luisa",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 13,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.25
-      },
-      {
-        "rank": 9,
-        "name": "HOLECZ, Nike",
+        "rank": 10,
+        "name": "PRASCHINGER, Laura",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln",
         "value": 11,
-        "games": 3,
+        "games": 6,
         "attempts": null,
-        "perGame": 3.67
+        "perGame": 1.83
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "REINTHALER, Rosalie",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -403,7 +427,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "KIENBÖCK, Linnea",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -413,17 +437,17 @@
         "perGame": 3
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "FEIERTAG, Alexandra",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
-        "value": 8,
-        "games": 4,
+        "value": 9,
+        "games": 5,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.8
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "WENGER, Valentina",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -433,24 +457,14 @@
         "perGame": 2
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "LIEBL, Emma",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln",
         "value": 8,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 1.6
-      },
-      {
-        "rank": 15,
-        "name": "PRASCHINGER, Laura",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln",
-        "value": 8,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.6
+        "perGame": 1.33
       },
       {
         "rank": 16,
@@ -574,6 +588,16 @@
       },
       {
         "rank": 28,
+        "name": "HAMIDOVIC, Alina",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 29,
         "name": "MAYERHOFER, Lara",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois 2",
@@ -583,20 +607,10 @@
         "perGame": 0.5
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "SPRINGBORN, Lisa",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois 2",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 30,
-        "name": "ZAKRYNYCHNA, Sofiia",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
         "value": 2,
         "games": 4,
         "attempts": null,
@@ -614,26 +628,16 @@
       },
       {
         "rank": 32,
-        "name": "HAMIDOVIC, Alina",
+        "name": "ZAKRYNYCHNA, Sofiia",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
-        "value": 1,
-        "games": 3,
+        "value": 2,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.33
+        "perGame": 0.4
       },
       {
         "rank": 33,
-        "name": "FISCHER, Mara",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 34,
         "name": "HANKE, Anna",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois 2",
@@ -643,7 +647,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 35,
+        "rank": 34,
         "name": "HARTMANN, Pia",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois 2",
@@ -653,7 +657,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 36,
+        "rank": 35,
         "name": "MATIC, Teja",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -661,6 +665,16 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 36,
+        "name": "FISCHER, Mara",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       },
       {
         "rank": 37,
@@ -756,6 +770,16 @@
       },
       {
         "rank": 9,
+        "name": "ZALAC, Viola",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.25
+      },
+      {
+        "rank": 10,
         "name": "BONELLI, Sophia",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -772,9 +796,9 @@
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln",
         "value": 4,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.8
+        "perGame": 0.66667
       },
       {
         "rank": 2,
@@ -782,22 +806,12 @@
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln",
         "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 3,
-        "name": "HOLECZ, Nike",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln",
-        "value": 1,
-        "games": 3,
+        "games": 6,
         "attempts": null,
         "perGame": 0.33333
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "KIENBÖCK, Linnea",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -807,7 +821,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "BONELLI, Gloria",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -817,10 +831,20 @@
         "perGame": 0.25
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "HOFBAUER, Magdalena",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 6,
+        "name": "HOLECZ, Nike",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -864,9 +888,19 @@
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
+      },
+      {
+        "rank": 2,
+        "name": "PRASCHINGER, Laura",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       }
     ],
     "rot": []
@@ -874,16 +908,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 9,
-      "scheduled": 12,
-      "goals": 300,
-      "sevenMAttempts": 27,
-      "sevenMGoals": 12,
+      "games": 10,
+      "scheduled": 11,
+      "goals": 343,
+      "sevenMAttempts": 29,
+      "sevenMGoals": 13,
       "twoMin": 13,
-      "yellow": 1,
+      "yellow": 2,
       "red": 0,
       "spectators": null,
-      "homeWins": 3,
+      "homeWins": 4,
       "awayWins": 5,
       "draws": 1
     },
@@ -891,7 +925,7 @@
       {
         "name": "GKL Krems - Langenlois 2",
         "games": 4,
-        "scheduled": 6,
+        "scheduled": 5,
         "goals": 26,
         "sevenMAttempts": 6,
         "sevenMGoals": 2,
@@ -920,26 +954,26 @@
       },
       {
         "name": "UHC Tulln",
-        "games": 5,
+        "games": 6,
         "scheduled": 6,
-        "goals": 133,
+        "goals": 158,
         "sevenMAttempts": 1,
         "sevenMGoals": 0,
         "twoMin": 7,
-        "yellow": 1,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
-        "homeWins": 2,
+        "homeWins": 3,
         "awayWins": 2,
         "draws": 1
       },
       {
         "name": "Union Korneuburg Damen",
-        "games": 4,
-        "scheduled": 6,
-        "goals": 77,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 4,
+        "games": 5,
+        "scheduled": 5,
+        "goals": 95,
+        "sevenMAttempts": 10,
+        "sevenMGoals": 5,
         "twoMin": 2,
         "yellow": 0,
         "red": 0,

@@ -8,7 +8,9 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92091&championship=N%C3%96HV+26%2F27&group=218695",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92098&championship=N%C3%96HV+26%2F27&group=218695",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92101&championship=N%C3%96HV+26%2F27&group=218695",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92103&championship=N%C3%96HV+26%2F27&group=218695",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92107&championship=N%C3%96HV+26%2F27&group=218695",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92108&championship=N%C3%96HV+26%2F27&group=218695",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92109&championship=N%C3%96HV+26%2F27&group=218695",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92112&championship=N%C3%96HV+26%2F27&group=218695",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92115&championship=N%C3%96HV+26%2F27&group=218695",
@@ -22,7 +24,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218695",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218695"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
@@ -39,6 +41,18 @@
     },
     {
       "rank": 2,
+      "team": "Hypo NÖ",
+      "played": 3,
+      "won": 3,
+      "drawn": 0,
+      "lost": 0,
+      "goalsFor": 109,
+      "goalsAgainst": 40,
+      "goalDiff": 69,
+      "points": 6
+    },
+    {
+      "rank": 3,
       "team": "SG Stockerau-Hollabrunn",
       "played": 4,
       "won": 3,
@@ -50,51 +64,39 @@
       "points": 6
     },
     {
-      "rank": 3,
-      "team": "Hypo NÖ",
-      "played": 2,
-      "won": 2,
-      "drawn": 0,
-      "lost": 0,
-      "goalsFor": 67,
-      "goalsAgainst": 17,
-      "goalDiff": 50,
-      "points": 4
-    },
-    {
       "rank": 4,
-      "team": "Union Korneuburg Damen",
-      "played": 4,
+      "team": "roomz JAGS WVB",
+      "played": 5,
       "won": 2,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 87,
-      "goalsAgainst": 107,
-      "goalDiff": -20,
+      "lost": 3,
+      "goalsFor": 150,
+      "goalsAgainst": 160,
+      "goalDiff": -10,
       "points": 4
     },
     {
       "rank": 5,
-      "team": "UHC Raiffeisenbank Gänserndorf",
-      "played": 3,
-      "won": 1,
+      "team": "Union Korneuburg Damen",
+      "played": 5,
+      "won": 2,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 68,
-      "goalsAgainst": 75,
-      "goalDiff": -7,
-      "points": 2
+      "lost": 3,
+      "goalsFor": 110,
+      "goalsAgainst": 149,
+      "goalDiff": -39,
+      "points": 4
     },
     {
       "rank": 6,
-      "team": "roomz JAGS WVB",
+      "team": "UHC Raiffeisenbank Gänserndorf",
       "played": 4,
       "won": 1,
       "drawn": 0,
       "lost": 3,
-      "goalsFor": 115,
-      "goalsAgainst": 126,
-      "goalDiff": -11,
+      "goalsFor": 102,
+      "goalsAgainst": 110,
+      "goalDiff": -8,
       "points": 2
     },
     {
@@ -384,11 +386,17 @@
       "venueId": "18371",
       "home": "roomz JAGS WVB",
       "away": "UHC Raiffeisenbank Gänserndorf",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 35,
+        "away": 34
+      },
+      "halftime": {
+        "home": 19,
+        "away": 16
+      },
+      "reportId": "92103",
+      "reportApproved": true,
       "note": null
     },
     {
@@ -400,11 +408,17 @@
       "venueId": "18450",
       "home": "Hypo NÖ",
       "away": "Union Korneuburg Damen",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 42,
+        "away": 23
+      },
+      "halftime": {
+        "home": 21,
+        "away": 13
+      },
+      "reportId": "92108",
+      "reportApproved": true,
       "note": null
     },
     {
@@ -847,13 +861,23 @@
         "name": "KARPFINGER, Lea",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 28,
-        "games": 3,
+        "value": 36,
+        "games": 4,
         "attempts": null,
-        "perGame": 9.33
+        "perGame": 9
       },
       {
         "rank": 2,
+        "name": "KRISER, Emilia",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 28,
+        "games": 5,
+        "attempts": null,
+        "perGame": 5.6
+      },
+      {
+        "rank": 3,
         "name": "BANDUR, Annika",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -863,17 +887,37 @@
         "perGame": 9
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "name": "RESCH, Emely",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 27,
+        "games": 4,
+        "attempts": null,
+        "perGame": 6.75
+      },
+      {
+        "rank": 5,
         "name": "GLETTHOFER, Anna",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
-        "value": 24,
-        "games": 4,
+        "value": 25,
+        "games": 5,
         "attempts": null,
-        "perGame": 6
+        "perGame": 5
       },
       {
-        "rank": 4,
+        "rank": 6,
+        "name": "JÄGER, Marie",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 24,
+        "games": 5,
+        "attempts": null,
+        "perGame": 4.8
+      },
+      {
+        "rank": 7,
         "name": "KOLAR, Sophia",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -883,17 +927,17 @@
         "perGame": 7.67
       },
       {
-        "rank": 5,
-        "name": "JÄGER, Marie",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 22,
-        "games": 4,
+        "rank": 8,
+        "name": "WADITSCHATKA, Helene",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 23,
+        "games": 3,
         "attempts": null,
-        "perGame": 5.5
+        "perGame": 7.67
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "WINKLER, Valentina",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -903,17 +947,17 @@
         "perGame": 4.4
       },
       {
-        "rank": 7,
-        "name": "KRISER, Emilia",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
+        "rank": 10,
+        "name": "FALCHETTO, Elia",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
         "value": 21,
-        "games": 4,
+        "games": 3,
         "attempts": null,
-        "perGame": 5.25
+        "perGame": 7
       },
       {
-        "rank": 8,
+        "rank": 11,
         "name": "PRENDINGER, Emilia",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -923,7 +967,17 @@
         "perGame": 6.33
       },
       {
-        "rank": 9,
+        "rank": 12,
+        "name": "TOTH, Julia",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 19,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4.75
+      },
+      {
+        "rank": 13,
         "name": "MACHACEK, Marlene",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -933,7 +987,7 @@
         "perGame": 3.8
       },
       {
-        "rank": 10,
+        "rank": 14,
         "name": "DANIS, Luise",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -943,7 +997,17 @@
         "perGame": 4.25
       },
       {
-        "rank": 11,
+        "rank": 15,
+        "name": "VOLAREVIC, Lara",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 16,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5.33
+      },
+      {
+        "rank": 16,
         "name": "ZÖHRER, Sarah",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -953,37 +1017,7 @@
         "perGame": 3.2
       },
       {
-        "rank": 12,
-        "name": "WADITSCHATKA, Helene",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 15,
-        "games": 2,
-        "attempts": null,
-        "perGame": 7.5
-      },
-      {
-        "rank": 13,
-        "name": "RESCH, Emely",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 15,
-        "games": 3,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 14,
-        "name": "TOTH, Julia",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 15,
-        "games": 3,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 15,
+        "rank": 17,
         "name": "MOLL, Smaragda",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -993,7 +1027,17 @@
         "perGame": 3.75
       },
       {
-        "rank": 16,
+        "rank": 18,
+        "name": "BRASNIC, Helena",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 14,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 19,
         "name": "SCHRIMPL, Annelie",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1003,7 +1047,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 17,
+        "rank": 20,
         "name": "ACHTSNIT, Lisa",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1013,17 +1057,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 18,
-        "name": "FALCHETTO, Elia",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 13,
-        "games": 2,
-        "attempts": null,
-        "perGame": 6.5
-      },
-      {
-        "rank": 19,
+        "rank": 21,
         "name": "GANASSIN, Ilaria",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1033,7 +1067,17 @@
         "perGame": 4.33
       },
       {
-        "rank": 20,
+        "rank": 22,
+        "name": "KOLAR, Sophia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 12,
+        "games": 2,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 23,
         "name": "AIGNER, Laura",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1043,7 +1087,7 @@
         "perGame": 4
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "WITT, Ava",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1053,17 +1097,7 @@
         "perGame": 4
       },
       {
-        "rank": 22,
-        "name": "VOLAREVIC, Lara",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 11,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5.5
-      },
-      {
-        "rank": 23,
+        "rank": 25,
         "name": "BERGER, Ella",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1073,7 +1107,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 24,
+        "rank": 26,
         "name": "MOLL, Eugenia",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1083,7 +1117,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "BRAUNSTEINER, Lena",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1093,7 +1127,17 @@
         "perGame": 2
       },
       {
-        "rank": 26,
+        "rank": 28,
+        "name": "ELÖ, Bianka Lola",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 10,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 29,
         "name": "FRANK, Klara",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1103,7 +1147,7 @@
         "perGame": 3
       },
       {
-        "rank": 27,
+        "rank": 30,
         "name": "LERCH, Laura",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1113,17 +1157,17 @@
         "perGame": 3
       },
       {
-        "rank": 28,
-        "name": "ELÖ, Bianka Lola",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
+        "rank": 31,
+        "name": "PFEIFFER, Lara",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
         "value": 9,
-        "games": 4,
+        "games": 3,
         "attempts": null,
-        "perGame": 2.25
+        "perGame": 3
       },
       {
-        "rank": 29,
+        "rank": 32,
         "name": "GREILINGER-STUDENY, Magdalena",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1133,17 +1177,27 @@
         "perGame": 1.6
       },
       {
-        "rank": 30,
-        "name": "PFEIFFER, Lara",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
+        "rank": 33,
+        "name": "BANDUR, Annika",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
         "value": 7,
         "games": 2,
         "attempts": null,
         "perGame": 3.5
       },
       {
-        "rank": 31,
+        "rank": 34,
+        "name": "PRENDINGER, Emilia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 35,
         "name": "LANGENBACHER, Emili",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1153,7 +1207,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 32,
+        "rank": 36,
+        "name": "PETROSKI, Sofi",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 37,
         "name": "WALLABERGER, Emily",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -1163,7 +1227,27 @@
         "perGame": 2.33
       },
       {
-        "rank": 33,
+        "rank": 38,
+        "name": "BEIER, Franziska",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 7,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.75
+      },
+      {
+        "rank": 39,
+        "name": "TOTH, Carolina",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 7,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.75
+      },
+      {
+        "rank": 40,
         "name": "STREITHOFER, Marie",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1173,7 +1257,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 34,
+        "rank": 41,
         "name": "SIMIKIC, Andjela",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1183,7 +1267,7 @@
         "perGame": 3
       },
       {
-        "rank": 35,
+        "rank": 42,
         "name": "GÜTTERSBERGER, Marie",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -1193,7 +1277,17 @@
         "perGame": 2
       },
       {
-        "rank": 36,
+        "rank": 43,
+        "name": "REINGRUBER-KOLAR, Lena",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 44,
         "name": "TEUFER, Clara",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1203,7 +1297,7 @@
         "perGame": 2
       },
       {
-        "rank": 37,
+        "rank": 45,
         "name": "DA SILVA MOURA, Paula",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1213,7 +1307,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 38,
+        "rank": 46,
         "name": "STEFFAL, Emily",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1223,17 +1317,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 39,
-        "name": "PETROSKI, Sofi",
+        "rank": 47,
+        "name": "TOFEVSKA, Jovana",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
-        "value": 4,
+        "value": 5,
         "games": 2,
         "attempts": null,
-        "perGame": 2
+        "perGame": 2.5
       },
       {
-        "rank": 40,
+        "rank": 48,
         "name": "VOJINOVIC, Anastasija",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1243,17 +1337,7 @@
         "perGame": 2
       },
       {
-        "rank": 41,
-        "name": "BEIER, Franziska",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 42,
+        "rank": 49,
         "name": "CUBERT, Karin",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -1263,7 +1347,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 43,
+        "rank": 50,
         "name": "FRASEL, Sarah",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1273,7 +1357,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 44,
+        "rank": 51,
         "name": "MOLL, Liselotte Vienna",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1283,7 +1367,7 @@
         "perGame": 1
       },
       {
-        "rank": 45,
+        "rank": 52,
         "name": "AUGUSTIN, Carina",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1293,7 +1377,7 @@
         "perGame": 3
       },
       {
-        "rank": 46,
+        "rank": 53,
         "name": "DRESCHER, Marlene",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1303,17 +1387,7 @@
         "perGame": 3
       },
       {
-        "rank": 47,
-        "name": "TOFEVSKA, Jovana",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 48,
+        "rank": 54,
         "name": "WITTMANN, Mathea",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1323,7 +1397,7 @@
         "perGame": 3
       },
       {
-        "rank": 49,
+        "rank": 55,
         "name": "CHINI, Victoria",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -1333,17 +1407,27 @@
         "perGame": 1.5
       },
       {
-        "rank": 50,
-        "name": "KOVSE, Laura",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
+        "rank": 56,
+        "name": "GÜTTERSBERGER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
         "value": 3,
         "games": 2,
         "attempts": null,
         "perGame": 1.5
       },
       {
-        "rank": 51,
+        "rank": 57,
+        "name": "KELLER, Lena",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 58,
         "name": "KRATSCHMANN, Emma",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1353,7 +1437,27 @@
         "perGame": 1.5
       },
       {
-        "rank": 52,
+        "rank": 59,
+        "name": "KOVSE, Laura",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 60,
+        "name": "REINDL, Lara",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 61,
         "name": "ZEHETNER, Julia",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1363,7 +1467,7 @@
         "perGame": 1
       },
       {
-        "rank": 53,
+        "rank": 62,
         "name": "ZELENKA, Nele",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -1373,7 +1477,7 @@
         "perGame": 1
       },
       {
-        "rank": 54,
+        "rank": 63,
         "name": "AULENBACH, Amelie",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1383,8 +1487,8 @@
         "perGame": 2
       },
       {
-        "rank": 55,
-        "name": "BRASNIC, Helena",
+        "rank": 64,
+        "name": "MAYERHOFER, Anna",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
         "value": 2,
@@ -1393,17 +1497,17 @@
         "perGame": 2
       },
       {
-        "rank": 56,
-        "name": "HILLER, Hanna",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
+        "rank": 65,
+        "name": "CUBERT, Karin",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
         "value": 2,
         "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 57,
+        "rank": 66,
         "name": "KNEZEVIC, Lidija",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1413,7 +1517,7 @@
         "perGame": 1
       },
       {
-        "rank": 58,
+        "rank": 67,
         "name": "KRAMMER, Adriana",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1423,17 +1527,7 @@
         "perGame": 1
       },
       {
-        "rank": 59,
-        "name": "REINGRUBER-KOLAR, Lena",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 60,
+        "rank": 68,
         "name": "ROTIS-NAGY, Maria",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1443,7 +1537,17 @@
         "perGame": 1
       },
       {
-        "rank": 61,
+        "rank": 69,
+        "name": "WALLABERGER, Emily",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 70,
         "name": "ZBROZEK, Carolina",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1453,7 +1557,7 @@
         "perGame": 1
       },
       {
-        "rank": 62,
+        "rank": 71,
         "name": "BARIC, Antea",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1463,7 +1567,17 @@
         "perGame": 0.67
       },
       {
-        "rank": 63,
+        "rank": 72,
+        "name": "HILLER, Hanna",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 73,
         "name": "KAPORYK, Anna",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1473,7 +1587,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 64,
+        "rank": 74,
         "name": "PENNER, Aurelie",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1483,7 +1597,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 65,
+        "rank": 75,
         "name": "STERRER-SCHNEYDER, Johanna",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1493,17 +1607,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 66,
-        "name": "TOTH, Carolina",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 67,
+        "rank": 76,
         "name": "TVRDONOVA, Lea",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1513,7 +1617,47 @@
         "perGame": 0.67
       },
       {
-        "rank": 68,
+        "rank": 77,
+        "name": "AMON, Mira",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 78,
+        "name": "GEPP, Emilia",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 79,
+        "name": "SIEBERLECHNER, Theresa",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 80,
+        "name": "ZALAC, Laura",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 81,
         "name": "GARLI, Riana",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1523,7 +1667,7 @@
         "perGame": 1
       },
       {
-        "rank": 69,
+        "rank": 82,
         "name": "IOGIBAN, Maya",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1533,17 +1677,7 @@
         "perGame": 1
       },
       {
-        "rank": 70,
-        "name": "KELLER, Lena",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 71,
+        "rank": 83,
         "name": "KLÖCKLER, Agnes",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1553,7 +1687,7 @@
         "perGame": 1
       },
       {
-        "rank": 72,
+        "rank": 84,
         "name": "WEINSTABL, Birgit",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1563,7 +1697,27 @@
         "perGame": 1
       },
       {
-        "rank": 73,
+        "rank": 85,
+        "name": "BOTOS, Isabella-Mihaela",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 86,
+        "name": "KAMMERER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 87,
         "name": "PENAVA, Marina",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1573,37 +1727,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 74,
-        "name": "REINDL, Lara",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 75,
-        "name": "AMON, Mira",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
-      },
-      {
-        "rank": 76,
-        "name": "GEPP, Emilia",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
-      },
-      {
-        "rank": 77,
+        "rank": 88,
         "name": "HAIDER, Charlotte",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1613,7 +1737,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 78,
+        "rank": 89,
         "name": "KAMMERER, Marie",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -1623,27 +1747,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 79,
-        "name": "KOHUT, Emily",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
-      },
-      {
-        "rank": 80,
-        "name": "SIEBERLECHNER, Theresa",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
-      },
-      {
-        "rank": 81,
+        "rank": 90,
         "name": "ZIMMERER, Lina",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1653,22 +1757,42 @@
         "perGame": 0.33
       },
       {
-        "rank": 82,
-        "name": "ZALAC, Laura",
+        "rank": 91,
+        "name": "FELLNER-DENK, Emily",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 92,
+        "name": "KOHUT, Emily",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
         "value": 1,
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 93,
+        "name": "GRUNA, Anna",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ],
     "7m": [
       {
         "rank": 1,
-        "name": "GLETTHOFER, Anna",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
+        "name": "KARPFINGER, Lea",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
         "value": 8,
         "games": null,
         "attempts": 8,
@@ -1676,6 +1800,16 @@
       },
       {
         "rank": 2,
+        "name": "GLETTHOFER, Anna",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 8,
+        "games": null,
+        "attempts": 8,
+        "perGame": 1.6
+      },
+      {
+        "rank": 3,
         "name": "KOLAR, Sophia",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -1685,17 +1819,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 3,
-        "name": "KARPFINGER, Lea",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 6,
+        "rank": 4,
+        "name": "KOLAR, Sophia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 3,
         "games": null,
-        "attempts": 6,
-        "perGame": 2
+        "attempts": 3,
+        "perGame": 1.5
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "WITT, Ava",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1703,16 +1837,6 @@
         "games": null,
         "attempts": 3,
         "perGame": 1
-      },
-      {
-        "rank": 5,
-        "name": "KRISER, Emilia",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
-        "value": 3,
-        "games": null,
-        "attempts": 4,
-        "perGame": 0.75
       },
       {
         "rank": 6,
@@ -1726,6 +1850,26 @@
       },
       {
         "rank": 7,
+        "name": "KRISER, Emilia",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 3,
+        "games": null,
+        "attempts": 5,
+        "perGame": 0.6
+      },
+      {
+        "rank": 8,
+        "name": "RESCH, Emely",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
+      },
+      {
+        "rank": 9,
         "name": "ACHTSNIT, Lisa",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1735,7 +1879,7 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 10,
         "name": "BRAUNSTEINER, Lena",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1745,7 +1889,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "MOLL, Smaragda",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1755,7 +1899,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "ROTIS-NAGY, Maria",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1765,7 +1909,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "HAIDER, Charlotte",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1775,7 +1919,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "BERGER, Ella",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1785,7 +1929,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "DA SILVA MOURA, Paula",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1795,7 +1939,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "DRESCHER, Marlene",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1805,7 +1949,7 @@
         "perGame": 1
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "AIGNER, Laura",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1815,7 +1959,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "FRASEL, Sarah",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1825,17 +1969,17 @@
         "perGame": 0.33
       },
       {
-        "rank": 17,
+        "rank": 19,
         "name": "TOTH, Carolina",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "GREILINGER-STUDENY, Magdalena",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1845,7 +1989,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "WINKLER, Valentina",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1868,16 +2012,6 @@
       },
       {
         "rank": 2,
-        "name": "RESCH, Emely",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33333
-      },
-      {
-        "rank": 3,
         "name": "SCHRIMPL, Annelie",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1887,10 +2021,20 @@
         "perGame": 1.25
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "DANIS, Luise",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "RESCH, Emely",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
         "value": 4,
         "games": 4,
         "attempts": null,
@@ -1901,16 +2045,16 @@
         "name": "KOVSE, Laura",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
-        "value": 2,
-        "games": 2,
+        "value": 3,
+        "games": 3,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 6,
-        "name": "PETROSKI, Sofi",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
+        "name": "BOTOS, Isabella-Mihaela",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
         "value": 2,
         "games": 2,
         "attempts": null,
@@ -1918,16 +2062,6 @@
       },
       {
         "rank": 7,
-        "name": "WADITSCHATKA, Helene",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 8,
         "name": "GARLI, Riana",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1937,7 +2071,7 @@
         "perGame": 1
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "IOGIBAN, Maya",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1947,17 +2081,17 @@
         "perGame": 1
       },
       {
-        "rank": 10,
-        "name": "AMON, Mira",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
+        "rank": 9,
+        "name": "FALCHETTO, Elia",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
         "value": 2,
         "games": 3,
         "attempts": null,
         "perGame": 0.66667
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "FRASEL, Sarah",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -1967,10 +2101,20 @@
         "perGame": 0.66667
       },
       {
+        "rank": 11,
+        "name": "PETROSKI, Sofi",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
         "rank": 12,
-        "name": "GEPP, Emilia",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Damen",
+        "name": "WADITSCHATKA, Helene",
+        "club": "Hypo NÖ",
+        "team": "Hypo NÖ",
         "value": 2,
         "games": 3,
         "attempts": null,
@@ -1988,7 +2132,7 @@
       },
       {
         "rank": 14,
-        "name": "ELÖ, Bianka Lola",
+        "name": "AMON, Mira",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
         "value": 2,
@@ -1998,6 +2142,16 @@
       },
       {
         "rank": 15,
+        "name": "GEPP, Emilia",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 16,
         "name": "MOLL, Smaragda",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -2007,7 +2161,27 @@
         "perGame": 0.5
       },
       {
-        "rank": 16,
+        "rank": 17,
+        "name": "SIEBERLECHNER, Theresa",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 18,
+        "name": "TOTH, Carolina",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 19,
         "name": "ACHTSNIT, Lisa",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -2017,17 +2191,27 @@
         "perGame": 0.5
       },
       {
-        "rank": 17,
-        "name": "FALCHETTO, Elia",
-        "club": "Hypo NÖ",
-        "team": "Hypo NÖ",
+        "rank": 20,
+        "name": "GÜTTERSBERGER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
         "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 18,
+        "rank": 21,
+        "name": "KAMMERER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 22,
         "name": "KRAMMER, Adriana",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -2037,7 +2221,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 19,
+        "rank": 23,
+        "name": "PRENDINGER, Emilia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 24,
         "name": "ZBROZEK, Carolina",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2047,7 +2241,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 20,
+        "rank": 25,
+        "name": "ELÖ, Bianka Lola",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 26,
         "name": "STREITHOFER, Marie",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -2057,7 +2261,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 21,
+        "rank": 27,
         "name": "BANDUR, Annika",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -2067,7 +2271,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 22,
+        "rank": 28,
         "name": "CUBERT, Karin",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -2077,17 +2281,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 23,
-        "name": "FELLNER-DENK, Emily",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 24,
+        "rank": 29,
         "name": "GÜTTERSBERGER, Marie",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -2097,7 +2291,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 25,
+        "rank": 30,
         "name": "KAMMERER, Marie",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -2107,7 +2301,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 26,
+        "rank": 31,
         "name": "LERCH, Laura",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -2117,7 +2311,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 27,
+        "rank": 32,
         "name": "PENNER, Aurelie",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -2127,27 +2321,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 28,
-        "name": "ROSCHER, Magdalena",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
+        "rank": 33,
+        "name": "REINGRUBER-KOLAR, Lena",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
       },
       {
-        "rank": 29,
-        "name": "SIEBERLECHNER, Theresa",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 30,
+        "rank": 34,
         "name": "STERRER-SCHNEYDER, Johanna",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -2157,7 +2341,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 31,
+        "rank": 35,
         "name": "TEUFER, Clara",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -2167,7 +2351,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 32,
+        "rank": 36,
         "name": "TITZ, Melissa",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2177,17 +2361,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 33,
-        "name": "TOTH, Julia",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 34,
+        "rank": 37,
         "name": "WITT, Ava",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -2197,7 +2371,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 35,
+        "rank": 38,
+        "name": "BEIER, Franziska",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 39,
         "name": "BERGER, Ella",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -2207,7 +2391,57 @@
         "perGame": 0.25
       },
       {
-        "rank": 36,
+        "rank": 40,
+        "name": "FELLNER-DENK, Emily",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 41,
+        "name": "KARPFINGER, Lea",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 42,
+        "name": "ROSCHER, Magdalena",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 43,
+        "name": "TOTH, Julia",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 44,
+        "name": "KRISER, Emilia",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Damen",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 45,
         "name": "ZÖHRER, Sarah",
         "club": "UHC Eggenburg",
         "team": "UHC Raiffeisenbank Eggenburg",
@@ -2220,6 +2454,16 @@
     "gelb": [
       {
         "rank": 1,
+        "name": "GÜTTERSBERGER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 2,
         "name": "ZELENKA, Nele",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -2245,47 +2489,47 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 12,
+      "games": 14,
       "scheduled": 42,
-      "goals": 604,
-      "sevenMAttempts": 65,
-      "sevenMGoals": 46,
-      "twoMin": 60,
-      "yellow": 3,
+      "goals": 738,
+      "sevenMAttempts": 73,
+      "sevenMGoals": 53,
+      "twoMin": 74,
+      "yellow": 6,
       "red": 1,
-      "spectators": 279,
-      "homeWins": 4,
+      "spectators": 334,
+      "homeWins": 6,
       "awayWins": 8,
       "draws": 0
     },
     "teams": [
       {
         "name": "Hypo NÖ",
-        "games": 2,
+        "games": 3,
         "scheduled": 12,
-        "goals": 67,
+        "goals": 109,
         "sevenMAttempts": 3,
         "sevenMGoals": 2,
-        "twoMin": 10,
-        "yellow": 1,
+        "twoMin": 12,
+        "yellow": 2,
         "red": 0,
-        "spectators": 44,
-        "homeWins": 0,
+        "spectators": 74,
+        "homeWins": 1,
         "awayWins": 2,
         "draws": 0
       },
       {
         "name": "roomz JAGS WVB",
-        "games": 3,
+        "games": 4,
         "scheduled": 12,
-        "goals": 91,
-        "sevenMAttempts": 7,
-        "sevenMGoals": 7,
-        "twoMin": 6,
-        "yellow": 1,
+        "goals": 126,
+        "sevenMAttempts": 10,
+        "sevenMGoals": 10,
+        "twoMin": 10,
+        "yellow": 2,
         "red": 0,
-        "spectators": 60,
-        "homeWins": 1,
+        "spectators": 85,
+        "homeWins": 2,
         "awayWins": 0,
         "draws": 0
       },
@@ -2336,30 +2580,30 @@
       },
       {
         "name": "UHC Raiffeisenbank Gänserndorf",
-        "games": 3,
+        "games": 4,
         "scheduled": 12,
-        "goals": 68,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 7,
-        "twoMin": 7,
-        "yellow": 0,
+        "goals": 102,
+        "sevenMAttempts": 12,
+        "sevenMGoals": 11,
+        "twoMin": 13,
+        "yellow": 1,
         "red": 0,
-        "spectators": 40,
+        "spectators": 65,
         "homeWins": 0,
         "awayWins": 1,
         "draws": 0
       },
       {
         "name": "Union Korneuburg Damen",
-        "games": 4,
+        "games": 5,
         "scheduled": 12,
-        "goals": 87,
-        "sevenMAttempts": 14,
+        "goals": 110,
+        "sevenMAttempts": 15,
         "sevenMGoals": 11,
-        "twoMin": 6,
+        "twoMin": 8,
         "yellow": 0,
         "red": 0,
-        "spectators": 99,
+        "spectators": 129,
         "homeWins": 1,
         "awayWins": 1,
         "draws": 0

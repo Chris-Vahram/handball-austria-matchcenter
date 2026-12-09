@@ -4,7 +4,9 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=WHV+26%2F27&group=218861",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=WHV+26%2F27&group=218861",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95140&championship=WHV+26%2F27&group=218861",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95141&championship=WHV+26%2F27&group=218861",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95143&championship=WHV+26%2F27&group=218861",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95144&championship=WHV+26%2F27&group=218861",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=WHV+26%2F27&group=218861",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=WHV+26%2F27&group=218861",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=WHV+26%2F27&group=218861",
@@ -12,43 +14,43 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218861",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218861"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "MADx WAT Atzgersdorf",
-      "played": 1,
-      "won": 1,
+      "played": 2,
+      "won": 2,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 43,
-      "goalsAgainst": 28,
-      "goalDiff": 15,
-      "points": 2
+      "goalsFor": 86,
+      "goalsAgainst": 60,
+      "goalDiff": 26,
+      "points": 4
     },
     {
       "rank": 2,
       "team": "Handball Wölfe Wien",
-      "played": 2,
-      "won": 1,
+      "played": 4,
+      "won": 2,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 58,
-      "goalsAgainst": 63,
-      "goalDiff": -5,
-      "points": 2
+      "lost": 2,
+      "goalsFor": 125,
+      "goalsAgainst": 134,
+      "goalDiff": -9,
+      "points": 4
     },
     {
       "rank": 3,
       "team": "MGA Fivers",
-      "played": 1,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 20,
-      "goalsAgainst": 30,
-      "goalDiff": -10,
+      "lost": 2,
+      "goalsFor": 48,
+      "goalsAgainst": 65,
+      "goalDiff": -17,
       "points": 0
     }
   ],
@@ -106,27 +108,39 @@
       "venueId": "18373",
       "home": "MADx WAT Atzgersdorf",
       "away": "Handball Wölfe Wien",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 43,
+        "away": 32
+      },
+      "halftime": {
+        "home": 23,
+        "away": 17
+      },
+      "reportId": "95144",
+      "reportApproved": false,
       "note": null
     },
     {
       "number": 1,
       "round": 1,
       "date": "2026-12-08",
-      "time": "10:30",
+      "time": "09:15",
       "venue": "SH Margareten-Hollgasse",
       "venueId": "18366",
       "home": "MGA Fivers",
       "away": "Handball Wölfe Wien",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 28,
+        "away": 35
+      },
+      "halftime": {
+        "home": 16,
+        "away": 17
+      },
+      "reportId": "95141",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -217,224 +231,224 @@
         "name": "BRISCA, Maria Lara",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
-        "value": 26,
-        "games": 2,
+        "value": 49,
+        "games": 4,
         "attempts": null,
-        "perGame": 13
+        "perGame": 12.25
       },
       {
         "rank": 2,
-        "name": "MARJANOVIC, Lena",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers",
-        "value": 12,
-        "games": 1,
+        "name": "JANIK, Liara",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 32,
+        "games": 4,
         "attempts": null,
-        "perGame": 12
+        "perGame": 8
       },
       {
         "rank": 3,
         "name": "SPASIC, Lena",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
-        "value": 12,
-        "games": 2,
+        "value": 24,
+        "games": 4,
         "attempts": null,
         "perGame": 6
       },
       {
         "rank": 4,
-        "name": "TABAKOVIC, Leona",
+        "name": "MARJANOVIC, Lena",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
+        "value": 23,
+        "games": 2,
+        "attempts": null,
+        "perGame": 11.5
+      },
+      {
+        "rank": 5,
+        "name": "Schuch, Charlotte",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
-        "value": 10,
-        "games": 1,
+        "value": 20,
+        "games": 2,
         "attempts": null,
         "perGame": 10
       },
       {
-        "rank": 5,
-        "name": "JANIK, Liara",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 9,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4.5
-      },
-      {
         "rank": 6,
-        "name": "Schuch, Charlotte",
+        "name": "TABAKOVIC, Leona",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
-        "value": 7,
-        "games": 1,
+        "value": 17,
+        "games": 2,
         "attempts": null,
-        "perGame": 7
+        "perGame": 8.5
       },
       {
         "rank": 7,
         "name": "UVODIC, Isabela",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
-        "value": 7,
-        "games": 1,
+        "value": 16,
+        "games": 2,
         "attempts": null,
-        "perGame": 7
+        "perGame": 8
       },
       {
         "rank": 8,
         "name": "DYKS, Loreen",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
-        "value": 6,
-        "games": 1,
+        "value": 14,
+        "games": 2,
         "attempts": null,
-        "perGame": 6
+        "perGame": 7
       },
       {
         "rank": 9,
+        "name": "BARISIC, Sara",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
+        "value": 9,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4.5
+      },
+      {
+        "rank": 10,
         "name": "KASUNIC, Chiara",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
+        "value": 9,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 11,
+        "name": "JOSIPOVIC, Lana",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 6,
         "games": 2,
         "attempts": null,
         "perGame": 3
       },
       {
-        "rank": 10,
-        "name": "JOSIPOVIC, Lana",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 11,
+        "rank": 12,
         "name": "Stift, Hannah",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
         "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 12,
-        "name": "BARISIC, Sara",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers",
-        "value": 2,
-        "games": 1,
+        "games": 2,
         "attempts": null,
         "perGame": 2
       },
       {
         "rank": 13,
-        "name": "ILIEVSKA, Kalina",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 14,
-        "name": "KAHRAMAN, Zehra",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 15,
         "name": "AVDIC, Dilara",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
-        "value": 1,
-        "games": 1,
+        "value": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 1.5
       },
       {
-        "rank": 16,
+        "rank": 14,
         "name": "DURAN, ENYA",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
-        "value": 1,
-        "games": 1,
+        "value": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 1.5
       },
       {
-        "rank": 17,
+        "rank": 15,
         "name": "Eckerstorfer, Lisa",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
-        "value": 1,
-        "games": 1,
+        "value": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 1.5
       },
       {
-        "rank": 18,
+        "rank": 16,
         "name": "Feichter, Lea",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
-        "value": 1,
-        "games": 1,
+        "value": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 1.5
+      },
+      {
+        "rank": 17,
+        "name": "ILIEVSKA, Kalina",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 18,
+        "name": "KAHRAMAN, Zehra",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
       },
       {
         "rank": 19,
-        "name": "Hosa, Emilia",
+        "name": "Yalcin, Acelya",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
-        "value": 1,
-        "games": 1,
+        "value": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 1.5
       },
       {
         "rank": 20,
-        "name": "HRNJIC, Dzenita",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 1,
-        "games": 1,
+        "name": "KORNHERR, Lea",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 3,
+        "games": 3,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 21,
-        "name": "IONUS, Victori",
+        "name": "Kvam, Naomi",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 22,
-        "name": "KORNHERR, Lea",
+        "name": "SPASIC, Sofija",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 23,
-        "name": "TOKALIC, Azra",
+        "name": "ZILIC, Tereza",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
         "value": 1,
@@ -444,19 +458,19 @@
       },
       {
         "rank": 24,
-        "name": "Yalcin, Acelya",
+        "name": "Hosa, Emilia",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 25,
-        "name": "HLADIK, Anika",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
+        "name": "HRNJIC, Dzenita",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -464,35 +478,75 @@
       },
       {
         "rank": 26,
-        "name": "RADIVOJEVIC, Katarina",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
+        "name": "IONUS, Victori",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
         "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 27,
+        "name": "TOKALIC, Azra",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 28,
+        "name": "HLADIK, Anika",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 29,
+        "name": "SELAMI, Erita",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 30,
+        "name": "RADIVOJEVIC, Katarina",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "7m": [
       {
         "rank": 1,
-        "name": "MARJANOVIC, Lena",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers",
-        "value": 6,
-        "games": null,
-        "attempts": 6,
-        "perGame": 6
-      },
-      {
-        "rank": 2,
         "name": "JANIK, Liara",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
-        "value": 4,
+        "value": 10,
         "games": null,
-        "attempts": 5,
-        "perGame": 2
+        "attempts": 12,
+        "perGame": 2.5
+      },
+      {
+        "rank": 2,
+        "name": "MARJANOVIC, Lena",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
+        "value": 8,
+        "games": null,
+        "attempts": 8,
+        "perGame": 4
       },
       {
         "rank": 3,
@@ -502,63 +556,73 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 4,
+        "name": "DYKS, Loreen",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 5,
         "name": "Schuch, Charlotte",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
-        "rank": 5,
+        "rank": 6,
+        "name": "UVODIC, Isabela",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 7,
         "name": "BRISCA, Maria Lara",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.5
+        "perGame": 0.25
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
-        "name": "JANIK, Liara",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 2,
         "name": "SPASIC, Lena",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
-        "value": 2,
-        "games": 2,
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 2,
+        "name": "JANIK, Liara",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 4,
+        "games": 4,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 3,
-        "name": "ILIEVSKA, Kalina",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 4,
-        "name": "KAHRAMAN, Zehra",
+        "name": "ZILIC, Tereza",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
         "value": 1,
@@ -567,10 +631,60 @@
         "perGame": 1
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "KASUNIC, Chiara",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 5,
+        "name": "ILIEVSKA, Kalina",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 6,
+        "name": "JOSIPOVIC, Lana",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 7,
+        "name": "KAHRAMAN, Zehra",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 8,
+        "name": "MALIC, Lara",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 9,
+        "name": "SALLINGER, Kyra",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -580,23 +694,33 @@
     "gelb": [
       {
         "rank": 1,
-        "name": "Feichter, Lea",
+        "name": "BARISIC, Sara",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 2,
-        "name": "JANIK, Liara",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
         "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 2,
+        "name": "Feichter, Lea",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 3,
+        "name": "JANIK, Liara",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "rot": [
@@ -606,68 +730,78 @@
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
         "value": 1,
-        "games": 2,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.25
+      },
+      {
+        "rank": 2,
+        "name": "SPASIC, Lena",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 2,
+      "games": 4,
       "scheduled": 9,
-      "goals": 121,
-      "sevenMAttempts": 18,
-      "sevenMGoals": 13,
-      "twoMin": 8,
-      "yellow": 2,
-      "red": 1,
+      "goals": 259,
+      "sevenMAttempts": 30,
+      "sevenMGoals": 23,
+      "twoMin": 18,
+      "yellow": 4,
+      "red": 2,
       "spectators": null,
-      "homeWins": 1,
-      "awayWins": 1,
+      "homeWins": 2,
+      "awayWins": 2,
       "draws": 0
     },
     "teams": [
       {
         "name": "Handball Wölfe Wien",
-        "games": 2,
+        "games": 4,
         "scheduled": 6,
-        "goals": 58,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 5,
-        "twoMin": 7,
-        "yellow": 1,
-        "red": 1,
+        "goals": 125,
+        "sevenMAttempts": 16,
+        "sevenMGoals": 11,
+        "twoMin": 13,
+        "yellow": 2,
+        "red": 2,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       },
       {
         "name": "MADx WAT Atzgersdorf",
-        "games": 1,
+        "games": 2,
         "scheduled": 6,
-        "goals": 43,
-        "sevenMAttempts": 1,
-        "sevenMGoals": 1,
-        "twoMin": 1,
+        "goals": 86,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 3,
+        "twoMin": 4,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 1,
         "draws": 0
       },
       {
         "name": "MGA Fivers",
-        "games": 1,
+        "games": 2,
         "scheduled": 6,
-        "goals": 20,
-        "sevenMAttempts": 9,
-        "sevenMGoals": 7,
-        "twoMin": 0,
-        "yellow": 1,
+        "goals": 48,
+        "sevenMAttempts": 11,
+        "sevenMGoals": 9,
+        "twoMin": 1,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
         "homeWins": 0,

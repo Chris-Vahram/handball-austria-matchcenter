@@ -4,6 +4,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=O%C3%96HV+26%2F27&group=218742",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=O%C3%96HV+26%2F27&group=218742",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93345&championship=O%C3%96HV+26%2F27&group=218742",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93353&championship=O%C3%96HV+26%2F27&group=218742",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=O%C3%96HV+26%2F27&group=218742",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=O%C3%96HV+26%2F27&group=218742",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=O%C3%96HV+26%2F27&group=218742",
@@ -11,11 +12,23 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=O%C3%96HV+26%2F27&group=218742",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=O%C3%96HV+26%2F27&group=218742"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-08T23:17:53.077Z"
   },
   "standings": [
     {
       "rank": 1,
+      "team": "SK Konstant Traun/Edelweiss Linz",
+      "played": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0,
+      "goalsFor": 34,
+      "goalsAgainst": 11,
+      "goalDiff": 23,
+      "points": 2
+    },
+    {
+      "rank": 2,
       "team": "SG Eferding/Urfahr",
       "played": 1,
       "won": 1,
@@ -27,27 +40,15 @@
       "points": 2
     },
     {
-      "rank": 2,
-      "team": "SK Konstant Traun/Edelweiss Linz",
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
-    },
-    {
       "rank": 3,
       "team": "HSC Wels / HC Linz AG Ladies",
-      "played": 1,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 21,
-      "goalsAgainst": 42,
-      "goalDiff": -21,
+      "lost": 2,
+      "goalsFor": 32,
+      "goalsAgainst": 76,
+      "goalDiff": -44,
       "points": 0
     }
   ],
@@ -83,11 +84,17 @@
       "venueId": "18388",
       "home": "SK Konstant Traun/Edelweiss Linz",
       "away": "HSC Wels / HC Linz AG Ladies",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 34,
+        "away": 11
+      },
+      "halftime": {
+        "home": 15,
+        "away": 3
+      },
+      "reportId": "93353",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -207,6 +214,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "Pandza, Karla",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 14,
+        "games": 1,
+        "attempts": null,
+        "perGame": 14
+      },
+      {
+        "rank": 2,
         "name": "STACHELBERGER, Nora",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -216,7 +233,7 @@
         "perGame": 8
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "Simader, Lisa",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -226,7 +243,7 @@
         "perGame": 7
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Klu, Chanel Audrey",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -236,7 +253,37 @@
         "perGame": 6
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "name": "STACHELBERGER, Nora",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 6,
+        "games": 1,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 6,
+        "name": "Gashi, Arvanita",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 7,
+        "name": "KAIMBERGER, Elina Sophie",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 8,
         "name": "Neubauer, Carla",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -246,7 +293,7 @@
         "perGame": 5
       },
       {
-        "rank": 5,
+        "rank": 9,
         "name": "Strauch, Elli",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -256,7 +303,7 @@
         "perGame": 5
       },
       {
-        "rank": 6,
+        "rank": 10,
         "name": "Sary, Kitti",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -266,7 +313,7 @@
         "perGame": 4
       },
       {
-        "rank": 7,
+        "rank": 11,
         "name": "Bittermann, Sarah",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -276,7 +323,7 @@
         "perGame": 3
       },
       {
-        "rank": 8,
+        "rank": 12,
         "name": "Bräuer, Esther",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -286,7 +333,7 @@
         "perGame": 3
       },
       {
-        "rank": 9,
+        "rank": 13,
         "name": "FÜLÖP, Annamaria",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -296,7 +343,7 @@
         "perGame": 3
       },
       {
-        "rank": 10,
+        "rank": 14,
         "name": "Gaitan, Mariela",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -306,17 +353,7 @@
         "perGame": 3
       },
       {
-        "rank": 11,
-        "name": "Gashi, Arvanita",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 12,
+        "rank": 15,
         "name": "Herrmüller, Ines",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -326,17 +363,17 @@
         "perGame": 3
       },
       {
-        "rank": 13,
-        "name": "RITTBERGER, Hanna Leni",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
+        "rank": 16,
+        "name": "Pandza, Danijela",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 3,
         "games": 1,
         "attempts": null,
         "perGame": 3
       },
       {
-        "rank": 14,
+        "rank": 17,
         "name": "Tikal, Liana",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -346,7 +383,77 @@
         "perGame": 3
       },
       {
-        "rank": 15,
+        "rank": 18,
+        "name": "RITTBERGER, Hanna Leni",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 19,
+        "name": "ALKIC, Ajla",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 20,
+        "name": "BÖHM, Pia",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 21,
+        "name": "BÖHM, Sandra",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 22,
+        "name": "MENDEL, Klara",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 23,
+        "name": "Paulik, Anna",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 24,
+        "name": "Scheuchenstuhl, Laura",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 25,
         "name": "Balazs, Patricia",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -356,7 +463,17 @@
         "perGame": 1
       },
       {
-        "rank": 16,
+        "rank": 26,
+        "name": "Földvári, Lili",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 27,
         "name": "Huemer, Anika",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -366,17 +483,27 @@
         "perGame": 1
       },
       {
-        "rank": 17,
-        "name": "Scheuchenstuhl, Laura",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
+        "rank": 28,
+        "name": "Niculae, Clara Stefania",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 1,
         "games": 1,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 18,
+        "rank": 29,
+        "name": "Peter, Anna Liliana",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 30,
         "name": "Öller, Magdalena",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -399,6 +526,46 @@
       },
       {
         "rank": 2,
+        "name": "KAIMBERGER, Elina Sophie",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 2
+      },
+      {
+        "rank": 3,
+        "name": "STACHELBERGER, Nora",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 2
+      },
+      {
+        "rank": 4,
+        "name": "Pandza, Karla",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 2
+      },
+      {
+        "rank": 5,
+        "name": "MENDEL, Klara",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 6,
         "name": "Sary, Kitti",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -408,7 +575,7 @@
         "perGame": 1
       },
       {
-        "rank": 3,
+        "rank": 7,
         "name": "STACHELBERGER, Nora",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -416,11 +583,41 @@
         "games": null,
         "attempts": 2,
         "perGame": 1
+      },
+      {
+        "rank": 8,
+        "name": "Gashi, Arvanita",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
+        "name": "RITTBERGER, Hanna Leni",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
+        "name": "Földvári, Lili",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
         "name": "Klu, Chanel Audrey",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -430,17 +627,27 @@
         "perGame": 1
       },
       {
-        "rank": 2,
-        "name": "RITTBERGER, Hanna Leni",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
+        "rank": 4,
+        "name": "Pandza, Danijela",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 1,
         "games": 1,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 3,
+        "rank": 5,
+        "name": "Peter, Anna Liliana",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 6,
         "name": "Tikal, Liana",
         "club": "HC Eferding",
         "team": "SG Eferding/Urfahr",
@@ -448,6 +655,16 @@
         "games": 1,
         "attempts": null,
         "perGame": 1
+      },
+      {
+        "rank": 7,
+        "name": "Scheuchenstuhl, Laura",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
       }
     ],
     "gelb": [],
@@ -456,28 +673,28 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 1,
+      "games": 2,
       "scheduled": 9,
-      "goals": 63,
-      "sevenMAttempts": 9,
-      "sevenMGoals": 4,
-      "twoMin": 3,
+      "goals": 108,
+      "sevenMAttempts": 18,
+      "sevenMGoals": 12,
+      "twoMin": 8,
       "yellow": 0,
       "red": 0,
       "spectators": null,
-      "homeWins": 1,
+      "homeWins": 2,
       "awayWins": 0,
       "draws": 0
     },
     "teams": [
       {
         "name": "HSC Wels / HC Linz AG Ladies",
-        "games": 1,
+        "games": 2,
         "scheduled": 6,
-        "goals": 21,
-        "sevenMAttempts": 6,
-        "sevenMGoals": 2,
-        "twoMin": 1,
+        "goals": 32,
+        "sevenMAttempts": 9,
+        "sevenMGoals": 5,
+        "twoMin": 4,
         "yellow": 0,
         "red": 0,
         "spectators": null,
@@ -502,16 +719,16 @@
       },
       {
         "name": "SK Konstant Traun/Edelweiss Linz",
-        "games": 0,
+        "games": 1,
         "scheduled": 6,
-        "goals": 0,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 0,
+        "goals": 34,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 5,
+        "twoMin": 2,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 0,
         "draws": 0
       }
