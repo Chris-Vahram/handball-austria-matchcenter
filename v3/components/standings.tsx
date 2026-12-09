@@ -30,8 +30,8 @@ export function Standings({ rows, id, matches, teamHref }: { rows: StandingRow[]
               <th scope="row" className="tm">{teamHref ? <Link href={teamHref(r.team)}>{r.team}</Link> : r.team}</th>
               <td className="sp">{r.played}</td>
               <td className="sun">{r.won}-{r.drawn}-{r.lost}</td>
-              <td className="goals">{r.goalsFor}:{r.goalsAgainst}</td>
-              <td className="diff">{formatDiff(r.goalDiff)}</td>
+              <td className="goals">{r.goalsFor === null ? "–" : `${r.goalsFor}:${r.goalsAgainst}`}</td>
+              <td className="diff">{r.goalDiff === null ? "–" : formatDiff(r.goalDiff)}</td>
               <td className="pts">{r.points}</td>
               {matches && (
                 <td className="form">

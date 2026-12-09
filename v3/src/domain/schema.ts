@@ -7,7 +7,8 @@ export const standingRowSchema = z.object({
   rank: z.number().int().min(1),
   team: z.string().min(1),
   played: count, won: count, drawn: count, lost: count,
-  goalsFor: count, goalsAgainst: count, goalDiff: z.number().int(),
+  // null: the table has no goals columns (HNDBL3BEAT groups, 2026-12-09).
+  goalsFor: count.nullable(), goalsAgainst: count.nullable(), goalDiff: z.number().int().nullable(),
   points: count
 }).strict();
 

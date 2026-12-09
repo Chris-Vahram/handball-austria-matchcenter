@@ -195,3 +195,12 @@ describe("source errors", () => {
     await expect(importGroup(HLA, failing("fetch failed"), null, new Set(), new Set())).rejects.toThrow(/3 attempts/);
   });
 });
+
+describe("tables without goals columns (HNDBL3BEAT, 2026-12-09)", () => {
+  it("reads rank, games and points; goals stay null instead of a made-up 0", async () => {
+    const rows = parseStandings(await fixture("standings-no-goals.html"));
+    expect(rows.length).toBeGreaterThanOrEqual(2);
+    expect(rows.every((r) => r.goalsFor === null && r.goalsAgainst === null && r.goalDiff === null)).toBe(true);
+    expect(rows[0].rank).toBe(1);
+  });
+});

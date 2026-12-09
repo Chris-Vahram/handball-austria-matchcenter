@@ -65,7 +65,7 @@ export default async function TeamPage({ params }: Props) {
           <div className="title-row"><h1 id="h-team" data-team={teamKey(x.competition, team)}>{team}</h1><FollowStar kind="team" id={teamKey(x.competition, team)} label={team} /></div>
           {row && (
             <p className="team-line">
-              <strong>{row.rank}. Platz</strong> · {row.points} Punkte · {row.won}-{row.drawn}-{row.lost} · {row.goalsFor}:{row.goalsAgainst} ({formatDiff(row.goalDiff)})
+              <strong>{row.rank}. Platz</strong> · {row.points} Punkte · {row.won}-{row.drawn}-{row.lost} {row.goalsFor !== null && <> · {row.goalsFor}:{row.goalsAgainst} ({formatDiff(row.goalDiff!)})</>}
             </p>
           )}
           <dl className="team-facts">

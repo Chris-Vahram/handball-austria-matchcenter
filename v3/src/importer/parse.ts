@@ -56,18 +56,20 @@ export function parseStandings(html: string): StandingRow[] {
   const table = tables.find((tb) => { const h = headersOf(tb); return h.includes("Rang") && h.includes("Punkte"); });
   if (!table) return [];
   const col = headerIndex(table);
-  const [rank, team, played, won, drawn, lost, goals, diff, points] =
-    ["Rang", "Mannschaft", "Begegnungen", "S", "U", "N", "Tore", "+/-", "Punkte"].map(col);
+  const [rank, team, played, won, drawn, lost, points] = ["Rang", "Mannschaft", "Begegnungen", "S", "U", "N", "Punkte"].map(col);
+  // Some tables have no goals columns (HNDBL3BEAT groups, fixture standings-no-goals.html): goals stay null.
+  const hasGoals = headersOf(table).includes("Tore");
+  const [goals, diff] = hasGoals ? [col("Tore"), col("+/-")] : [-1, -1];
   const rows = table.querySelectorAll("tr").filter((tr) => tr.querySelectorAll("td").length > points);
   if (rows.length < 2) throw new Error("Standings table has fewer than 2 teams");
   return rows.map((tr) => {
     const cells = tr.querySelectorAll("td").map((td) => text(td));
-    const g = pair(cells[goals].replace(/\s/g, ""));
-    if (!g) throw new Error(`Bad goals cell: ${cells[goals]}`);
+    const g = hasGoals ? pair(cells[goals].replace(/\s/g, "")) : null;
+    if (hasGoals && !g) throw new Error(`Bad goals cell: ${cells[goals]}`);
     return {
       rank: int(cells[rank]), team: cells[team],
       played: int(cells[played]), won: int(cells[won]), drawn: int(cells[drawn]), lost: int(cells[lost]),
-      goalsFor: g.home, goalsAgainst: g.away, goalDiff: int(cells[diff].replace("+", "")), points: int(cells[points])
+      goalsFor: g ? g.home : null, goalsAgainst: g ? g.away : null, goalDiff: hasGoals ? int(cells[diff].replace("+", "")) : null, points: int(cells[points])
     };
   });
 }
