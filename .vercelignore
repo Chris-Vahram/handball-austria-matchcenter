@@ -1,0 +1,12 @@
+# Upload only what the v3 build needs (Root Directory = v3).
+continuations/
+scratch/
+.playwright-mcp/
+.impeccable/review/
+v3/node_modules/
+v3/.next/
+v3/.playwright/
+v3/test-results/
+v3/playwright-report/
+v3/data/import-cache/
+v3/src/test-data/
