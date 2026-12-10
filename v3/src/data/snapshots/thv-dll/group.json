@@ -5,6 +5,8 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=THV+26%2F27&group=218837",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91239&championship=THV+26%2F27&group=218837",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91242&championship=THV+26%2F27&group=218837",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91243&championship=THV+26%2F27&group=218837",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91245&championship=THV+26%2F27&group=218837",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91251&championship=THV+26%2F27&group=218837",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91253&championship=THV+26%2F27&group=218837",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91256&championship=THV+26%2F27&group=218837",
@@ -18,7 +20,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=THV+26%2F27&group=218837",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=THV+26%2F27&group=218837"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-10T00:56:35.044Z"
   },
   "standings": [
     {
@@ -36,49 +38,49 @@
     {
       "rank": 2,
       "team": "UHT Telfs Meinhardinum",
-      "played": 3,
-      "won": 2,
+      "played": 4,
+      "won": 3,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 87,
-      "goalsAgainst": 86,
-      "goalDiff": 1,
-      "points": 4
+      "goalsFor": 117,
+      "goalsAgainst": 114,
+      "goalDiff": 3,
+      "points": 6
     },
     {
       "rank": 3,
-      "team": "UHC Absam",
-      "played": 3,
-      "won": 1,
+      "team": "USI Avalanches",
+      "played": 5,
+      "won": 2,
       "drawn": 1,
-      "lost": 1,
-      "goalsFor": 86,
-      "goalsAgainst": 88,
-      "goalDiff": -2,
-      "points": 3
+      "lost": 2,
+      "goalsFor": 152,
+      "goalsAgainst": 142,
+      "goalDiff": 10,
+      "points": 5
     },
     {
       "rank": 4,
-      "team": "USI Avalanches",
+      "team": "UHC Absam",
       "played": 4,
       "won": 1,
       "drawn": 1,
       "lost": 2,
-      "goalsFor": 123,
-      "goalsAgainst": 117,
-      "goalDiff": 6,
+      "goalsFor": 114,
+      "goalsAgainst": 118,
+      "goalDiff": -4,
       "points": 3
     },
     {
       "rank": 5,
       "team": "SVO Innsbruck",
-      "played": 3,
+      "played": 4,
       "won": 0,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 61,
-      "goalsAgainst": 94,
-      "goalDiff": -33,
+      "lost": 4,
+      "goalsFor": 86,
+      "goalsAgainst": 123,
+      "goalDiff": -37,
       "points": 0
     }
   ],
@@ -268,11 +270,17 @@
       "venueId": "18609",
       "home": "SVO Innsbruck",
       "away": "USI Avalanches",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 25,
+        "away": 29
+      },
+      "halftime": {
+        "home": 16,
+        "away": 13
+      },
+      "reportId": "91243",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -284,11 +292,17 @@
       "venueId": "18617",
       "home": "UHT Telfs Meinhardinum",
       "away": "UHC Absam",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 30,
+        "away": 28
+      },
+      "halftime": {
+        "home": 19,
+        "away": 16
+      },
+      "reportId": "91245",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -571,33 +585,53 @@
         "name": "AUER, Andrea",
         "club": "UHC Absam",
         "team": "UHC Absam",
-        "value": 30,
-        "games": 3,
+        "value": 41,
+        "games": 4,
         "attempts": null,
-        "perGame": 10
+        "perGame": 10.25
       },
       {
         "rank": 2,
         "name": "Waldhart, Lena",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
-        "value": 22,
-        "games": 3,
+        "value": 29,
+        "games": 4,
         "attempts": null,
-        "perGame": 7.33
+        "perGame": 7.25
       },
       {
         "rank": 3,
         "name": "UNTERKOFLER, Julia",
         "club": "UHC Absam",
         "team": "UHC Absam",
-        "value": 20,
-        "games": 3,
+        "value": 27,
+        "games": 4,
         "attempts": null,
-        "perGame": 6.67
+        "perGame": 6.75
       },
       {
         "rank": 4,
+        "name": "Habig, Janice",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 22,
+        "games": 4,
+        "attempts": null,
+        "perGame": 5.5
+      },
+      {
+        "rank": 5,
+        "name": "Lair, Viktoria",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 22,
+        "games": 4,
+        "attempts": null,
+        "perGame": 5.5
+      },
+      {
+        "rank": 6,
         "name": "EBENBICHLER, Hanna",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -607,17 +641,7 @@
         "perGame": 6.33
       },
       {
-        "rank": 5,
-        "name": "Habig, Janice",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
-        "value": 18,
-        "games": 3,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 6,
+        "rank": 7,
         "name": "BACHER, Katharina",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -627,47 +651,57 @@
         "perGame": 5
       },
       {
-        "rank": 7,
-        "name": "Lair, Viktoria",
-        "club": "Union Handball Telfs Meinhardinum",
-        "team": "UHT Telfs Meinhardinum",
-        "value": 13,
-        "games": 3,
-        "attempts": null,
-        "perGame": 4.33
-      },
-      {
         "rank": 8,
         "name": "SCHATZL, Jasmin",
         "club": "SVO Handball Innsbruck",
         "team": "SVO Innsbruck",
-        "value": 12,
-        "games": 2,
+        "value": 15,
+        "games": 3,
         "attempts": null,
-        "perGame": 6
+        "perGame": 5
       },
       {
         "rank": 9,
         "name": "STAUDT, Karin",
         "club": "UHC Absam",
         "team": "UHC Absam",
-        "value": 12,
-        "games": 3,
+        "value": 15,
+        "games": 4,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3.75
       },
       {
         "rank": 10,
         "name": "HOFER, Daniela",
         "club": "UHC Absam",
         "team": "UHC Absam",
-        "value": 11,
-        "games": 3,
+        "value": 13,
+        "games": 4,
         "attempts": null,
-        "perGame": 3.67
+        "perGame": 3.25
       },
       {
         "rank": 11,
+        "name": "LERCHSTER, Teresa",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 13,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.25
+      },
+      {
+        "rank": 12,
+        "name": "Maiss, Selina",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 12,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 13,
         "name": "STRANSKY, Sarah",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -677,7 +711,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "Strauß, Carolin",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -687,7 +721,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "Hammerschmid, Fiona",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -697,17 +731,37 @@
         "perGame": 2.75
       },
       {
-        "rank": 14,
-        "name": "Maiss, Selina",
+        "rank": 16,
+        "name": "Post, Emma",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 11,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.75
+      },
+      {
+        "rank": 17,
+        "name": "Wöhlbrandt, Jule",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 11,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.2
+      },
+      {
+        "rank": 18,
+        "name": "Nolf, Vivienne",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
         "value": 10,
-        "games": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 3.33
+        "perGame": 5
       },
       {
-        "rank": 15,
+        "rank": 19,
         "name": "MATHIS, Laura",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -717,7 +771,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 16,
+        "rank": 20,
         "name": "Nolf, Vivien",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
@@ -727,7 +781,17 @@
         "perGame": 9
       },
       {
-        "rank": 17,
+        "rank": 21,
+        "name": "HÖLLRIGL, Sonja",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 22,
         "name": "KOFLER, Katharina",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -737,8 +801,8 @@
         "perGame": 3
       },
       {
-        "rank": 18,
-        "name": "LERCHSTER, Teresa",
+        "rank": 23,
+        "name": "KURTOVIC-NETTO, Melina",
         "club": "SVO Handball Innsbruck",
         "team": "SVO Innsbruck",
         "value": 9,
@@ -747,7 +811,7 @@
         "perGame": 3
       },
       {
-        "rank": 19,
+        "rank": 24,
         "name": "Poostchi, Elisa",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -757,7 +821,17 @@
         "perGame": 3
       },
       {
-        "rank": 20,
+        "rank": 25,
+        "name": "WEBER, Bianca",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 9,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 26,
         "name": "Schultze, Sina",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -767,7 +841,17 @@
         "perGame": 4
       },
       {
-        "rank": 21,
+        "rank": 27,
+        "name": "Aschaber, Ida",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 28,
         "name": "SANIN, Verena",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -777,37 +861,37 @@
         "perGame": 2.67
       },
       {
-        "rank": 22,
+        "rank": 29,
+        "name": "BRUNNER, Lena",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 30,
+        "name": "Riedele, Lisa Marie",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 31,
         "name": "Waldhart, Linda",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
         "value": 8,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 2.67
+        "perGame": 2
       },
       {
-        "rank": 23,
-        "name": "Nolf, Vivienne",
-        "club": "Union Handball Telfs Meinhardinum",
-        "team": "UHT Telfs Meinhardinum",
-        "value": 7,
-        "games": 1,
-        "attempts": null,
-        "perGame": 7
-      },
-      {
-        "rank": 24,
-        "name": "HÖLLRIGL, Sonja",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
-        "value": 7,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3.5
-      },
-      {
-        "rank": 25,
+        "rank": 32,
         "name": "BLAAS, Noemi",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -817,28 +901,8 @@
         "perGame": 2.33
       },
       {
-        "rank": 26,
-        "name": "BRUNNER, Lena",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
-      },
-      {
-        "rank": 27,
-        "name": "Post, Emma",
-        "club": "Union Handball Telfs Meinhardinum",
-        "team": "UHT Telfs Meinhardinum",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
-      },
-      {
-        "rank": 28,
-        "name": "Riedele, Lisa Marie",
+        "rank": 33,
+        "name": "Hinkofler, Anja",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
         "value": 7,
@@ -847,28 +911,18 @@
         "perGame": 2.33
       },
       {
-        "rank": 29,
-        "name": "WEBER, Bianca",
+        "rank": 34,
+        "name": "ERLER, Judith",
         "club": "SVO Handball Innsbruck",
         "team": "SVO Innsbruck",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
-      },
-      {
-        "rank": 30,
-        "name": "Wöhlbrandt, Jule",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
         "value": 7,
         "games": 4,
         "attempts": null,
         "perGame": 1.75
       },
       {
-        "rank": 31,
-        "name": "Hinkofler, Anja",
+        "rank": 35,
+        "name": "Campos, Marina",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
         "value": 6,
@@ -877,7 +931,7 @@
         "perGame": 3
       },
       {
-        "rank": 32,
+        "rank": 36,
         "name": "Link, Paulina",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -887,7 +941,37 @@
         "perGame": 3
       },
       {
-        "rank": 33,
+        "rank": 37,
+        "name": "Tarnovschi, Laura",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 38,
+        "name": "SAMWALD, Nina",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 39,
+        "name": "Balle, Nele",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 6,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.2
+      },
+      {
+        "rank": 40,
         "name": "EBENBICHLER, Hanna",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
@@ -897,7 +981,7 @@
         "perGame": 5
       },
       {
-        "rank": 34,
+        "rank": 41,
         "name": "Link, Pauline",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -907,27 +991,7 @@
         "perGame": 5
       },
       {
-        "rank": 35,
-        "name": "POELLMANN, Ines",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 36,
-        "name": "SAMWALD, Nina",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 37,
+        "rank": 42,
         "name": "Wolkenhaar, Ella",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -937,7 +1001,27 @@
         "perGame": 2.5
       },
       {
-        "rank": 38,
+        "rank": 43,
+        "name": "POELLMANN, Ines",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 44,
+        "name": "Schmitt, Hannah",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 45,
         "name": "Schott, Franka",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -947,17 +1031,27 @@
         "perGame": 1.67
       },
       {
-        "rank": 39,
-        "name": "KURTOVIC-NETTO, Melina",
+        "rank": 46,
+        "name": "BECK, Fiona-Marie",
         "club": "SVO Handball Innsbruck",
         "team": "SVO Innsbruck",
-        "value": 4,
-        "games": 2,
+        "value": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.25
       },
       {
-        "rank": 40,
+        "rank": 47,
+        "name": "Paulus, Cornelia",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 5,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 48,
         "name": "Sternberger, Anni",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -967,37 +1061,7 @@
         "perGame": 2
       },
       {
-        "rank": 41,
-        "name": "BECK, Fiona-Marie",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 42,
-        "name": "ERLER, Judith",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 43,
-        "name": "GRUBER, Sophie",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 44,
+        "rank": 49,
         "name": "NIESS, Christin",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -1007,7 +1071,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 45,
+        "rank": 50,
         "name": "Riepel, Marie",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1017,37 +1081,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 46,
-        "name": "Balle, Nele",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
+        "rank": 51,
+        "name": "GRUBER, Sophie",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
         "value": 4,
         "games": 4,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 47,
-        "name": "Paulus, Cornelia",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
-        "value": 4,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 48,
-        "name": "Campos, Marina",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 49,
+        "rank": 52,
         "name": "Ditzel, Hannah",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1057,7 +1101,7 @@
         "perGame": 3
       },
       {
-        "rank": 50,
+        "rank": 53,
         "name": "Hinkofler, Anja",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1067,7 +1111,7 @@
         "perGame": 3
       },
       {
-        "rank": 51,
+        "rank": 54,
         "name": "Kasper, Ina",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1077,27 +1121,27 @@
         "perGame": 3
       },
       {
-        "rank": 52,
-        "name": "Aschaber, Ida",
-        "club": "Union Handball Telfs Meinhardinum",
-        "team": "UHT Telfs Meinhardinum",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 53,
-        "name": "Schmitt, Hannah",
+        "rank": 55,
+        "name": "Strauß, Carolin",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
         "value": 3,
-        "games": 2,
+        "games": 1,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 3
       },
       {
-        "rank": 54,
+        "rank": 56,
+        "name": "SCHARF, Christina",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 57,
         "name": "Plattner, Jana",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1107,7 +1151,17 @@
         "perGame": 2
       },
       {
-        "rank": 55,
+        "rank": 58,
+        "name": "Schott, Franka",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 59,
         "name": "Behnke, Rebecca",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1117,7 +1171,7 @@
         "perGame": 1
       },
       {
-        "rank": 56,
+        "rank": 60,
         "name": "Ebenbichler, Emilia",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1127,17 +1181,47 @@
         "perGame": 1
       },
       {
-        "rank": 57,
+        "rank": 61,
+        "name": "DOROZINSKA, Viktoria",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 62,
+        "name": "HEIDLER, Fidelia",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 63,
         "name": "Kirchebner, Alina",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
         "value": 2,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
-        "rank": 58,
+        "rank": 64,
+        "name": "Vavrekova, Karin",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 65,
         "name": "Neumair, Nora",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1147,7 +1231,7 @@
         "perGame": 1
       },
       {
-        "rank": 59,
+        "rank": 66,
         "name": "Reißner, Nadja",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1157,7 +1241,7 @@
         "perGame": 1
       },
       {
-        "rank": 60,
+        "rank": 67,
         "name": "Schons, Kaja",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1167,8 +1251,8 @@
         "perGame": 1
       },
       {
-        "rank": 61,
-        "name": "Tarnovschi, Laura",
+        "rank": 68,
+        "name": "Schultze, Sina",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
         "value": 1,
@@ -1177,7 +1261,7 @@
         "perGame": 1
       },
       {
-        "rank": 62,
+        "rank": 69,
         "name": "Tiimus, Mariel",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1187,27 +1271,7 @@
         "perGame": 1
       },
       {
-        "rank": 63,
-        "name": "DOROZINSKA, Viktoria",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 64,
-        "name": "HEIDLER, Fidelia",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 65,
+        "rank": 70,
         "name": "Lassnig, Lucia",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
@@ -1217,7 +1281,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 66,
+        "rank": 71,
         "name": "Mairl, Eva",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1227,7 +1291,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 67,
+        "rank": 72,
+        "name": "Herrmann, Hanna",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 73,
         "name": "Lutz, Anna Luisa",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1243,10 +1317,10 @@
         "name": "AUER, Andrea",
         "club": "UHC Absam",
         "team": "UHC Absam",
-        "value": 14,
+        "value": 21,
         "games": null,
-        "attempts": 15,
-        "perGame": 4.67
+        "attempts": 22,
+        "perGame": 5.25
       },
       {
         "rank": 2,
@@ -1256,7 +1330,7 @@
         "value": 5,
         "games": null,
         "attempts": 6,
-        "perGame": 2.5
+        "perGame": 1.67
       },
       {
         "rank": 3,
@@ -1280,6 +1354,16 @@
       },
       {
         "rank": 5,
+        "name": "Wöhlbrandt, Jule",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 3,
+        "games": null,
+        "attempts": 5,
+        "perGame": 0.6
+      },
+      {
+        "rank": 6,
         "name": "STRANSKY, Sarah",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1289,17 +1373,17 @@
         "perGame": 1
       },
       {
-        "rank": 6,
-        "name": "HÖLLRIGL, Sonja",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
-        "value": 2,
+        "rank": 7,
+        "name": "Waldhart, Lena",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 3,
         "games": null,
-        "attempts": 2,
-        "perGame": 1
+        "attempts": 6,
+        "perGame": 0.75
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Link, Paulina",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1309,27 +1393,27 @@
         "perGame": 1
       },
       {
-        "rank": 8,
-        "name": "Wöhlbrandt, Jule",
+        "rank": 9,
+        "name": "HÖLLRIGL, Sonja",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.67
+      },
+      {
+        "rank": 10,
+        "name": "Schott, Franka",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.5
+        "perGame": 2
       },
       {
-        "rank": 9,
-        "name": "Waldhart, Lena",
-        "club": "Union Handball Telfs Meinhardinum",
-        "team": "UHT Telfs Meinhardinum",
-        "value": 2,
-        "games": null,
-        "attempts": 5,
-        "perGame": 0.67
-      },
-      {
-        "rank": 10,
+        "rank": 11,
         "name": "Link, Pauline",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1339,7 +1423,7 @@
         "perGame": 1
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Neumair, Nora",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1349,27 +1433,7 @@
         "perGame": 1
       },
       {
-        "rank": 12,
-        "name": "Hinkofler, Anja",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.5
-      },
-      {
         "rank": 13,
-        "name": "Schmitt, Hannah",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.5
-      },
-      {
-        "rank": 14,
         "name": "EBENBICHLER, Hanna",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1379,10 +1443,20 @@
         "perGame": 0.33
       },
       {
+        "rank": 14,
+        "name": "Hinkofler, Anja",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
         "rank": 15,
-        "name": "UNTERKOFLER, Julia",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
+        "name": "Schmitt, Hannah",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -1390,6 +1464,16 @@
       },
       {
         "rank": 16,
+        "name": "UNTERKOFLER, Julia",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.25
+      },
+      {
+        "rank": 17,
         "name": "Nolf, Vivien",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
@@ -1399,14 +1483,24 @@
         "perGame": 1
       },
       {
-        "rank": 17,
-        "name": "WEBER, Bianca",
+        "rank": 18,
+        "name": "KURTOVIC-NETTO, Melina",
         "club": "SVO Handball Innsbruck",
         "team": "SVO Innsbruck",
         "value": 1,
         "games": null,
         "attempts": 2,
         "perGame": 0.33
+      },
+      {
+        "rank": 19,
+        "name": "WEBER, Bianca",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.25
       }
     ],
     "zeitstrafen": [
@@ -1415,33 +1509,13 @@
         "name": "Lair, Viktoria",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
-        "value": 3,
-        "games": 3,
+        "value": 4,
+        "games": 4,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 2,
-        "name": "SCHARF, Christina",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 3,
-        "name": "Campos, Marina",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 4,
         "name": "Kasper, Ina",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1451,37 +1525,37 @@
         "perGame": 1
       },
       {
-        "rank": 5,
-        "name": "Nolf, Vivienne",
-        "club": "Union Handball Telfs Meinhardinum",
-        "team": "UHT Telfs Meinhardinum",
+        "rank": 3,
+        "name": "Tarnovschi, Laura",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
         "value": 1,
         "games": 1,
         "attempts": null,
         "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Waldhart, Linda",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 5,
+        "name": "KURTOVIC-NETTO, Melina",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
       },
       {
         "rank": 6,
-        "name": "Tarnovschi, Laura",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 7,
-        "name": "Tarnovschi, Laura",
-        "club": "USI Avalanches",
-        "team": "USI Avalanches",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 8,
         "name": "NIESS, Christin",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -1491,7 +1565,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 9,
+        "rank": 7,
         "name": "Riepel, Marie",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1501,17 +1575,57 @@
         "perGame": 0.66667
       },
       {
-        "rank": 10,
-        "name": "Waldhart, Linda",
-        "club": "Union Handball Telfs Meinhardinum",
-        "team": "UHT Telfs Meinhardinum",
+        "rank": 8,
+        "name": "SCHARF, Christina",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
         "value": 2,
         "games": 3,
         "attempts": null,
         "perGame": 0.66667
       },
       {
+        "rank": 9,
+        "name": "AUER, Andrea",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 10,
+        "name": "HOFER, Daniela",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
         "rank": 11,
+        "name": "Maiss, Selina",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 12,
+        "name": "Waldhart, Lena",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 13,
         "name": "Behnke, Rebecca",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1521,8 +1635,8 @@
         "perGame": 0.5
       },
       {
-        "rank": 12,
-        "name": "Hinkofler, Anja",
+        "rank": 14,
+        "name": "Campos, Marina",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
         "value": 1,
@@ -1531,17 +1645,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 13,
-        "name": "HÖLLRIGL, Sonja",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 14,
+        "rank": 15,
         "name": "Lassnig, Lucia",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
@@ -1551,7 +1655,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "Noggler, Julia",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -1561,17 +1665,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 16,
-        "name": "POELLMANN, Ines",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
+        "rank": 17,
+        "name": "Nolf, Vivienne",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
         "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Schultze, Sina",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1581,30 +1685,20 @@
         "perGame": 0.5
       },
       {
-        "rank": 18,
-        "name": "AUER, Andrea",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
         "rank": 19,
-        "name": "BECK, Fiona-Marie",
-        "club": "SVO Handball Innsbruck",
-        "team": "SVO Innsbruck",
+        "name": "Tarnovschi, Laura",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
         "value": 1,
-        "games": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.5
       },
       {
         "rank": 20,
-        "name": "BRUNNER, Lena",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
+        "name": "Aschaber, Ida",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -1622,9 +1716,9 @@
       },
       {
         "rank": 22,
-        "name": "HOFER, Daniela",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
+        "name": "Herrmann, Hanna",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -1632,6 +1726,26 @@
       },
       {
         "rank": 23,
+        "name": "Hinkofler, Anja",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 24,
+        "name": "HÖLLRIGL, Sonja",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 25,
         "name": "KOFLER, Katharina",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1641,7 +1755,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 24,
+        "rank": 26,
         "name": "Lutz, Anna Luisa",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1651,17 +1765,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 25,
-        "name": "Maiss, Selina",
-        "club": "Union Handball Telfs Meinhardinum",
-        "team": "UHT Telfs Meinhardinum",
+        "rank": 27,
+        "name": "POELLMANN, Ines",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
       },
       {
-        "rank": 26,
+        "rank": 28,
         "name": "SANIN, Verena",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC HIT Innsbruck",
@@ -1671,17 +1785,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 27,
-        "name": "STAUDT, Karin",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 28,
+        "rank": 29,
         "name": "Strauß, Carolin",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1691,17 +1795,27 @@
         "perGame": 0.33333
       },
       {
-        "rank": 29,
-        "name": "WEBER, Bianca",
+        "rank": 30,
+        "name": "BECK, Fiona-Marie",
         "club": "SVO Handball Innsbruck",
         "team": "SVO Innsbruck",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
-        "rank": 30,
+        "rank": 31,
+        "name": "BRUNNER, Lena",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 32,
         "name": "Hammerschmid, Fiona",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
@@ -1711,14 +1825,54 @@
         "perGame": 0.25
       },
       {
-        "rank": 31,
-        "name": "Wöhlbrandt, Jule",
+        "rank": 33,
+        "name": "Riedele, Lisa Marie",
         "club": "USI Avalanches",
         "team": "USI Avalanches",
         "value": 1,
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 34,
+        "name": "STAUDT, Karin",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 35,
+        "name": "Vavrekova, Karin",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 36,
+        "name": "WEBER, Bianca",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 37,
+        "name": "Wöhlbrandt, Jule",
+        "club": "USI Avalanches",
+        "team": "USI Avalanches",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ],
     "gelb": [
@@ -1748,9 +1902,9 @@
         "club": "UHC Absam",
         "team": "UHC Absam",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
         "rank": 4,
@@ -1758,9 +1912,9 @@
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
         "rank": 5,
@@ -1768,38 +1922,78 @@
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
+      },
+      {
+        "rank": 6,
+        "name": "Waldhart, Lena",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "rot": [
       {
         "rank": 1,
+        "name": "HOFER, Daniela",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 2,
+        "name": "LERCHSTER, Teresa",
+        "club": "SVO Handball Innsbruck",
+        "team": "SVO Innsbruck",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 3,
+        "name": "Maiss, Selina",
+        "club": "Union Handball Telfs Meinhardinum",
+        "team": "UHT Telfs Meinhardinum",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 4,
         "name": "Waldhart, Linda",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs Meinhardinum",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 8,
+      "games": 10,
       "scheduled": 30,
-      "goals": 455,
-      "sevenMAttempts": 62,
-      "sevenMGoals": 44,
-      "twoMin": 39,
-      "yellow": 7,
-      "red": 1,
+      "goals": 567,
+      "sevenMAttempts": 78,
+      "sevenMGoals": 56,
+      "twoMin": 52,
+      "yellow": 8,
+      "red": 4,
       "spectators": null,
-      "homeWins": 3,
-      "awayWins": 4,
+      "homeWins": 4,
+      "awayWins": 5,
       "draws": 1
     },
     "teams": [
@@ -1820,14 +2014,14 @@
       },
       {
         "name": "SVO Innsbruck",
-        "games": 3,
+        "games": 4,
         "scheduled": 12,
-        "goals": 61,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 8,
-        "twoMin": 6,
+        "goals": 86,
+        "sevenMAttempts": 13,
+        "sevenMGoals": 9,
+        "twoMin": 9,
         "yellow": 0,
-        "red": 0,
+        "red": 1,
         "spectators": null,
         "homeWins": 0,
         "awayWins": 0,
@@ -1835,14 +2029,14 @@
       },
       {
         "name": "UHC Absam",
-        "games": 3,
+        "games": 4,
         "scheduled": 12,
-        "goals": 86,
-        "sevenMAttempts": 16,
-        "sevenMGoals": 15,
-        "twoMin": 7,
+        "goals": 114,
+        "sevenMAttempts": 23,
+        "sevenMGoals": 22,
+        "twoMin": 10,
         "yellow": 1,
-        "red": 0,
+        "red": 1,
         "spectators": null,
         "homeWins": 0,
         "awayWins": 1,
@@ -1850,32 +2044,32 @@
       },
       {
         "name": "UHT Telfs Meinhardinum",
-        "games": 3,
+        "games": 4,
         "scheduled": 12,
-        "goals": 87,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 3,
-        "twoMin": 8,
-        "yellow": 2,
-        "red": 1,
+        "goals": 117,
+        "sevenMAttempts": 10,
+        "sevenMGoals": 4,
+        "twoMin": 14,
+        "yellow": 3,
+        "red": 2,
         "spectators": null,
-        "homeWins": 1,
+        "homeWins": 2,
         "awayWins": 1,
         "draws": 0
       },
       {
         "name": "USI Avalanches",
-        "games": 4,
+        "games": 5,
         "scheduled": 12,
-        "goals": 123,
-        "sevenMAttempts": 17,
-        "sevenMGoals": 14,
-        "twoMin": 10,
+        "goals": 152,
+        "sevenMAttempts": 23,
+        "sevenMGoals": 17,
+        "twoMin": 11,
         "yellow": 1,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 1
       }
     ]
