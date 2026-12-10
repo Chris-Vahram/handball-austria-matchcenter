@@ -4,7 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import type { IndexEntry } from "../domain/schema";
 import { removalHash } from "./import";
-import { buildIndex, verifyData, writeDerived } from "./store";
+import { buildIndex, importOrder, verifyData, writeDerived } from "./store";
 
 // Codex adversarial review 2026-12-05: partial failures must never unpublish Bewerbe, publish dangling
 // reports, or keep a removed player visible.
@@ -53,5 +53,27 @@ describe("pre-commit verification", () => {
       "snapshots/hla-challenge-west/group.json", "snapshots/hla-challenge-west/reports/93135.json", "search.json"
     ];
     for (const f of files) expect(await readFile(path.join(dir, f), "utf8")).not.toContain("STRAUCH");
+  });
+});
+
+describe("time budget priority order (design decision 18)", () => {
+  const prev = (slug: string, checkedAt: string) => [slug, { slug, checkedAt } as IndexEntry] as const;
+  const previous = new Map([prev("old-quiet", "2026-12-01T03:00:00.000Z"), prev("newer-quiet", "2026-12-08T03:00:00.000Z"), prev("active", "2026-12-08T03:00:00.000Z")]);
+  const matches: Record<string, { date: string }[] | null> = {
+    "never-imported": null,
+    "active": [{ date: "2026-12-12" }],
+    "old-quiet": [{ date: "2026-10-01" }],
+    "newer-quiet": [{ date: "2026-11-20" }]
+  };
+
+  it("new groups first, then matches within ±3 days, then oldest refresh first", () => {
+    const order = importOrder(["newer-quiet", "old-quiet", "active", "never-imported"], previous, (s) => matches[s], "2026-12-10");
+    expect(order).toEqual(["never-imported", "active", "old-quiet", "newer-quiet"]);
+  });
+
+  it("today ± 3 days is active, four days away is not", () => {
+    const at = (date: string) => (s: string) => (s === "active" ? [{ date }] : matches[s]);
+    expect(importOrder(["newer-quiet", "active"], previous, at("2026-12-13"), "2026-12-10")).toEqual(["active", "newer-quiet"]);
+    expect(importOrder(["newer-quiet", "active"], previous, at("2026-12-14"), "2026-12-10")).toEqual(["newer-quiet", "active"]);
   });
 });

@@ -59,6 +59,8 @@ Who uses nuLiga AT (checked 2026-11-21): public pages serve players, parents, co
 
 17. **Owner answer 2026-12-05 (task 2.5):** names review list accepted **"So übernehmen"** — no further curated names; short name = nuLiga name without "powered by …", long name = full nuLiga name.
 
+18. **Time budget + priority (owner 2026-12-10: "Zeitbudget + Priorität").** Measured 2026-12-09: an incremental run over 410 groups took 7 h 18 min (1,676 pages, ~16 s per page at nuLiga), over GitHub's 6 h job limit. `npm run import -- all --budget <minutes>` stops starting new groups once the budget is used, then writes index/derived files as usual; unprocessed groups keep their previous entry and data (`buildIndex` takes `fresh ?? previous`). Order: (1) groups without a stored import, (2) groups with a stored match dated today ± 3 days, (3) the rest by oldest `checkedAt`. The workflow runs with `--budget 290` inside `timeout-minutes: 350`. Rejected: fixed rotation per weekday (results of active leagues would be days late) and running on the owner's Mac (machine must stay on).
+
 ## Risks / Trade-offs
 
 - **[Legal / relationship risk]** Nightly automated mirroring of all public nuLiga data without permission; ÖHB or nu may object or block. → ADR-004 amendment records the owner's decision; kill switch stops it without deploy; rate limits unchanged; recommended (not required): enable the schedule only after wave-2 outreach is sent, so nu/ÖHB hear about it from the owner first.

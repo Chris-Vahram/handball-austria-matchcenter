@@ -38,7 +38,8 @@ jobs:
         # Failed groups keep their stored files; the job still commits the others and reports them.
         run: |
           set +e
-          npm run import -- all 2>&1 | tee import.log
+          # Budget 290 min < job timeout 350 min: a full refresh takes ~7 h, so each night refreshes in priority order (design 18).
+          npm run import -- all --budget 290 2>&1 | tee import.log
           echo "status=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
           { echo "failed<<EOF"; grep -E "import failed|discovery failed|Failed groups|Unknown" import.log | head -50; echo "EOF"; } >> "$GITHUB_OUTPUT"
 

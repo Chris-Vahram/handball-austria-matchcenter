@@ -39,6 +39,7 @@ Prerequisite: `declutter-v3-first-glance` merged.
 
 - [x] 5.1 `.github/workflows/import.yml`: nightly cron + manual dispatch, kill switch as job-level `if: vars.IMPORT_ENABLED == 'true'` (skipped job → no request, commit or issue), concurrency group, import → test → typecheck → commit `v3/src/data/**` only
 - [x] 5.2 Failure path: no commit, create/update one issue listing failed groups (changed 2026-12-04: failed groups keep their files, others commit; failing tests/typecheck block the commit — spec + design 5)
+- [x] 5.4 Time budget + priority order (`--budget`, `importOrder`), workflow `--budget 290`; unit tests for order and budget stop — real run `--budget 1` on 2026-12-10: 0 groups processed, all 410 kept, exit 0, verify OK
 - [ ] 5.3 Dry run via `workflow_dispatch` on the branch with `IMPORT_ENABLED=true` set only for that run (owner present)
 
 ## 6. Verify

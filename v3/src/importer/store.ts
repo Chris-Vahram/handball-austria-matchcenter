@@ -163,3 +163,31 @@ export function buildIndex(discovered: { championship: string; slug: string }[],
   }
   return index;
 }
+
+const shiftDays = (iso: string, days: number) => {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+};
+
+/**
+ * Refresh order for a time-budgeted run (design decision 18): never imported first, then groups with a
+ * stored match dated today ± 3 days, then the rest by oldest checkedAt. Stable within each tier.
+ */
+export function importOrder(slugs: string[], previous: Map<string, IndexEntry>, matchesOf: (slug: string) => { date: string }[] | null, today: string) {
+  const from = shiftDays(today, -3), to = shiftDays(today, 3);
+  const tier = (slug: string) => {
+    const matches = matchesOf(slug);
+    if (!matches || !previous.has(slug)) return 0;
+    return matches.some((m) => m.date >= from && m.date <= to) ? 1 : 2;
+  };
+  return slugs.map((slug, i) => ({ slug, i, tier: tier(slug), checked: previous.get(slug)?.checkedAt ?? "" }))
+    .sort((a, b) => a.tier - b.tier || (a.tier === 2 ? a.checked.localeCompare(b.checked) : 0) || a.i - b.i)
+    .map((x) => x.slug);
+}
+
+/** Matches of a stored group (group.json only), or null when the group was never imported. */
+export async function storedMatches(dataDir: string, slug: string) {
+  const raw = await readJson<unknown>(path.join(groupDir(dataDir, slug), "group.json"), null);
+  return raw === null ? null : groupFileSchema.parse(raw).matches;
+}

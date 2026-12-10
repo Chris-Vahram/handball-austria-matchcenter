@@ -67,6 +67,9 @@ importer only.
   Do not commit new `registry.json` slugs before curated names exist (slugs are permanent).
 - Scheduled run: `.github/workflows/import.yml`, active only while repository
   variable `IMPORT_ENABLED` is `true`. Stop: set it to `false` (no deploy needed).
+- Each scheduled run has a 290-minute budget (`--budget 290`): new groups first, then
+  groups with matches within ±3 days, then oldest refresh first. A full refresh takes
+  ~7 h, so quiet groups are refreshed every 2–3 nights; unprocessed groups keep their data.
 - Failure: failed groups keep their last files, the others are committed; one
   GitHub issue "nuLiga-Import fehlgeschlagen" lists failed groups. Failing tests or
   typecheck → no data commit at all.

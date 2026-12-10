@@ -4,17 +4,23 @@ import { CHAMPIONSHIPS, createAllowlist } from "./config";
 import { assignSlugs, discover, registryKey, type CuratedName } from "./discover";
 import { createFetcher, defaultDeps } from "./fetcher";
 import { importGroup, removalHash } from "./import";
-import { buildIndex, indexEntry, json, loadStoredGroup, readJson, saveGroup, verifyData, writeDerived, writeIfChanged } from "./store";
+import { todayInVienna } from "../lib/format";
+import { buildIndex, importOrder, indexEntry, json, loadStoredGroup, readJson, saveGroup, storedMatches, verifyData, writeDerived, writeIfChanged } from "./store";
 
 /*
  * Import command (ADR-004 amendment 2026-12-01), run by the operator or the scheduled job:
- *   npm run import -- all                 every discovered group (first run ≈ 3.5 h)
+ *   npm run import -- all                 every discovered group (a full refresh took 7 h 18 min on 2026-12-09)
+ *   npm run import -- all --budget 290    stop starting new groups after 290 minutes, priority order (design 18)
  *   npm run import -- <slug> [<slug> …]   only these groups (discovery still runs, cached 24 h)
  *   npm run import -- removal-hash "<name>" "<team>"   entry for src/data/removals.json
  *   npm run import -- reindex             rebuild index.json, search.json, venue-matches.json (no network)
  *   npm run import -- verify              pre-commit check: referenced reports exist, no suppressed player remains
  */
-const args = process.argv.slice(2);
+const argv = process.argv.slice(2);
+const budgetAt = argv.indexOf("--budget");
+const budgetMinutes = budgetAt >= 0 ? Number(argv[budgetAt + 1]) : Infinity;
+if (budgetAt >= 0 && !(budgetMinutes > 0)) { console.error("--budget needs a number of minutes"); process.exit(1); }
+const args = budgetAt >= 0 ? argv.filter((_, i) => i !== budgetAt && i !== budgetAt + 1) : argv;
 if (args[0] === "removal-hash") {
   if (args.length !== 3) { console.error('Usage: npm run import -- removal-hash "<name>" "<team>"'); process.exit(1); }
   console.log(removalHash(args[1], args[2]));
@@ -70,8 +76,17 @@ async function main() {
   const failed: string[] = [];
   let requests = 0, changedFiles = 0;
 
-  for (const g of targets) {
-    const slug = slugOf(g);
+  // Priority order and time budget (design decision 18): unprocessed groups keep their previous data.
+  const matches = new Map<string, { date: string }[] | null>();
+  for (const g of targets) matches.set(slugOf(g), await storedMatches(dataDir, slugOf(g)));
+  const order = importOrder(targets.map(slugOf), previous, (s) => matches.get(s) ?? null, todayInVienna());
+  const bySlug = new Map(targets.map((g) => [slugOf(g), g]));
+  const deadline = runAt.getTime() + budgetMinutes * 60_000;
+  let skipped = 0;
+
+  for (const slug of order) {
+    if (Date.now() >= deadline) { skipped = order.length - order.indexOf(slug); break; }
+    const g = bySlug.get(slug)!;
     try {
       const result = await importGroup(g, get, await loadStoredGroup(dataDir, slug), new Set(Object.keys(venues)), removed, runAt);
       Object.assign(venues, result.venues);
@@ -92,6 +107,7 @@ async function main() {
   await writeDerived(dataDir);
 
   console.log(`Done: ${fresh.size} groups imported, ${failed.length} failed, ${changedFiles} files changed, ${requests} source pages read.`);
+  if (skipped) console.log(`Time budget used: ${skipped} groups left for the next run (they keep their previous data).`);
   if (failed.length || unknown.length || discovery.failed.length) {
     if (failed.length) console.error(`Failed groups: ${failed.join(", ")}`);
     process.exitCode = 1;

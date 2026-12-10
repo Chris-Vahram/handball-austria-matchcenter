@@ -110,6 +110,17 @@ A scheduled job SHALL run the import nightly, then schema validation, privacy ch
 - **WHEN** the operator sets the import switch to off
 - **THEN** the next scheduled or manual run is skipped as a whole: no request to nuLiga, no commit and no failure issue
 
+### Requirement: Time budget per run
+Because a full refresh takes longer than one scheduled job may run (7 h 18 min measured 2026-12-09), each scheduled run SHALL stop starting new groups when its time budget is used and SHALL refresh groups in priority order (owner 2026-12-10: "Zeitbudget + Priorität").
+
+#### Scenario: Time budget
+- **WHEN** a nightly run reaches its time budget (about 5 hours) before every group was refreshed
+- **THEN** it stops starting new groups, keeps every finished group, keeps the remaining groups listed with their previous data, and commits; this is not a failure
+
+#### Scenario: Priority order
+- **WHEN** a nightly run starts
+- **THEN** it refreshes first the groups never imported, then groups with a match dated within three days before or after today, then all others oldest refresh first, so active Bewerbe are refreshed every night and every Bewerb within a few nights
+
 ### Requirement: Search-ready index
 The import SHALL write a compact index of all Bewerbe (slug, Verband, category, name, season, phase, current round, leader, team names) so directory, search and home do not need to load every group.
 
