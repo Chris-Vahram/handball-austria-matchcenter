@@ -25,7 +25,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=THV+26%2F27&group=218845",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=THV+26%2F27&group=218845"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-11T18:15:12.319Z"
   },
   "standings": [
     {
@@ -475,9 +475,15 @@
       "venueId": "18686",
       "home": "Absam Future Team",
       "away": "ULZ Sparkasse Schwaz 2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 15,
+        "away": 16
+      },
+      "halftime": {
+        "home": 12,
+        "away": 13
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -491,8 +497,11 @@
       "venueId": "18686",
       "home": "UHC Absam",
       "away": "ULZ Sparkasse Schwaz 1",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,

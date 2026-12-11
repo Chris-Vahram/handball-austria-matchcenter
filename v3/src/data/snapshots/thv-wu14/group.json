@@ -4,6 +4,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=THV+26%2F27&group=218850",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=THV+26%2F27&group=218850",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95682&championship=THV+26%2F27&group=218850",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95685&championship=THV+26%2F27&group=218850",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95689&championship=THV+26%2F27&group=218850",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95690&championship=THV+26%2F27&group=218850",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95695&championship=THV+26%2F27&group=218850",
@@ -14,20 +15,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=THV+26%2F27&group=218850",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=THV+26%2F27&group=218850"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-11T18:15:12.319Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HIT (SMC Innsbruck Handball Tirol)",
-      "played": 2,
-      "won": 2,
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 54,
-      "goalsAgainst": 38,
-      "goalDiff": 16,
-      "points": 4
+      "goalsFor": 88,
+      "goalsAgainst": 62,
+      "goalDiff": 26,
+      "points": 6
     },
     {
       "rank": 2,
@@ -43,18 +44,6 @@
     },
     {
       "rank": 3,
-      "team": "UHC Paulinum Schwaz",
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
-    },
-    {
-      "rank": 4,
       "team": "SG ASKÖ Handball Lions",
       "played": 1,
       "won": 0,
@@ -63,6 +52,18 @@
       "goalsFor": 20,
       "goalsAgainst": 25,
       "goalDiff": -5,
+      "points": 0
+    },
+    {
+      "rank": 4,
+      "team": "UHC Paulinum Schwaz",
+      "played": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1,
+      "goalsFor": 24,
+      "goalsAgainst": 34,
+      "goalDiff": -10,
       "points": 0
     },
     {
@@ -176,11 +177,17 @@
       "venueId": "18606",
       "home": "HIT (SMC Innsbruck Handball Tirol)",
       "away": "UHC Paulinum Schwaz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 34,
+        "away": 24
+      },
+      "halftime": {
+        "home": 18,
+        "away": 13
+      },
+      "reportId": "95685",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -399,23 +406,43 @@
         "name": "Pfurtscheller, Hera",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 24,
-        "games": 4,
+        "value": 26,
+        "games": 5,
         "attempts": null,
-        "perGame": 6
+        "perGame": 5.2
       },
       {
         "rank": 2,
         "name": "Lacic, Lorina",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 17,
-        "games": 2,
+        "value": 21,
+        "games": 3,
         "attempts": null,
-        "perGame": 8.5
+        "perGame": 7
       },
       {
         "rank": 3,
+        "name": "Crnoja, Magdalena",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 18,
+        "games": 2,
+        "attempts": null,
+        "perGame": 9
+      },
+      {
+        "rank": 4,
+        "name": "Köllich, Charlotte",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 17,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5.67
+      },
+      {
+        "rank": 5,
         "name": "Mössmer, Mona-Maleen",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol) II",
@@ -425,47 +452,37 @@
         "perGame": 8
       },
       {
-        "rank": 4,
+        "rank": 6,
+        "name": "AUER-YILMAZ, Lisa",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 12,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.4
+      },
+      {
+        "rank": 7,
         "name": "Örley, Franziska",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 12,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 5,
-        "name": "Köllich, Charlotte",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 10,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 6,
-        "name": "Crnoja, Magdalena",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 9,
-        "games": 1,
-        "attempts": null,
-        "perGame": 9
-      },
-      {
-        "rank": 7,
-        "name": "Reimair, Marie",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 8,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4
+        "perGame": 2.4
       },
       {
         "rank": 8,
+        "name": "Reimair, Marie",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 9,
         "name": "Tschol, Helena",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs/Meinhardinum",
@@ -475,7 +492,17 @@
         "perGame": 4
       },
       {
-        "rank": 9,
+        "rank": 10,
+        "name": "WETT, Mia",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 7,
+        "games": 1,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 11,
         "name": "Bader, Emilia",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs/Meinhardinum",
@@ -485,7 +512,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "Ötzbrugger, Laura",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs/Meinhardinum",
@@ -495,7 +522,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "Hauser, Emilia",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
@@ -505,7 +532,7 @@
         "perGame": 6
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "Margreiter, Lina",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
@@ -515,17 +542,37 @@
         "perGame": 6
       },
       {
-        "rank": 13,
-        "name": "AUER-YILMAZ, Lisa",
+        "rank": 15,
+        "name": "Patka, Liana",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 6,
+        "games": 1,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 16,
+        "name": "Borcovan, Gabriela",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 17,
+        "name": "Rotter, Viktoria Maria",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 5,
-        "games": 4,
+        "games": 3,
         "attempts": null,
-        "perGame": 1.25
+        "perGame": 1.67
       },
       {
-        "rank": 14,
+        "rank": 18,
         "name": "Dragojevic, Angelina",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
@@ -535,17 +582,17 @@
         "perGame": 3
       },
       {
-        "rank": 15,
-        "name": "Rotter, Viktoria Maria",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "rank": 19,
+        "name": "Oberladstätter, Elena",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
         "value": 3,
-        "games": 2,
+        "games": 1,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 3
       },
       {
-        "rank": 16,
+        "rank": 20,
         "name": "Baumgarten, Ella",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol) II",
@@ -555,17 +602,17 @@
         "perGame": 1
       },
       {
-        "rank": 17,
+        "rank": 21,
         "name": "RESEL, Marie",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol) II",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 3,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
-        "rank": 18,
+        "rank": 22,
         "name": "Bratek, Chiara",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
@@ -575,7 +622,7 @@
         "perGame": 2
       },
       {
-        "rank": 19,
+        "rank": 23,
         "name": "Fröhlich, Vanessa",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
@@ -585,17 +632,37 @@
         "perGame": 2
       },
       {
-        "rank": 20,
+        "rank": 24,
         "name": "Ladurner, Sophie",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol) II",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 2,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1
       },
       {
-        "rank": 21,
+        "rank": 25,
+        "name": "WAIZER, Katharina",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 26,
+        "name": "Apostolache, Cristin",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 27,
         "name": "Astner, Raphaela",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
@@ -605,7 +672,17 @@
         "perGame": 1
       },
       {
-        "rank": 22,
+        "rank": 28,
+        "name": "Azizi, Donya",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 29,
         "name": "Pichler, Laura",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs/Meinhardinum",
@@ -615,17 +692,17 @@
         "perGame": 1
       },
       {
-        "rank": 23,
-        "name": "WAIZER, Katharina",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "rank": 30,
+        "name": "PLATTNER, Elisa",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
         "value": 1,
         "games": 1,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 24,
+        "rank": 31,
         "name": "Angeben, Linda",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs/Meinhardinum",
@@ -635,7 +712,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 25,
+        "rank": 32,
         "name": "Aschaber, Sophia",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs/Meinhardinum",
@@ -645,7 +722,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 26,
+        "rank": 33,
         "name": "Fritz, Emily",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
@@ -655,14 +732,14 @@
         "perGame": 0.33
       },
       {
-        "rank": 27,
+        "rank": 34,
         "name": "Kircher-Lena, Vita",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33
+        "perGame": 0.25
       }
     ],
     "7m": [
@@ -671,10 +748,10 @@
         "name": "Crnoja, Magdalena",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 2,
+        "value": 3,
         "games": null,
-        "attempts": 2,
-        "perGame": 2
+        "attempts": 4,
+        "perGame": 1.5
       },
       {
         "rank": 2,
@@ -688,23 +765,23 @@
       },
       {
         "rank": 3,
-        "name": "Lacic, Lorina",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.5
-      },
-      {
-        "rank": 4,
         "name": "AUER-YILMAZ, Lisa",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.4
+      },
+      {
+        "rank": 4,
+        "name": "Borcovan, Gabriela",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
         "value": 1,
         "games": null,
-        "attempts": 1,
-        "perGame": 0.25
+        "attempts": 2,
+        "perGame": 1
       },
       {
         "rank": 5,
@@ -718,18 +795,88 @@
       },
       {
         "rank": 6,
+        "name": "Lacic, Lorina",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 7,
         "name": "Pfurtscheller, Hera",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
+        "name": "Patka, Liana",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 2,
+        "name": "WAIZER, Katharina",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 3,
+        "name": "Borcovan, Gabriela",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Oberladstätter, Elena",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 5,
+        "name": "WETT, Mia",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 6,
+        "name": "SCHMID, Nora",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 7,
         "name": "Angeben, Linda",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs/Meinhardinum",
@@ -739,7 +886,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 2,
+        "rank": 8,
         "name": "Mössmer, Mona-Maleen",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol) II",
@@ -749,7 +896,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 3,
+        "rank": 9,
         "name": "Stark, Anika",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs/Meinhardinum",
@@ -759,19 +906,29 @@
         "perGame": 0.5
       },
       {
-        "rank": 4,
+        "rank": 10,
         "name": "Örley, Franziska",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol) II",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ],
     "gelb": [
       {
         "rank": 1,
+        "name": "Borcovan, Gabriela",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
         "name": "Hauser, Emilia",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
@@ -781,7 +938,17 @@
         "perGame": 1
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "name": "Patka, Liana",
+        "club": "UHC Paulinum Schwaz",
+        "team": "UHC Paulinum Schwaz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
         "name": "Tschol, Helena",
         "club": "Union Handball Telfs Meinhardinum",
         "team": "UHT Telfs/Meinhardinum",
@@ -791,37 +958,48 @@
         "perGame": 0.5
       }
     ],
-    "rot": []
+    "rot": [
+      {
+        "rank": 1,
+        "name": "WAIZER, Katharina",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 4,
+      "games": 5,
       "scheduled": 20,
-      "goals": 160,
-      "sevenMAttempts": 16,
-      "sevenMGoals": 8,
-      "twoMin": 4,
-      "yellow": 3,
-      "red": 0,
+      "goals": 218,
+      "sevenMAttempts": 26,
+      "sevenMGoals": 11,
+      "twoMin": 14,
+      "yellow": 5,
+      "red": 1,
       "spectators": null,
-      "homeWins": 2,
+      "homeWins": 3,
       "awayWins": 2,
       "draws": 0
     },
     "teams": [
       {
         "name": "HIT (SMC Innsbruck Handball Tirol)",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 54,
-        "sevenMAttempts": 4,
-        "sevenMGoals": 3,
-        "twoMin": 0,
+        "goals": 88,
+        "sevenMAttempts": 8,
+        "sevenMGoals": 5,
+        "twoMin": 5,
         "yellow": 0,
-        "red": 0,
+        "red": 1,
         "spectators": null,
-        "homeWins": 1,
+        "homeWins": 2,
         "awayWins": 1,
         "draws": 0
       },
@@ -857,13 +1035,13 @@
       },
       {
         "name": "UHC Paulinum Schwaz",
-        "games": 0,
+        "games": 1,
         "scheduled": 8,
-        "goals": 0,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 0,
-        "yellow": 0,
+        "goals": 24,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 1,
+        "twoMin": 5,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
         "homeWins": 0,

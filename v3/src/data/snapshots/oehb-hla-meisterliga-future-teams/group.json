@@ -41,20 +41,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96HB+26%2F27&group=218607",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96HB+26%2F27&group=218607"
     ],
-    "importedAt": "2026-12-10T00:56:35.044Z"
+    "importedAt": "2026-12-11T18:15:12.319Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HSG XeNTiS Lipizzanerheimat",
-      "played": 8,
-      "won": 8,
+      "played": 9,
+      "won": 9,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 335,
-      "goalsAgainst": 227,
-      "goalDiff": 108,
-      "points": 16
+      "goalsFor": 372,
+      "goalsAgainst": 261,
+      "goalDiff": 111,
+      "points": 18
     },
     {
       "rank": 2,
@@ -71,13 +71,13 @@
     {
       "rank": 3,
       "team": "HSG Holding Graz",
-      "played": 8,
+      "played": 9,
       "won": 4,
       "drawn": 2,
-      "lost": 2,
-      "goalsFor": 264,
-      "goalsAgainst": 257,
-      "goalDiff": 7,
+      "lost": 3,
+      "goalsFor": 298,
+      "goalsAgainst": 294,
+      "goalDiff": 4,
       "points": 10
     },
     {
@@ -833,9 +833,15 @@
       "venueId": "19709",
       "home": "HSG Holding Graz",
       "away": "HSG XeNTiS Lipizzanerheimat",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 34,
+        "away": 37
+      },
+      "halftime": {
+        "home": 20,
+        "away": 18
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -1289,6 +1295,26 @@
       },
       {
         "rank": 7,
+        "name": "ROSENBERGER, Paul",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 47,
+        "games": 9,
+        "attempts": null,
+        "perGame": 5.22
+      },
+      {
+        "rank": 8,
+        "name": "ERNET, Martin",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 43,
+        "games": 8,
+        "attempts": null,
+        "perGame": 5.38
+      },
+      {
+        "rank": 9,
         "name": "Engler, Stefan",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1298,27 +1324,17 @@
         "perGame": 5.13
       },
       {
-        "rank": 8,
-        "name": "ROSENBERGER, Paul",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 41,
-        "games": 8,
-        "attempts": null,
-        "perGame": 5.13
-      },
-      {
-        "rank": 9,
+        "rank": 10,
         "name": "Plattner, Felix",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 40,
-        "games": 8,
+        "value": 41,
+        "games": 9,
         "attempts": null,
-        "perGame": 5
+        "perGame": 4.56
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "JANKOVIC, Vuk",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1328,7 +1344,7 @@
         "perGame": 4.75
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "SCHÖPF, Julian",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1338,7 +1354,7 @@
         "perGame": 4.63
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "PETSCHKO, Konstantin",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1348,7 +1364,7 @@
         "perGame": 7
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "HAIDVOGEL, Thomas",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1356,16 +1372,6 @@
         "games": 7,
         "attempts": null,
         "perGame": 5
-      },
-      {
-        "rank": 14,
-        "name": "ERNET, Martin",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 34,
-        "games": 7,
-        "attempts": null,
-        "perGame": 4.86
       },
       {
         "rank": 15,
@@ -1399,6 +1405,16 @@
       },
       {
         "rank": 18,
+        "name": "Eichinger, Liam",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 32,
+        "games": 8,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 19,
         "name": "Hahnl, Christian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1408,7 +1424,7 @@
         "perGame": 5.17
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "JESACHER, Michael",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -1418,7 +1434,17 @@
         "perGame": 5.17
       },
       {
-        "rank": 20,
+        "rank": 21,
+        "name": "BAGARIC, David",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 31,
+        "games": 8,
+        "attempts": null,
+        "perGame": 3.88
+      },
+      {
+        "rank": 22,
         "name": "EBNER, Luca",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -1428,7 +1454,7 @@
         "perGame": 4.29
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "SZCZECH, Adrian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1438,7 +1464,17 @@
         "perGame": 3.75
       },
       {
-        "rank": 22,
+        "rank": 24,
+        "name": "Nöres, Tim",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 30,
+        "games": 9,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 25,
         "name": "EBNER, Laurin",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -1448,17 +1484,7 @@
         "perGame": 4.14
       },
       {
-        "rank": 23,
-        "name": "Eichinger, Liam",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 29,
-        "games": 7,
-        "attempts": null,
-        "perGame": 4.14
-      },
-      {
-        "rank": 24,
+        "rank": 26,
         "name": "BOLTABAEV, Sardar",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1468,17 +1494,27 @@
         "perGame": 3.11
       },
       {
-        "rank": 25,
-        "name": "BAGARIC, David",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
+        "rank": 27,
+        "name": "CICHY, Markus",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 27,
         "games": 7,
         "attempts": null,
         "perGame": 3.86
       },
       {
-        "rank": 26,
+        "rank": 28,
+        "name": "Hinterreiter, Jonah",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 26,
+        "games": 9,
+        "attempts": null,
+        "perGame": 2.89
+      },
+      {
+        "rank": 29,
         "name": "Schablas, Philipp",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1488,7 +1524,7 @@
         "perGame": 4.17
       },
       {
-        "rank": 27,
+        "rank": 30,
         "name": "Höfer, Joel",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1498,7 +1534,7 @@
         "perGame": 3.57
       },
       {
-        "rank": 28,
+        "rank": 31,
         "name": "MECHTLER, Moritz",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1508,7 +1544,7 @@
         "perGame": 4.8
       },
       {
-        "rank": 29,
+        "rank": 32,
         "name": "HAIDVOGEL, Christian",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1518,27 +1554,7 @@
         "perGame": 3.43
       },
       {
-        "rank": 30,
-        "name": "Nöres, Tim",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 24,
-        "games": 8,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 31,
-        "name": "Hinterreiter, Jonah",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 23,
-        "games": 8,
-        "attempts": null,
-        "perGame": 2.88
-      },
-      {
-        "rank": 32,
+        "rank": 33,
         "name": "RIEDL, Christoph",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1548,7 +1564,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "BAVLNKA, Luis",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1558,7 +1574,7 @@
         "perGame": 7
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "HERR, Valentin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1568,17 +1584,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 35,
-        "name": "CICHY, Markus",
+        "rank": 36,
+        "name": "Forcher, Alexander",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 19,
-        "games": 6,
+        "value": 20,
+        "games": 9,
         "attempts": null,
-        "perGame": 3.17
+        "perGame": 2.22
       },
       {
-        "rank": 36,
+        "rank": 37,
         "name": "SCHWENDT, Maximilian",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1588,7 +1604,7 @@
         "perGame": 3.17
       },
       {
-        "rank": 37,
+        "rank": 38,
         "name": "BOCK, Timon",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1598,7 +1614,7 @@
         "perGame": 2.71
       },
       {
-        "rank": 38,
+        "rank": 39,
         "name": "THURNER, Michael",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1608,7 +1624,7 @@
         "perGame": 3.6
       },
       {
-        "rank": 39,
+        "rank": 40,
         "name": "BULZOMI, Paul",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1618,7 +1634,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 40,
+        "rank": 41,
         "name": "PAVER, Matthias",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1628,7 +1644,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 41,
+        "rank": 42,
         "name": "Schnabl, Maximilian",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1638,7 +1654,7 @@
         "perGame": 2.83
       },
       {
-        "rank": 42,
+        "rank": 43,
         "name": "DRUCKS, Timo Maximilian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1648,7 +1664,7 @@
         "perGame": 2.43
       },
       {
-        "rank": 43,
+        "rank": 44,
         "name": "Feier, Felix",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1658,7 +1674,7 @@
         "perGame": 2.43
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "HANOUN, Marten",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1668,17 +1684,17 @@
         "perGame": 2.43
       },
       {
-        "rank": 45,
-        "name": "Forcher, Alexander",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
+        "rank": 46,
+        "name": "Pöltl, Mika",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
         "value": 17,
-        "games": 8,
+        "games": 9,
         "attempts": null,
-        "perGame": 2.13
+        "perGame": 1.89
       },
       {
-        "rank": 46,
+        "rank": 47,
         "name": "LANG, Florian",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1688,7 +1704,17 @@
         "perGame": 5.33
       },
       {
-        "rank": 47,
+        "rank": 48,
+        "name": "SMON, Jakob",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 15,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7.5
+      },
+      {
+        "rank": 49,
         "name": "Taurer, Dorian",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1698,7 +1724,7 @@
         "perGame": 3.75
       },
       {
-        "rank": 48,
+        "rank": 50,
         "name": "SCHMIDT, Sebastian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1708,17 +1734,17 @@
         "perGame": 3
       },
       {
-        "rank": 49,
+        "rank": 51,
         "name": "DAMJANOSKI, Damjan",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
         "value": 15,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 2.14
+        "perGame": 1.88
       },
       {
-        "rank": 50,
+        "rank": 52,
         "name": "SZLEZAK, Simon",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1728,7 +1754,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 51,
+        "rank": 53,
         "name": "TEUFL, Clemens",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1738,7 +1764,7 @@
         "perGame": 2
       },
       {
-        "rank": 52,
+        "rank": 54,
         "name": "AUZINGER, Jonathan",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1748,7 +1774,7 @@
         "perGame": 3.25
       },
       {
-        "rank": 53,
+        "rank": 55,
         "name": "PANTIC, Leonardo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1758,7 +1784,7 @@
         "perGame": 2.17
       },
       {
-        "rank": 54,
+        "rank": 56,
         "name": "Gielg, Thomas",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -1768,7 +1794,7 @@
         "perGame": 1.86
       },
       {
-        "rank": 55,
+        "rank": 57,
         "name": "BROCZA, Raphael",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1778,7 +1804,7 @@
         "perGame": 1.44
       },
       {
-        "rank": 56,
+        "rank": 58,
         "name": "KASTENHUBER, Laurenz Leon",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1788,7 +1814,7 @@
         "perGame": 6
       },
       {
-        "rank": 57,
+        "rank": 59,
         "name": "MOSER, Jan",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1798,7 +1824,7 @@
         "perGame": 6
       },
       {
-        "rank": 58,
+        "rank": 60,
         "name": "DIMITRIJEVIC, Teodor",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1808,7 +1834,7 @@
         "perGame": 2.4
       },
       {
-        "rank": 59,
+        "rank": 61,
         "name": "GRÖTZ, Lukas",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1818,7 +1844,7 @@
         "perGame": 2.4
       },
       {
-        "rank": 60,
+        "rank": 62,
         "name": "NOWAK, Artur",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1828,7 +1854,7 @@
         "perGame": 2
       },
       {
-        "rank": 61,
+        "rank": 63,
         "name": "BIBA, Christoph",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1838,17 +1864,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 62,
-        "name": "Pöltl, Mika",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 12,
-        "games": 8,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 63,
+        "rank": 64,
         "name": "GSCHWENTER, Niklas",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -1858,17 +1874,17 @@
         "perGame": 1.83
       },
       {
-        "rank": 64,
-        "name": "Maier, David",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
+        "rank": 65,
+        "name": "AUGUSTIN, Maximilian",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
         "value": 11,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 1.57
+        "perGame": 1.38
       },
       {
-        "rank": 65,
+        "rank": 66,
         "name": "IVANOVIC, Angelo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1878,7 +1894,17 @@
         "perGame": 1.38
       },
       {
-        "rank": 66,
+        "rank": 67,
+        "name": "Maier, David",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 11,
+        "games": 8,
+        "attempts": null,
+        "perGame": 1.38
+      },
+      {
+        "rank": 68,
         "name": "STRADINGER, Max",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1888,7 +1914,7 @@
         "perGame": 10
       },
       {
-        "rank": 67,
+        "rank": 69,
         "name": "ZIEGER-GLÖCKLER, Ruben",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1898,7 +1924,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 68,
+        "rank": 70,
         "name": "STRADINGER, Moritz",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1908,7 +1934,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 69,
+        "rank": 71,
         "name": "BRCINA, Leon",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -1918,7 +1944,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 70,
+        "rank": 72,
         "name": "Müllegger, Maximilian",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1928,7 +1954,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 71,
+        "rank": 73,
         "name": "Ambrosch, Paul",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1938,7 +1964,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 72,
+        "rank": 74,
         "name": "KAIMBACHER, Jan",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1948,7 +1974,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 73,
+        "rank": 75,
+        "name": "KNEZEVIC, Andrija",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 9,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.29
+      },
+      {
+        "rank": 76,
         "name": "HELLERSCHMID, Fabian",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1958,7 +1994,7 @@
         "perGame": 8
       },
       {
-        "rank": 74,
+        "rank": 77,
         "name": "Weisz, Robert",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -1968,17 +2004,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 75,
-        "name": "AUGUSTIN, Maximilian",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 8,
-        "games": 7,
-        "attempts": null,
-        "perGame": 1.14
-      },
-      {
-        "rank": 76,
+        "rank": 78,
         "name": "BEHMER, Raphael",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1988,7 +2014,7 @@
         "perGame": 1
       },
       {
-        "rank": 77,
+        "rank": 79,
         "name": "HEINZ, Hugo",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -1998,7 +2024,7 @@
         "perGame": 1
       },
       {
-        "rank": 78,
+        "rank": 80,
         "name": "KALSER, Arthur",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2008,7 +2034,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 79,
+        "rank": 81,
         "name": "KLEIN, Wendelin",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2018,7 +2044,7 @@
         "perGame": 1.17
       },
       {
-        "rank": 80,
+        "rank": 82,
         "name": "LAZOV, Michael",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2028,7 +2054,7 @@
         "perGame": 1.17
       },
       {
-        "rank": 81,
+        "rank": 83,
         "name": "Trost, Arthur",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -2038,7 +2064,7 @@
         "perGame": 1.17
       },
       {
-        "rank": 82,
+        "rank": 84,
         "name": "DJENO, Marko",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -2048,7 +2074,7 @@
         "perGame": 6
       },
       {
-        "rank": 83,
+        "rank": 85,
         "name": "Kelih, Markus",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -2058,7 +2084,7 @@
         "perGame": 6
       },
       {
-        "rank": 84,
+        "rank": 86,
         "name": "Hirn, Antonio",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -2068,17 +2094,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 85,
-        "name": "KNEZEVIC, Andrija",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 6,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 86,
+        "rank": 87,
         "name": "MAI, Paul",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2088,7 +2104,7 @@
         "perGame": 0.86
       },
       {
-        "rank": 87,
+        "rank": 88,
         "name": "TAUTSCHER, Tobias Julian",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -2098,7 +2114,7 @@
         "perGame": 0.86
       },
       {
-        "rank": 88,
+        "rank": 89,
         "name": "DUCHEK, Felix",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -2108,7 +2124,7 @@
         "perGame": 5
       },
       {
-        "rank": 89,
+        "rank": 90,
         "name": "PATONAI, Bàlint",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2118,7 +2134,17 @@
         "perGame": 5
       },
       {
-        "rank": 90,
+        "rank": 91,
+        "name": "RAINER, Jakob",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 5,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.83
+      },
+      {
+        "rank": 92,
         "name": "Edlinger, David",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -2128,17 +2154,7 @@
         "perGame": 0.71
       },
       {
-        "rank": 91,
-        "name": "MATHIERE, Nino",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 5,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.71
-      },
-      {
-        "rank": 92,
+        "rank": 93,
         "name": "CEHIC, Armin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2148,7 +2164,17 @@
         "perGame": 0.63
       },
       {
-        "rank": 93,
+        "rank": 94,
+        "name": "MATHIERE, Nino",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 5,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.63
+      },
+      {
+        "rank": 95,
         "name": "VONDRAK, Collin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2158,7 +2184,7 @@
         "perGame": 0.56
       },
       {
-        "rank": 94,
+        "rank": 96,
         "name": "AUER, Julian",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2168,7 +2194,7 @@
         "perGame": 4
       },
       {
-        "rank": 95,
+        "rank": 97,
         "name": "BARTA, Christoph",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2178,7 +2204,7 @@
         "perGame": 4
       },
       {
-        "rank": 96,
+        "rank": 98,
         "name": "BUCHBAUER, Markus",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -2188,7 +2214,7 @@
         "perGame": 4
       },
       {
-        "rank": 97,
+        "rank": 99,
         "name": "HONAS, Philipp",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2198,7 +2224,7 @@
         "perGame": 4
       },
       {
-        "rank": 98,
+        "rank": 100,
         "name": "KLEIN, Sebastian",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2206,26 +2232,6 @@
         "games": 1,
         "attempts": null,
         "perGame": 4
-      },
-      {
-        "rank": 99,
-        "name": "BESSER, Noel",
-        "club": "SC Ferlach",
-        "team": "SC kelag Ferlach",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 100,
-        "name": "SCHAMP, Nico",
-        "club": "JAGS Vöslau",
-        "team": "roomz JAGS Vöslau",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
       }
     ],
     "7m": [
@@ -2241,6 +2247,16 @@
       },
       {
         "rank": 2,
+        "name": "ERNET, Martin",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 17,
+        "games": null,
+        "attempts": 21,
+        "perGame": 2.13
+      },
+      {
+        "rank": 3,
         "name": "STANIC, Petar",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -2250,7 +2266,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "DÖMÖTÖR, Dominik Csongor",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2258,16 +2274,6 @@
         "games": null,
         "attempts": 17,
         "perGame": 1.75
-      },
-      {
-        "rank": 4,
-        "name": "ERNET, Martin",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 14,
-        "games": null,
-        "attempts": 18,
-        "perGame": 2
       },
       {
         "rank": 5,
@@ -2427,7 +2433,7 @@
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.25
+        "perGame": 0.22
       },
       {
         "rank": 21,
@@ -2663,6 +2669,16 @@
       },
       {
         "rank": 4,
+        "name": "Eichinger, Liam",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 12,
+        "games": 8,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 5,
         "name": "Taurer, Dorian",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -2670,16 +2686,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 1.5
-      },
-      {
-        "rank": 5,
-        "name": "Eichinger, Liam",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 10,
-        "games": 7,
-        "attempts": null,
-        "perGame": 1.42857
       },
       {
         "rank": 6,
@@ -2823,16 +2829,6 @@
       },
       {
         "rank": 20,
-        "name": "Pöltl, Mika",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 5,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.625
-      },
-      {
-        "rank": 21,
         "name": "SZCZECH, Adrian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -2842,17 +2838,7 @@
         "perGame": 0.625
       },
       {
-        "rank": 22,
-        "name": "JERINIC, Marcel",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 23,
+        "rank": 21,
         "name": "PETSCHKO, Konstantin",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2862,17 +2848,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 24,
-        "name": "BAGARIC, David",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 4,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.57143
-      },
-      {
-        "rank": 25,
+        "rank": 22,
         "name": "HAIDVOGEL, Thomas",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2882,7 +2858,7 @@
         "perGame": 0.57143
       },
       {
-        "rank": 26,
+        "rank": 23,
         "name": "Höfer, Joel",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -2892,7 +2868,7 @@
         "perGame": 0.57143
       },
       {
-        "rank": 27,
+        "rank": 24,
         "name": "MAI, Paul",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2902,7 +2878,27 @@
         "perGame": 0.57143
       },
       {
-        "rank": 28,
+        "rank": 25,
+        "name": "Pöltl, Mika",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 5,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.55556
+      },
+      {
+        "rank": 26,
+        "name": "BAGARIC, David",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 4,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 27,
         "name": "HEINZ, Hugo",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -2912,7 +2908,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 29,
+        "rank": 28,
         "name": "HERR, Valentin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2922,10 +2918,20 @@
         "perGame": 0.5
       },
       {
-        "rank": 30,
+        "rank": 29,
         "name": "GSCHWENTER, Niklas",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
+        "value": 3,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 30,
+        "name": "JERINIC, Marcel",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
         "value": 3,
         "games": 6,
         "attempts": null,
@@ -2953,9 +2959,9 @@
       },
       {
         "rank": 33,
-        "name": "AUGUSTIN, Maximilian",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
+        "name": "CICHY, Markus",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 3,
         "games": 7,
         "attempts": null,
@@ -2963,16 +2969,6 @@
       },
       {
         "rank": 34,
-        "name": "DAMJANOSKI, Damjan",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 3,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.42857
-      },
-      {
-        "rank": 35,
         "name": "Pölzl, Jonas",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2982,18 +2978,8 @@
         "perGame": 0.42857
       },
       {
-        "rank": 36,
-        "name": "Kalcher, David",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 37,
-        "name": "Hinterreiter, Jonah",
+        "rank": 35,
+        "name": "AUGUSTIN, Maximilian",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
         "value": 3,
@@ -3002,7 +2988,17 @@
         "perGame": 0.375
       },
       {
-        "rank": 38,
+        "rank": 36,
+        "name": "DAMJANOSKI, Damjan",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 3,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.375
+      },
+      {
+        "rank": 37,
         "name": "Kirchhoff, Jannis",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -3012,7 +3008,7 @@
         "perGame": 0.375
       },
       {
-        "rank": 39,
+        "rank": 38,
         "name": "SCHÖPF, Julian",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -3022,7 +3018,7 @@
         "perGame": 0.375
       },
       {
-        "rank": 40,
+        "rank": 39,
         "name": "BOLTABAEV, Sardar",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -3032,8 +3028,18 @@
         "perGame": 0.33333
       },
       {
+        "rank": 40,
+        "name": "Hinterreiter, Jonah",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 3,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
         "rank": 41,
-        "name": "CICHY, Markus",
+        "name": "Kalcher, David",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 2,
@@ -3113,16 +3119,6 @@
       },
       {
         "rank": 49,
-        "name": "Forcher, Alexander",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 2,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 50,
         "name": "JANKOVIC, Vuk",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -3132,17 +3128,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 51,
-        "name": "Plattner, Felix",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 2,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 52,
+        "rank": 50,
         "name": "AUZINGER, Jonathan",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -3152,7 +3138,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 53,
+        "rank": 51,
         "name": "RIEDL, Christoph",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -3160,6 +3146,26 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 52,
+        "name": "Forcher, Alexander",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 2,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.22222
+      },
+      {
+        "rank": 53,
+        "name": "Plattner, Felix",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 2,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.22222
       },
       {
         "rank": 54,
@@ -3183,16 +3189,6 @@
       },
       {
         "rank": 56,
-        "name": "RAINER, Jakob",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 57,
         "name": "THURNER, Michael",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -3202,7 +3198,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 58,
+        "rank": 57,
         "name": "UGRENOVIKJ, Andreja",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -3212,7 +3208,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 59,
+        "rank": 58,
         "name": "VEIGL, Philip",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -3222,7 +3218,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 60,
+        "rank": 59,
         "name": "Weisz, Robert",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -3232,7 +3228,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 61,
+        "rank": 60,
         "name": "Ambrosch, Paul",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -3242,17 +3238,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 62,
-        "name": "KNEZEVIC, Andrija",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 63,
+        "rank": 61,
         "name": "PANTIC, Leonardo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -3262,7 +3248,17 @@
         "perGame": 0.16667
       },
       {
-        "rank": 64,
+        "rank": 62,
+        "name": "RAINER, Jakob",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 63,
         "name": "STANIC, Petar",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -3272,7 +3268,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 65,
+        "rank": 64,
         "name": "SZLEZAK, Simon",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -3282,7 +3278,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 66,
+        "rank": 65,
         "name": "Trost, Arthur",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -3292,7 +3288,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 67,
+        "rank": 66,
         "name": "ZIEGER-GLÖCKLER, Ruben",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -3302,7 +3298,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 68,
+        "rank": 67,
         "name": "BOCK, Timon",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -3312,7 +3308,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 69,
+        "rank": 68,
         "name": "DRUCKS, Timo Maximilian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -3322,7 +3318,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 70,
+        "rank": 69,
         "name": "Edlinger, David",
         "club": "BT Füchse",
         "team": "BT Füchse Style your Smile",
@@ -3332,17 +3328,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 71,
-        "name": "ERNET, Martin",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14286
-      },
-      {
-        "rank": 72,
+        "rank": 70,
         "name": "HANOUN, Marten",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -3352,18 +3338,8 @@
         "perGame": 0.14286
       },
       {
-        "rank": 73,
-        "name": "Maier, David",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14286
-      },
-      {
-        "rank": 74,
-        "name": "MATHIERE, Nino",
+        "rank": 71,
+        "name": "KNEZEVIC, Andrija",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
         "value": 1,
@@ -3372,7 +3348,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 75,
+        "rank": 72,
         "name": "TAUTSCHER, Tobias Julian",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -3382,7 +3358,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 76,
+        "rank": 73,
         "name": "TEUFL, Clemens",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -3392,7 +3368,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 77,
+        "rank": 74,
         "name": "BEHMER, Raphael",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -3402,8 +3378,18 @@
         "perGame": 0.125
       },
       {
-        "rank": 78,
-        "name": "Nöres, Tim",
+        "rank": 75,
+        "name": "ERNET, Martin",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
+      },
+      {
+        "rank": 76,
+        "name": "Maier, David",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
@@ -3412,7 +3398,17 @@
         "perGame": 0.125
       },
       {
-        "rank": 79,
+        "rank": 77,
+        "name": "MATHIERE, Nino",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
+      },
+      {
+        "rank": 78,
         "name": "PAVER, Matthias",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -3422,7 +3418,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 80,
+        "rank": 79,
         "name": "RANFTLER, Felix",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -3432,17 +3428,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 81,
-        "name": "ROSENBERGER, Paul",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 1,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.125
-      },
-      {
-        "rank": 82,
+        "rank": 80,
         "name": "Scherf, Andre",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -3452,7 +3438,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 83,
+        "rank": 81,
         "name": "STEINER, Moritz",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -3460,6 +3446,26 @@
         "games": 8,
         "attempts": null,
         "perGame": 0.125
+      },
+      {
+        "rank": 82,
+        "name": "Nöres, Tim",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
+      },
+      {
+        "rank": 83,
+        "name": "ROSENBERGER, Paul",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
       },
       {
         "rank": 84,
@@ -3549,32 +3555,12 @@
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14286
-      },
-      {
-        "rank": 9,
-        "name": "Maier, David",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14286
-      },
-      {
-        "rank": 10,
-        "name": "Forcher, Alexander",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
         "games": 8,
         "attempts": null,
         "perGame": 0.125
       },
       {
-        "rank": 11,
+        "rank": 9,
         "name": "HERR, Valentin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -3584,17 +3570,17 @@
         "perGame": 0.125
       },
       {
-        "rank": 12,
-        "name": "Hinterreiter, Jonah",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
+        "rank": 10,
+        "name": "Maier, David",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
         "games": 8,
         "attempts": null,
         "perGame": 0.125
       },
       {
-        "rank": 13,
+        "rank": 11,
         "name": "SCHÖPF, Julian",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -3604,7 +3590,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 14,
+        "rank": 12,
         "name": "SZCZECH, Adrian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 1",
@@ -3614,10 +3600,40 @@
         "perGame": 0.125
       },
       {
-        "rank": 15,
+        "rank": 13,
         "name": "BROCZA, Raphael",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
+      },
+      {
+        "rank": 14,
+        "name": "Forcher, Alexander",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
+      },
+      {
+        "rank": 15,
+        "name": "Hinterreiter, Jonah",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
+      },
+      {
+        "rank": 16,
+        "name": "Pöltl, Mika",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
         "value": 1,
         "games": 9,
         "attempts": null,
@@ -3667,16 +3683,6 @@
       },
       {
         "rank": 5,
-        "name": "DAMJANOSKI, Damjan",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14286
-      },
-      {
-        "rank": 6,
         "name": "EBNER, Luca",
         "club": "SC Ferlach",
         "team": "SC kelag Ferlach",
@@ -3686,7 +3692,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "MAI, Paul",
         "club": "Förthof UHK Krems",
         "team": "FIRE KREMS – LANGENLOIS",
@@ -3694,23 +3700,33 @@
         "games": 7,
         "attempts": null,
         "perGame": 0.14286
+      },
+      {
+        "rank": 7,
+        "name": "DAMJANOSKI, Damjan",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 31,
+      "games": 32,
       "scheduled": 56,
-      "goals": 1956,
-      "sevenMAttempts": 273,
-      "sevenMGoals": 203,
-      "twoMin": 216,
-      "yellow": 27,
+      "goals": 2027,
+      "sevenMAttempts": 276,
+      "sevenMGoals": 206,
+      "twoMin": 219,
+      "yellow": 28,
       "red": 7,
       "spectators": null,
       "homeWins": 12,
-      "awayWins": 16,
+      "awayWins": 17,
       "draws": 3
     },
     "teams": [
@@ -3761,13 +3777,13 @@
       },
       {
         "name": "HSG Holding Graz",
-        "games": 8,
+        "games": 9,
         "scheduled": 14,
-        "goals": 264,
-        "sevenMAttempts": 38,
-        "sevenMGoals": 26,
+        "goals": 298,
+        "sevenMAttempts": 41,
+        "sevenMGoals": 29,
         "twoMin": 29,
-        "yellow": 2,
+        "yellow": 3,
         "red": 1,
         "spectators": null,
         "homeWins": 1,
@@ -3776,17 +3792,17 @@
       },
       {
         "name": "HSG XeNTiS Lipizzanerheimat",
-        "games": 8,
+        "games": 9,
         "scheduled": 14,
-        "goals": 335,
+        "goals": 372,
         "sevenMAttempts": 28,
         "sevenMGoals": 24,
-        "twoMin": 27,
+        "twoMin": 30,
         "yellow": 4,
         "red": 0,
         "spectators": null,
         "homeWins": 6,
-        "awayWins": 2,
+        "awayWins": 3,
         "draws": 0
       },
       {
