@@ -2,57 +2,69 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=StHV+26%2F27&group=219730",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=StHV+26%2F27&group=219730"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96941&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96942&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96943&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96944&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96945&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96946&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=StHV+26%2F27&group=219730",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=StHV+26%2F27&group=219730"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
-      "team": "HIB Handball Graz 1",
-      "played": 0,
-      "won": 0,
+      "team": "BT Füchse weiblich",
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 67,
+      "goalsAgainst": 38,
+      "goalDiff": 29,
+      "points": 6
     },
     {
       "rank": 2,
       "team": "HSG XeNTiS Lipizzanerheimat",
-      "played": 0,
-      "won": 0,
+      "played": 3,
+      "won": 2,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 1,
+      "goalsFor": 37,
+      "goalsAgainst": 36,
+      "goalDiff": 1,
+      "points": 4
     },
     {
       "rank": 3,
-      "team": "BT Füchse weiblich",
-      "played": 0,
-      "won": 0,
+      "team": "HIB Handball Graz 1",
+      "played": 3,
+      "won": 1,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 2,
+      "goalsFor": 38,
+      "goalsAgainst": 48,
+      "goalDiff": -10,
+      "points": 2
     },
     {
       "rank": 4,
       "team": "UHC Graz",
-      "played": 0,
+      "played": 3,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 3,
+      "goalsFor": 32,
+      "goalsAgainst": 52,
+      "goalDiff": -20,
       "points": 0
     }
   ],
@@ -66,11 +78,17 @@
       "venueId": "18649",
       "home": "HIB Handball Graz 1",
       "away": "HSG XeNTiS Lipizzanerheimat",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 4,
+        "away": 14
+      },
+      "halftime": {
+        "home": 2,
+        "away": 8
+      },
+      "reportId": "96944",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -82,11 +100,17 @@
       "venueId": "18649",
       "home": "BT Füchse weiblich",
       "away": "UHC Graz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 21,
+        "away": 12
+      },
+      "halftime": {
+        "home": 11,
+        "away": 6
+      },
+      "reportId": "96946",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -98,11 +122,17 @@
       "venueId": "18649",
       "home": "HSG XeNTiS Lipizzanerheimat",
       "away": "BT Füchse weiblich",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 10,
+        "away": 24
+      },
+      "halftime": {
+        "home": 6,
+        "away": 14
+      },
+      "reportId": "96943",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -114,11 +144,17 @@
       "venueId": "18649",
       "home": "UHC Graz",
       "away": "HIB Handball Graz 1",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 12,
+        "away": 18
+      },
+      "halftime": {
+        "home": 4,
+        "away": 8
+      },
+      "reportId": "96941",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -130,11 +166,17 @@
       "venueId": "18649",
       "home": "HSG XeNTiS Lipizzanerheimat",
       "away": "UHC Graz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 13,
+        "away": 8
+      },
+      "halftime": {
+        "home": 6,
+        "away": 3
+      },
+      "reportId": "96945",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -146,14 +188,547 @@
       "venueId": "18649",
       "home": "HIB Handball Graz 1",
       "away": "BT Füchse weiblich",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 16,
+        "away": 22
+      },
+      "halftime": {
+        "home": 6,
+        "away": 13
+      },
+      "reportId": "96942",
+      "reportApproved": false,
       "note": null
     }
   ],
-  "stats": {},
-  "groupStats": null
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Beslic, Ella",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 19,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6.33
+      },
+      {
+        "rank": 2,
+        "name": "Hiebler - Schinnerl, Paulina",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 18,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 3,
+        "name": "RAMA, Jona",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 16,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5.33
+      },
+      {
+        "rank": 4,
+        "name": "Tabakovic, Zara",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 13,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.33
+      },
+      {
+        "rank": 5,
+        "name": "Paar, Larissa",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 12,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 6,
+        "name": "Hauser, Zoe",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 7,
+        "name": "ISAK, Sarah",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 8,
+        "name": "OSWALD, Selma",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 9,
+        "name": "Breg, Emma",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 10,
+        "name": "Blumauer, Luna",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 11,
+        "name": "NOVAK, Antonia",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 12,
+        "name": "KAVRAN, Kim",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 13,
+        "name": "Stangl, Pia",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 14,
+        "name": "ULRICH, Rosa",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 15,
+        "name": "Holzer, Alisa",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 16,
+        "name": "Holzer, Alisa",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 17,
+        "name": "PAUER, Marie",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 18,
+        "name": "TATTERMUS, Leonie",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 19,
+        "name": "TUTSCH, Luisa",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 20,
+        "name": "GRASSER, Katharina",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 21,
+        "name": "Jazbišek, Elsa Ivana",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 22,
+        "name": "KRIENDLHOFER, Isabella",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 23,
+        "name": "LEPENIK, Isabelle",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 24,
+        "name": "PIJUKOVIC, Emanuela",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 25,
+        "name": "Stadlober, Ilvy",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 26,
+        "name": "HOLZER, Alisa",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 27,
+        "name": "CORIC, Pia",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 28,
+        "name": "Elsheik, Kenzy",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 29,
+        "name": "MUSIC, Alina",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "Beslic, Ella",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 2,
+        "name": "Breg, Emma",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 3,
+        "name": "Hiebler - Schinnerl, Paulina",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 4,
+        "name": "ISAK, Sarah",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 5,
+        "name": "KAVRAN, Kim",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 6,
+        "name": "Paar, Larissa",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 7,
+        "name": "RAMA, Jona",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 8,
+        "name": "Tabakovic, Zara",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "Breg, Emma",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 2,
+        "name": "Tabakovic, Zara",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 3,
+        "name": "Blumauer, Luna",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 4,
+        "name": "BURZIC, Una",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 5,
+        "name": "CORBATTO, Melissa",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 6,
+        "name": "PAUER, Marie",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 7,
+        "name": "Stadlober, Ilvy",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse weiblich",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      }
+    ],
+    "gelb": [],
+    "rot": []
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 6,
+      "scheduled": 6,
+      "goals": 174,
+      "sevenMAttempts": 12,
+      "sevenMGoals": 8,
+      "twoMin": 9,
+      "yellow": 0,
+      "red": 0,
+      "spectators": null,
+      "homeWins": 2,
+      "awayWins": 4,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "BT Füchse weiblich",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 67,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 4,
+        "twoMin": 3,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 2,
+        "draws": 0
+      },
+      {
+        "name": "HIB Handball Graz 1",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 38,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 2,
+        "twoMin": 2,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 1,
+        "draws": 0
+      },
+      {
+        "name": "HSG XeNTiS Lipizzanerheimat",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 37,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 1,
+        "twoMin": 3,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 1,
+        "draws": 0
+      },
+      {
+        "name": "UHC Graz",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 32,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 1,
+        "twoMin": 1,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      }
+    ]
+  }
 }

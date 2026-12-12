@@ -59,6 +59,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92382&championship=%C3%96HB+26%2F27&group=218631",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92383&championship=%C3%96HB+26%2F27&group=218631",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92384&championship=%C3%96HB+26%2F27&group=218631",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92385&championship=%C3%96HB+26%2F27&group=218631",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92386&championship=%C3%96HB+26%2F27&group=218631",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92387&championship=%C3%96HB+26%2F27&group=218631",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92389&championship=%C3%96HB+26%2F27&group=218631",
@@ -70,7 +71,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96HB+26%2F27&group=218631",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96HB+26%2F27&group=218631"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
@@ -136,25 +137,25 @@
     {
       "rank": 6,
       "team": "concircle WEST WIEN",
-      "played": 12,
-      "won": 6,
+      "played": 13,
+      "won": 7,
       "drawn": 0,
       "lost": 6,
-      "goalsFor": 342,
-      "goalsAgainst": 354,
-      "goalDiff": -12,
-      "points": 12
+      "goalsFor": 372,
+      "goalsAgainst": 378,
+      "goalDiff": -6,
+      "points": 14
     },
     {
       "rank": 7,
       "team": "Brixton Fire Krems Langenlois",
-      "played": 12,
+      "played": 13,
       "won": 5,
       "drawn": 1,
-      "lost": 6,
-      "goalsFor": 369,
-      "goalsAgainst": 383,
-      "goalDiff": -14,
+      "lost": 7,
+      "goalsFor": 393,
+      "goalsAgainst": 413,
+      "goalDiff": -20,
       "points": 11
     },
     {
@@ -1524,11 +1525,17 @@
       "venueId": "18372",
       "home": "concircle WEST WIEN",
       "away": "Brixton Fire Krems Langenlois",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 30,
+        "away": 24
+      },
+      "halftime": {
+        "home": 17,
+        "away": 16
+      },
+      "reportId": "92385",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -1540,8 +1547,11 @@
       "venueId": "18469",
       "home": "UHC Clickmasters Hollabrunn",
       "away": "UHC busta Eggenburg",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -2070,6 +2080,16 @@
       },
       {
         "rank": 8,
+        "name": "BRÜNNER, Lorenz",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 70,
+        "games": 13,
+        "attempts": null,
+        "perGame": 5.38
+      },
+      {
+        "rank": 9,
         "name": "HÜBNER, Jan",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2079,7 +2099,27 @@
         "perGame": 5.5
       },
       {
-        "rank": 9,
+        "rank": 10,
+        "name": "GAREIS, Luca",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 63,
+        "games": 13,
+        "attempts": null,
+        "perGame": 4.85
+      },
+      {
+        "rank": 11,
+        "name": "PAJER, Philipp",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 63,
+        "games": 13,
+        "attempts": null,
+        "perGame": 4.85
+      },
+      {
+        "rank": 12,
         "name": "BRUCKNER, Matthias",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2089,17 +2129,7 @@
         "perGame": 5.17
       },
       {
-        "rank": 10,
-        "name": "PAJER, Philipp",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 61,
-        "games": 12,
-        "attempts": null,
-        "perGame": 5.08
-      },
-      {
-        "rank": 11,
+        "rank": 13,
         "name": "NEUMAIER, Jan",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2107,26 +2137,6 @@
         "games": 12,
         "attempts": null,
         "perGame": 5
-      },
-      {
-        "rank": 12,
-        "name": "BRÜNNER, Lorenz",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 59,
-        "games": 12,
-        "attempts": null,
-        "perGame": 4.92
-      },
-      {
-        "rank": 13,
-        "name": "GAREIS, Luca",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 58,
-        "games": 12,
-        "attempts": null,
-        "perGame": 4.83
       },
       {
         "rank": 14,
@@ -2254,9 +2264,9 @@
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
         "value": 46,
-        "games": 10,
+        "games": 11,
         "attempts": null,
-        "perGame": 4.6
+        "perGame": 4.18
       },
       {
         "rank": 27,
@@ -2290,6 +2300,26 @@
       },
       {
         "rank": 30,
+        "name": "Androsch, Fabian",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 44,
+        "games": 13,
+        "attempts": null,
+        "perGame": 3.38
+      },
+      {
+        "rank": 31,
+        "name": "HALMER, Benjamin",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 43,
+        "games": 13,
+        "attempts": null,
+        "perGame": 3.31
+      },
+      {
+        "rank": 32,
         "name": "DJENO, Marko",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -2299,17 +2329,7 @@
         "perGame": 7
       },
       {
-        "rank": 31,
-        "name": "Androsch, Fabian",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 42,
-        "games": 12,
-        "attempts": null,
-        "perGame": 3.5
-      },
-      {
-        "rank": 32,
+        "rank": 33,
         "name": "Ogris, Daniele",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -2319,7 +2339,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "BERTO, Oskar",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2329,7 +2349,7 @@
         "perGame": 3.73
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "Bachmann, Tobias",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2339,7 +2359,7 @@
         "perGame": 3.42
       },
       {
-        "rank": 35,
+        "rank": 36,
         "name": "EDEGGER, Adrian",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2347,16 +2367,6 @@
         "games": 12,
         "attempts": null,
         "perGame": 3.42
-      },
-      {
-        "rank": 36,
-        "name": "HALMER, Benjamin",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 40,
-        "games": 12,
-        "attempts": null,
-        "perGame": 3.33
       },
       {
         "rank": 37,
@@ -2410,6 +2420,16 @@
       },
       {
         "rank": 42,
+        "name": "PETSCHKO, Konstantin",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 36,
+        "games": 11,
+        "attempts": null,
+        "perGame": 3.27
+      },
+      {
+        "rank": 43,
         "name": "TACKE, Laurens",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -2419,7 +2439,7 @@
         "perGame": 4.38
       },
       {
-        "rank": 43,
+        "rank": 44,
         "name": "Huber, Bernhard",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -2429,7 +2449,7 @@
         "perGame": 2.92
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "WIEDER, Julian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -2439,7 +2459,7 @@
         "perGame": 2.92
       },
       {
-        "rank": 45,
+        "rank": 46,
         "name": "STRADINGER, Moritz",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -2447,16 +2467,6 @@
         "games": 9,
         "attempts": null,
         "perGame": 3.78
-      },
-      {
-        "rank": 46,
-        "name": "PETSCHKO, Konstantin",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 34,
-        "games": 10,
-        "attempts": null,
-        "perGame": 3.4
       },
       {
         "rank": 47,
@@ -2490,6 +2500,16 @@
       },
       {
         "rank": 50,
+        "name": "Brkic, Filip",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 32,
+        "games": 9,
+        "attempts": null,
+        "perGame": 3.56
+      },
+      {
+        "rank": 51,
         "name": "Jadzic, Nemanja",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -2499,7 +2519,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 51,
+        "rank": 52,
         "name": "ARSENOVSKI, Filip",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -2509,7 +2529,7 @@
         "perGame": 2.82
       },
       {
-        "rank": 52,
+        "rank": 53,
         "name": "HINTERREITER, Paul",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2519,7 +2539,7 @@
         "perGame": 2.64
       },
       {
-        "rank": 53,
+        "rank": 54,
         "name": "DIJKSTRA, Leon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2529,7 +2549,7 @@
         "perGame": 2.55
       },
       {
-        "rank": 54,
+        "rank": 55,
         "name": "DAVID, Benedikt",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -2539,7 +2559,7 @@
         "perGame": 2.7
       },
       {
-        "rank": 55,
+        "rank": 56,
         "name": "STEVANOVIC, Nikola",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -2549,7 +2569,7 @@
         "perGame": 2.7
       },
       {
-        "rank": 56,
+        "rank": 57,
         "name": "Paha, Leonard",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -2559,7 +2579,17 @@
         "perGame": 2.25
       },
       {
-        "rank": 57,
+        "rank": 58,
+        "name": "Wiegrefe, Bela",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 27,
+        "games": 12,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 59,
         "name": "Tremmel, Thomas",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2569,17 +2599,7 @@
         "perGame": 5.2
       },
       {
-        "rank": 58,
-        "name": "Brkic, Filip",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 26,
-        "games": 8,
-        "attempts": null,
-        "perGame": 3.25
-      },
-      {
-        "rank": 59,
+        "rank": 60,
         "name": "LAMPERT, Severin",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -2589,7 +2609,17 @@
         "perGame": 2.89
       },
       {
-        "rank": 60,
+        "rank": 61,
+        "name": "STIGLITZ, Nikolaus",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 26,
+        "games": 12,
+        "attempts": null,
+        "perGame": 2.17
+      },
+      {
+        "rank": 62,
         "name": "FUNK, Jacob",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -2599,7 +2629,7 @@
         "perGame": 4.17
       },
       {
-        "rank": 61,
+        "rank": 63,
         "name": "RADMAN, Josip",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -2609,7 +2639,7 @@
         "perGame": 3.13
       },
       {
-        "rank": 62,
+        "rank": 64,
         "name": "MIRJANIC, Mateja",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -2619,7 +2649,7 @@
         "perGame": 2.27
       },
       {
-        "rank": 63,
+        "rank": 65,
         "name": "RATTENSPERGER, Jonas",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2629,17 +2659,7 @@
         "perGame": 2.4
       },
       {
-        "rank": 64,
-        "name": "Wiegrefe, Bela",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 23,
-        "games": 11,
-        "attempts": null,
-        "perGame": 2.09
-      },
-      {
-        "rank": 65,
+        "rank": 66,
         "name": "WILDHACK, Nik",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -2649,7 +2669,17 @@
         "perGame": 2.09
       },
       {
-        "rank": 66,
+        "rank": 67,
+        "name": "PATONAI, Bàlint",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 23,
+        "games": 12,
+        "attempts": null,
+        "perGame": 1.92
+      },
+      {
+        "rank": 68,
         "name": "WEINHAPPL, Mathias",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2659,7 +2689,7 @@
         "perGame": 1.92
       },
       {
-        "rank": 67,
+        "rank": 69,
         "name": "STRADINGER, Max",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -2669,7 +2699,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 68,
+        "rank": 70,
         "name": "Nenadic, Thomas",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2679,17 +2709,7 @@
         "perGame": 2.44
       },
       {
-        "rank": 69,
-        "name": "STIGLITZ, Nikolaus",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 22,
-        "games": 11,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 70,
+        "rank": 71,
         "name": "Scheer, Julian",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2699,7 +2719,17 @@
         "perGame": 1.83
       },
       {
-        "rank": 71,
+        "rank": 72,
+        "name": "SCHWENDT, Maximilian",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 22,
+        "games": 13,
+        "attempts": null,
+        "perGame": 1.69
+      },
+      {
+        "rank": 73,
         "name": "BAVLNKA, Leon",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -2709,7 +2739,7 @@
         "perGame": 2.63
       },
       {
-        "rank": 72,
+        "rank": 74,
         "name": "FÜRST, Moritz",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -2719,7 +2749,7 @@
         "perGame": 1.91
       },
       {
-        "rank": 73,
+        "rank": 75,
         "name": "KREUTZWIESNER, Andreas",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2729,28 +2759,8 @@
         "perGame": 1.91
       },
       {
-        "rank": 74,
-        "name": "PATONAI, Bàlint",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 21,
-        "games": 11,
-        "attempts": null,
-        "perGame": 1.91
-      },
-      {
-        "rank": 75,
-        "name": "RIEDL, Christoph",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 21,
-        "games": 11,
-        "attempts": null,
-        "perGame": 1.91
-      },
-      {
         "rank": 76,
-        "name": "SCHWENDT, Maximilian",
+        "name": "RIEDL, Christoph",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
         "value": 21,
@@ -2900,6 +2910,16 @@
       },
       {
         "rank": 91,
+        "name": "Schmid, Simon",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 12,
+        "games": 10,
+        "attempts": null,
+        "perGame": 1.2
+      },
+      {
+        "rank": 92,
         "name": "SCHÖCHTNER, Timo",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -2909,7 +2929,7 @@
         "perGame": 1.09
       },
       {
-        "rank": 92,
+        "rank": 93,
         "name": "KLICHA, Valentin",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -2919,7 +2939,17 @@
         "perGame": 1
       },
       {
-        "rank": 93,
+        "rank": 94,
+        "name": "Pajer, Max",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 11,
+        "games": 12,
+        "attempts": null,
+        "perGame": 0.92
+      },
+      {
+        "rank": 95,
         "name": "SCHOLZ, Oliver",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -2929,7 +2959,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 94,
+        "rank": 96,
         "name": "PILS, Alexander",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2939,7 +2969,7 @@
         "perGame": 0.91
       },
       {
-        "rank": 95,
+        "rank": 97,
         "name": "FUCHS, Julius",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -2949,7 +2979,7 @@
         "perGame": 0.83
       },
       {
-        "rank": 96,
+        "rank": 98,
         "name": "REICHEGGER, Timo",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -2959,7 +2989,7 @@
         "perGame": 0.83
       },
       {
-        "rank": 97,
+        "rank": 99,
         "name": "HASELSTEINER, Moritz",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -2969,7 +2999,7 @@
         "perGame": 1
       },
       {
-        "rank": 98,
+        "rank": 100,
         "name": "ZIMMERL, David",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -2977,26 +3007,6 @@
         "games": 10,
         "attempts": null,
         "perGame": 0.9
-      },
-      {
-        "rank": 99,
-        "name": "LOVRIC, David",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 9,
-        "games": 12,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 100,
-        "name": "WALLNER, Benedikt",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 9,
-        "games": 12,
-        "attempts": null,
-        "perGame": 0.75
       }
     ],
     "7m": [
@@ -3005,13 +3015,23 @@
         "name": "GAREIS, Luca",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
-        "value": 39,
+        "value": 43,
         "games": null,
-        "attempts": 48,
-        "perGame": 3.25
+        "attempts": 53,
+        "perGame": 3.31
       },
       {
         "rank": 2,
+        "name": "BRÜNNER, Lorenz",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 31,
+        "games": null,
+        "attempts": 38,
+        "perGame": 2.38
+      },
+      {
+        "rank": 3,
         "name": "MOSER, Nils",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3019,16 +3039,6 @@
         "games": null,
         "attempts": 40,
         "perGame": 2.5
-      },
-      {
-        "rank": 3,
-        "name": "BRÜNNER, Lorenz",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 26,
-        "games": null,
-        "attempts": 33,
-        "perGame": 2.17
       },
       {
         "rank": 4,
@@ -3168,7 +3178,7 @@
         "value": 8,
         "games": null,
         "attempts": 11,
-        "perGame": 0.8
+        "perGame": 0.73
       },
       {
         "rank": 18,
@@ -3238,7 +3248,7 @@
         "value": 4,
         "games": null,
         "attempts": 5,
-        "perGame": 0.36
+        "perGame": 0.33
       },
       {
         "rank": 25,
@@ -3454,16 +3464,6 @@
       },
       {
         "rank": 7,
-        "name": "Wiegrefe, Bela",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 12,
-        "games": 11,
-        "attempts": null,
-        "perGame": 1.09091
-      },
-      {
-        "rank": 8,
         "name": "Bachmann, Tobias",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3473,10 +3473,20 @@
         "perGame": 1.08333
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "FETZ, Leonard",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
+        "value": 13,
+        "games": 12,
+        "attempts": null,
+        "perGame": 1.08333
+      },
+      {
+        "rank": 9,
+        "name": "Wiegrefe, Bela",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 13,
         "games": 12,
         "attempts": null,
@@ -3644,6 +3654,16 @@
       },
       {
         "rank": 26,
+        "name": "HALMER, Benjamin",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 8,
+        "games": 13,
+        "attempts": null,
+        "perGame": 0.61538
+      },
+      {
+        "rank": 27,
         "name": "DIRY, Tim",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -3653,7 +3673,7 @@
         "perGame": 0.58333
       },
       {
-        "rank": 27,
+        "rank": 28,
         "name": "JAVOR, Alan",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -3663,7 +3683,7 @@
         "perGame": 0.58333
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "HEIZINGER, Florian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -3673,7 +3693,7 @@
         "perGame": 0.57143
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "Nenadic, Thomas",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3683,7 +3703,7 @@
         "perGame": 0.55556
       },
       {
-        "rank": 30,
+        "rank": 31,
         "name": "FÜRST, Moritz",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -3693,37 +3713,7 @@
         "perGame": 0.54545
       },
       {
-        "rank": 31,
-        "name": "STIGLITZ, Nikolaus",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 6,
-        "games": 11,
-        "attempts": null,
-        "perGame": 0.54545
-      },
-      {
         "rank": 32,
-        "name": "Androsch, Fabian",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 6,
-        "games": 12,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 33,
-        "name": "HALMER, Benjamin",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 6,
-        "games": 12,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 34,
         "name": "Jadzic, Nemanja",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -3733,7 +3723,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 35,
+        "rank": 33,
         "name": "KOVACECH, Marek",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3743,7 +3733,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 36,
+        "rank": 34,
         "name": "KRAL, Johannes",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3753,7 +3743,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 37,
+        "rank": 35,
         "name": "Ogris, Daniele",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -3763,7 +3753,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 38,
+        "rank": 36,
+        "name": "STIGLITZ, Nikolaus",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 6,
+        "games": 12,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 37,
         "name": "Hahnl, Christian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -3773,10 +3773,20 @@
         "perGame": 0.5
       },
       {
-        "rank": 39,
+        "rank": 38,
         "name": "RATTENSPERGER, Jonas",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
+        "value": 5,
+        "games": 10,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 39,
+        "name": "Schmid, Simon",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 5,
         "games": 10,
         "attempts": null,
@@ -3824,6 +3834,26 @@
       },
       {
         "rank": 44,
+        "name": "Androsch, Fabian",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 6,
+        "games": 13,
+        "attempts": null,
+        "perGame": 0.46154
+      },
+      {
+        "rank": 45,
+        "name": "PAJER, Philipp",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 6,
+        "games": 13,
+        "attempts": null,
+        "perGame": 0.46154
+      },
+      {
+        "rank": 46,
         "name": "MECHTLER, Moritz",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -3831,26 +3861,6 @@
         "games": 9,
         "attempts": null,
         "perGame": 0.44444
-      },
-      {
-        "rank": 45,
-        "name": "Schmid, Simon",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 4,
-        "games": 9,
-        "attempts": null,
-        "perGame": 0.44444
-      },
-      {
-        "rank": 46,
-        "name": "Domian, Florian",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 5,
-        "games": 12,
-        "attempts": null,
-        "perGame": 0.41667
       },
       {
         "rank": 47,
@@ -3864,16 +3874,6 @@
       },
       {
         "rank": 48,
-        "name": "PAJER, Philipp",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 5,
-        "games": 12,
-        "attempts": null,
-        "perGame": 0.41667
-      },
-      {
-        "rank": 49,
         "name": "STEINHAGEN, Ole-Gunnar",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -3883,7 +3883,7 @@
         "perGame": 0.41667
       },
       {
-        "rank": 50,
+        "rank": 49,
         "name": "STEVANOVIC, Nikola",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -3893,7 +3893,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 51,
+        "rank": 50,
         "name": "Miteff, Jan",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3903,17 +3903,17 @@
         "perGame": 0.4
       },
       {
-        "rank": 52,
-        "name": "Brkic, Filip",
+        "rank": 51,
+        "name": "Domian, Florian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
-        "value": 3,
-        "games": 8,
+        "value": 5,
+        "games": 13,
         "attempts": null,
-        "perGame": 0.375
+        "perGame": 0.38462
       },
       {
-        "rank": 53,
+        "rank": 52,
         "name": "BERTO, Oskar",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -3923,7 +3923,7 @@
         "perGame": 0.36364
       },
       {
-        "rank": 54,
+        "rank": 53,
         "name": "PILS, Alexander",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3933,17 +3933,7 @@
         "perGame": 0.36364
       },
       {
-        "rank": 55,
-        "name": "RIEDL, Christoph",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 4,
-        "games": 11,
-        "attempts": null,
-        "perGame": 0.36364
-      },
-      {
-        "rank": 56,
+        "rank": 54,
         "name": "SYKORA, Johannes",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -3953,7 +3943,7 @@
         "perGame": 0.36364
       },
       {
-        "rank": 57,
+        "rank": 55,
         "name": "BRUCKNER, Matthias",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3963,17 +3953,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 58,
-        "name": "BRÜNNER, Lorenz",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 4,
-        "games": 12,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 59,
+        "rank": 56,
         "name": "FRITZ, Florian",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -3983,7 +3963,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 60,
+        "rank": 57,
         "name": "KLICHA, Valentin",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -3993,7 +3973,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 61,
+        "rank": 58,
         "name": "KOVACEVIC, Anes",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -4003,7 +3983,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 62,
+        "rank": 59,
         "name": "MAYR-PRANZENEDER, Georg",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -4013,7 +3993,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 63,
+        "rank": 60,
         "name": "Nemeth, Xaver",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -4023,7 +4003,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 64,
+        "rank": 61,
         "name": "NEUMAIER, Jan",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -4033,8 +4013,8 @@
         "perGame": 0.33333
       },
       {
-        "rank": 65,
-        "name": "SCHWENDT, Maximilian",
+        "rank": 62,
+        "name": "RIEDL, Christoph",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
         "value": 4,
@@ -4043,7 +4023,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 66,
+        "rank": 63,
+        "name": "Brkic, Filip",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 3,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 64,
         "name": "DJENO, Marko",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -4053,7 +4043,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 67,
+        "rank": 65,
         "name": "LECHNER, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -4063,7 +4053,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 68,
+        "rank": 66,
         "name": "UGRENOVIKJ, Andreja",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -4073,7 +4063,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 69,
+        "rank": 67,
         "name": "ZIEGER-GLÖCKLER, Ruben",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -4081,6 +4071,26 @@
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
+      },
+      {
+        "rank": 68,
+        "name": "BRÜNNER, Lorenz",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 4,
+        "games": 13,
+        "attempts": null,
+        "perGame": 0.30769
+      },
+      {
+        "rank": 69,
+        "name": "SCHWENDT, Maximilian",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 4,
+        "games": 13,
+        "attempts": null,
+        "perGame": 0.30769
       },
       {
         "rank": 70,
@@ -4164,19 +4174,19 @@
       },
       {
         "rank": 78,
-        "name": "BAVLNKA, Luis",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils/JAGS",
-        "value": 1,
-        "games": 4,
+        "name": "MAYER, Julian",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 2,
+        "games": 8,
         "attempts": null,
         "perGame": 0.25
       },
       {
         "rank": 79,
-        "name": "BOCK, Timon",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
+        "name": "BAVLNKA, Luis",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils/JAGS",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -4294,7 +4304,7 @@
       },
       {
         "rank": 91,
-        "name": "KALSER, Arthur",
+        "name": "BOCK, Timon",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
         "value": 1,
@@ -4304,19 +4314,19 @@
       },
       {
         "rank": 92,
-        "name": "MIRJANIC, Mateja",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
-        "value": 2,
-        "games": 11,
+        "name": "KALSER, Arthur",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 1,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.18182
+        "perGame": 0.2
       },
       {
         "rank": 93,
-        "name": "PATONAI, Bàlint",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
+        "name": "MIRJANIC, Mateja",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
         "value": 2,
         "games": 11,
         "attempts": null,
@@ -4344,6 +4354,16 @@
       },
       {
         "rank": 96,
+        "name": "PATONAI, Bàlint",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 2,
+        "games": 12,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 97,
         "name": "REICHEGGER, Timo",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils/JAGS",
@@ -4353,7 +4373,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 97,
+        "rank": 98,
         "name": "SCHAFLER, Leonard",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -4363,7 +4383,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 98,
+        "rank": 99,
         "name": "TIEFENBACHER, Jakob",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -4373,22 +4393,12 @@
         "perGame": 0.16667
       },
       {
-        "rank": 99,
+        "rank": 100,
         "name": "TRNINIC, Mislav",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
         "value": 2,
         "games": 12,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 100,
-        "name": "MOOSBRUGGER, Morris",
-        "club": "WAT Fünfhaus Handball",
-        "team": "Koppensteiner WAT Fünfhaus",
-        "value": 1,
-        "games": 6,
         "attempts": null,
         "perGame": 0.16667
       }
@@ -4400,9 +4410,9 @@
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 2,
@@ -4476,6 +4486,16 @@
       },
       {
         "rank": 9,
+        "name": "HONAS, Philipp",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 1,
+        "games": 11,
+        "attempts": null,
+        "perGame": 0.09091
+      },
+      {
+        "rank": 10,
         "name": "SYKORA, Johannes",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -4485,7 +4505,7 @@
         "perGame": 0.09091
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "FAKHOURI, Omar",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -4495,7 +4515,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "FETZ, Leonard",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -4505,7 +4525,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "HUTECEK, Sebastian",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -4515,7 +4535,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "Jadzic, Nemanja",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -4525,7 +4545,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "SCHUH, Georg",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -4535,14 +4555,14 @@
         "perGame": 0.08333
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "SCHWENDT, Maximilian",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
         "value": 1,
-        "games": 12,
+        "games": 13,
         "attempts": null,
-        "perGame": 0.08333
+        "perGame": 0.07692
       }
     ],
     "rot": [
@@ -4588,16 +4608,6 @@
       },
       {
         "rank": 5,
-        "name": "Adenstedt, Peo",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 1,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.125
-      },
-      {
-        "rank": 6,
         "name": "Jadron, Lubomir",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -4605,6 +4615,16 @@
         "games": 8,
         "attempts": null,
         "perGame": 0.125
+      },
+      {
+        "rank": 6,
+        "name": "Adenstedt, Peo",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
       },
       {
         "rank": 7,
@@ -4668,26 +4688,6 @@
       },
       {
         "rank": 13,
-        "name": "RIEDL, Christoph",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 1,
-        "games": 11,
-        "attempts": null,
-        "perGame": 0.09091
-      },
-      {
-        "rank": 14,
-        "name": "Wiegrefe, Bela",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 1,
-        "games": 11,
-        "attempts": null,
-        "perGame": 0.09091
-      },
-      {
-        "rank": 15,
         "name": "Bachmann, Tobias",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -4697,7 +4697,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 16,
+        "rank": 14,
         "name": "BRUCKNER, Matthias",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -4707,7 +4707,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 17,
+        "rank": 15,
         "name": "FETZ, Leonard",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -4717,7 +4717,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 18,
+        "rank": 16,
         "name": "JAVOR, Alan",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -4727,7 +4727,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 19,
+        "rank": 17,
         "name": "KLICHA, Valentin",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -4737,7 +4737,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 20,
+        "rank": 18,
         "name": "KOVACECH, Marek",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -4747,7 +4747,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 21,
+        "rank": 19,
         "name": "MAYR-PRANZENEDER, Georg",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -4757,7 +4757,7 @@
         "perGame": 0.08333
       },
       {
-        "rank": 22,
+        "rank": 20,
         "name": "Ogris, Daniele",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -4767,7 +4767,17 @@
         "perGame": 0.08333
       },
       {
-        "rank": 23,
+        "rank": 21,
+        "name": "RIEDL, Christoph",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 1,
+        "games": 12,
+        "attempts": null,
+        "perGame": 0.08333
+      },
+      {
+        "rank": 22,
         "name": "SCHUH, Georg",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -4777,10 +4787,20 @@
         "perGame": 0.08333
       },
       {
-        "rank": 24,
+        "rank": 23,
         "name": "SIMIC, Ante",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
+        "value": 1,
+        "games": 12,
+        "attempts": null,
+        "perGame": 0.08333
+      },
+      {
+        "rank": 24,
+        "name": "Wiegrefe, Bela",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 1,
         "games": 12,
         "attempts": null,
@@ -4791,29 +4811,29 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 60,
+      "games": 61,
       "scheduled": 90,
-      "goals": 3643,
-      "sevenMAttempts": 525,
-      "sevenMGoals": 393,
-      "twoMin": 497,
-      "yellow": 49,
+      "goals": 3697,
+      "sevenMAttempts": 535,
+      "sevenMGoals": 402,
+      "twoMin": 503,
+      "yellow": 51,
       "red": 28,
       "spectators": 9890,
-      "homeWins": 31,
+      "homeWins": 32,
       "awayWins": 26,
       "draws": 3
     },
     "teams": [
       {
         "name": "Brixton Fire Krems Langenlois",
-        "games": 12,
+        "games": 13,
         "scheduled": 18,
-        "goals": 369,
-        "sevenMAttempts": 50,
-        "sevenMGoals": 38,
-        "twoMin": 45,
-        "yellow": 9,
+        "goals": 393,
+        "sevenMAttempts": 55,
+        "sevenMGoals": 43,
+        "twoMin": 46,
+        "yellow": 11,
         "red": 4,
         "spectators": 1513,
         "homeWins": 2,
@@ -4822,16 +4842,16 @@
       },
       {
         "name": "concircle WEST WIEN",
-        "games": 12,
+        "games": 13,
         "scheduled": 18,
-        "goals": 342,
-        "sevenMAttempts": 50,
-        "sevenMGoals": 40,
-        "twoMin": 59,
+        "goals": 372,
+        "sevenMAttempts": 55,
+        "sevenMGoals": 44,
+        "twoMin": 64,
         "yellow": 3,
         "red": 3,
         "spectators": 1920,
-        "homeWins": 4,
+        "homeWins": 5,
         "awayWins": 2,
         "draws": 0
       },

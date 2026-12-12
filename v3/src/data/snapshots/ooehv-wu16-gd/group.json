@@ -5,6 +5,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=O%C3%96HV+26%2F27&group=218743",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93259&championship=O%C3%96HV+26%2F27&group=218743",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93262&championship=O%C3%96HV+26%2F27&group=218743",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93263&championship=O%C3%96HV+26%2F27&group=218743",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93264&championship=O%C3%96HV+26%2F27&group=218743",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=O%C3%96HV+26%2F27&group=218743",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=O%C3%96HV+26%2F27&group=218743",
@@ -13,31 +14,31 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=O%C3%96HV+26%2F27&group=218743",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=O%C3%96HV+26%2F27&group=218743"
     ],
-    "importedAt": "2026-12-11T18:15:12.319Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "ASKÖ HC Urfahr",
-      "played": 2,
-      "won": 2,
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 71,
-      "goalsAgainst": 50,
-      "goalDiff": 21,
-      "points": 4
+      "goalsFor": 105,
+      "goalsAgainst": 78,
+      "goalDiff": 27,
+      "points": 6
     },
     {
       "rank": 2,
       "team": "SK Konstant Traun/Edelweiss Linz",
-      "played": 1,
+      "played": 2,
       "won": 1,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 29,
-      "goalsAgainst": 21,
-      "goalDiff": 8,
+      "lost": 1,
+      "goalsFor": 57,
+      "goalsAgainst": 55,
+      "goalDiff": 2,
       "points": 2
     },
     {
@@ -131,12 +132,15 @@
       "away": "SK Konstant Traun/Edelweiss Linz",
       "status": "played",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 34,
+        "away": 28
       },
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "halftime": {
+        "home": 16,
+        "away": 9
+      },
+      "reportId": "93263",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -179,13 +183,33 @@
         "name": "Klu, Chanel Audrey",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
-        "value": 28,
-        "games": 2,
+        "value": 36,
+        "games": 3,
         "attempts": null,
-        "perGame": 14
+        "perGame": 12
       },
       {
         "rank": 2,
+        "name": "Strauch, Elli",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 22,
+        "games": 3,
+        "attempts": null,
+        "perGame": 7.33
+      },
+      {
+        "rank": 3,
+        "name": "Kleiß, Klara",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 21,
+        "games": 3,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 4,
         "name": "STACHELBERGER, Nora",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -195,27 +219,27 @@
         "perGame": 6.67
       },
       {
-        "rank": 3,
-        "name": "Strauch, Elli",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 16,
-        "games": 2,
-        "attempts": null,
-        "perGame": 8
-      },
-      {
-        "rank": 4,
-        "name": "Kleiß, Klara",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 11,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5.5
-      },
-      {
         "rank": 5,
+        "name": "Paulik, Anna",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 18,
+        "games": 2,
+        "attempts": null,
+        "perGame": 9
+      },
+      {
+        "rank": 6,
+        "name": "BÖHM, Pia",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 14,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 7,
         "name": "Öller, Magdalena",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -225,27 +249,47 @@
         "perGame": 5
       },
       {
-        "rank": 6,
-        "name": "Paulik, Anna",
-        "club": "SK-Handball Traun",
-        "team": "SK Konstant Traun/Edelweiss Linz",
-        "value": 8,
-        "games": 1,
-        "attempts": null,
-        "perGame": 8
-      },
-      {
-        "rank": 7,
-        "name": "BÖHM, Pia",
-        "club": "SK-Handball Traun",
-        "team": "SK Konstant Traun/Edelweiss Linz",
-        "value": 6,
-        "games": 1,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
         "rank": 8,
+        "name": "Idemudia, Miracle",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 9,
+        "name": "Neubauer, Carla",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 10,
+        "name": "BODUL, Ana",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 11,
+        "name": "WAKOLBINGER, Luise",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 12,
         "name": "Hadzic, Saida",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -255,17 +299,7 @@
         "perGame": 3
       },
       {
-        "rank": 9,
-        "name": "Idemudia, Miracle",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 6,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 10,
+        "rank": 13,
         "name": "HORAKOVA, Agata",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -275,17 +309,17 @@
         "perGame": 2
       },
       {
-        "rank": 11,
-        "name": "BODUL, Ana",
+        "rank": 14,
+        "name": "MENDEL, Klara",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 5,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 5
+        "perGame": 2.5
       },
       {
-        "rank": 12,
+        "rank": 15,
         "name": "Scheuchenstuhl, Laura",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -295,7 +329,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 13,
+        "rank": 16,
         "name": "Habring, Hannah",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -305,40 +339,10 @@
         "perGame": 4
       },
       {
-        "rank": 14,
-        "name": "MENDEL, Klara",
-        "club": "SK-Handball Traun",
-        "team": "SK Konstant Traun/Edelweiss Linz",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 15,
-        "name": "WAKOLBINGER, Luise",
-        "club": "SK-Handball Traun",
-        "team": "SK Konstant Traun/Edelweiss Linz",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 16,
+        "rank": 17,
         "name": "Korac, Miljana",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 17,
-        "name": "Neubauer, Carla",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
         "value": 4,
         "games": 2,
         "attempts": null,
@@ -356,6 +360,16 @@
       },
       {
         "rank": 19,
+        "name": "Obanor, Faith",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 20,
         "name": "Pelzeder, Flora-Sophie",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -365,7 +379,7 @@
         "perGame": 3
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "Steinmetz, Lina",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -375,7 +389,7 @@
         "perGame": 1
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "HARRER, Annika",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -385,7 +399,7 @@
         "perGame": 2
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "Bittermann, Sarah",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -395,17 +409,17 @@
         "perGame": 1
       },
       {
-        "rank": 23,
-        "name": "Schierz, Judith",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
+        "rank": 24,
+        "name": "Sliskovic, Nicole",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 2,
         "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "Trogrlic, Lana",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -415,27 +429,27 @@
         "perGame": 1
       },
       {
-        "rank": 25,
-        "name": "BANJSKA, Anida",
-        "club": "SK-Handball Traun",
-        "team": "SK Konstant Traun/Edelweiss Linz",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
         "rank": 26,
-        "name": "Sliskovic, Nicole",
-        "club": "SK-Handball Traun",
-        "team": "SK Konstant Traun/Edelweiss Linz",
-        "value": 1,
-        "games": 1,
+        "name": "Schierz, Judith",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
         "rank": 27,
+        "name": "KRSTANOVIC, Irena",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 28,
         "name": "Tikal, Liana",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -445,8 +459,28 @@
         "perGame": 1
       },
       {
-        "rank": 28,
-        "name": "Obanor, Faith",
+        "rank": 29,
+        "name": "BANJSKA, Akida",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 30,
+        "name": "BANJSKA, Anida",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 31,
+        "name": "Gaitan, Mariela",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
@@ -455,7 +489,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 29,
+        "rank": 32,
+        "name": "RADMAN, Tamara",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 33,
         "name": "Balazs, Patricia",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -465,7 +509,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 30,
+        "rank": 34,
         "name": "Földvári, Lili",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -484,7 +528,7 @@
         "value": 6,
         "games": null,
         "attempts": 7,
-        "perGame": 3
+        "perGame": 2
       },
       {
         "rank": 2,
@@ -504,11 +548,11 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 4,
-        "name": "Schierz, Judith",
+        "name": "Gaitan, Mariela",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
@@ -555,6 +599,26 @@
         "games": null,
         "attempts": 2,
         "perGame": 0.5
+      },
+      {
+        "rank": 9,
+        "name": "Schierz, Judith",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 10,
+        "name": "Paulik, Anna",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.5
       }
     ],
     "zeitstrafen": [
@@ -564,9 +628,9 @@
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 3,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.5
       },
       {
         "rank": 2,
@@ -580,17 +644,7 @@
       },
       {
         "rank": 3,
-        "name": "Klu, Chanel Audrey",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 4,
-        "name": "WAKOLBINGER, Luise",
+        "name": "Manolova, Nikol",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 1,
@@ -599,20 +653,30 @@
         "perGame": 1
       },
       {
-        "rank": 5,
-        "name": "Idemudia, Miracle",
+        "rank": 4,
+        "name": "Klu, Chanel Audrey",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
-        "value": 1,
-        "games": 2,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.66667
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "Neubauer, Carla",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 6,
+        "name": "BÖHM, Pia",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -620,7 +684,7 @@
       },
       {
         "rank": 7,
-        "name": "Schierz, Judith",
+        "name": "Gaitan, Mariela",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
@@ -630,9 +694,59 @@
       },
       {
         "rank": 8,
+        "name": "RADMAN, Tamara",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 9,
+        "name": "WAKOLBINGER, Luise",
+        "club": "SK-Handball Traun",
+        "team": "SK Konstant Traun/Edelweiss Linz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 10,
+        "name": "Idemudia, Miracle",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 11,
+        "name": "Schierz, Judith",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 12,
         "name": "STACHELBERGER, Nora",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 13,
+        "name": "Strauch, Elli",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -646,9 +760,9 @@
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       }
     ],
     "rot": [
@@ -658,41 +772,41 @@
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 3,
+      "games": 4,
       "scheduled": 6,
-      "goals": 171,
-      "sevenMAttempts": 24,
-      "sevenMGoals": 15,
-      "twoMin": 14,
+      "goals": 233,
+      "sevenMAttempts": 30,
+      "sevenMGoals": 17,
+      "twoMin": 20,
       "yellow": 2,
       "red": 1,
       "spectators": null,
-      "homeWins": 1,
+      "homeWins": 2,
       "awayWins": 2,
       "draws": 0
     },
     "teams": [
       {
         "name": "ASKÖ HC Urfahr",
-        "games": 2,
+        "games": 3,
         "scheduled": 4,
-        "goals": 71,
-        "sevenMAttempts": 9,
-        "sevenMGoals": 7,
-        "twoMin": 5,
+        "goals": 105,
+        "sevenMAttempts": 13,
+        "sevenMGoals": 8,
+        "twoMin": 8,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 1,
+        "homeWins": 2,
         "awayWins": 1,
         "draws": 0
       },
@@ -713,12 +827,12 @@
       },
       {
         "name": "SK Konstant Traun/Edelweiss Linz",
-        "games": 1,
+        "games": 2,
         "scheduled": 4,
-        "goals": 29,
-        "sevenMAttempts": 3,
-        "sevenMGoals": 1,
-        "twoMin": 4,
+        "goals": 57,
+        "sevenMAttempts": 5,
+        "sevenMGoals": 2,
+        "twoMin": 7,
         "yellow": 1,
         "red": 1,
         "spectators": null,

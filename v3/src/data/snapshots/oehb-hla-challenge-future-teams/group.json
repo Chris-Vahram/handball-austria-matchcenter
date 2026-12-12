@@ -27,6 +27,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93176&championship=%C3%96HB+26%2F27&group=218615",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93177&championship=%C3%96HB+26%2F27&group=218615",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93178&championship=%C3%96HB+26%2F27&group=218615",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93179&championship=%C3%96HB+26%2F27&group=218615",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93180&championship=%C3%96HB+26%2F27&group=218615",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93181&championship=%C3%96HB+26%2F27&group=218615",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93182&championship=%C3%96HB+26%2F27&group=218615",
@@ -47,7 +48,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96HB+26%2F27&group=218615",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96HB+26%2F27&group=218615"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
@@ -76,6 +77,18 @@
     },
     {
       "rank": 3,
+      "team": "UHC Clickmasters Hollabrunn",
+      "played": 9,
+      "won": 6,
+      "drawn": 0,
+      "lost": 3,
+      "goalsFor": 294,
+      "goalsAgainst": 247,
+      "goalDiff": 47,
+      "points": 12
+    },
+    {
+      "rank": 4,
       "team": "Sportunion Leoben",
       "played": 10,
       "won": 6,
@@ -85,18 +98,6 @@
       "goalsAgainst": 294,
       "goalDiff": 12,
       "points": 12
-    },
-    {
-      "rank": 4,
-      "team": "UHC Clickmasters Hollabrunn",
-      "played": 8,
-      "won": 5,
-      "drawn": 0,
-      "lost": 3,
-      "goalsFor": 265,
-      "goalsAgainst": 223,
-      "goalDiff": 42,
-      "points": 10
     },
     {
       "rank": 5,
@@ -113,13 +114,13 @@
     {
       "rank": 6,
       "team": "UHC busta Eggenburg",
-      "played": 8,
+      "played": 9,
       "won": 2,
       "drawn": 0,
-      "lost": 6,
-      "goalsFor": 215,
-      "goalsAgainst": 245,
-      "goalDiff": -30,
+      "lost": 7,
+      "goalsFor": 239,
+      "goalsAgainst": 274,
+      "goalDiff": -35,
       "points": 4
     },
     {
@@ -971,11 +972,17 @@
       "venueId": "18469",
       "home": "UHC Clickmasters Hollabrunn",
       "away": "UHC busta Eggenburg",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 29,
+        "away": 24
+      },
+      "halftime": {
+        "home": 14,
+        "away": 12
+      },
+      "reportId": "93179",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -987,9 +994,15 @@
       "venueId": "18662",
       "home": "Sportunion Leoben",
       "away": "Sportunion DIE FALKEN St. Pölten",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 31,
+        "away": 30
+      },
+      "halftime": {
+        "home": 18,
+        "away": 19
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -1003,9 +1016,15 @@
       "venueId": "18471",
       "home": "Union Sparkasse Korneuburg",
       "away": "Perchtoldsdorf Devils",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 30,
+        "away": 22
+      },
+      "halftime": {
+        "home": 18,
+        "away": 15
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -1391,6 +1410,16 @@
       },
       {
         "rank": 13,
+        "name": "ZEINDL, Tobias",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 39,
+        "games": 8,
+        "attempts": null,
+        "perGame": 4.88
+      },
+      {
+        "rank": 14,
         "name": "WEISER, Oskar",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1400,7 +1429,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "KOWARIK, Fabian",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -1410,17 +1439,27 @@
         "perGame": 4.75
       },
       {
-        "rank": 15,
-        "name": "ZEINDL, Tobias",
+        "rank": 16,
+        "name": "WEISS, Paul",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 38,
+        "games": 9,
+        "attempts": null,
+        "perGame": 4.22
+      },
+      {
+        "rank": 17,
+        "name": "LANG, Tobias",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
         "value": 37,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 5.29
+        "perGame": 4.63
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "Kurdali, Marcel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1430,7 +1469,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 17,
+        "rank": 19,
         "name": "ZELGER, Jonathan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1440,7 +1479,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "Florijanicic, Lukas",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1450,7 +1489,7 @@
         "perGame": 3.6
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "TIEFENBACHER, Johannes",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1460,7 +1499,17 @@
         "perGame": 7
       },
       {
-        "rank": 20,
+        "rank": 22,
+        "name": "GROSSBERGER, Fabian",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 33,
+        "games": 6,
+        "attempts": null,
+        "perGame": 5.5
+      },
+      {
+        "rank": 23,
         "name": "HÖFLE, Lukas",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1470,17 +1519,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 21,
-        "name": "LANG, Tobias",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 31,
-        "games": 7,
-        "attempts": null,
-        "perGame": 4.43
-      },
-      {
-        "rank": 22,
+        "rank": 24,
         "name": "MEYER, Timon",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -1490,34 +1529,14 @@
         "perGame": 4.43
       },
       {
-        "rank": 23,
-        "name": "GROSSBERGER, Fabian",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 30,
-        "games": 5,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 24,
-        "name": "WEISS, Paul",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 30,
-        "games": 8,
-        "attempts": null,
-        "perGame": 3.75
-      },
-      {
         "rank": 25,
         "name": "SYKORA, Johannes",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
-        "value": 29,
-        "games": 5,
+        "value": 30,
+        "games": 6,
         "attempts": null,
-        "perGame": 5.8
+        "perGame": 5
       },
       {
         "rank": 26,
@@ -1551,6 +1570,16 @@
       },
       {
         "rank": 29,
+        "name": "PERNERSTORFER, Leo",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 26,
+        "games": 7,
+        "attempts": null,
+        "perGame": 3.71
+      },
+      {
+        "rank": 30,
         "name": "JERAM, Sebastian",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1560,7 +1589,17 @@
         "perGame": 2.89
       },
       {
-        "rank": 30,
+        "rank": 31,
+        "name": "RIEDLER, Arthur",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 26,
+        "games": 9,
+        "attempts": null,
+        "perGame": 2.89
+      },
+      {
+        "rank": 32,
         "name": "Garabetian, Stephan",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1570,7 +1609,7 @@
         "perGame": 2.6
       },
       {
-        "rank": 31,
+        "rank": 33,
         "name": "HAUCK, Simon",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1580,7 +1619,7 @@
         "perGame": 3.57
       },
       {
-        "rank": 32,
+        "rank": 34,
         "name": "THIMLER, Jonas",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1590,7 +1629,7 @@
         "perGame": 2.78
       },
       {
-        "rank": 33,
+        "rank": 35,
         "name": "Kulacs, Keve",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1600,7 +1639,7 @@
         "perGame": 4
       },
       {
-        "rank": 34,
+        "rank": 36,
         "name": "AUZINGER, Jonathan",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -1610,7 +1649,7 @@
         "perGame": 3.43
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "HERGHELEGIU, Mateo",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1618,26 +1657,6 @@
         "games": 8,
         "attempts": null,
         "perGame": 3
-      },
-      {
-        "rank": 36,
-        "name": "PERNERSTORFER, Leo",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 23,
-        "games": 6,
-        "attempts": null,
-        "perGame": 3.83
-      },
-      {
-        "rank": 37,
-        "name": "RIEDLER, Arthur",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 23,
-        "games": 8,
-        "attempts": null,
-        "perGame": 2.88
       },
       {
         "rank": 38,
@@ -1685,9 +1704,9 @@
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
         "value": 20,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 6.67
+        "perGame": 5
       },
       {
         "rank": 43,
@@ -1731,6 +1750,16 @@
       },
       {
         "rank": 47,
+        "name": "WANEK, Leander",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 19,
+        "games": 9,
+        "attempts": null,
+        "perGame": 2.11
+      },
+      {
+        "rank": 48,
         "name": "AUER, Leo",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -1740,7 +1769,17 @@
         "perGame": 3.6
       },
       {
-        "rank": 48,
+        "rank": 49,
+        "name": "GRINNINGER, Benjamin",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 18,
+        "games": 7,
+        "attempts": null,
+        "perGame": 2.57
+      },
+      {
+        "rank": 50,
         "name": "KELLER, Martin",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1750,17 +1789,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 49,
-        "name": "WANEK, Leander",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 18,
-        "games": 8,
-        "attempts": null,
-        "perGame": 2.25
-      },
-      {
-        "rank": 50,
+        "rank": 51,
         "name": "GRABMAIER, Ruben",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -1770,7 +1799,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 51,
+        "rank": 52,
         "name": "MECHTLER, Moritz",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -1780,7 +1809,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 52,
+        "rank": 53,
         "name": "SCHÖCHTNER, Timo",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -1790,27 +1819,27 @@
         "perGame": 3.4
       },
       {
-        "rank": 53,
-        "name": "GRINNINGER, Benjamin",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 16,
-        "games": 6,
-        "attempts": null,
-        "perGame": 2.67
-      },
-      {
         "rank": 54,
         "name": "HÖCHTL, Stephan",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
-        "value": 16,
-        "games": 6,
+        "value": 17,
+        "games": 7,
         "attempts": null,
-        "perGame": 2.67
+        "perGame": 2.43
       },
       {
         "rank": 55,
+        "name": "LENTSCHIG, Luca",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 17,
+        "games": 9,
+        "attempts": null,
+        "perGame": 1.89
+      },
+      {
+        "rank": 56,
         "name": "SABAZGIRAEV, Adam",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1820,17 +1849,17 @@
         "perGame": 2.29
       },
       {
-        "rank": 56,
-        "name": "LENTSCHIG, Luca",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
+        "rank": 57,
+        "name": "HAUSER, Fabian",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
         "value": 16,
-        "games": 8,
+        "games": 9,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.78
       },
       {
-        "rank": 57,
+        "rank": 58,
         "name": "WEBER, Julian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1840,7 +1869,7 @@
         "perGame": 1.78
       },
       {
-        "rank": 58,
+        "rank": 59,
         "name": "Holec, Matej",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1850,7 +1879,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 59,
+        "rank": 60,
+        "name": "ZÖCHMEISTER, Nevio",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 15,
+        "games": 7,
+        "attempts": null,
+        "perGame": 2.14
+      },
+      {
+        "rank": 61,
         "name": "Westphal, Aron",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -1860,7 +1899,7 @@
         "perGame": 1.88
       },
       {
-        "rank": 60,
+        "rank": 62,
         "name": "LORENZ, Manuel",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -1870,7 +1909,7 @@
         "perGame": 4.67
       },
       {
-        "rank": 61,
+        "rank": 63,
         "name": "SCHUBERT, Sebastian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1880,17 +1919,7 @@
         "perGame": 4.67
       },
       {
-        "rank": 62,
-        "name": "HAUSER, Fabian",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 14,
-        "games": 8,
-        "attempts": null,
-        "perGame": 1.75
-      },
-      {
-        "rank": 63,
+        "rank": 64,
         "name": "Kadic, Armin",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -1900,7 +1929,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 64,
+        "rank": 65,
         "name": "SONNECK, Tristan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1910,7 +1939,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 65,
+        "rank": 66,
         "name": "RAUHOFER, Emil",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -1920,7 +1949,17 @@
         "perGame": 1.56
       },
       {
-        "rank": 66,
+        "rank": 67,
+        "name": "KOTIK, David",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 13,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.25
+      },
+      {
+        "rank": 68,
         "name": "RADONJIC, Maximilian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1930,27 +1969,17 @@
         "perGame": 1.44
       },
       {
-        "rank": 67,
-        "name": "KOTIK, David",
+        "rank": 69,
+        "name": "FÜRST, Moritz",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
-        "value": 12,
-        "games": 3,
+        "value": 11,
+        "games": 2,
         "attempts": null,
-        "perGame": 4
+        "perGame": 5.5
       },
       {
-        "rank": 68,
-        "name": "ZÖCHMEISTER, Nevio",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 12,
-        "games": 6,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 69,
+        "rank": 70,
         "name": "HASELSTEINER, Moritz",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -1960,7 +1989,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 70,
+        "rank": 71,
         "name": "KOCH, Simon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -1970,7 +1999,7 @@
         "perGame": 1.38
       },
       {
-        "rank": 71,
+        "rank": 72,
         "name": "Heilmann, Brian",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -1980,7 +2009,7 @@
         "perGame": 5
       },
       {
-        "rank": 72,
+        "rank": 73,
         "name": "SCHAMP, Nico",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -1990,7 +2019,7 @@
         "perGame": 2
       },
       {
-        "rank": 73,
+        "rank": 74,
         "name": "Fritz, Arthur",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2000,7 +2029,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 74,
+        "rank": 75,
         "name": "STROBL, Niklas",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2010,7 +2039,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 75,
+        "rank": 76,
         "name": "WILDHACK, Nik",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2020,7 +2049,17 @@
         "perGame": 2.25
       },
       {
-        "rank": 76,
+        "rank": 77,
+        "name": "BINDER, Elias",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 9,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.29
+      },
+      {
+        "rank": 78,
         "name": "Eisenbock, Noah",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2030,7 +2069,27 @@
         "perGame": 1
       },
       {
-        "rank": 77,
+        "rank": 79,
+        "name": "SCHARINGER, Laurenz",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 9,
+        "games": 9,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 80,
+        "name": "TUTSCHEK, David",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 9,
+        "games": 9,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 81,
         "name": "WEISER, Julian",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -2040,7 +2099,7 @@
         "perGame": 8
       },
       {
-        "rank": 78,
+        "rank": 82,
         "name": "ZUCHA, Jakob",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -2050,7 +2109,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 79,
+        "rank": 83,
         "name": "VEIGL, Philip",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2060,17 +2119,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 80,
-        "name": "BINDER, Elias",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 8,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 81,
+        "rank": 84,
         "name": "DRAXLER, David",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2080,17 +2129,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 82,
-        "name": "SCHATZINGER, Bastian Nico",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 8,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 83,
+        "rank": 85,
         "name": "PRANDL, Lukas",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2100,27 +2139,27 @@
         "perGame": 1.14
       },
       {
-        "rank": 84,
-        "name": "SCHARINGER, Laurenz",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 8,
-        "games": 8,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 85,
-        "name": "TUTSCHEK, David",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 8,
-        "games": 8,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
         "rank": 86,
+        "name": "SCHATZINGER, Bastian Nico",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 8,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.14
+      },
+      {
+        "rank": 87,
+        "name": "HOHENECKER, Jakob",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 8,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.89
+      },
+      {
+        "rank": 88,
         "name": "Holec, Hynek",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2130,7 +2169,7 @@
         "perGame": 0.89
       },
       {
-        "rank": 87,
+        "rank": 89,
         "name": "WEINGARTNER, Paul",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -2140,7 +2179,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 88,
+        "rank": 90,
         "name": "Kucerak, Samuel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2150,17 +2189,7 @@
         "perGame": 0.78
       },
       {
-        "rank": 89,
-        "name": "FÜRST, Moritz",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 6,
-        "games": 1,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 90,
+        "rank": 91,
         "name": "MATZINGER, Philip",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -2170,17 +2199,27 @@
         "perGame": 1.2
       },
       {
-        "rank": 91,
+        "rank": 92,
         "name": "PERNERSTORFER, Moritz",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
         "value": 6,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.86
       },
       {
-        "rank": 92,
+        "rank": 93,
+        "name": "RIMPFL, Marius Peter",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 6,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.86
+      },
+      {
+        "rank": 94,
         "name": "FALKNER, Simon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2190,7 +2229,17 @@
         "perGame": 0.75
       },
       {
-        "rank": 93,
+        "rank": 95,
+        "name": "SCHLEGEL, Adam",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 6,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 96,
         "name": "WEISZ, Konstantin",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2200,7 +2249,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 94,
+        "rank": 97,
         "name": "Donossa, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2210,7 +2259,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 95,
+        "rank": 98,
         "name": "Correa Vivar, Max-Emilio",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2220,7 +2269,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 96,
+        "rank": 99,
         "name": "FALKNER, Elias",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2230,40 +2279,10 @@
         "perGame": 1.67
       },
       {
-        "rank": 97,
+        "rank": 100,
         "name": "HINTERSTEINER, Clemens",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 98,
-        "name": "KAIMBACHER, Jan",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 99,
-        "name": "LAZOV, Michael",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 100,
-        "name": "WINKLER, Florian",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Sparkasse Korneuburg",
         "value": 5,
         "games": 3,
         "attempts": null,
@@ -2363,16 +2382,26 @@
       },
       {
         "rank": 10,
+        "name": "LANG, Tobias",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 8,
+        "games": null,
+        "attempts": 13,
+        "perGame": 1
+      },
+      {
+        "rank": 11,
         "name": "GROSSBERGER, Fabian",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
         "value": 7,
         "games": null,
         "attempts": 8,
-        "perGame": 1.4
+        "perGame": 1.17
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "ZELGER, Jonathan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2382,16 +2411,6 @@
         "perGame": 0.88
       },
       {
-        "rank": 12,
-        "name": "LANG, Tobias",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 7,
-        "games": null,
-        "attempts": 10,
-        "perGame": 1
-      },
-      {
         "rank": 13,
         "name": "SYKORA, Johannes",
         "club": "UHC Hollabrunn",
@@ -2399,7 +2418,7 @@
         "value": 6,
         "games": null,
         "attempts": 8,
-        "perGame": 1.2
+        "perGame": 1
       },
       {
         "rank": 14,
@@ -2503,19 +2522,19 @@
       },
       {
         "rank": 24,
-        "name": "PERNERSTORFER, Moritz",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.33
-      },
-      {
-        "rank": 25,
         "name": "HAUCK, Simon",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.29
+      },
+      {
+        "rank": 25,
+        "name": "PERNERSTORFER, Moritz",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
         "value": 2,
         "games": null,
         "attempts": 2,
@@ -2559,7 +2578,7 @@
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.33
+        "perGame": 0.29
       },
       {
         "rank": 30,
@@ -2569,7 +2588,7 @@
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.29
+        "perGame": 0.25
       },
       {
         "rank": 31,
@@ -2583,6 +2602,16 @@
       },
       {
         "rank": 32,
+        "name": "SCHARINGER, Laurenz",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.22
+      },
+      {
+        "rank": 33,
         "name": "WEBER, Julian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2592,7 +2621,7 @@
         "perGame": 0.22
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "MECHTLER, Paul Magnus",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2602,7 +2631,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "HÖFLE, Markus",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2612,17 +2641,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 35,
+        "rank": 36,
         "name": "RIEDLER, Arthur",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
         "value": 2,
         "games": null,
         "attempts": 4,
-        "perGame": 0.25
+        "perGame": 0.22
       },
       {
-        "rank": 36,
+        "rank": 37,
         "name": "HINTERSTEINER, Clemens",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2632,7 +2661,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 37,
+        "rank": 38,
         "name": "SCHÖCHTNER, Timo",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -2642,7 +2671,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 38,
+        "rank": 39,
         "name": "WEINGARTNER, Paul",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
@@ -2652,7 +2681,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 39,
+        "rank": 40,
         "name": "LAMEI, Laurenz",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
@@ -2662,7 +2691,7 @@
         "perGame": 0.14
       },
       {
-        "rank": 40,
+        "rank": 41,
         "name": "FALKNER, Simon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2672,7 +2701,7 @@
         "perGame": 0.13
       },
       {
-        "rank": 41,
+        "rank": 42,
         "name": "KOCH, Simon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2682,7 +2711,7 @@
         "perGame": 0.13
       },
       {
-        "rank": 42,
+        "rank": 43,
         "name": "SONNECK, Tristan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2692,7 +2721,7 @@
         "perGame": 0.13
       },
       {
-        "rank": 43,
+        "rank": 44,
         "name": "Gareis, Livio",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2702,7 +2731,7 @@
         "perGame": 0.11
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "RAUHOFER, Emil",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2712,7 +2741,7 @@
         "perGame": 0.11
       },
       {
-        "rank": 45,
+        "rank": 46,
         "name": "Donossa, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2722,7 +2751,7 @@
         "perGame": 0.1
       },
       {
-        "rank": 46,
+        "rank": 47,
         "name": "EL-BANNA, Amr",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2732,7 +2761,7 @@
         "perGame": 0.1
       },
       {
-        "rank": 47,
+        "rank": 48,
         "name": "FAKHOURI, Omar",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2742,17 +2771,17 @@
         "perGame": 0.1
       },
       {
-        "rank": 48,
+        "rank": 49,
         "name": "LUTZ, Marlon",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 49,
+        "rank": 50,
         "name": "MECHTLER, Moritz",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2762,16 +2791,6 @@
         "perGame": 0.2
       },
       {
-        "rank": 50,
-        "name": "SCHARINGER, Laurenz",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.13
-      },
-      {
         "rank": 51,
         "name": "TUTSCHEK, David",
         "club": "UHC Eggenburg",
@@ -2779,7 +2798,7 @@
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.13
+        "perGame": 0.11
       }
     ],
     "zeitstrafen": [
@@ -2815,16 +2834,6 @@
       },
       {
         "rank": 4,
-        "name": "HÖCHTL, Stephan",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 9,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 5,
         "name": "TOMIC-KESINA, Marvin",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2832,6 +2841,16 @@
         "games": 3,
         "attempts": null,
         "perGame": 1.33333
+      },
+      {
+        "rank": 5,
+        "name": "HÖCHTL, Stephan",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 9,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.28571
       },
       {
         "rank": 6,
@@ -2915,16 +2934,6 @@
       },
       {
         "rank": 14,
-        "name": "SCHATZINGER, Bastian Nico",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 5,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.83333
-      },
-      {
-        "rank": 15,
         "name": "BOIRA CESAR, Sebastian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -2934,7 +2943,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "Huber, Niklas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -2944,7 +2953,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "MEYER, Timon",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -2954,7 +2963,7 @@
         "perGame": 0.71429
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "SABAZGIRAEV, Adam",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2964,14 +2973,24 @@
         "perGame": 0.71429
       },
       {
-        "rank": 19,
-        "name": "ZEINDL, Tobias",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
+        "rank": 18,
+        "name": "SCHATZINGER, Bastian Nico",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
         "value": 5,
         "games": 7,
         "attempts": null,
         "perGame": 0.71429
+      },
+      {
+        "rank": 19,
+        "name": "RIEDLER, Arthur",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 6,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.66667
       },
       {
         "rank": 20,
@@ -3015,16 +3034,6 @@
       },
       {
         "rank": 24,
-        "name": "RIEDLER, Arthur",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 5,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.625
-      },
-      {
-        "rank": 25,
         "name": "SARNOVSKY, Samuel Alex",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -3034,7 +3043,7 @@
         "perGame": 0.625
       },
       {
-        "rank": 26,
+        "rank": 25,
         "name": "Schüller, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3044,10 +3053,20 @@
         "perGame": 0.625
       },
       {
-        "rank": 27,
+        "rank": 26,
         "name": "Westphal, Aron",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
+        "value": 5,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.625
+      },
+      {
+        "rank": 27,
+        "name": "ZEINDL, Tobias",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
         "value": 5,
         "games": 8,
         "attempts": null,
@@ -3085,21 +3104,21 @@
       },
       {
         "rank": 31,
+        "name": "GRINNINGER, Benjamin",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 4,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.57143
+      },
+      {
+        "rank": 32,
         "name": "KOCH, Simon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
         "value": 4,
         "games": 8,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 32,
-        "name": "GRINNINGER, Benjamin",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 3,
-        "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
@@ -3185,16 +3204,6 @@
       },
       {
         "rank": 41,
-        "name": "SYKORA, Johannes",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 42,
         "name": "FEISTRITZER, Max",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3204,7 +3213,7 @@
         "perGame": 0.375
       },
       {
-        "rank": 43,
+        "rank": 42,
         "name": "ODOBASIC, Toni",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -3214,17 +3223,7 @@
         "perGame": 0.375
       },
       {
-        "rank": 44,
-        "name": "WANEK, Leander",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 3,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.375
-      },
-      {
-        "rank": 45,
+        "rank": 43,
         "name": "JERAM, Sebastian",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3234,7 +3233,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 46,
+        "rank": 44,
         "name": "Mayr, Lorenz Thomas",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3244,8 +3243,28 @@
         "perGame": 0.33333
       },
       {
+        "rank": 45,
+        "name": "WANEK, Leander",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 3,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 46,
+        "name": "SCHÜTZENHOFER, Markus",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
         "rank": 47,
-        "name": "RIMPFL, Marius Peter",
+        "name": "SYKORA, Johannes",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
         "value": 2,
@@ -3285,16 +3304,6 @@
       },
       {
         "rank": 51,
-        "name": "LUTZ, Marlon",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 52,
         "name": "RAUSCHKA, David",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3304,7 +3313,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 53,
+        "rank": 52,
         "name": "SCHUBERT, Sebastian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -3314,7 +3323,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 54,
+        "rank": 53,
         "name": "EL-BANNA, Amr",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3324,28 +3333,18 @@
         "perGame": 0.3
       },
       {
+        "rank": 54,
+        "name": "RIMPFL, Marius Peter",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
         "rank": 55,
         "name": "FRITZ, Adrian",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 2,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.28571
-      },
-      {
-        "rank": 56,
-        "name": "SCHLEGEL, Adam",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 2,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.28571
-      },
-      {
-        "rank": 57,
-        "name": "SCHARINGER, Laurenz",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
         "value": 2,
@@ -3354,7 +3353,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 58,
+        "rank": 56,
+        "name": "SCHLEGEL, Adam",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 2,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 57,
         "name": "SONNECK, Tristan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -3364,7 +3373,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 59,
+        "rank": 58,
         "name": "ZELGER, Jonathan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -3374,7 +3383,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 60,
+        "rank": 59,
         "name": "KOCSI, Felix",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -3384,7 +3393,27 @@
         "perGame": 0.25
       },
       {
+        "rank": 60,
+        "name": "KOTIK, David",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
         "rank": 61,
+        "name": "LUTZ, Marlon",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 62,
         "name": "MECHTLER, Paul Magnus",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3394,7 +3423,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 62,
+        "rank": 63,
         "name": "Eisenbock, Noah",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3404,7 +3433,7 @@
         "perGame": 0.22222
       },
       {
-        "rank": 63,
+        "rank": 64,
         "name": "Gareis, Livio",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3414,7 +3443,17 @@
         "perGame": 0.22222
       },
       {
-        "rank": 64,
+        "rank": 65,
+        "name": "HOHENECKER, Jakob",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 2,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.22222
+      },
+      {
+        "rank": 66,
         "name": "RADONJIC, Maximilian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -3424,7 +3463,7 @@
         "perGame": 0.22222
       },
       {
-        "rank": 65,
+        "rank": 67,
         "name": "RIEDL, Tobias",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3434,7 +3473,17 @@
         "perGame": 0.22222
       },
       {
-        "rank": 66,
+        "rank": 68,
+        "name": "SCHARINGER, Laurenz",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 2,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.22222
+      },
+      {
+        "rank": 69,
         "name": "STUBHAN, Felix",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3444,7 +3493,7 @@
         "perGame": 0.22222
       },
       {
-        "rank": 67,
+        "rank": 70,
         "name": "Pajer, Max",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3454,7 +3503,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 68,
+        "rank": 71,
         "name": "QUANT, Elias Leander",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3464,17 +3513,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 69,
-        "name": "SCHÜTZENHOFER, Markus",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 70,
+        "rank": 72,
         "name": "EL GUEYED, Amir",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -3484,7 +3523,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 71,
+        "rank": 73,
         "name": "EL GUEYED, Ramez",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -3494,7 +3533,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 72,
+        "rank": 74,
         "name": "Holec, Matej",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3504,7 +3543,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 73,
+        "rank": 75,
         "name": "KOPT, Jonathan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -3514,30 +3553,10 @@
         "perGame": 0.16667
       },
       {
-        "rank": 74,
-        "name": "PERNERSTORFER, Leo",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 75,
+        "rank": 76,
         "name": "STOLZ, Patrick",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 76,
-        "name": "ZÖCHMEISTER, Nevio",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -3555,7 +3574,7 @@
       },
       {
         "rank": 78,
-        "name": "LANG, Tobias",
+        "name": "PERNERSTORFER, Leo",
         "club": "UHC Eggenburg",
         "team": "UHC busta Eggenburg",
         "value": 1,
@@ -3575,6 +3594,16 @@
       },
       {
         "rank": 80,
+        "name": "ZÖCHMEISTER, Nevio",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 81,
         "name": "FALKNER, Simon",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -3584,27 +3613,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 81,
-        "name": "HAUSER, Fabian",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 1,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.125
-      },
-      {
         "rank": 82,
-        "name": "HOHENECKER, Jakob",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
-        "value": 1,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.125
-      },
-      {
-        "rank": 83,
         "name": "Kadic, Armin",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -3614,37 +3623,17 @@
         "perGame": 0.125
       },
       {
+        "rank": 83,
+        "name": "LANG, Tobias",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
+      },
+      {
         "rank": 84,
-        "name": "LENTSCHIG, Luca",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 1,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.125
-      },
-      {
-        "rank": 85,
-        "name": "TUTSCHEK, David",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 1,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.125
-      },
-      {
-        "rank": 86,
-        "name": "WIDHALM, Roman",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 1,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.125
-      },
-      {
-        "rank": 87,
         "name": "GERSCH, Philipp",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3654,7 +3643,17 @@
         "perGame": 0.11111
       },
       {
-        "rank": 88,
+        "rank": 85,
+        "name": "HAUSER, Fabian",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
+      },
+      {
+        "rank": 86,
         "name": "Kucerak, Samuel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3664,7 +3663,17 @@
         "perGame": 0.11111
       },
       {
-        "rank": 89,
+        "rank": 87,
+        "name": "LENTSCHIG, Luca",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
+      },
+      {
+        "rank": 88,
         "name": "RIEDL, Jakob",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3674,7 +3683,7 @@
         "perGame": 0.11111
       },
       {
-        "rank": 90,
+        "rank": 89,
         "name": "Ruprecht, Jakob",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3684,10 +3693,20 @@
         "perGame": 0.11111
       },
       {
-        "rank": 91,
+        "rank": 90,
         "name": "THIMLER, Jonas",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
+      },
+      {
+        "rank": 91,
+        "name": "TUTSCHEK, David",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
         "value": 1,
         "games": 9,
         "attempts": null,
@@ -3705,6 +3724,16 @@
       },
       {
         "rank": 93,
+        "name": "WIDHALM, Roman",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
+      },
+      {
+        "rank": 94,
         "name": "Donossa, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3714,7 +3743,7 @@
         "perGame": 0.1
       },
       {
-        "rank": 94,
+        "rank": 95,
         "name": "Florijanicic, Lukas",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3724,7 +3753,7 @@
         "perGame": 0.1
       },
       {
-        "rank": 95,
+        "rank": 96,
         "name": "KVARITS, Elias",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3797,16 +3826,6 @@
       },
       {
         "rank": 7,
-        "name": "RIEDLER, Arthur",
-        "club": "UHC Eggenburg",
-        "team": "UHC busta Eggenburg",
-        "value": 1,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.125
-      },
-      {
-        "rank": 8,
         "name": "Schüller, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3816,7 +3835,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "ZELGER, Jonathan",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Sparkasse Korneuburg",
@@ -3824,6 +3843,16 @@
         "games": 8,
         "attempts": null,
         "perGame": 0.125
+      },
+      {
+        "rank": 9,
+        "name": "RIEDLER, Arthur",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
+        "value": 1,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.11111
       },
       {
         "rank": 10,
@@ -3889,9 +3918,9 @@
       },
       {
         "rank": 3,
-        "name": "BINDER, Elias",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Clickmasters Hollabrunn",
+        "name": "SCHÜTZENHOFER, Markus",
+        "club": "UHC Eggenburg",
+        "team": "UHC busta Eggenburg",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -3899,26 +3928,36 @@
       },
       {
         "rank": 4,
+        "name": "BINDER, Elias",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Clickmasters Hollabrunn",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 5,
         "name": "HÖCHTL, Stephan",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
         "value": 1,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.16667
+        "perGame": 0.14286
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "SCHATZINGER, Bastian Nico",
         "club": "UHC Hollabrunn",
         "team": "UHC Clickmasters Hollabrunn",
         "value": 1,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.16667
+        "perGame": 0.14286
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Adenstedt, Peo",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3928,7 +3967,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Herdlicka, Leo",
         "club": "WAT Fünfhaus Handball",
         "team": "Koppensteiner WAT Fünfhaus",
@@ -3938,7 +3977,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Mayr, Lorenz Thomas",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -3948,7 +3987,7 @@
         "perGame": 0.11111
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Strobl, Maximilian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -3962,16 +4001,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 37,
+      "games": 38,
       "scheduled": 56,
-      "goals": 2239,
-      "sevenMAttempts": 303,
-      "sevenMGoals": 223,
-      "twoMin": 245,
+      "goals": 2292,
+      "sevenMAttempts": 307,
+      "sevenMGoals": 225,
+      "twoMin": 250,
       "yellow": 16,
-      "red": 9,
+      "red": 10,
       "spectators": null,
-      "homeWins": 20,
+      "homeWins": 21,
       "awayWins": 16,
       "draws": 1
     },
@@ -4053,14 +4092,14 @@
       },
       {
         "name": "UHC busta Eggenburg",
-        "games": 8,
+        "games": 9,
         "scheduled": 14,
-        "goals": 215,
-        "sevenMAttempts": 31,
-        "sevenMGoals": 21,
-        "twoMin": 25,
+        "goals": 239,
+        "sevenMAttempts": 35,
+        "sevenMGoals": 23,
+        "twoMin": 27,
         "yellow": 1,
-        "red": 0,
+        "red": 1,
         "spectators": null,
         "homeWins": 1,
         "awayWins": 1,
@@ -4068,16 +4107,16 @@
       },
       {
         "name": "UHC Clickmasters Hollabrunn",
-        "games": 8,
+        "games": 9,
         "scheduled": 14,
-        "goals": 265,
+        "goals": 294,
         "sevenMAttempts": 24,
         "sevenMGoals": 17,
-        "twoMin": 32,
+        "twoMin": 35,
         "yellow": 2,
         "red": 3,
         "spectators": null,
-        "homeWins": 2,
+        "homeWins": 3,
         "awayWins": 3,
         "draws": 0
       },

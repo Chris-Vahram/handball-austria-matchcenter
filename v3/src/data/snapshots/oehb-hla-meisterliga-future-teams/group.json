@@ -41,7 +41,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96HB+26%2F27&group=218607",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96HB+26%2F27&group=218607"
     ],
-    "importedAt": "2026-12-11T18:15:12.319Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
@@ -855,9 +855,15 @@
       "venueId": "18660",
       "home": "BT Füchse Style your Smile",
       "away": "roomz JAGS Vöslau",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 19,
+        "away": 13
+      },
+      "halftime": {
+        "home": 12,
+        "away": 11
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null

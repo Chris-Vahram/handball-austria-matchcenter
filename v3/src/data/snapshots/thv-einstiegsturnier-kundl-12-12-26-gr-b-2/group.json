@@ -2,69 +2,75 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=THV+26%2F27&group=219712",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=THV+26%2F27&group=219712"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=THV+26%2F27&group=219712",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=THV+26%2F27&group=219712",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=THV+26%2F27&group=219712",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=THV+26%2F27&group=219712",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=THV+26%2F27&group=219712",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=THV+26%2F27&group=219712",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=THV+26%2F27&group=219712"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "SG Lions II",
-      "played": 0,
-      "won": 0,
+      "played": 4,
+      "won": 4,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 49,
+      "goalsAgainst": 22,
+      "goalDiff": 27,
+      "points": 8
     },
     {
       "rank": 2,
-      "team": "HIT SMC Innsbruck 2",
-      "played": 0,
-      "won": 0,
+      "team": "Sparkasse Schwaz Handball Tirol",
+      "played": 4,
+      "won": 3,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 1,
+      "goalsFor": 53,
+      "goalsAgainst": 27,
+      "goalDiff": 26,
+      "points": 6
     },
     {
       "rank": 3,
-      "team": "SG Lions III",
-      "played": 0,
-      "won": 0,
+      "team": "Sparkasse Schwaz Handball Tirol III",
+      "played": 4,
+      "won": 2,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 2,
+      "goalsFor": 53,
+      "goalsAgainst": 34,
+      "goalDiff": 19,
+      "points": 4
     },
     {
       "rank": 4,
-      "team": "Sparkasse Schwaz Handball Tirol III",
-      "played": 0,
-      "won": 0,
+      "team": "HIT SMC Innsbruck 2",
+      "played": 4,
+      "won": 1,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 3,
+      "goalsFor": 17,
+      "goalsAgainst": 37,
+      "goalDiff": -20,
+      "points": 2
     },
     {
       "rank": 5,
-      "team": "Sparkasse Schwaz Handball Tirol",
-      "played": 0,
+      "team": "SG Lions III",
+      "played": 4,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 4,
+      "goalsFor": 2,
+      "goalsAgainst": 54,
+      "goalDiff": -52,
       "points": 0
     }
   ],
@@ -78,8 +84,11 @@
       "venueId": "20948",
       "home": "Sparkasse Schwaz Handball Tirol III",
       "away": "HIT SMC Innsbruck 2",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 13,
+        "away": 5
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -94,8 +103,11 @@
       "venueId": "20948",
       "home": "Sparkasse Schwaz Handball Tirol",
       "away": "SG Lions II",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 9,
+        "away": 14
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -110,8 +122,11 @@
       "venueId": "20948",
       "home": "SG Lions III",
       "away": "HIT SMC Innsbruck 2",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 0,
+        "away": 10
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -126,8 +141,11 @@
       "venueId": "20948",
       "home": "Sparkasse Schwaz Handball Tirol III",
       "away": "Sparkasse Schwaz Handball Tirol",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 11,
+        "away": 14
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -142,8 +160,11 @@
       "venueId": "20948",
       "home": "SG Lions III",
       "away": "SG Lions II",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 1,
+        "away": 12
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -158,8 +179,11 @@
       "venueId": "20948",
       "home": "Sparkasse Schwaz Handball Tirol",
       "away": "HIT SMC Innsbruck 2",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 15,
+        "away": 2
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -174,8 +198,11 @@
       "venueId": "20948",
       "home": "Sparkasse Schwaz Handball Tirol III",
       "away": "SG Lions II",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 12,
+        "away": 14
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -190,8 +217,11 @@
       "venueId": "20948",
       "home": "SG Lions III",
       "away": "Sparkasse Schwaz Handball Tirol",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 0,
+        "away": 15
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -206,8 +236,11 @@
       "venueId": "20948",
       "home": "SG Lions II",
       "away": "HIT SMC Innsbruck 2",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 9,
+        "away": 0
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -222,14 +255,23 @@
       "venueId": "20948",
       "home": "SG Lions III",
       "away": "Sparkasse Schwaz Handball Tirol III",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 1,
+        "away": 17
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
       "note": null
     }
   ],
-  "stats": {},
+  "stats": {
+    "tore": [],
+    "7m": [],
+    "zeitstrafen": [],
+    "gelb": [],
+    "rot": []
+  },
   "groupStats": null
 }

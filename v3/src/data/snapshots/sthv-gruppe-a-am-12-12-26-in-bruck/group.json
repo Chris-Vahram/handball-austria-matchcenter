@@ -2,57 +2,69 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=StHV+26%2F27&group=219732",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=StHV+26%2F27&group=219732"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96947&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96948&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96949&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96950&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96951&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96952&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=StHV+26%2F27&group=219732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=StHV+26%2F27&group=219732"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
-      "team": "BT Füchse 2",
-      "played": 0,
-      "won": 0,
+      "team": "Handball Sportunion Leoben Männlich",
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 44,
+      "goalsAgainst": 37,
+      "goalDiff": 7,
+      "points": 6
     },
     {
       "rank": 2,
       "team": "BT Füchse 1",
-      "played": 0,
-      "won": 0,
+      "played": 3,
+      "won": 2,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 1,
+      "goalsFor": 43,
+      "goalsAgainst": 37,
+      "goalDiff": 6,
+      "points": 4
     },
     {
       "rank": 3,
-      "team": "Handball Sportunion Leoben Männlich",
-      "played": 0,
-      "won": 0,
+      "team": "HIB Handball Graz 1",
+      "played": 3,
+      "won": 1,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 2,
+      "goalsFor": 39,
+      "goalsAgainst": 32,
+      "goalDiff": 7,
+      "points": 2
     },
     {
       "rank": 4,
-      "team": "HIB Handball Graz 1",
-      "played": 0,
+      "team": "BT Füchse 2",
+      "played": 3,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 3,
+      "goalsFor": 33,
+      "goalsAgainst": 53,
+      "goalDiff": -20,
       "points": 0
     }
   ],
@@ -66,11 +78,17 @@
       "venueId": "18660",
       "home": "BT Füchse 2",
       "away": "BT Füchse 1",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 12,
+        "away": 20
+      },
+      "halftime": {
+        "home": 5,
+        "away": 10
+      },
+      "reportId": "96949",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -82,11 +100,17 @@
       "venueId": "18660",
       "home": "Handball Sportunion Leoben Männlich",
       "away": "HIB Handball Graz 1",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 14,
+        "away": 11
+      },
+      "halftime": {
+        "home": 9,
+        "away": 5
+      },
+      "reportId": "96952",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -98,11 +122,17 @@
       "venueId": "18660",
       "home": "BT Füchse 1",
       "away": "Handball Sportunion Leoben Männlich",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 14,
+        "away": 17
+      },
+      "halftime": {
+        "home": 5,
+        "away": 9
+      },
+      "reportId": "96947",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -114,11 +144,17 @@
       "venueId": "18660",
       "home": "HIB Handball Graz 1",
       "away": "BT Füchse 2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 20,
+        "away": 9
+      },
+      "halftime": {
+        "home": 9,
+        "away": 5
+      },
+      "reportId": "96948",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -130,11 +166,17 @@
       "venueId": "18660",
       "home": "BT Füchse 1",
       "away": "HIB Handball Graz 1",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 9,
+        "away": 8
+      },
+      "halftime": {
+        "home": 5,
+        "away": 3
+      },
+      "reportId": "96950",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -146,14 +188,407 @@
       "venueId": "18660",
       "home": "BT Füchse 2",
       "away": "Handball Sportunion Leoben Männlich",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 12,
+        "away": 13
+      },
+      "halftime": {
+        "home": 5,
+        "away": 8
+      },
+      "reportId": "96951",
+      "reportApproved": false,
       "note": null
     }
   ],
-  "stats": {},
-  "groupStats": null
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "REISCHL, Nico",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 19,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6.33
+      },
+      {
+        "rank": 2,
+        "name": "Antensteiner, Maximilian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben Männlich",
+        "value": 18,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 3,
+        "name": "Reitmann, Ben",
+        "club": "BT Füchse",
+        "team": "BT Füchse 2",
+        "value": 12,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 4,
+        "name": "Wulz, Aaron Paul",
+        "club": "BT Füchse",
+        "team": "BT Füchse 1",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 5,
+        "name": "Kaltenegger, Simon",
+        "club": "BT Füchse",
+        "team": "BT Füchse 1",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 6,
+        "name": "Schindlbacher, Roman",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben Männlich",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 7,
+        "name": "Widhalm, Kian",
+        "club": "BT Füchse",
+        "team": "BT Füchse 1",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 8,
+        "name": "EDLER, Leopold",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 9,
+        "name": "Karner, Jonas",
+        "club": "BT Füchse",
+        "team": "BT Füchse 2",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 10,
+        "name": "Radischnig, Jakob",
+        "club": "BT Füchse",
+        "team": "BT Füchse 2",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 11,
+        "name": "Steinbrenner, Noah",
+        "club": "BT Füchse",
+        "team": "BT Füchse 1",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 12,
+        "name": "Heinrich, Simon Florian Gerald",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben Männlich",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 13,
+        "name": "Kigerl, Tobias",
+        "club": "BT Füchse",
+        "team": "BT Füchse 2",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 14,
+        "name": "Mansky, Julian",
+        "club": "BT Füchse",
+        "team": "BT Füchse 1",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 15,
+        "name": "NOVOKSHONOV, Marco",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben Männlich",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 16,
+        "name": "PAUER, Tobias",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 17,
+        "name": "DERVIC, Amar",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 18,
+        "name": "Marte, Kilian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben Männlich",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 19,
+        "name": "Debeletz, Liam",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben Männlich",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 20,
+        "name": "Pein, Laurenz",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 21,
+        "name": "STANGL, Maximilian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 22,
+        "name": "WOLFGANG, Julian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 23,
+        "name": "Zluc, Peter",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben Männlich",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "REISCHL, Nico",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "DERVIC, Amar",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 2,
+        "name": "Heinrich, Simon Florian Gerald",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben Männlich",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 3,
+        "name": "PAUER, Tobias",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 4,
+        "name": "Pein, Laurenz",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 5,
+        "name": "Schmidhofer, Jonas Martin",
+        "club": "BT Füchse",
+        "team": "BT Füchse 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 6,
+        "name": "SCHMIED, Jonas",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      }
+    ],
+    "gelb": [],
+    "rot": []
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 6,
+      "scheduled": 6,
+      "goals": 159,
+      "sevenMAttempts": 4,
+      "sevenMGoals": 1,
+      "twoMin": 6,
+      "yellow": 0,
+      "red": 0,
+      "spectators": null,
+      "homeWins": 3,
+      "awayWins": 3,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "BT Füchse 1",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 43,
+        "sevenMAttempts": 0,
+        "sevenMGoals": 0,
+        "twoMin": 1,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 1,
+        "draws": 0
+      },
+      {
+        "name": "BT Füchse 2",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 33,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "Handball Sportunion Leoben Männlich",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 44,
+        "sevenMAttempts": 0,
+        "sevenMGoals": 0,
+        "twoMin": 1,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 2,
+        "draws": 0
+      },
+      {
+        "name": "HIB Handball Graz 1",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 39,
+        "sevenMAttempts": 1,
+        "sevenMGoals": 1,
+        "twoMin": 4,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 0,
+        "draws": 0
+      }
+    ]
+  }
 }

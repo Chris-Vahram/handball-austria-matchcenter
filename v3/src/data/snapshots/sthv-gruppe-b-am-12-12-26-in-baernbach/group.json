@@ -2,45 +2,54 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=StHV+26%2F27&group=219731",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=StHV+26%2F27&group=219731"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=StHV+26%2F27&group=219731",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96924&championship=StHV+26%2F27&group=219731",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96925&championship=StHV+26%2F27&group=219731",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96926&championship=StHV+26%2F27&group=219731",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=StHV+26%2F27&group=219731",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=StHV+26%2F27&group=219731",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=StHV+26%2F27&group=219731",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=StHV+26%2F27&group=219731",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=StHV+26%2F27&group=219731",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=StHV+26%2F27&group=219731"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HSG XeNTiS Lipizzanerheimat 1",
-      "played": 0,
-      "won": 0,
+      "played": 2,
+      "won": 2,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 41,
+      "goalsAgainst": 28,
+      "goalDiff": 13,
+      "points": 4
     },
     {
       "rank": 2,
       "team": "HSG Graz",
-      "played": 0,
-      "won": 0,
+      "played": 2,
+      "won": 1,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 1,
+      "goalsFor": 35,
+      "goalsAgainst": 37,
+      "goalDiff": -2,
+      "points": 2
     },
     {
       "rank": 3,
       "team": "HIB Handball Graz 2",
-      "played": 0,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 2,
+      "goalsFor": 32,
+      "goalsAgainst": 43,
+      "goalDiff": -11,
       "points": 0
     }
   ],
@@ -54,11 +63,17 @@
       "venueId": "18626",
       "home": "HSG XeNTiS Lipizzanerheimat 1",
       "away": "HSG Graz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 20,
+        "away": 13
+      },
+      "halftime": {
+        "home": 11,
+        "away": 4
+      },
+      "reportId": "96926",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -70,11 +85,17 @@
       "venueId": "18626",
       "home": "HSG Graz",
       "away": "HIB Handball Graz 2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 22,
+        "away": 17
+      },
+      "halftime": {
+        "home": 12,
+        "away": 10
+      },
+      "reportId": "96925",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -86,14 +107,372 @@
       "venueId": "18626",
       "home": "HSG XeNTiS Lipizzanerheimat 1",
       "away": "HIB Handball Graz 2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 21,
+        "away": 15
+      },
+      "halftime": {
+        "home": 10,
+        "away": 5
+      },
+      "reportId": "96924",
+      "reportApproved": false,
       "note": null
     }
   ],
-  "stats": {},
-  "groupStats": null
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Raimann, Johannes",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 17,
+        "games": 2,
+        "attempts": null,
+        "perGame": 8.5
+      },
+      {
+        "rank": 2,
+        "name": "KNEZEVIC, Ilija",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 10,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 3,
+        "name": "Maurer, Florian",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 10,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 4,
+        "name": "MILINOVIC, Pavle",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 2",
+        "value": 10,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 5,
+        "name": "Scherz, Jakob",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 10,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 6,
+        "name": "REISCHL, Luca",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 2",
+        "value": 8,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 7,
+        "name": "Schellnegger, Henry",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 8,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 8,
+        "name": "HÄMMERLE, Jonah",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 2",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 9,
+        "name": "ALBRECHT, Jonas",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 10,
+        "name": "KAGER-ROLLETT, Sebastian",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 11,
+        "name": "Ciurea, Stefan",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 2",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 12,
+        "name": "LJUBIJANKIC, Edin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 2",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 13,
+        "name": "Posch, Christoph",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 14,
+        "name": "KLOTZ, Simon",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 15,
+        "name": "PICHLER, Gabriel",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 16,
+        "name": "GREITNER, Alexander",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 17,
+        "name": "KRAUS, Valentin",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 18,
+        "name": "LALIC, Vice",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 2",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 19,
+        "name": "Pichler, Felix",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 20,
+        "name": "Zenkel, Alexander",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "KNEZEVIC, Ilija",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 3,
+        "games": null,
+        "attempts": 3,
+        "perGame": 1.5
+      },
+      {
+        "rank": 2,
+        "name": "Scherz, Jakob",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 3,
+        "name": "REISCHL, Luca",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 2",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "KRAUS, Valentin",
+        "club": "HSG Holding Graz",
+        "team": "HSG Graz",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
+        "name": "Pichler, Felix",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
+        "name": "Jöbstl, Maximilian",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 4,
+        "name": "Posch, Christoph",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 5,
+        "name": "Raimann, Johannes",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 1",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ],
+    "gelb": [],
+    "rot": []
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 3,
+      "scheduled": 3,
+      "goals": 108,
+      "sevenMAttempts": 8,
+      "sevenMGoals": 5,
+      "twoMin": 7,
+      "yellow": 0,
+      "red": 0,
+      "spectators": null,
+      "homeWins": 3,
+      "awayWins": 0,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "HIB Handball Graz 2",
+        "games": 2,
+        "scheduled": 2,
+        "goals": 32,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 1,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "HSG Graz",
+        "games": 2,
+        "scheduled": 2,
+        "goals": 35,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 3,
+        "twoMin": 2,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "HSG XeNTiS Lipizzanerheimat 1",
+        "games": 2,
+        "scheduled": 2,
+        "goals": 41,
+        "sevenMAttempts": 1,
+        "sevenMGoals": 1,
+        "twoMin": 5,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 2,
+        "awayWins": 0,
+        "draws": 0
+      }
+    ]
+  }
 }

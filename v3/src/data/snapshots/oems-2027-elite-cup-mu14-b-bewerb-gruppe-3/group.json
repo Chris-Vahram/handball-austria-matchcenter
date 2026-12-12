@@ -11,6 +11,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92746&championship=%C3%96MS+2027&group=218575",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92748&championship=%C3%96MS+2027&group=218575",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92749&championship=%C3%96MS+2027&group=218575",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92750&championship=%C3%96MS+2027&group=218575",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92754&championship=%C3%96MS+2027&group=218575",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96MS+2027&group=218575",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=%C3%96MS+2027&group=218575",
@@ -19,20 +20,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218575",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218575"
     ],
-    "importedAt": "2026-12-04T07:40:21.514Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "concircle WEST WIEN 2",
-      "played": 4,
-      "won": 4,
+      "played": 5,
+      "won": 5,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 129,
-      "goalsAgainst": 89,
-      "goalDiff": 40,
-      "points": 8
+      "goalsFor": 170,
+      "goalsAgainst": 109,
+      "goalDiff": 61,
+      "points": 10
     },
     {
       "rank": 2,
@@ -49,13 +50,13 @@
     {
       "rank": 3,
       "team": "UHC REMO Eggenburg",
-      "played": 5,
+      "played": 6,
       "won": 1,
       "drawn": 0,
-      "lost": 4,
-      "goalsFor": 115,
-      "goalsAgainst": 150,
-      "goalDiff": -35,
+      "lost": 5,
+      "goalsFor": 135,
+      "goalsAgainst": 191,
+      "goalDiff": -56,
       "points": 2
     },
     {
@@ -279,11 +280,17 @@
       "venueId": "18372",
       "home": "concircle WEST WIEN 2",
       "away": "UHC REMO Eggenburg",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 41,
+        "away": 20
+      },
+      "halftime": {
+        "home": 19,
+        "away": 11
+      },
+      "reportId": "92750",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -413,46 +420,56 @@
       },
       {
         "rank": 2,
-        "name": "Denk, Felix",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 25,
-        "games": 4,
+        "name": "FORSTHUBER, Philip",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 30,
+        "games": 6,
         "attempts": null,
-        "perGame": 6.25
+        "perGame": 5
       },
       {
         "rank": 3,
         "name": "SCHLEGEL, Moritz",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
-        "value": 25,
-        "games": 5,
+        "value": 29,
+        "games": 6,
         "attempts": null,
-        "perGame": 5
+        "perGame": 4.83
       },
       {
         "rank": 4,
-        "name": "APPELTAUER, Matthias",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
-        "value": 24,
+        "name": "Denk, Felix",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 28,
         "games": 5,
         "attempts": null,
-        "perGame": 4.8
+        "perGame": 5.6
       },
       {
         "rank": 5,
-        "name": "FORSTHUBER, Philip",
+        "name": "APPELTAUER, Matthias",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
+        "value": 28,
+        "games": 6,
+        "attempts": null,
+        "perGame": 4.67
+      },
+      {
+        "rank": 6,
+        "name": "Pajer, Paul",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
         "value": 23,
         "games": 5,
         "attempts": null,
         "perGame": 4.6
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "ARTUNJAK, David",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -462,7 +479,7 @@
         "perGame": 5
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "LANGGNER, Luka",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -472,7 +489,17 @@
         "perGame": 4
       },
       {
-        "rank": 8,
+        "rank": 9,
+        "name": "MANN, Alexander",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 20,
+        "games": 6,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 10,
         "name": "ULLREICH, Benito",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -482,27 +509,37 @@
         "perGame": 3.8
       },
       {
-        "rank": 9,
-        "name": "MANN, Alexander",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
-        "value": 17,
-        "games": 5,
-        "attempts": null,
-        "perGame": 3.4
-      },
-      {
-        "rank": 10,
-        "name": "Pajer, Paul",
+        "rank": 11,
+        "name": "Lindenthal, Oskar",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
-        "value": 15,
+        "value": 18,
         "games": 4,
         "attempts": null,
-        "perGame": 3.75
+        "perGame": 4.5
       },
       {
-        "rank": 11,
+        "rank": 12,
+        "name": "PHILIPP, Kilian",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 17,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4.25
+      },
+      {
+        "rank": 13,
+        "name": "Hofstätter, Jakob",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 16,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 14,
         "name": "Sorger, Gregor",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -512,17 +549,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 12,
-        "name": "Hofstätter, Jakob",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 13,
-        "games": 3,
-        "attempts": null,
-        "perGame": 4.33
-      },
-      {
-        "rank": 13,
+        "rank": 15,
         "name": "Baumann, Maximilian",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -532,27 +559,37 @@
         "perGame": 3.25
       },
       {
-        "rank": 14,
-        "name": "Lindenthal, Oskar",
+        "rank": 16,
+        "name": "Fellner, Leonard",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
-        "value": 12,
-        "games": 3,
+        "value": 13,
+        "games": 5,
         "attempts": null,
-        "perGame": 4
+        "perGame": 2.6
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "Hainzl, Theodor",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
-        "value": 12,
-        "games": 4,
+        "value": 13,
+        "games": 5,
         "attempts": null,
-        "perGame": 3
+        "perGame": 2.6
       },
       {
-        "rank": 16,
+        "rank": 18,
+        "name": "Thaler, Philipp",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 13,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.6
+      },
+      {
+        "rank": 19,
         "name": "Wolfsberger, Timo",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -562,7 +599,7 @@
         "perGame": 3
       },
       {
-        "rank": 17,
+        "rank": 20,
         "name": "Fister, Ben",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -572,40 +609,10 @@
         "perGame": 2.4
       },
       {
-        "rank": 18,
-        "name": "PHILIPP, Kilian",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 11,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3.67
-      },
-      {
-        "rank": 19,
-        "name": "Thaler, Philipp",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 10,
-        "games": 4,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 20,
+        "rank": 21,
         "name": "Bachkönig, Luca",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 9,
-        "games": 4,
-        "attempts": null,
-        "perGame": 2.25
-      },
-      {
-        "rank": 21,
-        "name": "Fellner, Leonard",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
         "value": 9,
         "games": 4,
         "attempts": null,
@@ -647,15 +654,15 @@
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
         "value": 7,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 2.33
+        "perGame": 1.75
       },
       {
         "rank": 26,
-        "name": "HAUER, Nico",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
+        "name": "Riemer, Aron",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
         "value": 7,
         "games": 5,
         "attempts": null,
@@ -663,16 +670,26 @@
       },
       {
         "rank": 27,
+        "name": "HAUER, Nico",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 7,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.17
+      },
+      {
+        "rank": 28,
         "name": "HEILMEIER, Alexander",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
         "value": 7,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 1.4
+        "perGame": 1.17
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "Bruncko, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -682,7 +699,7 @@
         "perGame": 5
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "Holec, Jáchym",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -692,18 +709,8 @@
         "perGame": 1.25
       },
       {
-        "rank": 30,
-        "name": "Meier, Felix",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 5,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.25
-      },
-      {
         "rank": 31,
-        "name": "Riemer, Aron",
+        "name": "Meier, Felix",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
         "value": 5,
@@ -723,6 +730,16 @@
       },
       {
         "rank": 33,
+        "name": "Korbei, Moritz",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 34,
         "name": "Stüfler, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -732,7 +749,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "WEIß, Isaak",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -742,7 +759,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 35,
+        "rank": 36,
         "name": "Prinz, Nico",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -752,8 +769,18 @@
         "perGame": 1
       },
       {
-        "rank": 36,
-        "name": "Korbei, Moritz",
+        "rank": 37,
+        "name": "HEBENSTREIT, Anton",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 4,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.8
+      },
+      {
+        "rank": 38,
+        "name": "Moyzisch, Maximilian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
         "value": 3,
@@ -762,7 +789,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 37,
+        "rank": 39,
         "name": "VERDERBER, Lorenz",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -772,17 +799,7 @@
         "perGame": 1
       },
       {
-        "rank": 38,
-        "name": "HEBENSTREIT, Anton",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 39,
+        "rank": 40,
         "name": "ANGERSCHMID, Luis",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -792,7 +809,17 @@
         "perGame": 2
       },
       {
-        "rank": 40,
+        "rank": 41,
+        "name": "Boljevic, Luka",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 42,
         "name": "Klemenc, Nico Raphael",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -802,7 +829,7 @@
         "perGame": 1
       },
       {
-        "rank": 41,
+        "rank": 43,
         "name": "SCHUCH, Mathias",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -812,17 +839,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 42,
-        "name": "HAUER, Marcel",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 43,
+        "rank": 44,
         "name": "MAYR, Benedikt",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -832,7 +849,27 @@
         "perGame": 0.4
       },
       {
-        "rank": 44,
+        "rank": 45,
+        "name": "WUSTINGER, Nico",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 46,
+        "name": "HAUER, Marcel",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 47,
         "name": "Knoll, Maximilian",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -842,7 +879,7 @@
         "perGame": 1
       },
       {
-        "rank": 45,
+        "rank": 48,
         "name": "KOGLER, Valentin",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -852,17 +889,7 @@
         "perGame": 1
       },
       {
-        "rank": 46,
-        "name": "Moyzisch, Maximilian",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 47,
+        "rank": 49,
         "name": "Merl, Paul",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -872,7 +899,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 48,
+        "rank": 50,
         "name": "DOELCHER, Maximilian",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -882,7 +909,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 49,
+        "rank": 51,
         "name": "STULLER, Louis",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -892,7 +919,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 50,
+        "rank": 52,
         "name": "Donninger, Matthäus",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -902,20 +929,10 @@
         "perGame": 0.25
       },
       {
-        "rank": 51,
+        "rank": 53,
         "name": "RERICHA, Nepomuk",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 52,
-        "name": "WUSTINGER, Nico",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -938,19 +955,19 @@
         "name": "APPELTAUER, Matthias",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
-        "value": 11,
+        "value": 13,
         "games": null,
-        "attempts": 12,
-        "perGame": 2.2
+        "attempts": 16,
+        "perGame": 2.17
       },
       {
         "rank": 3,
         "name": "PHILIPP, Kilian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
-        "value": 3,
+        "value": 4,
         "games": null,
-        "attempts": 3,
+        "attempts": 4,
         "perGame": 1
       },
       {
@@ -961,7 +978,7 @@
         "value": 3,
         "games": null,
         "attempts": 5,
-        "perGame": 0.75
+        "perGame": 0.6
       },
       {
         "rank": 5,
@@ -1005,6 +1022,16 @@
       },
       {
         "rank": 9,
+        "name": "Boljevic, Luka",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 10,
         "name": "Klemenc, Nico Raphael",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1014,7 +1041,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "SCHUCH, Mathias",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1024,7 +1051,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Stüfler, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1034,18 +1061,8 @@
         "perGame": 0.33
       },
       {
-        "rank": 12,
-        "name": "Zuccato, Luis",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.33
-      },
-      {
         "rank": 13,
-        "name": "Hainzl, Theodor",
+        "name": "Zuccato, Luis",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
         "value": 1,
@@ -1055,17 +1072,17 @@
       },
       {
         "rank": 14,
-        "name": "HEBENSTREIT, Anton",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
+        "name": "Hainzl, Theodor",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 15,
-        "name": "FORSTHUBER, Philip",
+        "name": "HEBENSTREIT, Anton",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
         "value": 1,
@@ -1075,16 +1092,6 @@
       },
       {
         "rank": 16,
-        "name": "HAUER, Marcel",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
-      },
-      {
-        "rank": 17,
         "name": "MAYR, Benedikt",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1094,14 +1101,24 @@
         "perGame": 0.2
       },
       {
-        "rank": 18,
-        "name": "Fellner, Leonard",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
+        "rank": 17,
+        "name": "FORSTHUBER, Philip",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
         "value": 1,
         "games": null,
-        "attempts": 2,
-        "perGame": 0.25
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 18,
+        "name": "HAUER, Marcel",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
       },
       {
         "rank": 19,
@@ -1122,6 +1139,16 @@
         "games": null,
         "attempts": 2,
         "perGame": 0.25
+      },
+      {
+        "rank": 21,
+        "name": "Fellner, Leonard",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.2
       }
     ],
     "zeitstrafen": [
@@ -1170,10 +1197,10 @@
         "name": "SCHLEGEL, Moritz",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
-        "value": 4,
-        "games": 5,
+        "value": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.8
+        "perGame": 0.83333
       },
       {
         "rank": 6,
@@ -1187,26 +1214,6 @@
       },
       {
         "rank": 7,
-        "name": "Hainzl, Theodor",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 8,
-        "name": "Pajer, Paul",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 9,
         "name": "Prinz, Nico",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1216,17 +1223,57 @@
         "perGame": 0.75
       },
       {
+        "rank": 8,
+        "name": "Korbei, Moritz",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 9,
+        "name": "Fellner, Leonard",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
         "rank": 10,
+        "name": "Hainzl, Theodor",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 11,
+        "name": "Pajer, Paul",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 12,
         "name": "Thaler, Philipp",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
         "value": 3,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.75
+        "perGame": 0.6
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "ULLREICH, Benito",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1236,8 +1283,8 @@
         "perGame": 0.6
       },
       {
-        "rank": 12,
-        "name": "Fellner, Leonard",
+        "rank": 14,
+        "name": "PHILIPP, Kilian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
         "value": 2,
@@ -1246,7 +1293,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "Donossa, Matthias",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1256,47 +1303,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 14,
-        "name": "Korbei, Moritz",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 15,
+        "rank": 16,
         "name": "MANN, Alexander",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
         "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 16,
-        "name": "Hofstätter, Jakob",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 1,
-        "games": 3,
+        "games": 6,
         "attempts": null,
         "perGame": 0.33333
       },
       {
         "rank": 17,
-        "name": "PHILIPP, Kilian",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 18,
         "name": "STULLER, Louis",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1306,7 +1323,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "VERDERBER, Lorenz",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1316,17 +1333,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 20,
-        "name": "Denk, Felix",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 21,
+        "rank": 19,
         "name": "Donninger, Matthäus",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1336,17 +1343,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 22,
-        "name": "HEBENSTREIT, Anton",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
+        "rank": 20,
+        "name": "Hofstätter, Jakob",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
         "value": 1,
         "games": 4,
         "attempts": null,
         "perGame": 0.25
       },
       {
-        "rank": 23,
+        "rank": 21,
         "name": "Holec, Jáchym",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1356,7 +1363,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 24,
+        "rank": 22,
         "name": "Meier, Felix",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -1366,7 +1373,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 25,
+        "rank": 23,
         "name": "RERICHA, Nepomuk",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -1376,17 +1383,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 26,
-        "name": "Riemer, Aron",
+        "rank": 24,
+        "name": "Denk, Felix",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
-        "rank": 27,
+        "rank": 25,
         "name": "Fister, Ben",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1396,8 +1403,8 @@
         "perGame": 0.2
       },
       {
-        "rank": 28,
-        "name": "FORSTHUBER, Philip",
+        "rank": 26,
+        "name": "HEBENSTREIT, Anton",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
         "value": 1,
@@ -1406,17 +1413,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 29,
-        "name": "HAUER, Marcel",
-        "club": "UHC Eggenburg",
-        "team": "UHC REMO Eggenburg",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 30,
+        "rank": 27,
         "name": "LANGGNER, Luka",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1426,7 +1423,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 31,
+        "rank": 28,
         "name": "MAYR, Benedikt",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1434,6 +1431,56 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.2
+      },
+      {
+        "rank": 29,
+        "name": "Riemer, Aron",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 30,
+        "name": "APPELTAUER, Matthias",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 31,
+        "name": "FORSTHUBER, Philip",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 32,
+        "name": "HAUER, Marcel",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 33,
+        "name": "HAUER, Nico",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       }
     ],
     "gelb": [
@@ -1453,9 +1500,9 @@
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 3,
@@ -1463,9 +1510,19 @@
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
+      },
+      {
+        "rank": 4,
+        "name": "SCHLEGEL, Moritz",
+        "club": "UHC Eggenburg",
+        "team": "UHC REMO Eggenburg",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       }
     ],
     "rot": []
@@ -1473,32 +1530,32 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 9,
+      "games": 10,
       "scheduled": 18,
-      "goals": 476,
-      "sevenMAttempts": 67,
-      "sevenMGoals": 54,
-      "twoMin": 55,
-      "yellow": 5,
+      "goals": 537,
+      "sevenMAttempts": 75,
+      "sevenMGoals": 58,
+      "twoMin": 61,
+      "yellow": 7,
       "red": 0,
       "spectators": null,
-      "homeWins": 5,
+      "homeWins": 6,
       "awayWins": 4,
       "draws": 0
     },
     "teams": [
       {
         "name": "concircle WEST WIEN 2",
-        "games": 4,
+        "games": 5,
         "scheduled": 9,
-        "goals": 129,
-        "sevenMAttempts": 13,
-        "sevenMGoals": 9,
-        "twoMin": 18,
-        "yellow": 2,
+        "goals": 170,
+        "sevenMAttempts": 16,
+        "sevenMGoals": 11,
+        "twoMin": 21,
+        "yellow": 3,
         "red": 0,
         "spectators": null,
-        "homeWins": 2,
+        "homeWins": 3,
         "awayWins": 2,
         "draws": 0
       },
@@ -1534,13 +1591,13 @@
       },
       {
         "name": "UHC REMO Eggenburg",
-        "games": 5,
+        "games": 6,
         "scheduled": 9,
-        "goals": 115,
-        "sevenMAttempts": 18,
-        "sevenMGoals": 16,
-        "twoMin": 11,
-        "yellow": 1,
+        "goals": 135,
+        "sevenMAttempts": 23,
+        "sevenMGoals": 18,
+        "twoMin": 14,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
         "homeWins": 1,

@@ -6,6 +6,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93971&championship=StHV+26%2F27&group=218786",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93978&championship=StHV+26%2F27&group=218786",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93979&championship=StHV+26%2F27&group=218786",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93980&championship=StHV+26%2F27&group=218786",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93984&championship=StHV+26%2F27&group=218786",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93985&championship=StHV+26%2F27&group=218786",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93987&championship=StHV+26%2F27&group=218786",
@@ -23,7 +24,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=StHV+26%2F27&group=218786",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=StHV+26%2F27&group=218786"
     ],
-    "importedAt": "2026-12-11T18:15:12.319Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
@@ -53,17 +54,29 @@
     {
       "rank": 3,
       "team": "HIB Handball Graz",
-      "played": 4,
+      "played": 5,
       "won": 2,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 139,
-      "goalsAgainst": 150,
-      "goalDiff": -11,
+      "lost": 3,
+      "goalsFor": 177,
+      "goalsAgainst": 192,
+      "goalDiff": -15,
       "points": 4
     },
     {
       "rank": 4,
+      "team": "Handball Sportunion Leoben",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "goalsFor": 165,
+      "goalsAgainst": 196,
+      "goalDiff": -31,
+      "points": 4
+    },
+    {
+      "rank": 5,
       "team": "HSG Holding Graz",
       "played": 3,
       "won": 1,
@@ -72,18 +85,6 @@
       "goalsFor": 84,
       "goalsAgainst": 92,
       "goalDiff": -8,
-      "points": 2
-    },
-    {
-      "rank": 5,
-      "team": "Handball Sportunion Leoben",
-      "played": 4,
-      "won": 1,
-      "drawn": 0,
-      "lost": 3,
-      "goalsFor": 123,
-      "goalsAgainst": 158,
-      "goalDiff": -35,
       "points": 2
     },
     {
@@ -414,11 +415,17 @@
       "venueId": "18649",
       "home": "HIB Handball Graz",
       "away": "Handball Sportunion Leoben",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 38,
+        "away": 42
+      },
+      "halftime": {
+        "home": 18,
+        "away": 15
+      },
+      "reportId": "93980",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -653,10 +660,10 @@
         "name": "SAMPT, Samuel",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 76,
-        "games": 4,
+        "value": 97,
+        "games": 5,
         "attempts": null,
-        "perGame": 19
+        "perGame": 19.4
       },
       {
         "rank": 2,
@@ -673,13 +680,23 @@
         "name": "Kahr, Henrik",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 34,
-        "games": 4,
+        "value": 46,
+        "games": 5,
         "attempts": null,
-        "perGame": 8.5
+        "perGame": 9.2
       },
       {
         "rank": 4,
+        "name": "Merl, Paul",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 39,
+        "games": 5,
+        "attempts": null,
+        "perGame": 7.8
+      },
+      {
+        "rank": 5,
         "name": "Jauschnegg, Paul",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -689,7 +706,17 @@
         "perGame": 6.8
       },
       {
-        "rank": 5,
+        "rank": 6,
+        "name": "Wolfsberger, Timo",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 33,
+        "games": 5,
+        "attempts": null,
+        "perGame": 6.6
+      },
+      {
+        "rank": 7,
         "name": "Lixl, Oliver",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -699,7 +726,7 @@
         "perGame": 6.4
       },
       {
-        "rank": 6,
+        "rank": 8,
         "name": "Krugfahrt, Dominik",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -709,7 +736,7 @@
         "perGame": 6.2
       },
       {
-        "rank": 7,
+        "rank": 9,
         "name": "KNEZEVIC, Franjo",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -719,17 +746,7 @@
         "perGame": 10
       },
       {
-        "rank": 8,
-        "name": "Merl, Paul",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 29,
-        "games": 4,
-        "attempts": null,
-        "perGame": 7.25
-      },
-      {
-        "rank": 9,
+        "rank": 10,
         "name": "Neubauer, Julian",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -739,7 +756,7 @@
         "perGame": 5.2
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Sturm, Moritz",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -749,7 +766,7 @@
         "perGame": 5
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Stückler, Felix",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -759,7 +776,17 @@
         "perGame": 5
       },
       {
-        "rank": 12,
+        "rank": 13,
+        "name": "Knoll, Maximilian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 24,
+        "games": 5,
+        "attempts": null,
+        "perGame": 4.8
+      },
+      {
+        "rank": 14,
         "name": "Temmel, Jan",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -769,17 +796,7 @@
         "perGame": 4.6
       },
       {
-        "rank": 13,
-        "name": "Wolfsberger, Timo",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 21,
-        "games": 4,
-        "attempts": null,
-        "perGame": 5.25
-      },
-      {
-        "rank": 14,
+        "rank": 15,
         "name": "Patterer, Moritz",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -789,7 +806,7 @@
         "perGame": 4.2
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "Süß, Jan-Luca",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -799,7 +816,7 @@
         "perGame": 4
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "Nikodim, Jakob",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -809,7 +826,7 @@
         "perGame": 3.8
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Weisz, David",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -817,16 +834,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 3.8
-      },
-      {
-        "rank": 18,
-        "name": "Knoll, Maximilian",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 18,
-        "games": 4,
-        "attempts": null,
-        "perGame": 4.5
       },
       {
         "rank": 19,
@@ -840,6 +847,16 @@
       },
       {
         "rank": 20,
+        "name": "LJUBIJANKIC, Adin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 17,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.4
+      },
+      {
+        "rank": 21,
         "name": "Wolf, Amon",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -849,17 +866,17 @@
         "perGame": 3.4
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "GRAUPP, Paul",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 14,
-        "games": 4,
+        "value": 16,
+        "games": 5,
         "attempts": null,
-        "perGame": 3.5
+        "perGame": 3.2
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "GERSTENBRAND, Matteo",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -867,16 +884,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 2.8
-      },
-      {
-        "rank": 23,
-        "name": "LJUBIJANKIC, Adin",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 13,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.25
       },
       {
         "rank": 24,
@@ -890,6 +897,16 @@
       },
       {
         "rank": 25,
+        "name": "FICZKO, Xaver",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 26,
         "name": "STREIBL, Niilo",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -899,7 +916,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 26,
+        "rank": 27,
         "name": "KOVAC, Noel",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -909,7 +926,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 27,
+        "rank": 28,
         "name": "Perner, Oskar",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -919,7 +936,7 @@
         "perGame": 2.2
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "Vötsch, Paul",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -929,7 +946,7 @@
         "perGame": 2.2
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "Lenzbauer, Jan",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -939,7 +956,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 30,
+        "rank": 31,
         "name": "Lukas, Gstrein",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -949,17 +966,17 @@
         "perGame": 2
       },
       {
-        "rank": 31,
-        "name": "FICZKO, Xaver",
+        "rank": 32,
+        "name": "GRASSER, Jan",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 9,
-        "games": 2,
+        "games": 4,
         "attempts": null,
-        "perGame": 4.5
+        "perGame": 2.25
       },
       {
-        "rank": 32,
+        "rank": 33,
         "name": "Burlacu, Dominik",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -969,7 +986,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "Pöltl, Moris Gabriel",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -977,16 +994,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 1.8
-      },
-      {
-        "rank": 34,
-        "name": "Baumgartner, Niclas",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 8,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.67
       },
       {
         "rank": 35,
@@ -1010,6 +1017,16 @@
       },
       {
         "rank": 37,
+        "name": "Baumgartner, Niclas",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 38,
         "name": "Eibisberger, Lukas",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1019,7 +1036,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 38,
+        "rank": 39,
         "name": "Elsheikh, Yassin",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1029,7 +1046,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 39,
+        "rank": 40,
+        "name": "MARASEK, Florian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 7,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.75
+      },
+      {
+        "rank": 41,
         "name": "Grimm, Liam",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1039,7 +1066,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 40,
+        "rank": 42,
         "name": "Horn, Bodo",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1049,7 +1076,7 @@
         "perGame": 3
       },
       {
-        "rank": 41,
+        "rank": 43,
         "name": "FINGERLOS, Severin",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1059,17 +1086,7 @@
         "perGame": 2
       },
       {
-        "rank": 42,
-        "name": "MARASEK, Florian",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 6,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 43,
+        "rank": 44,
         "name": "Strobl, Jonathan",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1079,7 +1096,17 @@
         "perGame": 2
       },
       {
-        "rank": 44,
+        "rank": 45,
+        "name": "Puschnik, Fabian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 6,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.2
+      },
+      {
+        "rank": 46,
         "name": "MISOVSKI, Ivo",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1087,26 +1114,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 2.5
-      },
-      {
-        "rank": 45,
-        "name": "GRASSER, Jan",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 46,
-        "name": "Puschnik, Fabian",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 5,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.25
       },
       {
         "rank": 47,
@@ -1120,6 +1127,16 @@
       },
       {
         "rank": 48,
+        "name": "MAIR, Simon",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 5,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 49,
         "name": "Moisi, Christoph",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1129,7 +1146,7 @@
         "perGame": 1
       },
       {
-        "rank": 49,
+        "rank": 50,
         "name": "CHAGNAUD, Marius",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1139,7 +1156,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 50,
+        "rank": 51,
         "name": "WONISCH, Maximilian",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1149,7 +1166,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 51,
+        "rank": 52,
         "name": "LIEß, Theo",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1159,7 +1176,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 52,
+        "rank": 53,
         "name": "EBERHART, Elias",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1169,20 +1186,10 @@
         "perGame": 1
       },
       {
-        "rank": 53,
+        "rank": 54,
         "name": "Hageneder-Quesada, Aaron",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 54,
-        "name": "MAIR, Simon",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
         "value": 3,
         "games": 4,
         "attempts": null,
@@ -1210,6 +1217,16 @@
       },
       {
         "rank": 57,
+        "name": "HAUER, Fridolin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 58,
         "name": "Rossegger, Constantin",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1219,7 +1236,7 @@
         "perGame": 1
       },
       {
-        "rank": 58,
+        "rank": 59,
         "name": "SCHLAGER, Moritz",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1229,7 +1246,17 @@
         "perGame": 1
       },
       {
-        "rank": 59,
+        "rank": 60,
+        "name": "Secic, Arian Sulejman",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 61,
         "name": "Fritz, Matthias",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1239,7 +1266,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 60,
+        "rank": 62,
         "name": "Krebs, Jakob",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1249,27 +1276,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 61,
+        "rank": 63,
         "name": "Seisl, Philipp",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 2,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.4
       },
       {
-        "rank": 62,
-        "name": "Riener-Wildbacher, Paul",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 63,
+        "rank": 64,
         "name": "HUTZ, Matthias",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1279,8 +1296,8 @@
         "perGame": 0.5
       },
       {
-        "rank": 64,
-        "name": "Secic, Arian Sulejman",
+        "rank": 65,
+        "name": "Riener-Wildbacher, Paul",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 1,
@@ -1289,7 +1306,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 65,
+        "rank": 66,
         "name": "LEGER, Elias",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1299,17 +1316,17 @@
         "perGame": 0.33
       },
       {
-        "rank": 66,
+        "rank": 67,
         "name": "Portner, Jan",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 67,
+        "rank": 68,
         "name": "Rath, Florian",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1335,20 +1352,20 @@
         "name": "SAMPT, Samuel",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 6,
+        "value": 9,
         "games": null,
-        "attempts": 8,
-        "perGame": 1.5
+        "attempts": 11,
+        "perGame": 1.8
       },
       {
         "rank": 3,
         "name": "Merl, Paul",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 4,
+        "value": 6,
         "games": null,
-        "attempts": 5,
-        "perGame": 1
+        "attempts": 7,
+        "perGame": 1.2
       },
       {
         "rank": 4,
@@ -1402,19 +1419,19 @@
       },
       {
         "rank": 9,
-        "name": "LJUBIJANKIC, Adin",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.25
-      },
-      {
-        "rank": 10,
         "name": "Jauschnegg, Paul",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 10,
+        "name": "LJUBIJANKIC, Adin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -1458,30 +1475,10 @@
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 1
-      },
-      {
-        "rank": 15,
-        "name": "FICZKO, Xaver",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
         "perGame": 0.5
       },
       {
-        "rank": 16,
-        "name": "Kahr, Henrik",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.25
-      },
-      {
-        "rank": 17,
+        "rank": 15,
         "name": "Vötsch, Paul",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1491,13 +1488,33 @@
         "perGame": 0.2
       },
       {
-        "rank": 18,
+        "rank": 16,
         "name": "Wolf, Amon",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
         "value": 1,
         "games": null,
         "attempts": 2,
+        "perGame": 0.2
+      },
+      {
+        "rank": 17,
+        "name": "FICZKO, Xaver",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.33
+      },
+      {
+        "rank": 18,
+        "name": "Kahr, Henrik",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
         "perGame": 0.2
       }
     ],
@@ -1517,63 +1534,33 @@
         "name": "Wolfsberger, Timo",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 5,
-        "games": 4,
+        "value": 6,
+        "games": 5,
         "attempts": null,
-        "perGame": 1.25
+        "perGame": 1.2
       },
       {
         "rank": 3,
-        "name": "Kahr, Henrik",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 4,
         "name": "Knoll, Maximilian",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 3,
-        "games": 4,
+        "value": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.75
+        "perGame": 0.8
+      },
+      {
+        "rank": 4,
+        "name": "GRAUPP, Paul",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
       },
       {
         "rank": 5,
-        "name": "SAMPT, Samuel",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 6,
-        "name": "Hageneder-Quesada, Aaron",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 7,
-        "name": "MARASEK, Florian",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 8,
         "name": "Jauschnegg, Paul",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1583,17 +1570,37 @@
         "perGame": 0.6
       },
       {
-        "rank": 9,
-        "name": "GRAUPP, Paul",
+        "rank": 6,
+        "name": "Kahr, Henrik",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 7,
+        "name": "SAMPT, Samuel",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 8,
+        "name": "Hageneder-Quesada, Aaron",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
         "value": 2,
         "games": 4,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "KOVAC, Noel",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1603,8 +1610,8 @@
         "perGame": 0.5
       },
       {
-        "rank": 11,
-        "name": "LJUBIJANKIC, Adin",
+        "rank": 10,
+        "name": "MARASEK, Florian",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 2,
@@ -1613,7 +1620,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "Binder, Elias",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1623,17 +1630,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 13,
-        "name": "FICZKO, Xaver",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 14,
+        "rank": 12,
         "name": "SCHLAGER, Moritz",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1643,7 +1640,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 15,
+        "rank": 13,
         "name": "GERSTENBRAND, Matteo",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1653,7 +1650,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 16,
+        "rank": 14,
         "name": "Krugfahrt, Tobias",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1663,7 +1660,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 17,
+        "rank": 15,
         "name": "Lixl, Oliver",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1673,7 +1670,17 @@
         "perGame": 0.4
       },
       {
-        "rank": 18,
+        "rank": 16,
+        "name": "LJUBIJANKIC, Adin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 17,
         "name": "Sturm, Moritz",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1683,7 +1690,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "Weisz, David",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1693,7 +1700,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "Wolf, Amon",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1703,10 +1710,20 @@
         "perGame": 0.4
       },
       {
-        "rank": 21,
+        "rank": 20,
         "name": "EBERHART, Elias",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 21,
+        "name": "FICZKO, Xaver",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -1724,16 +1741,6 @@
       },
       {
         "rank": 23,
-        "name": "GRASSER, Jan",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 24,
         "name": "KNEZEVIC, Franjo",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1741,6 +1748,16 @@
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
+      },
+      {
+        "rank": 24,
+        "name": "GRASSER, Jan",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       },
       {
         "rank": 25,
@@ -1754,16 +1771,6 @@
       },
       {
         "rank": 26,
-        "name": "Puschnik, Fabian",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 27,
         "name": "Teschner, Matheo Wolfgang",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1773,7 +1780,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 28,
+        "rank": 27,
         "name": "Harzl, Luca",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1783,7 +1790,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 29,
+        "rank": 28,
         "name": "Krugfahrt, Dominik",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1793,7 +1800,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 30,
+        "rank": 29,
         "name": "Mansky, Maximilian",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1803,7 +1810,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 31,
+        "rank": 30,
         "name": "Moisi, Christoph",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1813,7 +1820,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 32,
+        "rank": 31,
         "name": "Nikodim, Jakob",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
@@ -1823,10 +1830,20 @@
         "perGame": 0.2
       },
       {
-        "rank": 33,
+        "rank": 32,
         "name": "Perner, Oskar",
         "club": "BT Füchse",
         "team": "BT Füchse 1",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 33,
+        "name": "Puschnik, Fabian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -1860,9 +1877,29 @@
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 2,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.4
+      },
+      {
+        "rank": 2,
+        "name": "FICZKO, Xaver",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 3,
+        "name": "Wolfsberger, Timo",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ],
     "rot": [
@@ -1872,9 +1909,9 @@
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 2,
@@ -1882,26 +1919,26 @@
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 13,
+      "games": 14,
       "scheduled": 30,
-      "goals": 855,
-      "sevenMAttempts": 68,
-      "sevenMGoals": 52,
-      "twoMin": 62,
-      "yellow": 4,
+      "goals": 935,
+      "sevenMAttempts": 75,
+      "sevenMGoals": 57,
+      "twoMin": 65,
+      "yellow": 6,
       "red": 2,
       "spectators": null,
       "homeWins": 7,
-      "awayWins": 6,
+      "awayWins": 7,
       "draws": 0
     },
     "teams": [
@@ -1952,28 +1989,28 @@
       },
       {
         "name": "Handball Sportunion Leoben",
-        "games": 4,
+        "games": 5,
         "scheduled": 10,
-        "goals": 123,
-        "sevenMAttempts": 11,
-        "sevenMGoals": 6,
-        "twoMin": 15,
-        "yellow": 3,
+        "goals": 165,
+        "sevenMAttempts": 14,
+        "sevenMGoals": 8,
+        "twoMin": 17,
+        "yellow": 4,
         "red": 1,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {
         "name": "HIB Handball Graz",
-        "games": 4,
+        "games": 5,
         "scheduled": 10,
-        "goals": 139,
-        "sevenMAttempts": 11,
-        "sevenMGoals": 8,
-        "twoMin": 16,
-        "yellow": 0,
+        "goals": 177,
+        "sevenMAttempts": 15,
+        "sevenMGoals": 11,
+        "twoMin": 17,
+        "yellow": 1,
         "red": 1,
         "spectators": null,
         "homeWins": 1,

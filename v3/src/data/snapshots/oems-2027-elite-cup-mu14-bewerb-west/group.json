@@ -3,6 +3,7 @@
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=%C3%96MS+2027&group=218562",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=%C3%96MS+2027&group=218562",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93213&championship=%C3%96MS+2027&group=218562",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93215&championship=%C3%96MS+2027&group=218562",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93217&championship=%C3%96MS+2027&group=218562",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93220&championship=%C3%96MS+2027&group=218562",
@@ -13,7 +14,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218562",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218562"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
@@ -31,14 +32,14 @@
     {
       "rank": 2,
       "team": "TS Dornbirn",
-      "played": 0,
-      "won": 0,
+      "played": 1,
+      "won": 1,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 27,
+      "goalsAgainst": 23,
+      "goalDiff": 4,
+      "points": 2
     },
     {
       "rank": 3,
@@ -55,13 +56,13 @@
     {
       "rank": 4,
       "team": "ALPLA HC Hard",
-      "played": 2,
+      "played": 3,
       "won": 0,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 25,
-      "goalsAgainst": 64,
-      "goalDiff": -39,
+      "lost": 3,
+      "goalsFor": 48,
+      "goalsAgainst": 91,
+      "goalDiff": -43,
       "points": 0
     }
   ],
@@ -141,11 +142,17 @@
       "venueId": "18507",
       "home": "ALPLA HC Hard",
       "away": "TS Dornbirn",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 23,
+        "away": 27
+      },
+      "halftime": {
+        "home": 8,
+        "away": 10
+      },
+      "reportId": "93213",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -291,6 +298,16 @@
       },
       {
         "rank": 2,
+        "name": "Immler, Bruno",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 16,
+        "games": 2,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 3,
         "name": "Kriessler, Ben",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -300,7 +317,7 @@
         "perGame": 5.33
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Bartel, Raphael",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -310,7 +327,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Macho, Konstantin",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -320,7 +337,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "Häusler, Alexander",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -330,7 +347,7 @@
         "perGame": 4
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Caeiro Baumgartner, Ticio",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -340,7 +357,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Ellensohn, Moritz",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -350,7 +367,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Pfeiffer, Max",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -360,7 +377,7 @@
         "perGame": 7
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Dürr, Hannes",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -370,7 +387,27 @@
         "perGame": 2.33
       },
       {
-        "rank": 10,
+        "rank": 11,
+        "name": "Guelmez, Kian",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 12,
+        "name": "Eichhof, Lasse",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
+        "value": 6,
+        "games": 1,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 13,
         "name": "Tyrner, Noah",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -380,17 +417,27 @@
         "perGame": 2
       },
       {
-        "rank": 11,
-        "name": "Immler, Bruno",
-        "club": "Alpla HC Hard",
-        "team": "ALPLA HC Hard",
+        "rank": 14,
+        "name": "Niedermair, Nikolas",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
         "value": 5,
         "games": 1,
         "attempts": null,
         "perGame": 5
       },
       {
-        "rank": 12,
+        "rank": 15,
+        "name": "Stadelwieser, Felix",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 16,
         "name": "Eisele, Pius",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -400,7 +447,17 @@
         "perGame": 1.67
       },
       {
-        "rank": 13,
+        "rank": 17,
+        "name": "Godl, Samuel Matteo",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 18,
         "name": "Hartmann, Lennard",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -410,17 +467,17 @@
         "perGame": 1.67
       },
       {
-        "rank": 14,
-        "name": "Guelmez, Kian",
-        "club": "Alpla HC Hard",
-        "team": "ALPLA HC Hard",
+        "rank": 19,
+        "name": "Gunz, Mian",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
         "value": 4,
-        "games": 2,
+        "games": 1,
         "attempts": null,
-        "perGame": 2
+        "perGame": 4
       },
       {
-        "rank": 15,
+        "rank": 20,
         "name": "Blum, Emilian",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -430,7 +487,37 @@
         "perGame": 1.33
       },
       {
-        "rank": 16,
+        "rank": 21,
+        "name": "Vogel, Jonas",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 22,
+        "name": "Sijamhodzic, Daris",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 23,
+        "name": "SOTTOPIETRA, Sebastian",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 24,
         "name": "Lechner, Maximilian",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -440,7 +527,27 @@
         "perGame": 2
       },
       {
-        "rank": 17,
+        "rank": 25,
+        "name": "Mathis, Jonas",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 26,
+        "name": "Mittelberger, Felix",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 27,
         "name": "Müller, Alexander",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -450,8 +557,18 @@
         "perGame": 2
       },
       {
-        "rank": 18,
-        "name": "Godl, Samuel Matteo",
+        "rank": 28,
+        "name": "Stadelwieser, Luis",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 29,
+        "name": "Sonnleithner, Magnus",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
         "value": 2,
@@ -460,17 +577,7 @@
         "perGame": 1
       },
       {
-        "rank": 19,
-        "name": "SOTTOPIETRA, Sebastian",
-        "club": "Alpla HC Hard",
-        "team": "ALPLA HC Hard",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 20,
+        "rank": 30,
         "name": "Weber, Lio",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -480,7 +587,7 @@
         "perGame": 1
       },
       {
-        "rank": 21,
+        "rank": 31,
         "name": "Gülmez, Güney",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -490,7 +597,7 @@
         "perGame": 1
       },
       {
-        "rank": 22,
+        "rank": 32,
         "name": "Jauernik, Karl",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -500,7 +607,7 @@
         "perGame": 1
       },
       {
-        "rank": 23,
+        "rank": 33,
         "name": "Kraft, Jonas",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -510,7 +617,7 @@
         "perGame": 1
       },
       {
-        "rank": 24,
+        "rank": 34,
         "name": "Lützelberger, Joscha",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -520,27 +627,17 @@
         "perGame": 1
       },
       {
-        "rank": 25,
-        "name": "Sonnleithner, Magnus",
-        "club": "Alpla HC Hard",
-        "team": "ALPLA HC Hard",
+        "rank": 35,
+        "name": "Williams, Xantin",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
         "value": 1,
         "games": 1,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 26,
-        "name": "Vogel, Jonas",
-        "club": "Alpla HC Hard",
-        "team": "ALPLA HC Hard",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 27,
+        "rank": 36,
         "name": "Witting, Jonas",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -550,24 +647,14 @@
         "perGame": 1
       },
       {
-        "rank": 28,
+        "rank": 37,
         "name": "Pfanner, Niklas",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 29,
-        "name": "Sijamhodzic, Daris",
-        "club": "Alpla HC Hard",
-        "team": "ALPLA HC Hard",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33
       }
     ],
     "7m": [
@@ -583,6 +670,26 @@
       },
       {
         "rank": 2,
+        "name": "Guelmez, Kian",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 3,
+        "games": null,
+        "attempts": 3,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
+        "name": "Eichhof, Lasse",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 2
+      },
+      {
+        "rank": 4,
         "name": "Pfeiffer, Max",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -592,17 +699,7 @@
         "perGame": 2
       },
       {
-        "rank": 3,
-        "name": "Guelmez, Kian",
-        "club": "Alpla HC Hard",
-        "team": "ALPLA HC Hard",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 1
-      },
-      {
-        "rank": 4,
+        "rank": 5,
         "name": "Kraft, Jonas",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -612,7 +709,7 @@
         "perGame": 1
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "Lechner, Maximilian",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -622,7 +719,27 @@
         "perGame": 1
       },
       {
-        "rank": 6,
+        "rank": 7,
+        "name": "Mathis, Jonas",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 8,
+        "name": "Stadelwieser, Felix",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 9,
         "name": "Caeiro Baumgartner, Ticio",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -632,7 +749,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 7,
+        "rank": 10,
         "name": "Eisele, Pius",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -642,7 +759,17 @@
         "perGame": 0.33
       },
       {
-        "rank": 8,
+        "rank": 11,
+        "name": "Godl, Samuel Matteo",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 12,
         "name": "Hartmann, Lennard",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -652,7 +779,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 9,
+        "rank": 13,
         "name": "Macho, Konstantin",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -662,7 +789,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 10,
+        "rank": 14,
         "name": "Jauernik, Karl",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
@@ -672,7 +799,7 @@
         "perGame": 1
       },
       {
-        "rank": 11,
+        "rank": 15,
         "name": "Häusler, Alexander",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -698,18 +825,18 @@
         "name": "Godl, Samuel Matteo",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
-        "value": 2,
-        "games": 2,
+        "value": 3,
+        "games": 3,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 3,
-        "name": "Guelmez, Kian",
-        "club": "Alpla HC Hard",
-        "team": "ALPLA HC Hard",
-        "value": 2,
-        "games": 2,
+        "name": "Eichhof, Lasse",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
+        "value": 1,
+        "games": 1,
         "attempts": null,
         "perGame": 1
       },
@@ -725,9 +852,9 @@
       },
       {
         "rank": 5,
-        "name": "Vogel, Jonas",
-        "club": "Alpla HC Hard",
-        "team": "ALPLA HC Hard",
+        "name": "Stadelwieser, Felix",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -735,17 +862,17 @@
       },
       {
         "rank": 6,
-        "name": "Pfanner, Niklas",
+        "name": "Guelmez, Kian",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
-        "value": 1,
-        "games": 2,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.66667
       },
       {
         "rank": 7,
-        "name": "Schuler, Daniel",
+        "name": "Immler, Bruno",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
         "value": 1,
@@ -755,7 +882,7 @@
       },
       {
         "rank": 8,
-        "name": "Sijamhodzic, Daris",
+        "name": "Vogel, Jonas",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
         "value": 1,
@@ -772,6 +899,36 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 10,
+        "name": "Pfanner, Niklas",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 11,
+        "name": "Schuler, Daniel",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 12,
+        "name": "Sijamhodzic, Daris",
+        "club": "Alpla HC Hard",
+        "team": "ALPLA HC Hard",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
       }
     ],
     "gelb": [
@@ -811,28 +968,28 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 3,
+      "games": 4,
       "scheduled": 12,
-      "goals": 146,
-      "sevenMAttempts": 21,
-      "sevenMGoals": 17,
-      "twoMin": 13,
-      "yellow": 6,
+      "goals": 196,
+      "sevenMAttempts": 27,
+      "sevenMGoals": 23,
+      "twoMin": 17,
+      "yellow": 7,
       "red": 0,
       "spectators": null,
       "homeWins": 2,
-      "awayWins": 1,
+      "awayWins": 2,
       "draws": 0
     },
     "teams": [
       {
         "name": "ALPLA HC Hard",
-        "games": 2,
+        "games": 3,
         "scheduled": 6,
-        "goals": 25,
-        "sevenMAttempts": 4,
-        "sevenMGoals": 3,
-        "twoMin": 8,
+        "goals": 48,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 5,
+        "twoMin": 10,
         "yellow": 0,
         "red": 0,
         "spectators": null,
@@ -872,17 +1029,17 @@
       },
       {
         "name": "TS Dornbirn",
-        "games": 0,
+        "games": 1,
         "scheduled": 6,
-        "goals": 0,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 0,
-        "yellow": 0,
+        "goals": 27,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 4,
+        "twoMin": 2,
+        "yellow": 1,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       }
     ]

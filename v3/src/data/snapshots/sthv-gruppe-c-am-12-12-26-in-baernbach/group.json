@@ -2,45 +2,54 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=StHV+26%2F27&group=219733",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=StHV+26%2F27&group=219733"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=StHV+26%2F27&group=219733",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96921&championship=StHV+26%2F27&group=219733",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96922&championship=StHV+26%2F27&group=219733",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96923&championship=StHV+26%2F27&group=219733",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=StHV+26%2F27&group=219733",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=StHV+26%2F27&group=219733",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=StHV+26%2F27&group=219733",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=StHV+26%2F27&group=219733",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=StHV+26%2F27&group=219733",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=StHV+26%2F27&group=219733"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HSG XeNTiS Lipizzanerheimat 2",
-      "played": 0,
-      "won": 0,
+      "played": 2,
+      "won": 2,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 25,
+      "goalsAgainst": 19,
+      "goalDiff": 6,
+      "points": 4
     },
     {
       "rank": 2,
       "team": "SG TV Gleisdorf/ HC Weiz",
-      "played": 0,
-      "won": 0,
+      "played": 2,
+      "won": 1,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 1,
+      "goalsFor": 35,
+      "goalsAgainst": 24,
+      "goalDiff": 11,
+      "points": 2
     },
     {
       "rank": 3,
       "team": "HIB Handball Graz 3",
-      "played": 0,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 2,
+      "goalsFor": 18,
+      "goalsAgainst": 35,
+      "goalDiff": -17,
       "points": 0
     }
   ],
@@ -54,11 +63,17 @@
       "venueId": "18626",
       "home": "HSG XeNTiS Lipizzanerheimat 2",
       "away": "SG TV Gleisdorf/ HC Weiz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 13,
+        "away": 12
+      },
+      "halftime": {
+        "home": 5,
+        "away": 6
+      },
+      "reportId": "96921",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -70,11 +85,17 @@
       "venueId": "18626",
       "home": "SG TV Gleisdorf/ HC Weiz",
       "away": "HIB Handball Graz 3",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 23,
+        "away": 11
+      },
+      "halftime": {
+        "home": 14,
+        "away": 4
+      },
+      "reportId": "96922",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -86,14 +107,333 @@
       "venueId": "18626",
       "home": "HSG XeNTiS Lipizzanerheimat 2",
       "away": "HIB Handball Graz 3",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 12,
+        "away": 7
+      },
+      "halftime": {
+        "home": 8,
+        "away": 3
+      },
+      "reportId": "96923",
+      "reportApproved": false,
       "note": null
     }
   ],
-  "stats": {},
-  "groupStats": null
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Mosbacher, Lorenz",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/ HC Weiz",
+        "value": 23,
+        "games": 2,
+        "attempts": null,
+        "perGame": 11.5
+      },
+      {
+        "rank": 2,
+        "name": "MURESAN, Leonardo-Mihail",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 3",
+        "value": 11,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5.5
+      },
+      {
+        "rank": 3,
+        "name": "Achim, Zirkl",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 4,
+        "name": "Gangl, Oskar",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/ HC Weiz",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 5,
+        "name": "BINDER, Florian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 3",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 6,
+        "name": "Guschnegg, Samuel",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 7,
+        "name": "Hrassnig, Alexis",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 8,
+        "name": "Jauschnegg, Tobias",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 9,
+        "name": "Kampl, Jakob",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/ HC Weiz",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 10,
+        "name": "Zeck, L.",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 11,
+        "name": "Gradwohl, Christina",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/ HC Weiz",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 12,
+        "name": "Lenzbauer, Tim",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 13,
+        "name": "Kleindienst, Finn",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 14,
+        "name": "Langmann, Vincent",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 15,
+        "name": "Wodits-Rass, Theodor",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 3",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 16,
+        "name": "ZACH, Otto",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz 3",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "Mosbacher, Lorenz",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/ HC Weiz",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
+        "name": "Achim, Zirkl",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 3,
+        "name": "Gangl, Oskar",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/ HC Weiz",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 4,
+        "name": "Lenzbauer, Tim",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "Gangl, Oskar",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/ HC Weiz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 2,
+        "name": "Guschnegg, Samuel",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 3,
+        "name": "Philipp, Isaak Johann",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "Guschnegg, Samuel",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat 2",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ],
+    "rot": []
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 3,
+      "scheduled": 3,
+      "goals": 78,
+      "sevenMAttempts": 7,
+      "sevenMGoals": 5,
+      "twoMin": 3,
+      "yellow": 1,
+      "red": 0,
+      "spectators": null,
+      "homeWins": 3,
+      "awayWins": 0,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "HIB Handball Graz 3",
+        "games": 2,
+        "scheduled": 2,
+        "goals": 18,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "HSG XeNTiS Lipizzanerheimat 2",
+        "games": 2,
+        "scheduled": 2,
+        "goals": 25,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 2,
+        "twoMin": 2,
+        "yellow": 1,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 2,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "SG TV Gleisdorf/ HC Weiz",
+        "games": 2,
+        "scheduled": 2,
+        "goals": 35,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 3,
+        "twoMin": 1,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 0,
+        "draws": 0
+      }
+    ]
+  }
 }

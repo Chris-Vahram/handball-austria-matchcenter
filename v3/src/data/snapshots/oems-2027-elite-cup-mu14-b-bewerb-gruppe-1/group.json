@@ -8,6 +8,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92704&championship=%C3%96MS+2027&group=218554",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92705&championship=%C3%96MS+2027&group=218554",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92706&championship=%C3%96MS+2027&group=218554",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92708&championship=%C3%96MS+2027&group=218554",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92709&championship=%C3%96MS+2027&group=218554",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92712&championship=%C3%96MS+2027&group=218554",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92715&championship=%C3%96MS+2027&group=218554",
@@ -18,7 +19,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218554",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218554"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
@@ -35,26 +36,26 @@
     },
     {
       "rank": 2,
-      "team": "HSG Holding Graz",
-      "played": 4,
-      "won": 2,
+      "team": "Handballclub Mödling",
+      "played": 5,
+      "won": 3,
       "drawn": 0,
       "lost": 2,
-      "goalsFor": 143,
-      "goalsAgainst": 141,
-      "goalDiff": 2,
-      "points": 4
+      "goalsFor": 156,
+      "goalsAgainst": 144,
+      "goalDiff": 12,
+      "points": 6
     },
     {
       "rank": 3,
-      "team": "Handballclub Mödling",
-      "played": 4,
+      "team": "HSG Holding Graz",
+      "played": 5,
       "won": 2,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 121,
-      "goalsAgainst": 119,
-      "goalDiff": 2,
+      "lost": 3,
+      "goalsFor": 168,
+      "goalsAgainst": 176,
+      "goalDiff": -8,
       "points": 4
     },
     {
@@ -256,11 +257,17 @@
       "venueId": "20748",
       "home": "Handballclub Mödling",
       "away": "HSG Holding Graz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 35,
+        "away": 25
+      },
+      "halftime": {
+        "home": 17,
+        "away": 14
+      },
+      "reportId": "92708",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -415,10 +422,10 @@
         "name": "FABER, Sebastian",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
-        "value": 62,
-        "games": 4,
+        "value": 74,
+        "games": 5,
         "attempts": null,
-        "perGame": 15.5
+        "perGame": 14.8
       },
       {
         "rank": 2,
@@ -432,6 +439,26 @@
       },
       {
         "rank": 3,
+        "name": "SCHUCH-SCHOLDA, Gustav",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
+        "value": 36,
+        "games": 5,
+        "attempts": null,
+        "perGame": 7.2
+      },
+      {
+        "rank": 4,
+        "name": "KALLÖKKEN, Paul",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
+        "value": 30,
+        "games": 5,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 5,
         "name": "KNITTEL, Ivo",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -441,8 +468,8 @@
         "perGame": 7.25
       },
       {
-        "rank": 4,
-        "name": "SCHUCH-SCHOLDA, Gustav",
+        "rank": 6,
+        "name": "KRATOCHWILL, Vincent",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
         "value": 28,
@@ -451,7 +478,17 @@
         "perGame": 7
       },
       {
-        "rank": 5,
+        "rank": 7,
+        "name": "KNEZEVIC, Franjo",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 27,
+        "games": 5,
+        "attempts": null,
+        "perGame": 5.4
+      },
+      {
+        "rank": 8,
         "name": "KERNMAYER, Laurenz",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -461,7 +498,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "PARRAG, Gabor",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -471,37 +508,17 @@
         "perGame": 6.5
       },
       {
-        "rank": 7,
-        "name": "KNEZEVIC, Franjo",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 25,
-        "games": 4,
-        "attempts": null,
-        "perGame": 6.25
-      },
-      {
-        "rank": 8,
-        "name": "KALLÖKKEN, Paul",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 24,
-        "games": 4,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 9,
-        "name": "KRATOCHWILL, Vincent",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 19,
-        "games": 3,
-        "attempts": null,
-        "perGame": 6.33
-      },
-      {
         "rank": 10,
+        "name": "DORNIEDEN, Philipp",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
+        "value": 20,
+        "games": 5,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 11,
         "name": "PETKOVIC, Filip",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -511,17 +528,27 @@
         "perGame": 4.5
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "KARALL, Benjamin",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
-        "value": 16,
-        "games": 4,
+        "value": 18,
+        "games": 5,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3.6
       },
       {
-        "rank": 12,
+        "rank": 13,
+        "name": "ULRICH, Paul",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 18,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.6
+      },
+      {
+        "rank": 14,
         "name": "TOKALIC, Ammar",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -529,26 +556,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 4
-      },
-      {
-        "rank": 13,
-        "name": "ULRICH, Paul",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 15,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.75
-      },
-      {
-        "rank": 14,
-        "name": "DORNIEDEN, Philipp",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 14,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.5
       },
       {
         "rank": 15,
@@ -572,6 +579,16 @@
       },
       {
         "rank": 17,
+        "name": "STREIBL, Niilo",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 13,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.6
+      },
+      {
+        "rank": 18,
         "name": "MAUTHNER, David",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -581,7 +598,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "PELC, Xavier",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -591,7 +608,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "MUCK, Jan",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -601,7 +618,17 @@
         "perGame": 3
       },
       {
-        "rank": 20,
+        "rank": 21,
+        "name": "SELES, Jakob",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 8,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 22,
         "name": "GRÖSCHL, Tobias",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -611,7 +638,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "KOUJAN, Ramsi",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -621,37 +648,27 @@
         "perGame": 2
       },
       {
-        "rank": 22,
-        "name": "SELES, Jakob",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 7,
-        "games": 1,
+        "rank": 24,
+        "name": "REUMÜLLER, Florian",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
+        "value": 8,
+        "games": 5,
         "attempts": null,
-        "perGame": 7
+        "perGame": 1.6
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "RÜDEGGER, Emil",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
-      },
-      {
-        "rank": 24,
-        "name": "STREIBL, Niilo",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
         "value": 7,
         "games": 4,
         "attempts": null,
         "perGame": 1.75
       },
       {
-        "rank": 25,
+        "rank": 26,
         "name": "ZINSBERGER, Paul",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -661,7 +678,7 @@
         "perGame": 2
       },
       {
-        "rank": 26,
+        "rank": 27,
         "name": "GRIMM, Jonathan",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -671,17 +688,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 27,
+        "rank": 28,
         "name": "HÖDL, Philipp",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
         "value": 6,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 1.2
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "WILFING, Noah",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -691,7 +708,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 29,
+        "rank": 30,
+        "name": "DENARO, Leandro",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 31,
         "name": "FÜRST, Oskar",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -701,7 +728,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 30,
+        "rank": 32,
         "name": "PERTHOLD, Konstantin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -711,7 +738,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 31,
+        "rank": 33,
         "name": "BAUMGARTNER, Julius",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -721,30 +748,10 @@
         "perGame": 1.33
       },
       {
-        "rank": 32,
+        "rank": 34,
         "name": "BOJIC, Lazar",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 33,
-        "name": "DENARO, Leandro",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 34,
-        "name": "LUMPLECKER, Wendelin",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
         "value": 4,
         "games": 4,
         "attempts": null,
@@ -752,9 +759,9 @@
       },
       {
         "rank": 35,
-        "name": "REUMÜLLER, Florian",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
+        "name": "LUMPLECKER, Wendelin",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 4,
         "games": 4,
         "attempts": null,
@@ -802,16 +809,6 @@
       },
       {
         "rank": 40,
-        "name": "REIF, Leo",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
-      },
-      {
-        "rank": 41,
         "name": "WEISMAYER, Nico",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -821,14 +818,24 @@
         "perGame": 0.33
       },
       {
-        "rank": 42,
-        "name": "WONISCH, Maximilian",
+        "rank": 41,
+        "name": "REIF, Leo",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
         "value": 1,
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 42,
+        "name": "WONISCH, Maximilian",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ],
     "7m": [
@@ -844,6 +851,16 @@
       },
       {
         "rank": 2,
+        "name": "FABER, Sebastian",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 9,
+        "games": null,
+        "attempts": 11,
+        "perGame": 1.8
+      },
+      {
+        "rank": 3,
         "name": "GROSSBERGER, Leon",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -853,24 +870,14 @@
         "perGame": 1.75
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "DORNIEDEN, Philipp",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
         "value": 6,
         "games": null,
-        "attempts": 7,
-        "perGame": 1.5
-      },
-      {
-        "rank": 4,
-        "name": "FABER, Sebastian",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 5,
-        "games": null,
-        "attempts": 7,
-        "perGame": 1.25
+        "attempts": 8,
+        "perGame": 1.2
       },
       {
         "rank": 5,
@@ -884,19 +891,19 @@
       },
       {
         "rank": 6,
-        "name": "BOJIC, Lazar",
+        "name": "KRATOCHWILL, Vincent",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
-        "value": 2,
+        "value": 3,
         "games": null,
-        "attempts": 2,
-        "perGame": 0.67
+        "attempts": 3,
+        "perGame": 0.75
       },
       {
         "rank": 7,
-        "name": "TOKALIC, Ammar",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
+        "name": "BOJIC, Lazar",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
         "value": 2,
         "games": null,
         "attempts": 2,
@@ -904,12 +911,12 @@
       },
       {
         "rank": 8,
-        "name": "KNEZEVIC, Franjo",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
+        "name": "TOKALIC, Ammar",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 2,
         "games": null,
-        "attempts": 3,
+        "attempts": 2,
         "perGame": 0.5
       },
       {
@@ -924,26 +931,16 @@
       },
       {
         "rank": 10,
-        "name": "KRATOCHWILL, Vincent",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 1,
+        "name": "KNEZEVIC, Franjo",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 2,
         "games": null,
-        "attempts": 1,
-        "perGame": 0.33
+        "attempts": 3,
+        "perGame": 0.4
       },
       {
         "rank": 11,
-        "name": "KARALL, Benjamin",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.25
-      },
-      {
-        "rank": 12,
         "name": "PERTHOLD, Konstantin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -951,6 +948,16 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.25
+      },
+      {
+        "rank": 12,
+        "name": "KARALL, Benjamin",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
       }
     ],
     "zeitstrafen": [
@@ -959,23 +966,13 @@
         "name": "DORNIEDEN, Philipp",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
-        "value": 4,
-        "games": 4,
+        "value": 5,
+        "games": 5,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 2,
-        "name": "KALLÖKKEN, Paul",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 4,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 3,
         "name": "KNITTEL, Ivo",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -985,17 +982,17 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "SELES, Jakob",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "ZINSBERGER, Tobias",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -1005,17 +1002,17 @@
         "perGame": 1
       },
       {
-        "rank": 6,
-        "name": "KNEZEVIC, Franjo",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 3,
-        "games": 4,
+        "rank": 5,
+        "name": "KALLÖKKEN, Paul",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
+        "value": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.75
+        "perGame": 0.8
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "PETKOVIC, Filip",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1025,17 +1022,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 8,
-        "name": "KRATOCHWILL, Vincent",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 9,
+        "rank": 7,
         "name": "MUCK, Jan",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1045,17 +1032,27 @@
         "perGame": 0.66667
       },
       {
-        "rank": 10,
-        "name": "FABER, Sebastian",
+        "rank": 8,
+        "name": "KNEZEVIC, Franjo",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 9,
+        "name": "KRATOCHWILL, Vincent",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
         "value": 2,
         "games": 4,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "PERTHOLD, Konstantin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1065,7 +1062,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "TOKALIC, Ammar",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1075,7 +1072,37 @@
         "perGame": 0.5
       },
       {
+        "rank": 12,
+        "name": "FABER, Sebastian",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
         "rank": 13,
+        "name": "SCHUCH-SCHOLDA, Gustav",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 14,
+        "name": "ULRICH, Paul",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 15,
         "name": "BAUMGARTNER, Julius",
         "club": "HSG Holding Graz",
         "team": "HSG Holding Graz",
@@ -1085,7 +1112,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "GRÖSCHL, Tobias",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -1095,17 +1122,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 15,
-        "name": "RÜDEGGER, Emil",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 16,
+        "rank": 17,
         "name": "AYDIN, Ömer",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1115,7 +1132,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "FÜRST, Oskar",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -1125,20 +1142,10 @@
         "perGame": 0.25
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "GROSSBERGER, Leon",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 19,
-        "name": "HÖDL, Philipp",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -1186,7 +1193,7 @@
       },
       {
         "rank": 24,
-        "name": "REUMÜLLER, Florian",
+        "name": "RÜDEGGER, Emil",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
         "value": 1,
@@ -1196,26 +1203,6 @@
       },
       {
         "rank": 25,
-        "name": "SCHUCH-SCHOLDA, Gustav",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 26,
-        "name": "ULRICH, Paul",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 27,
         "name": "ZORN, Benedikt",
         "club": "UHC Hollabrunn",
         "team": "HST Handball",
@@ -1223,6 +1210,36 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 26,
+        "name": "HÖDL, Philipp",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 27,
+        "name": "REUMÜLLER, Florian",
+        "club": "Handballclub Mödling",
+        "team": "Handballclub Mödling",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 28,
+        "name": "STREIBL, Niilo",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ],
     "gelb": [
@@ -1250,16 +1267,6 @@
     "rot": [
       {
         "rank": 1,
-        "name": "FABER, Sebastian",
-        "club": "HSG Holding Graz",
-        "team": "HSG Holding Graz",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 2,
         "name": "KNITTEL, Ivo",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1267,49 +1274,59 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 2,
+        "name": "FABER, Sebastian",
+        "club": "HSG Holding Graz",
+        "team": "HSG Holding Graz",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 8,
+      "games": 9,
       "scheduled": 18,
-      "goals": 512,
-      "sevenMAttempts": 55,
-      "sevenMGoals": 42,
-      "twoMin": 45,
+      "goals": 572,
+      "sevenMAttempts": 62,
+      "sevenMGoals": 48,
+      "twoMin": 50,
       "yellow": 2,
       "red": 2,
       "spectators": null,
-      "homeWins": 4,
+      "homeWins": 5,
       "awayWins": 4,
       "draws": 0
     },
     "teams": [
       {
         "name": "Handballclub Mödling",
-        "games": 4,
+        "games": 5,
         "scheduled": 9,
-        "goals": 121,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 10,
-        "twoMin": 13,
+        "goals": 156,
+        "sevenMAttempts": 15,
+        "sevenMGoals": 12,
+        "twoMin": 15,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 1,
+        "homeWins": 2,
         "awayWins": 1,
         "draws": 0
       },
       {
         "name": "HSG Holding Graz",
-        "games": 4,
+        "games": 5,
         "scheduled": 9,
-        "goals": 143,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 7,
-        "twoMin": 9,
+        "goals": 168,
+        "sevenMAttempts": 16,
+        "sevenMGoals": 11,
+        "twoMin": 12,
         "yellow": 0,
         "red": 1,
         "spectators": null,

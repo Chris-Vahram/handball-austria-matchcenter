@@ -5,8 +5,12 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=WHV+26%2F27&group=218883",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96061&championship=WHV+26%2F27&group=218883",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96071&championship=WHV+26%2F27&group=218883",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96074&championship=WHV+26%2F27&group=218883",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96076&championship=WHV+26%2F27&group=218883",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96082&championship=WHV+26%2F27&group=218883",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96661&championship=WHV+26%2F27&group=218883",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=97001&championship=WHV+26%2F27&group=218883",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=97002&championship=WHV+26%2F27&group=218883",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=WHV+26%2F27&group=218883",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=WHV+26%2F27&group=218883",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=WHV+26%2F27&group=218883",
@@ -14,67 +18,67 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218883",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218883"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HC FIVERS WAT Margareten /2",
-      "played": 2,
-      "won": 2,
+      "played": 4,
+      "won": 4,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 54,
-      "goalsAgainst": 30,
-      "goalDiff": 24,
-      "points": 4
+      "goalsFor": 109,
+      "goalsAgainst": 39,
+      "goalDiff": 70,
+      "points": 8
     },
     {
       "rank": 2,
       "team": "Post SV Wien /2",
-      "played": 2,
-      "won": 1,
+      "played": 4,
+      "won": 3,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 51,
-      "goalsAgainst": 38,
-      "goalDiff": 13,
-      "points": 2
+      "goalsFor": 118,
+      "goalsAgainst": 59,
+      "goalDiff": 59,
+      "points": 6
     },
     {
       "rank": 3,
       "team": "Handball Wölfe Wien",
-      "played": 2,
-      "won": 1,
+      "played": 4,
+      "won": 2,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 22,
-      "goalsAgainst": 41,
-      "goalDiff": -19,
-      "points": 2
+      "lost": 2,
+      "goalsFor": 53,
+      "goalsAgainst": 101,
+      "goalDiff": -48,
+      "points": 4
     },
     {
       "rank": 4,
       "team": "MGA Fivers",
-      "played": 0,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 2,
+      "goalsFor": 26,
+      "goalsAgainst": 53,
+      "goalDiff": -27,
       "points": 0
     },
     {
       "rank": 5,
       "team": "Union Eisenstadt (MixU10)",
-      "played": 2,
+      "played": 4,
       "won": 0,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 25,
-      "goalsAgainst": 43,
-      "goalDiff": -18,
+      "lost": 4,
+      "goalsFor": 42,
+      "goalsAgainst": 96,
+      "goalDiff": -54,
       "points": 0
     }
   ],
@@ -176,11 +180,17 @@
       "venueId": "18366",
       "home": "Handball Wölfe Wien",
       "away": "MGA Fivers",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 23,
+        "away": 21
+      },
+      "halftime": {
+        "home": 11,
+        "away": 9
+      },
+      "reportId": "97001",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -192,11 +202,17 @@
       "venueId": "18366",
       "home": "Union Eisenstadt (MixU10)",
       "away": "HC FIVERS WAT Margareten /2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 4,
+        "away": 25
+      },
+      "halftime": {
+        "home": 1,
+        "away": 14
+      },
+      "reportId": "96074",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -208,11 +224,17 @@
       "venueId": "18366",
       "home": "Handball Wölfe Wien",
       "away": "Post SV Wien /2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 8,
+        "away": 39
+      },
+      "halftime": {
+        "home": 4,
+        "away": 21
+      },
+      "reportId": "96076",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -224,11 +246,17 @@
       "venueId": "18366",
       "home": "MGA Fivers",
       "away": "HC FIVERS WAT Margareten /2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 5,
+        "away": 30
+      },
+      "halftime": {
+        "home": 4,
+        "away": 16
+      },
+      "reportId": "97002",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -240,9 +268,15 @@
       "venueId": "18366",
       "home": "Post SV Wien /2",
       "away": "Union Eisenstadt (MixU10)",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 28,
+        "away": 13
+      },
+      "halftime": {
+        "home": 14,
+        "away": 8
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -572,6 +606,86 @@
     "tore": [
       {
         "rank": 1,
+        "name": "TASIKJ, Lazar",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 32,
+        "games": 4,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 2,
+        "name": "Korpitsch, Paul",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien /2",
+        "value": 27,
+        "games": 4,
+        "attempts": null,
+        "perGame": 6.75
+      },
+      {
+        "rank": 3,
+        "name": "Petzner, Lukas",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien /2",
+        "value": 24,
+        "games": 4,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 4,
+        "name": "Balogh, Leon",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 17,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4.25
+      },
+      {
+        "rank": 5,
+        "name": "COLIC, Konstantin",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 16,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 6,
+        "name": "Radovanovic, Durda",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
+        "value": 15,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7.5
+      },
+      {
+        "rank": 7,
+        "name": "Fekete, Balazs",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 15,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.75
+      },
+      {
+        "rank": 8,
+        "name": "SCHWÄRZLER, Theodor",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 14,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 9,
         "name": "HAIDER, Nikolas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten /2",
@@ -581,8 +695,8 @@
         "perGame": 6.5
       },
       {
-        "rank": 2,
-        "name": "Korpitsch, Paul",
+        "rank": 10,
+        "name": "Madl, Julius",
         "club": "Post SV Wien",
         "team": "Post SV Wien /2",
         "value": 13,
@@ -591,7 +705,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 3,
+        "rank": 11,
         "name": "RODRIGUEZ KOVACEVIC, Hugo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten /2",
@@ -601,27 +715,27 @@
         "perGame": 6.5
       },
       {
-        "rank": 4,
-        "name": "TASIKJ, Lazar",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
+        "rank": 12,
+        "name": "Hoppenreis-Schmautz, Nils Bernhard",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien /2",
         "value": 13,
-        "games": 2,
+        "games": 4,
         "attempts": null,
-        "perGame": 6.5
+        "perGame": 3.25
       },
       {
-        "rank": 5,
-        "name": "Petzner, Lukas",
+        "rank": 13,
+        "name": "Mancini Guerin, Hugo",
         "club": "Post SV Wien",
         "team": "Post SV Wien /2",
         "value": 12,
-        "games": 2,
+        "games": 4,
         "attempts": null,
-        "perGame": 6
+        "perGame": 3
       },
       {
-        "rank": 6,
+        "rank": 14,
         "name": "TAFRA, Tin",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten /2",
@@ -631,18 +745,18 @@
         "perGame": 5
       },
       {
-        "rank": 7,
-        "name": "Balogh, Leon",
-        "club": "Union Eisenstadt",
-        "team": "Union Eisenstadt",
-        "value": 9,
-        "games": 2,
+        "rank": 15,
+        "name": "COSKUN, Asmin",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 10,
+        "games": 3,
         "attempts": null,
-        "perGame": 4.5
+        "perGame": 3.33
       },
       {
-        "rank": 8,
-        "name": "COLIC, Konstantin",
+        "rank": 16,
+        "name": "SCRIDON, Aaron",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten /2",
         "value": 9,
@@ -651,77 +765,117 @@
         "perGame": 4.5
       },
       {
-        "rank": 9,
-        "name": "Mancini Guerin, Hugo",
+        "rank": 17,
+        "name": "ILLES, Maximilian",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 9,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 18,
+        "name": "Kandler, Leopold",
         "club": "Post SV Wien",
         "team": "Post SV Wien /2",
         "value": 9,
-        "games": 2,
+        "games": 4,
         "attempts": null,
-        "perGame": 4.5
+        "perGame": 2.25
       },
       {
-        "rank": 10,
-        "name": "Fekete, Balazs",
-        "club": "Union Eisenstadt",
-        "team": "Union Eisenstadt",
+        "rank": 19,
+        "name": "Juricevic, Franciska",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
         "value": 8,
         "games": 2,
         "attempts": null,
         "perGame": 4
       },
       {
-        "rank": 11,
-        "name": "Peter, Viktoria Iulia",
-        "club": "Union Eisenstadt",
-        "team": "Union Eisenstadt",
-        "value": 6,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 12,
-        "name": "Hoppenreis-Schmautz, Nils Bernhard",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien /2",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 13,
-        "name": "Ertl, Rosalie",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien /2",
-        "value": 4,
-        "games": 2,
+        "rank": 20,
+        "name": "HORNIK, Jodie",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 8,
+        "games": 4,
         "attempts": null,
         "perGame": 2
       },
       {
-        "rank": 14,
+        "rank": 21,
+        "name": "Peter, Viktoria Iulia",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 22,
+        "name": "Kolroser, Sophie",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien /2",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 23,
+        "name": "Ertl, Rosalie",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien /2",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 24,
+        "name": "GRECHENIG, Luis",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 25,
         "name": "HOHENADL, Juri",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten /2",
-        "value": 3,
-        "games": 2,
+        "value": 4,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 1
       },
       {
-        "rank": 15,
-        "name": "Kandler, Leopold",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien /2",
-        "value": 3,
-        "games": 2,
+        "rank": 26,
+        "name": "IONUS, Stefan",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 4,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 1
       },
       {
-        "rank": 16,
+        "rank": 27,
+        "name": "JAKSA, Matija",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 28,
         "name": "NIKOLIC, Paul",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -731,7 +885,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 17,
+        "rank": 29,
         "name": "Sael, Eric Andreas",
         "club": "Post SV Wien",
         "team": "Post SV Wien /2",
@@ -741,37 +895,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 18,
-        "name": "COSKUN, Asmin",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 19,
+        "rank": 30,
         "name": "ECKL, Jonathan",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten /2",
-        "value": 2,
-        "games": 2,
+        "value": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
-        "rank": 20,
-        "name": "JAKSA, Matija",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 21,
+        "rank": 31,
         "name": "TEUSCHL, Paul",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -781,17 +915,37 @@
         "perGame": 1
       },
       {
-        "rank": 22,
-        "name": "Kolroser, Sophie",
+        "rank": 32,
+        "name": "Balazs-Zetea, Darius-Florin",
         "club": "Post SV Wien",
         "team": "Post SV Wien /2",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
-        "rank": 23,
+        "rank": 33,
+        "name": "BITTERMANN, Henrik",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 34,
+        "name": "Schlächter, Romy Marleen",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien /2",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 35,
         "name": "Balint, Noel",
         "club": "Union Eisenstadt",
         "team": "Union Eisenstadt",
@@ -801,57 +955,37 @@
         "perGame": 0.5
       },
       {
-        "rank": 24,
-        "name": "Beer, Pauline",
-        "club": "Union Eisenstadt",
-        "team": "Union Eisenstadt",
+        "rank": 36,
+        "name": "Culo, Katarina",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
         "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 25,
-        "name": "GRECHENIG, Luis",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten /2",
+        "rank": 37,
+        "name": "Mihalj, Leona",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
         "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 26,
-        "name": "HORNIK, Jodie",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten /2",
+        "rank": 38,
+        "name": "Radic, Teodora",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
         "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 27,
-        "name": "ILLES, Maximilian",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten /2",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 28,
-        "name": "SCHWÄRZLER, Theodor",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten /2",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 29,
+        "rank": 39,
         "name": "Türk, Zeynep Sara",
         "club": "Post SV Wien",
         "team": "Post SV Wien /2",
@@ -859,6 +993,26 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 40,
+        "name": "WULLENWEBER, Günther",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 41,
+        "name": "Beer, Pauline",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "7m": [
@@ -867,10 +1021,10 @@
         "name": "COLIC, Konstantin",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten /2",
-        "value": 2,
+        "value": 3,
         "games": null,
-        "attempts": 2,
-        "perGame": 1
+        "attempts": 3,
+        "perGame": 0.75
       },
       {
         "rank": 2,
@@ -884,6 +1038,26 @@
       },
       {
         "rank": 3,
+        "name": "Juricevic, Franciska",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 4,
+        "name": "Madl, Julius",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien /2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 5,
         "name": "NIKOLIC, Paul",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -893,19 +1067,79 @@
         "perGame": 0.5
       },
       {
-        "rank": 4,
+        "rank": 6,
+        "name": "ILLES, Maximilian",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.25
+      },
+      {
+        "rank": 7,
         "name": "TASIKJ, Lazar",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
         "value": 1,
         "games": null,
         "attempts": 1,
+        "perGame": 0.25
+      },
+      {
+        "rank": 8,
+        "name": "Radovanovic, Durda",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
         "perGame": 0.5
+      },
+      {
+        "rank": 9,
+        "name": "Kolroser, Sophie",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien /2",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.33
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
+        "name": "Sir, Felix",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 2,
+        "name": "Balogh, Leon",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 3,
+        "name": "HOHENADL, Juri",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 4,
         "name": "KOVACIC-HAZIC, Liv",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -913,6 +1147,56 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 5,
+        "name": "Radic, Teodora",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 6,
+        "name": "BRAMBERGER, Julian",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 7,
+        "name": "BITTERMANN, Henrik",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 8,
+        "name": "IONUS, Stefan",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten /2",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 9,
+        "name": "TASIKJ, Lazar",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "gelb": [],
@@ -921,43 +1205,28 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 4,
+      "games": 9,
       "scheduled": 29,
-      "goals": 152,
-      "sevenMAttempts": 6,
-      "sevenMGoals": 5,
-      "twoMin": 1,
+      "goals": 348,
+      "sevenMAttempts": 15,
+      "sevenMGoals": 11,
+      "twoMin": 13,
       "yellow": 1,
       "red": 1,
       "spectators": null,
-      "homeWins": 3,
-      "awayWins": 1,
+      "homeWins": 5,
+      "awayWins": 4,
       "draws": 0
     },
     "teams": [
       {
         "name": "Handball Wölfe Wien",
-        "games": 2,
+        "games": 4,
         "scheduled": 12,
-        "goals": 22,
+        "goals": 53,
         "sevenMAttempts": 2,
         "sevenMGoals": 2,
-        "twoMin": 1,
-        "yellow": 0,
-        "red": 0,
-        "spectators": null,
-        "homeWins": 1,
-        "awayWins": 0,
-        "draws": 0
-      },
-      {
-        "name": "HC FIVERS WAT Margareten /2",
-        "games": 2,
-        "scheduled": 12,
-        "goals": 54,
-        "sevenMAttempts": 3,
-        "sevenMGoals": 3,
-        "twoMin": 0,
+        "twoMin": 4,
         "yellow": 0,
         "red": 0,
         "spectators": null,
@@ -966,45 +1235,60 @@
         "draws": 0
       },
       {
-        "name": "Post SV Wien /2",
-        "games": 2,
+        "name": "HC FIVERS WAT Margareten /2",
+        "games": 4,
         "scheduled": 12,
-        "goals": 51,
-        "sevenMAttempts": 1,
-        "sevenMGoals": 0,
-        "twoMin": 0,
+        "goals": 109,
+        "sevenMAttempts": 5,
+        "sevenMGoals": 5,
+        "twoMin": 3,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
-        "awayWins": 1,
+        "homeWins": 2,
+        "awayWins": 2,
         "draws": 0
       },
       {
-        "name": "Union Eisenstadt",
+        "name": "MGA Fivers",
         "games": 2,
-        "scheduled": 12,
-        "goals": 25,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 0,
-        "yellow": 1,
-        "red": 1,
+        "scheduled": 10,
+        "goals": 26,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 2,
+        "twoMin": 1,
+        "yellow": 0,
+        "red": 0,
         "spectators": null,
         "homeWins": 0,
         "awayWins": 0,
         "draws": 0
       },
       {
-        "name": "Union Handball Wienerwald",
-        "games": 0,
-        "scheduled": 10,
-        "goals": 0,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
+        "name": "Post SV Wien /2",
+        "games": 4,
+        "scheduled": 12,
+        "goals": 118,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 2,
         "twoMin": 0,
         "yellow": 0,
         "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 2,
+        "draws": 0
+      },
+      {
+        "name": "Union Eisenstadt",
+        "games": 4,
+        "scheduled": 12,
+        "goals": 42,
+        "sevenMAttempts": 1,
+        "sevenMGoals": 0,
+        "twoMin": 5,
+        "yellow": 1,
+        "red": 1,
         "spectators": null,
         "homeWins": 0,
         "awayWins": 0,

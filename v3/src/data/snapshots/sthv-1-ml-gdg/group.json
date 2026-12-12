@@ -23,6 +23,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94192&championship=StHV+26%2F27&group=218803",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94194&championship=StHV+26%2F27&group=218803",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94196&championship=StHV+26%2F27&group=218803",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94197&championship=StHV+26%2F27&group=218803",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94199&championship=StHV+26%2F27&group=218803",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94200&championship=StHV+26%2F27&group=218803",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94201&championship=StHV+26%2F27&group=218803",
@@ -34,11 +35,23 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=StHV+26%2F27&group=218803",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=StHV+26%2F27&group=218803"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
+      "team": "HB Feldkirchen",
+      "played": 8,
+      "won": 6,
+      "drawn": 0,
+      "lost": 2,
+      "goalsFor": 250,
+      "goalsAgainst": 222,
+      "goalDiff": 28,
+      "points": 12
+    },
+    {
+      "rank": 2,
       "team": "HIB Handball Graz",
       "played": 7,
       "won": 4,
@@ -47,18 +60,6 @@
       "goalsFor": 248,
       "goalsAgainst": 222,
       "goalDiff": 26,
-      "points": 10
-    },
-    {
-      "rank": 2,
-      "team": "HB Feldkirchen",
-      "played": 7,
-      "won": 5,
-      "drawn": 0,
-      "lost": 2,
-      "goalsFor": 213,
-      "goalsAgainst": 200,
-      "goalDiff": 13,
       "points": 10
     },
     {
@@ -80,9 +81,9 @@
       "won": 3,
       "drawn": 1,
       "lost": 3,
-      "goalsFor": 222,
+      "goalsFor": 223,
       "goalsAgainst": 219,
-      "goalDiff": 3,
+      "goalDiff": 4,
       "points": 7
     },
     {
@@ -100,13 +101,13 @@
     {
       "rank": 6,
       "team": "BT Füchse",
-      "played": 6,
+      "played": 7,
       "won": 2,
       "drawn": 0,
-      "lost": 4,
-      "goalsFor": 178,
-      "goalsAgainst": 196,
-      "goalDiff": -18,
+      "lost": 5,
+      "goalsFor": 200,
+      "goalsAgainst": 234,
+      "goalDiff": -34,
       "points": 4
     },
     {
@@ -443,14 +444,14 @@
       "status": "played",
       "score": {
         "home": 29,
-        "away": 30
+        "away": 31
       },
       "halftime": {
         "home": 13,
         "away": 16
       },
       "reportId": "94199",
-      "reportApproved": false,
+      "reportApproved": true,
       "note": null
     },
     {
@@ -660,11 +661,17 @@
       "venueId": "19126",
       "home": "HB Feldkirchen",
       "away": "BT Füchse",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 37,
+        "away": 22
+      },
+      "halftime": {
+        "home": 18,
+        "away": 12
+      },
+      "reportId": "94197",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -947,10 +954,10 @@
         "name": "KROBATH, Leander",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
-        "value": 52,
-        "games": 7,
+        "value": 59,
+        "games": 8,
         "attempts": null,
-        "perGame": 7.43
+        "perGame": 7.38
       },
       {
         "rank": 2,
@@ -994,6 +1001,16 @@
       },
       {
         "rank": 6,
+        "name": "PIROLT, Patrick",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 42,
+        "games": 7,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 7,
         "name": "Scherf, Andre",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -1003,7 +1020,7 @@
         "perGame": 9.25
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "FRIEDRICH, Maximilian",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -1013,7 +1030,7 @@
         "perGame": 6.17
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "ILLMAYER, Thomas",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1023,7 +1040,7 @@
         "perGame": 7.2
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "ROSENBERGER, Jakob",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1033,7 +1050,27 @@
         "perGame": 7.2
       },
       {
-        "rank": 10,
+        "rank": 11,
+        "name": "REICHER, Martin Andreas",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 35,
+        "games": 8,
+        "attempts": null,
+        "perGame": 4.38
+      },
+      {
+        "rank": 12,
+        "name": "SENITZA, Benedikt",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 35,
+        "games": 8,
+        "attempts": null,
+        "perGame": 4.38
+      },
+      {
+        "rank": 13,
         "name": "SCHERR, Thomas",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1043,7 +1080,7 @@
         "perGame": 5.67
       },
       {
-        "rank": 11,
+        "rank": 14,
         "name": "FALL, Moritz",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1053,17 +1090,7 @@
         "perGame": 4.71
       },
       {
-        "rank": 12,
-        "name": "PIROLT, Patrick",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 32,
-        "games": 6,
-        "attempts": null,
-        "perGame": 5.33
-      },
-      {
-        "rank": 13,
+        "rank": 15,
         "name": "STRUGGL, Lukas",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1073,7 +1100,7 @@
         "perGame": 6.2
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "STRUGGL, Daniel",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1083,7 +1110,7 @@
         "perGame": 5.17
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "KRIEHUBER, Martin Florian Wolfgang",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1093,7 +1120,7 @@
         "perGame": 4.29
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "VINSALEK, Rudolf",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1103,17 +1130,7 @@
         "perGame": 4.29
       },
       {
-        "rank": 17,
-        "name": "SENITZA, Benedikt",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 29,
-        "games": 7,
-        "attempts": null,
-        "perGame": 4.14
-      },
-      {
-        "rank": 18,
+        "rank": 19,
         "name": "KOWATSCH, Harald",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1123,24 +1140,14 @@
         "perGame": 4.67
       },
       {
-        "rank": 19,
-        "name": "REICHER, Martin Andreas",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 27,
-        "games": 7,
-        "attempts": null,
-        "perGame": 3.86
-      },
-      {
         "rank": 20,
         "name": "GONZALEZ-MARTINEZ, Adonis",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
-        "value": 26,
-        "games": 7,
+        "value": 28,
+        "games": 8,
         "attempts": null,
-        "perGame": 3.71
+        "perGame": 3.5
       },
       {
         "rank": 21,
@@ -1194,16 +1201,26 @@
       },
       {
         "rank": 26,
+        "name": "JAKOVLJEVIC, Nikola",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 21,
+        "games": 5,
+        "attempts": null,
+        "perGame": 4.2
+      },
+      {
+        "rank": 27,
         "name": "SPITALER, Thomas",
         "club": "BT Füchse",
         "team": "BT Füchse",
         "value": 21,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 5.25
+        "perGame": 4.2
       },
       {
-        "rank": 27,
+        "rank": 28,
         "name": "PABST, Raphael",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1213,7 +1230,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "WOLKINGER, Paul",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1223,7 +1240,7 @@
         "perGame": 2.86
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "Pessl, Alexander",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1233,7 +1250,17 @@
         "perGame": 3.17
       },
       {
-        "rank": 30,
+        "rank": 31,
+        "name": "AUGUSTIN, Gabriel",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 18,
+        "games": 8,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 32,
         "name": "WULZ, Florian",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1243,7 +1270,7 @@
         "perGame": 5.67
       },
       {
-        "rank": 31,
+        "rank": 33,
         "name": "Müllegger, Maximilian",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1253,7 +1280,7 @@
         "perGame": 4.25
       },
       {
-        "rank": 32,
+        "rank": 34,
         "name": "Kerber, Laurenz",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1263,7 +1290,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 33,
+        "rank": 35,
         "name": "SUPPAN, Adelmo",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -1273,7 +1300,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 34,
+        "rank": 36,
         "name": "JENSEN, Finn-Lauritz",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1283,7 +1310,7 @@
         "perGame": 2.83
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "KUCHLING, Matthias",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1293,17 +1320,7 @@
         "perGame": 2.83
       },
       {
-        "rank": 36,
-        "name": "AUGUSTIN, Gabriel",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 17,
-        "games": 7,
-        "attempts": null,
-        "perGame": 2.43
-      },
-      {
-        "rank": 37,
+        "rank": 38,
         "name": "Tremmel, Thomas",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1313,7 +1330,7 @@
         "perGame": 5
       },
       {
-        "rank": 38,
+        "rank": 39,
         "name": "WULZ, Thomas Paul",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1321,16 +1338,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 5
-      },
-      {
-        "rank": 39,
-        "name": "JAKOVLJEVIC, Nikola",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 15,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.75
       },
       {
         "rank": 40,
@@ -1374,6 +1381,26 @@
       },
       {
         "rank": 44,
+        "name": "Rath, Mathias",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 14,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 45,
+        "name": "Nasel, Julian",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 14,
+        "games": 7,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 46,
         "name": "ZIPPUSCH, Roman Mario",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1383,17 +1410,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 45,
-        "name": "Rath, Mathias",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 13,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.6
-      },
-      {
-        "rank": 46,
+        "rank": 47,
         "name": "Fuchshofer - Feuchter, Nico",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1403,7 +1420,7 @@
         "perGame": 12
       },
       {
-        "rank": 47,
+        "rank": 48,
         "name": "Maier, David",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -1413,7 +1430,7 @@
         "perGame": 4
       },
       {
-        "rank": 48,
+        "rank": 49,
         "name": "AUGUSTIN, Maximilian",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1421,16 +1438,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 2.4
-      },
-      {
-        "rank": 49,
-        "name": "Nasel, Julian",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 12,
-        "games": 6,
-        "attempts": null,
-        "perGame": 2
       },
       {
         "rank": 50,
@@ -1444,6 +1451,16 @@
       },
       {
         "rank": 51,
+        "name": "POSCH, Marcel",
+        "club": "HC Voitsberg",
+        "team": "HC Lipizzanerheimat Voitsberg",
+        "value": 11,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.2
+      },
+      {
+        "rank": 52,
         "name": "DUMPELNIK, Maximilian",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1453,7 +1470,7 @@
         "perGame": 1.57
       },
       {
-        "rank": 52,
+        "rank": 53,
         "name": "BESSER, Lukas Vinzenz",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -1463,7 +1480,7 @@
         "perGame": 5
       },
       {
-        "rank": 53,
+        "rank": 54,
         "name": "Hofstätter, Florian",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1471,16 +1488,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 3.33
-      },
-      {
-        "rank": 54,
-        "name": "POSCH, Marcel",
-        "club": "HC Voitsberg",
-        "team": "HC Lipizzanerheimat Voitsberg",
-        "value": 10,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2
       },
       {
         "rank": 55,
@@ -1714,6 +1721,16 @@
       },
       {
         "rank": 78,
+        "name": "RAHM, Julian",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 5,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 79,
         "name": "Bauer, Maximilian",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1723,7 +1740,7 @@
         "perGame": 0.83
       },
       {
-        "rank": 79,
+        "rank": 80,
         "name": "KONRAD, Peter",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1733,7 +1750,7 @@
         "perGame": 0.83
       },
       {
-        "rank": 80,
+        "rank": 81,
         "name": "DÖRFLER, Tim",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1743,7 +1760,17 @@
         "perGame": 2
       },
       {
-        "rank": 81,
+        "rank": 82,
+        "name": "SCHMATZ, Konstantin",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 83,
         "name": "HINTERMANN, Lukas",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1753,7 +1780,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 82,
+        "rank": 84,
         "name": "JANDL, Simon",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -1763,7 +1790,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 83,
+        "rank": 85,
         "name": "LUTSCHOUNIGG, Karl-Kosta",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1773,7 +1800,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 84,
+        "rank": 86,
         "name": "Rodermann, Ezequiel Federico",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1783,7 +1810,17 @@
         "perGame": 0.8
       },
       {
-        "rank": 85,
+        "rank": 87,
+        "name": "AGIC, Ermin",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 88,
         "name": "RAINER, Jakob",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1793,17 +1830,27 @@
         "perGame": 1.5
       },
       {
-        "rank": 86,
-        "name": "RAHM, Julian",
+        "rank": 89,
+        "name": "HUBER, Tobias",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 90,
+        "name": "Schober, Lukas",
         "club": "BT Füchse",
         "team": "BT Füchse",
         "value": 3,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.75
+        "perGame": 0.6
       },
       {
-        "rank": 87,
+        "rank": 91,
         "name": "Dornhofer, Fabian",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1813,17 +1860,17 @@
         "perGame": 1
       },
       {
-        "rank": 88,
-        "name": "HUBER, Tobias",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
+        "rank": 92,
+        "name": "INFANG, Christoph",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 2,
         "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 89,
+        "rank": 93,
         "name": "KÖNIG, Raphael",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -1833,17 +1880,17 @@
         "perGame": 1
       },
       {
-        "rank": 90,
-        "name": "SCHMATZ, Konstantin",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
+        "rank": 94,
+        "name": "SENITZA, Valentin",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
         "value": 2,
         "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 91,
+        "rank": 95,
         "name": "STURM, Armin",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1853,7 +1900,7 @@
         "perGame": 1
       },
       {
-        "rank": 92,
+        "rank": 96,
         "name": "Kalcher, David",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -1863,7 +1910,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 93,
+        "rank": 97,
         "name": "HALILBASIC, Benjamin",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1873,7 +1920,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 94,
+        "rank": 98,
         "name": "BERTOVIC, Nikolaus",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1883,7 +1930,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 95,
+        "rank": 99,
         "name": "GRATZEI, Raphael",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1893,7 +1940,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 96,
+        "rank": 100,
         "name": "ABDULLAHU, Mergim",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1901,51 +1948,21 @@
         "games": 1,
         "attempts": null,
         "perGame": 1
-      },
-      {
-        "rank": 97,
-        "name": "INFANG, Christoph",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 98,
-        "name": "Trost, Arthur",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 99,
-        "name": "EDEGGER, Elias Raphael",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 100,
-        "name": "MAX, Sebastian",
-        "club": "HC Voitsberg",
-        "team": "HC Lipizzanerheimat Voitsberg",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
       }
     ],
     "7m": [
       {
         "rank": 1,
+        "name": "KROBATH, Leander",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 20,
+        "games": null,
+        "attempts": 21,
+        "perGame": 2.5
+      },
+      {
+        "rank": 2,
         "name": "SPANNBERGER, Georg",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1953,16 +1970,6 @@
         "games": null,
         "attempts": 24,
         "perGame": 2.71
-      },
-      {
-        "rank": 2,
-        "name": "KROBATH, Leander",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 18,
-        "games": null,
-        "attempts": 19,
-        "perGame": 2.57
       },
       {
         "rank": 3,
@@ -2042,7 +2049,7 @@
         "value": 5,
         "games": null,
         "attempts": 7,
-        "perGame": 0.83
+        "perGame": 0.71
       },
       {
         "rank": 11,
@@ -2062,7 +2069,7 @@
         "value": 4,
         "games": null,
         "attempts": 5,
-        "perGame": 0.57
+        "perGame": 0.5
       },
       {
         "rank": 13,
@@ -2136,6 +2143,16 @@
       },
       {
         "rank": 20,
+        "name": "SENITZA, Valentin",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 1
+      },
+      {
+        "rank": 21,
         "name": "Kerber, Laurenz",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2145,7 +2162,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "ROSENBERGER, Jakob",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2155,7 +2172,17 @@
         "perGame": 0.4
       },
       {
-        "rank": 22,
+        "rank": 23,
+        "name": "Schober, Lukas",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.4
+      },
+      {
+        "rank": 24,
         "name": "WULZ, Thomas Paul",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2165,7 +2192,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "KOWATSCH, Harald",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2175,7 +2202,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 24,
+        "rank": 26,
         "name": "Dornhofer, Fabian",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2185,7 +2212,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "DOLINAR, David",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2195,7 +2222,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 26,
+        "rank": 28,
         "name": "HINTERMANN, Lukas",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2205,7 +2232,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 27,
+        "rank": 29,
         "name": "SUPPAN, Adelmo",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2215,7 +2242,17 @@
         "perGame": 0.2
       },
       {
-        "rank": 28,
+        "rank": 30,
+        "name": "TSCHINDER, Mathias",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 31,
         "name": "DUMPELNIK, Maximilian",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2225,7 +2262,7 @@
         "perGame": 0.14
       },
       {
-        "rank": 29,
+        "rank": 32,
         "name": "DÖRFLER, Tim",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2235,7 +2272,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 30,
+        "rank": 33,
         "name": "BRÜGEL, Marco",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2245,7 +2282,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 31,
+        "rank": 34,
         "name": "Tremmel, Thomas",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2255,7 +2292,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 32,
+        "rank": 35,
         "name": "Müllegger, Maximilian",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2265,17 +2302,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 33,
+        "rank": 36,
         "name": "Rath, Mathias",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.2
+        "perGame": 0.17
       },
       {
-        "rank": 34,
+        "rank": 37,
         "name": "STRUGGL, Daniel",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2285,7 +2322,7 @@
         "perGame": 0.17
       },
       {
-        "rank": 35,
+        "rank": 38,
         "name": "FALL, Moritz",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2298,16 +2335,6 @@
     "zeitstrafen": [
       {
         "rank": 1,
-        "name": "SCHMATZ, Konstantin",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 2,
         "name": "PALMSTINGL, Patrick Elias",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2317,7 +2344,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 3,
+        "rank": 2,
         "name": "Kazmaier, Lennart",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2327,10 +2354,20 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "DOLINAR, David",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "SCHMATZ, Konstantin",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 3,
         "games": 3,
         "attempts": null,
@@ -2428,6 +2465,16 @@
       },
       {
         "rank": 14,
+        "name": "HUBER, Tobias",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 15,
         "name": "MÜRZL, Jonas",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2437,7 +2484,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "KÖPPEL, Tobias",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2447,7 +2494,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "Rodermann, Ezequiel Federico",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2457,7 +2504,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "ROSENBERGER, Jakob",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2467,7 +2514,27 @@
         "perGame": 0.6
       },
       {
-        "rank": 18,
+        "rank": 19,
+        "name": "TSCHINDER, Mathias",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 20,
+        "name": "GONZALEZ-MARTINEZ, Adonis",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 4,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 21,
         "name": "FRIEDRICH, Maximilian",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2477,7 +2544,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 19,
+        "rank": 22,
         "name": "KOWATSCH, Harald",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2487,7 +2554,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "Pessl, Alexander",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2497,17 +2564,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 21,
-        "name": "PIROLT, Patrick",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 3,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 22,
+        "rank": 24,
         "name": "Cassar, Jérémie",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -2517,7 +2574,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "HALILBASIC, Benjamin",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2527,7 +2584,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 24,
+        "rank": 26,
         "name": "MÜRZL, Jakob",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2537,7 +2594,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "SCHWARZ-GSAXNER, Andreas",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2547,17 +2604,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 26,
-        "name": "TSCHINDER, Mathias",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 27,
+        "rank": 28,
         "name": "EDEGGER, Elias Raphael",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2567,20 +2614,10 @@
         "perGame": 0.5
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "FLEISCHHACKER, Gregor",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 29,
-        "name": "HUBER, Tobias",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -2598,16 +2635,6 @@
       },
       {
         "rank": 31,
-        "name": "GONZALEZ-MARTINEZ, Adonis",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 3,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.42857
-      },
-      {
-        "rank": 32,
         "name": "Monschein, Patrick",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2617,17 +2644,17 @@
         "perGame": 0.42857
       },
       {
-        "rank": 33,
-        "name": "SENITZA, Benedikt",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
+        "rank": 32,
+        "name": "PIROLT, Patrick",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 3,
         "games": 7,
         "attempts": null,
         "perGame": 0.42857
       },
       {
-        "rank": 34,
+        "rank": 33,
         "name": "SPANNBERGER, Georg",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2637,7 +2664,7 @@
         "perGame": 0.42857
       },
       {
-        "rank": 35,
+        "rank": 34,
         "name": "VINSALEK, Rudolf",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2647,7 +2674,7 @@
         "perGame": 0.42857
       },
       {
-        "rank": 36,
+        "rank": 35,
         "name": "AUGUSTIN, Maximilian",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2657,7 +2684,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 37,
+        "rank": 36,
         "name": "LUTSCHOUNIGG, Karl-Kosta",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2667,7 +2694,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 38,
+        "rank": 37,
         "name": "POSCH, Marcel",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2677,7 +2704,27 @@
         "perGame": 0.4
       },
       {
+        "rank": 38,
+        "name": "REICHER, Martin Andreas",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 3,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.375
+      },
+      {
         "rank": 39,
+        "name": "SENITZA, Benedikt",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 3,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.375
+      },
+      {
+        "rank": 40,
         "name": "COSIC, Antonio",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2687,7 +2734,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 40,
+        "rank": 41,
         "name": "KLUG, Raphael",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2697,7 +2744,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 41,
+        "rank": 42,
         "name": "KOSTA, Rocco",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2707,7 +2754,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 42,
+        "rank": 43,
         "name": "Hofstätter, Florian",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2717,7 +2764,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 43,
+        "rank": 44,
         "name": "JORDAN, Konstantin Peter",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -2727,7 +2774,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "Kalcher, David",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2737,7 +2784,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 45,
+        "rank": 46,
         "name": "TASCHNER, Stefan",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2747,7 +2794,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 46,
+        "rank": 47,
         "name": "ZIPPUSCH, Roman Mario",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2757,7 +2804,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 47,
+        "rank": 48,
         "name": "DUMPELNIK, Maximilian",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2767,7 +2814,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 48,
+        "rank": 49,
         "name": "FALL, Moritz",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2777,7 +2824,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 49,
+        "rank": 50,
         "name": "KRIEHUBER, Martin Florian Wolfgang",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2787,17 +2834,17 @@
         "perGame": 0.28571
       },
       {
-        "rank": 50,
+        "rank": 51,
         "name": "KROBATH, Leander",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 2,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 0.28571
+        "perGame": 0.25
       },
       {
-        "rank": 51,
+        "rank": 52,
         "name": "Herbst, Benedikt",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2807,7 +2854,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 52,
+        "rank": 53,
         "name": "MATHIERE, Nino",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2817,7 +2864,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 53,
+        "rank": 54,
         "name": "Müllegger, Maximilian",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2827,7 +2874,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 54,
+        "rank": 55,
         "name": "SALBRECHTER, Stefan Bernhard",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2837,7 +2884,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 55,
+        "rank": 56,
         "name": "Scherf, Andre",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -2847,7 +2894,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 56,
+        "rank": 57,
         "name": "Steinmann, Tobias",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2857,7 +2904,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 57,
+        "rank": 58,
         "name": "DEUTSCH, Patrick",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2867,7 +2914,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 58,
+        "rank": 59,
         "name": "HINTERMANN, Lukas",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2877,7 +2924,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 59,
+        "rank": 60,
         "name": "ILLMAYER, Thomas",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -2887,20 +2934,10 @@
         "perGame": 0.2
       },
       {
-        "rank": 60,
+        "rank": 61,
         "name": "JOST, Mathias",
         "club": "BT Füchse",
         "team": "BT Füchse",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 61,
-        "name": "Rath, Mathias",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -2958,6 +2995,16 @@
       },
       {
         "rank": 67,
+        "name": "Rath, Mathias",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 68,
         "name": "STRUGGL, Daniel",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2967,8 +3014,8 @@
         "perGame": 0.16667
       },
       {
-        "rank": 68,
-        "name": "REICHER, Martin Andreas",
+        "rank": 69,
+        "name": "Nasel, Julian",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 1,
@@ -2977,7 +3024,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 69,
+        "rank": 70,
         "name": "SCHWEIGHOFER, Theodor",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2987,7 +3034,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 70,
+        "rank": 71,
         "name": "SIUTZ, Aaron",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2997,7 +3044,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 71,
+        "rank": 72,
         "name": "WOLKINGER, Paul",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -3010,6 +3057,16 @@
     "gelb": [
       {
         "rank": 1,
+        "name": "SCHMATZ, Konstantin",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 2,
         "name": "Kazmaier, Lennart",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -3019,7 +3076,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "PALMSTINGL, Patrick Elias",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -3029,7 +3086,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "SCHILLE, Leonardo",
         "club": "HC Voitsberg",
         "team": "HC Lipizzanerheimat Voitsberg",
@@ -3039,7 +3096,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "SCHWARZ-GSAXNER, Andreas",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -3049,7 +3106,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "ILLMAYER, Thomas",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -3059,7 +3116,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "JOST, Mathias",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -3069,7 +3126,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "LUTSCHOUNIGG, Karl-Kosta",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -3079,7 +3136,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "STRUGGL, Lukas",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -3089,7 +3146,17 @@
         "perGame": 0.2
       },
       {
-        "rank": 9,
+        "rank": 10,
+        "name": "TSCHINDER, Mathias",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 11,
         "name": "JENSEN, Finn-Lauritz",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -3099,7 +3166,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "KLUG, Raphael",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -3109,7 +3176,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "LEIJENHORST, Nando",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -3119,7 +3186,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "DUMPELNIK, Maximilian",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -3129,37 +3196,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 13,
-        "name": "GONZALEZ-MARTINEZ, Adonis",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14286
-      },
-      {
-        "rank": 14,
-        "name": "KROBATH, Leander",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14286
-      },
-      {
         "rank": 15,
-        "name": "SENITZA, Benedikt",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14286
-      },
-      {
-        "rank": 16,
         "name": "SIUTZ, Aaron",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -3169,7 +3206,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "SPANNBERGER, Georg",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -3177,6 +3214,36 @@
         "games": 7,
         "attempts": null,
         "perGame": 0.14286
+      },
+      {
+        "rank": 17,
+        "name": "GONZALEZ-MARTINEZ, Adonis",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
+      },
+      {
+        "rank": 18,
+        "name": "KROBATH, Leander",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
+      },
+      {
+        "rank": 19,
+        "name": "SENITZA, Benedikt",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
       }
     ],
     "rot": [
@@ -3186,9 +3253,9 @@
         "club": "BT Füchse",
         "team": "BT Füchse",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
         "rank": 2,
@@ -3236,25 +3303,25 @@
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 1,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.16667
+        "perGame": 0.14286
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 24,
+      "games": 25,
       "scheduled": 42,
-      "goals": 1484,
-      "sevenMAttempts": 211,
-      "sevenMGoals": 159,
-      "twoMin": 138,
-      "yellow": 17,
+      "goals": 1544,
+      "sevenMAttempts": 219,
+      "sevenMGoals": 166,
+      "twoMin": 144,
+      "yellow": 19,
       "red": 6,
       "spectators": null,
-      "homeWins": 12,
+      "homeWins": 13,
       "awayWins": 10,
       "draws": 2
     },
@@ -3276,13 +3343,13 @@
       },
       {
         "name": "BT Füchse",
-        "games": 6,
+        "games": 7,
         "scheduled": 12,
-        "goals": 178,
-        "sevenMAttempts": 21,
-        "sevenMGoals": 11,
+        "goals": 200,
+        "sevenMAttempts": 24,
+        "sevenMGoals": 13,
         "twoMin": 17,
-        "yellow": 2,
+        "yellow": 3,
         "red": 2,
         "spectators": null,
         "homeWins": 1,
@@ -3291,16 +3358,16 @@
       },
       {
         "name": "HB Feldkirchen",
-        "games": 7,
+        "games": 8,
         "scheduled": 12,
-        "goals": 213,
-        "sevenMAttempts": 31,
-        "sevenMGoals": 26,
-        "twoMin": 20,
-        "yellow": 3,
+        "goals": 250,
+        "sevenMAttempts": 36,
+        "sevenMGoals": 31,
+        "twoMin": 26,
+        "yellow": 4,
         "red": 1,
         "spectators": null,
-        "homeWins": 2,
+        "homeWins": 3,
         "awayWins": 3,
         "draws": 0
       },
@@ -3308,7 +3375,7 @@
         "name": "HC Lipizzanerheimat Voitsberg",
         "games": 7,
         "scheduled": 12,
-        "goals": 222,
+        "goals": 223,
         "sevenMAttempts": 41,
         "sevenMGoals": 31,
         "twoMin": 22,

@@ -13,6 +13,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93052&championship=%C3%96MS+2027&group=218542",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93053&championship=%C3%96MS+2027&group=218542",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93055&championship=%C3%96MS+2027&group=218542",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93058&championship=%C3%96MS+2027&group=218542",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96MS+2027&group=218542",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=%C3%96MS+2027&group=218542",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=%C3%96MS+2027&group=218542",
@@ -20,31 +21,31 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218542",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218542"
     ],
-    "importedAt": "2026-12-11T18:15:12.319Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "SG HC LINZ AG / Neue Heimat 2",
-      "played": 3,
-      "won": 3,
+      "played": 4,
+      "won": 4,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 116,
-      "goalsAgainst": 87,
-      "goalDiff": 29,
-      "points": 6
+      "goalsFor": 142,
+      "goalsAgainst": 107,
+      "goalDiff": 35,
+      "points": 8
     },
     {
       "rank": 2,
       "team": "Sportunion DIE FALKEN St. Pölten",
-      "played": 4,
+      "played": 5,
       "won": 3,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 146,
-      "goalsAgainst": 139,
-      "goalDiff": 7,
+      "lost": 2,
+      "goalsFor": 166,
+      "goalsAgainst": 165,
+      "goalDiff": 1,
       "points": 6
     },
     {
@@ -314,11 +315,17 @@
       "venueId": "18473",
       "home": "Sportunion DIE FALKEN St. Pölten",
       "away": "SG HC LINZ AG / Neue Heimat 2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 20,
+        "away": 26
+      },
+      "halftime": {
+        "home": 13,
+        "away": 15
+      },
+      "reportId": "93058",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -504,9 +511,9 @@
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 30,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 7.5
+        "perGame": 6
       },
       {
         "rank": 5,
@@ -520,6 +527,16 @@
       },
       {
         "rank": 6,
+        "name": "STACHELBERGER, TIM",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 28,
+        "games": 4,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 7,
         "name": "EHRENBRANDTNER, Henok",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -529,7 +546,7 @@
         "perGame": 5.6
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Gielg, Thomas",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -539,7 +556,7 @@
         "perGame": 6.25
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "EL GUEYED, Amir",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -549,7 +566,7 @@
         "perGame": 12
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "VONDRAK, Collin",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -559,7 +576,17 @@
         "perGame": 6
       },
       {
-        "rank": 10,
+        "rank": 11,
+        "name": "WEISER, Konrad",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 24,
+        "games": 5,
+        "attempts": null,
+        "perGame": 4.8
+      },
+      {
+        "rank": 12,
         "name": "Kadic, Armin",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -569,7 +596,7 @@
         "perGame": 5.75
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "JOZIC, Luka",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -579,34 +606,14 @@
         "perGame": 7.33
       },
       {
-        "rank": 12,
-        "name": "STACHELBERGER, TIM",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 21,
-        "games": 3,
-        "attempts": null,
-        "perGame": 7
-      },
-      {
-        "rank": 13,
-        "name": "WEISER, Konrad",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 21,
-        "games": 4,
-        "attempts": null,
-        "perGame": 5.25
-      },
-      {
         "rank": 14,
         "name": "ZÖCHLING, Timo",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 21,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 5.25
+        "perGame": 4.2
       },
       {
         "rank": 15,
@@ -640,6 +647,26 @@
       },
       {
         "rank": 18,
+        "name": "MEHR, Simeon Christoph Richard",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 16,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 19,
+        "name": "WAGESREITER, Leon",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 16,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.2
+      },
+      {
+        "rank": 20,
         "name": "STANIC, Petar",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -649,7 +676,7 @@
         "perGame": 7.5
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "Geuder-Mayrhofer, Bastian",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -659,7 +686,7 @@
         "perGame": 3.75
       },
       {
-        "rank": 20,
+        "rank": 22,
         "name": "Simbiane, Dominik",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -669,7 +696,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "Radunsky-Gkougkoulias, Phileas",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -679,7 +706,7 @@
         "perGame": 3.25
       },
       {
-        "rank": 22,
+        "rank": 24,
         "name": "ARTUNJAK, David",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -689,17 +716,17 @@
         "perGame": 4
       },
       {
-        "rank": 23,
-        "name": "WAGESREITER, Leon",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "rank": 25,
+        "name": "Kneidinger, Linus",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 12,
         "games": 4,
         "attempts": null,
         "perGame": 3
       },
       {
-        "rank": 24,
+        "rank": 26,
         "name": "AHM, Lorenz",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -709,37 +736,57 @@
         "perGame": 3.67
       },
       {
-        "rank": 25,
-        "name": "Kneidinger, Linus",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 11,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3.67
-      },
-      {
-        "rank": 26,
-        "name": "MEHR, Simeon Christoph Richard",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 10,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3.33
-      },
-      {
         "rank": 27,
-        "name": "REUß, Nikolaus",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 9,
-        "games": 3,
+        "name": "GWIS, Alexander",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 11,
+        "games": 5,
         "attempts": null,
-        "perGame": 3
+        "perGame": 2.2
       },
       {
         "rank": 28,
+        "name": "PRAHER, Fabian",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 10,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 29,
+        "name": "REUß, Nikolaus",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 10,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 30,
+        "name": "RODRIGUEZ GERMAN, Dave",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 10,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 31,
+        "name": "PRIMAVESI, Max",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 9,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 32,
         "name": "Hielle, Matthias",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -749,8 +796,8 @@
         "perGame": 2.67
       },
       {
-        "rank": 29,
-        "name": "PRIMAVESI, Max",
+        "rank": 33,
+        "name": "MAZAK, Moritz",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 8,
@@ -759,7 +806,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 30,
+        "rank": 34,
         "name": "Fasoli, Matteo",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -769,7 +816,7 @@
         "perGame": 2
       },
       {
-        "rank": 31,
+        "rank": 35,
         "name": "HÖLZL, Simon",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -779,27 +826,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 32,
-        "name": "PRAHER, Fabian",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
-      },
-      {
-        "rank": 33,
-        "name": "RODRIGUEZ GERMAN, Dave",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
-      },
-      {
-        "rank": 34,
+        "rank": 36,
         "name": "BERGER, Jakob",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -809,17 +836,17 @@
         "perGame": 1.75
       },
       {
-        "rank": 35,
-        "name": "GWIS, Alexander",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "rank": 37,
+        "name": "HAGEMANN, Linus Alexander",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 7,
         "games": 4,
         "attempts": null,
         "perGame": 1.75
       },
       {
-        "rank": 36,
+        "rank": 38,
         "name": "KRAGGER, Stefan",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -829,7 +856,17 @@
         "perGame": 1.75
       },
       {
-        "rank": 37,
+        "rank": 39,
+        "name": "Hinterreiter, Fabian",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 40,
         "name": "HINTERSTEINER, Clemens",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -839,27 +876,7 @@
         "perGame": 3
       },
       {
-        "rank": 38,
-        "name": "MAZAK, Moritz",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 6,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 39,
-        "name": "BEYER, Philipp",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 6,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 40,
+        "rank": 41,
         "name": "HERGHELEGIU, Leon",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -869,17 +886,27 @@
         "perGame": 2
       },
       {
-        "rank": 41,
+        "rank": 42,
+        "name": "BEYER, Philipp",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 6,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 43,
         "name": "Kernecker, Matheo",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 6,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.5
       },
       {
-        "rank": 42,
+        "rank": 44,
         "name": "Lang, Phileas",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -889,18 +916,8 @@
         "perGame": 1.5
       },
       {
-        "rank": 43,
+        "rank": 45,
         "name": "STASTNY, Noah",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 44,
-        "name": "GRIEßLER, Vincenz Julius",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 5,
@@ -909,7 +926,17 @@
         "perGame": 1.25
       },
       {
-        "rank": 45,
+        "rank": 46,
+        "name": "GRIEßLER, Vincenz Julius",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 5,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 47,
         "name": "Stampfer, Maximilian",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -919,17 +946,7 @@
         "perGame": 2
       },
       {
-        "rank": 46,
-        "name": "HAGEMANN, Linus Alexander",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 47,
+        "rank": 48,
         "name": "KALTENBÖCK, Lennox",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -939,7 +956,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 48,
+        "rank": 49,
+        "name": "LASDOCE, Niko Elyjah",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 50,
         "name": "Grunert, Teo",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -949,7 +976,17 @@
         "perGame": 1
       },
       {
-        "rank": 49,
+        "rank": 51,
+        "name": "JELENIK-THEBERY, Istvan",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 52,
         "name": "WASSIBAUER, Florian",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -959,17 +996,7 @@
         "perGame": 1
       },
       {
-        "rank": 50,
-        "name": "Hinterreiter, Fabian",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 51,
+        "rank": 53,
         "name": "ANGERSCHMID, Luis",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -979,7 +1006,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 52,
+        "rank": 54,
         "name": "BOSNJAK, Mario",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -989,7 +1016,7 @@
         "perGame": 1
       },
       {
-        "rank": 53,
+        "rank": 55,
         "name": "HUSAJ, Arion",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -999,18 +1026,8 @@
         "perGame": 1
       },
       {
-        "rank": 54,
-        "name": "JELENIK-THEBERY, Istvan",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 55,
-        "name": "PRANDL, Lukas",
+        "rank": 56,
+        "name": "METZGER, Matthias",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 3,
@@ -1019,7 +1036,7 @@
         "perGame": 1
       },
       {
-        "rank": 56,
+        "rank": 57,
         "name": "ULLREICH, Benito",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1029,7 +1046,7 @@
         "perGame": 1
       },
       {
-        "rank": 57,
+        "rank": 58,
         "name": "Ostertag, Adrian",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1039,24 +1056,14 @@
         "perGame": 0.75
       },
       {
-        "rank": 58,
-        "name": "LASDOCE, Niko Elyjah",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
         "rank": 59,
-        "name": "METZGER, Matthias",
+        "name": "PRANDL, Lukas",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 2,
-        "games": 2,
+        "value": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
         "rank": 60,
@@ -1130,6 +1137,16 @@
       },
       {
         "rank": 67,
+        "name": "BARDI, Peter",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 68,
         "name": "Milosavljevic, Lazar",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1158,17 +1175,17 @@
         "value": 10,
         "games": null,
         "attempts": 10,
-        "perGame": 3.33
+        "perGame": 2.5
       },
       {
         "rank": 3,
         "name": "MEHR, Simeon Christoph Richard",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 4,
+        "value": 5,
         "games": null,
-        "attempts": 5,
-        "perGame": 1.33
+        "attempts": 7,
+        "perGame": 1.25
       },
       {
         "rank": 4,
@@ -1187,21 +1204,11 @@
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 3,
         "games": null,
-        "attempts": 3,
-        "perGame": 0.75
+        "attempts": 4,
+        "perGame": 0.6
       },
       {
         "rank": 6,
-        "name": "RODRIGUEZ GERMAN, Dave",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.67
-      },
-      {
-        "rank": 7,
         "name": "WITZ, Felix",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -1211,6 +1218,16 @@
         "perGame": 0.67
       },
       {
+        "rank": 7,
+        "name": "RODRIGUEZ GERMAN, Dave",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
+      },
+      {
         "rank": 8,
         "name": "WAGESREITER, Leon",
         "club": "Sportunion DIE FALKEN St. Pölten",
@@ -1218,7 +1235,7 @@
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.5
+        "perGame": 0.4
       },
       {
         "rank": 9,
@@ -1228,7 +1245,7 @@
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.5
+        "perGame": 0.4
       },
       {
         "rank": 10,
@@ -1292,7 +1309,7 @@
       },
       {
         "rank": 16,
-        "name": "Kernecker, Matheo",
+        "name": "LASDOCE, Niko Elyjah",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 1,
@@ -1302,26 +1319,36 @@
       },
       {
         "rank": 17,
+        "name": "Kernecker, Matheo",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.25
+      },
+      {
+        "rank": 18,
         "name": "PRANDL, Lukas",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "REUß, Nikolaus",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "SULC, Filip",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
@@ -1331,7 +1358,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "LUMPLECKER, Xaver",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -1339,6 +1366,16 @@
         "games": null,
         "attempts": 2,
         "perGame": 0.25
+      },
+      {
+        "rank": 22,
+        "name": "Hinterreiter, Fabian",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.5
       }
     ],
     "zeitstrafen": [
@@ -1404,11 +1441,11 @@
       },
       {
         "rank": 7,
-        "name": "MAZAK, Moritz",
+        "name": "GACIC, Mustafa",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 2,
-        "games": 2,
+        "value": 1,
+        "games": 1,
         "attempts": null,
         "perGame": 1
       },
@@ -1424,9 +1461,9 @@
       },
       {
         "rank": 9,
-        "name": "WAGESREITER, Leon",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "name": "RODRIGUEZ GERMAN, Dave",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 3,
         "games": 4,
         "attempts": null,
@@ -1444,7 +1481,7 @@
       },
       {
         "rank": 11,
-        "name": "RODRIGUEZ GERMAN, Dave",
+        "name": "MAZAK, Moritz",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 2,
@@ -1454,6 +1491,16 @@
       },
       {
         "rank": 12,
+        "name": "METZGER, Matthias",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 13,
         "name": "SULC, Filip",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
@@ -1463,7 +1510,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "EHRENBRANDTNER, Henok",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1473,7 +1520,27 @@
         "perGame": 0.6
       },
       {
-        "rank": 14,
+        "rank": 15,
+        "name": "WAGESREITER, Leon",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 16,
+        "name": "ZÖCHLING, Timo",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 17,
         "name": "KRAGGER, Stefan",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1483,7 +1550,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 15,
+        "rank": 18,
         "name": "LUMPLECKER, Xaver",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -1493,17 +1560,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 16,
-        "name": "ZÖCHLING, Timo",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 17,
+        "rank": 19,
         "name": "HINTERSTEINER, Clemens",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1513,7 +1570,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "STANIC, Petar",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1523,7 +1580,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "DOLENC, Oskar",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1533,7 +1590,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 20,
+        "rank": 22,
         "name": "Fister, Ben",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1543,17 +1600,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 21,
-        "name": "HAGEMANN, Linus Alexander",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 22,
+        "rank": 23,
         "name": "JOZIC, Luka",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -1563,7 +1610,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "KALTENBÖCK, Lennox",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -1573,37 +1620,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 24,
-        "name": "MEHR, Simeon Christoph Richard",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
         "rank": 25,
-        "name": "PRAHER, Fabian",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 26,
-        "name": "REUß, Nikolaus",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 27,
         "name": "WITZ, Felix",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -1613,7 +1630,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 28,
+        "rank": 26,
         "name": "Fasoli, Matteo",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1623,7 +1640,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 29,
+        "rank": 27,
         "name": "Gielg, Thomas",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1633,17 +1650,27 @@
         "perGame": 0.25
       },
       {
-        "rank": 30,
-        "name": "GWIS, Alexander",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "rank": 28,
+        "name": "HAGEMANN, Linus Alexander",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 1,
         "games": 4,
         "attempts": null,
         "perGame": 0.25
       },
       {
-        "rank": 31,
+        "rank": 29,
+        "name": "MEHR, Simeon Christoph Richard",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 30,
         "name": "Ostertag, Adrian",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1653,7 +1680,47 @@
         "perGame": 0.25
       },
       {
+        "rank": 31,
+        "name": "PRAHER, Fabian",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
         "rank": 32,
+        "name": "PRANDL, Lukas",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 33,
+        "name": "PRIMAVESI, Max",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 34,
+        "name": "REUß, Nikolaus",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 35,
         "name": "Simbiane, Dominik",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1663,7 +1730,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 33,
+        "rank": 36,
+        "name": "STACHELBERGER, TIM",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 37,
         "name": "VONDRAK, Collin",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus - Atzgersdorf",
@@ -1671,6 +1748,16 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 38,
+        "name": "GWIS, Alexander",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ],
     "gelb": [
@@ -1680,22 +1767,12 @@
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 2",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 2,
-        "name": "BEYER, Philipp",
-        "club": "HC LINZ AG",
-        "team": "SG HC LINZ AG / Neue Heimat 2",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 3,
         "name": "Fister, Ben",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1703,6 +1780,16 @@
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
+      },
+      {
+        "rank": 3,
+        "name": "BEYER, Philipp",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG / Neue Heimat 2",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       },
       {
         "rank": 4,
@@ -1771,17 +1858,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 10,
+      "games": 11,
       "scheduled": 20,
-      "goals": 756,
-      "sevenMAttempts": 74,
-      "sevenMGoals": 62,
-      "twoMin": 64,
+      "goals": 802,
+      "sevenMAttempts": 80,
+      "sevenMGoals": 65,
+      "twoMin": 72,
       "yellow": 12,
       "red": 2,
       "spectators": null,
       "homeWins": 7,
-      "awayWins": 3,
+      "awayWins": 4,
       "draws": 0
     },
     "teams": [
@@ -1802,17 +1889,17 @@
       },
       {
         "name": "SG HC LINZ AG / Neue Heimat 2",
-        "games": 3,
+        "games": 4,
         "scheduled": 8,
-        "goals": 116,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 9,
-        "twoMin": 10,
+        "goals": 142,
+        "sevenMAttempts": 17,
+        "sevenMGoals": 12,
+        "twoMin": 13,
         "yellow": 2,
         "red": 1,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 2,
+        "awayWins": 3,
         "draws": 0
       },
       {
@@ -1832,12 +1919,12 @@
       },
       {
         "name": "Sportunion DIE FALKEN St. Pölten",
-        "games": 4,
+        "games": 5,
         "scheduled": 8,
-        "goals": 146,
-        "sevenMAttempts": 20,
+        "goals": 166,
+        "sevenMAttempts": 21,
         "sevenMGoals": 20,
-        "twoMin": 7,
+        "twoMin": 12,
         "yellow": 2,
         "red": 0,
         "spectators": null,

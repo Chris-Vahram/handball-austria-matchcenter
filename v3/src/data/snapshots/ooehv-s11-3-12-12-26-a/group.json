@@ -2,57 +2,69 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=O%C3%96HV+26%2F27&group=218725",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=O%C3%96HV+26%2F27&group=218725"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96827&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96828&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96829&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96830&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96831&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96832&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=O%C3%96HV+26%2F27&group=218725",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=O%C3%96HV+26%2F27&group=218725"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
       "rank": 1,
-      "team": "ASKÖ HC Urfahr",
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
+      "team": "HSC Wels",
+      "played": 3,
+      "won": 2,
+      "drawn": 1,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 48,
+      "goalsAgainst": 30,
+      "goalDiff": 18,
+      "points": 5
     },
     {
       "rank": 2,
-      "team": "SG HC LINZ AG/Neue Heimat",
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
+      "team": "ASKÖ HC Urfahr",
+      "played": 3,
+      "won": 2,
+      "drawn": 1,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 40,
+      "goalsAgainst": 25,
+      "goalDiff": 15,
+      "points": 5
     },
     {
       "rank": 3,
-      "team": "Sportunion EDELWEISS Linz",
-      "played": 0,
-      "won": 0,
+      "team": "SG HC LINZ AG/Neue Heimat",
+      "played": 3,
+      "won": 1,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "lost": 2,
+      "goalsFor": 33,
+      "goalsAgainst": 45,
+      "goalDiff": -12,
+      "points": 2
     },
     {
       "rank": 4,
-      "team": "HSC Wels",
-      "played": 0,
+      "team": "Sportunion EDELWEISS Linz",
+      "played": 3,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 3,
+      "goalsFor": 23,
+      "goalsAgainst": 44,
+      "goalDiff": -21,
       "points": 0
     }
   ],
@@ -66,11 +78,17 @@
       "venueId": "18369",
       "home": "ASKÖ HC Urfahr",
       "away": "SG HC LINZ AG/Neue Heimat",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 11,
+        "away": 8
+      },
+      "halftime": {
+        "home": 6,
+        "away": 4
+      },
+      "reportId": "96827",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -82,11 +100,17 @@
       "venueId": "18369",
       "home": "Sportunion EDELWEISS Linz",
       "away": "HSC Wels",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 8,
+        "away": 12
+      },
+      "halftime": {
+        "home": 4,
+        "away": 4
+      },
+      "reportId": "96828",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -98,11 +122,17 @@
       "venueId": "18369",
       "home": "SG HC LINZ AG/Neue Heimat",
       "away": "Sportunion EDELWEISS Linz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 15,
+        "away": 10
+      },
+      "halftime": {
+        "home": 8,
+        "away": 4
+      },
+      "reportId": "96832",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -114,11 +144,17 @@
       "venueId": "18369",
       "home": "HSC Wels",
       "away": "ASKÖ HC Urfahr",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 12,
+        "away": 12
+      },
+      "halftime": {
+        "home": 5,
+        "away": 5
+      },
+      "reportId": "96829",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -130,11 +166,17 @@
       "venueId": "18369",
       "home": "ASKÖ HC Urfahr",
       "away": "Sportunion EDELWEISS Linz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 17,
+        "away": 5
+      },
+      "halftime": {
+        "home": 11,
+        "away": 2
+      },
+      "reportId": "96831",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -146,14 +188,458 @@
       "venueId": "18369",
       "home": "SG HC LINZ AG/Neue Heimat",
       "away": "HSC Wels",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 10,
+        "away": 24
+      },
+      "halftime": {
+        "home": 8,
+        "away": 12
+      },
+      "reportId": "96830",
+      "reportApproved": false,
       "note": null
     }
   ],
-  "stats": {},
-  "groupStats": null
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "STARKOW, Oliver",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 17,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5.67
+      },
+      {
+        "rank": 2,
+        "name": "Sučić, Nikša",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 15,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 3,
+        "name": "Gottinger, Paul",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 13,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.33
+      },
+      {
+        "rank": 4,
+        "name": "Gaitan, Paul",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 5,
+        "name": "MAIER, Felix",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 6,
+        "name": "Mayrhofer, Thomas",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 7,
+        "name": "Balogh, Erwin Bendeguz",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 8,
+        "name": "Lasinger, Arthur",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 9,
+        "name": "Mayrhofer, Nicolas",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 10,
+        "name": "GERZIC, Hana",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 11,
+        "name": "Rossgatterer, Moritz",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 12,
+        "name": "Kuthan-Sekibaha, Samuel",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 13,
+        "name": "ROZENFELDS, Teodors",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 14,
+        "name": "Tkachenko, Hermann",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 15,
+        "name": "Haslinger, Arthur",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 16,
+        "name": "JOZIC, Brayen",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 17,
+        "name": "Rossgatterer, Philipp",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 18,
+        "name": "Sell, Luca",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 19,
+        "name": "FISCHER, Manuel",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 20,
+        "name": "NEDIC, Gloria",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 21,
+        "name": "Schöbinger, Johannes Philipp",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 22,
+        "name": "STOJNIC, Srdan",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 23,
+        "name": "Tsikhamirau, Daniil",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "Mayrhofer, Thomas",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.67
+      },
+      {
+        "rank": 2,
+        "name": "STARKOW, Oliver",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.67
+      },
+      {
+        "rank": 3,
+        "name": "MAIER, Felix",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "Mayrhofer, Thomas",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 2,
+        "name": "JOZIC, Brayen",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 3,
+        "name": "Kraml, Eliah",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 4,
+        "name": "ROZENFELDS, Teodors",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 5,
+        "name": "RÖTHGENS, Ethan Nathanael",
+        "club": "HC LINZ AG",
+        "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 6,
+        "name": "STOJNIC, Srdan",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 7,
+        "name": "Sučić, Nikša",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      }
+    ],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "Gaitan, Paul",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 2,
+        "name": "Mayrhofer, Thomas",
+        "club": "Sportunion Wels Handball",
+        "team": "HSC Wels",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      }
+    ],
+    "rot": []
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 6,
+      "scheduled": 6,
+      "goals": 144,
+      "sevenMAttempts": 8,
+      "sevenMGoals": 5,
+      "twoMin": 8,
+      "yellow": 2,
+      "red": 0,
+      "spectators": null,
+      "homeWins": 3,
+      "awayWins": 2,
+      "draws": 1
+    },
+    "teams": [
+      {
+        "name": "ASKÖ HC Urfahr",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 40,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 1,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 2,
+        "awayWins": 0,
+        "draws": 1
+      },
+      {
+        "name": "HSC Wels",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 48,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 2,
+        "twoMin": 4,
+        "yellow": 1,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 2,
+        "draws": 1
+      },
+      {
+        "name": "SG HC LINZ AG/Neue Heimat",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 33,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 2,
+        "twoMin": 2,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "Sportunion EDELWEISS Linz",
+        "games": 3,
+        "scheduled": 3,
+        "goals": 23,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 1,
+        "twoMin": 2,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      }
+    ]
+  }
 }

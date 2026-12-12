@@ -5,6 +5,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=%C3%96MS+2027&group=218531",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92774&championship=%C3%96MS+2027&group=218531",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92775&championship=%C3%96MS+2027&group=218531",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92776&championship=%C3%96MS+2027&group=218531",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92777&championship=%C3%96MS+2027&group=218531",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92779&championship=%C3%96MS+2027&group=218531",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92781&championship=%C3%96MS+2027&group=218531",
@@ -20,7 +21,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218531",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218531"
     ],
-    "importedAt": "2026-12-10T00:56:35.044Z"
+    "importedAt": "2026-12-12T16:56:29.080Z"
   },
   "standings": [
     {
@@ -37,27 +38,27 @@
     },
     {
       "rank": 2,
-      "team": "HC FIVERS WAT Margareten 2",
-      "played": 4,
+      "team": "Sportunion DIE FALKEN St. Pölten",
+      "played": 5,
       "won": 3,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 107,
-      "goalsAgainst": 82,
-      "goalDiff": 25,
+      "lost": 2,
+      "goalsFor": 156,
+      "goalsAgainst": 114,
+      "goalDiff": 42,
       "points": 6
     },
     {
       "rank": 3,
-      "team": "Sportunion DIE FALKEN St. Pölten",
-      "played": 4,
-      "won": 2,
+      "team": "HC FIVERS WAT Margareten 2",
+      "played": 5,
+      "won": 3,
       "drawn": 0,
       "lost": 2,
       "goalsFor": 129,
-      "goalsAgainst": 92,
-      "goalDiff": 37,
-      "points": 4
+      "goalsAgainst": 109,
+      "goalDiff": 20,
+      "points": 6
     },
     {
       "rank": 4,
@@ -314,11 +315,17 @@
       "venueId": "18473",
       "home": "Sportunion DIE FALKEN St. Pölten",
       "away": "HC FIVERS WAT Margareten 2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 27,
+        "away": 22
+      },
+      "halftime": {
+        "home": 14,
+        "away": 9
+      },
+      "reportId": "92776",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -454,6 +461,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "WEISER, Konrad",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 42,
+        "games": 5,
+        "attempts": null,
+        "perGame": 8.4
+      },
+      {
+        "rank": 2,
         "name": "Odobasic, Mario",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -463,34 +480,24 @@
         "perGame": 9.5
       },
       {
-        "rank": 2,
-        "name": "WEISER, Konrad",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 34,
-        "games": 4,
-        "attempts": null,
-        "perGame": 8.5
-      },
-      {
         "rank": 3,
         "name": "ZÖCHLING, Timo",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 27,
-        "games": 4,
+        "value": 29,
+        "games": 5,
         "attempts": null,
-        "perGame": 6.75
+        "perGame": 5.8
       },
       {
         "rank": 4,
         "name": "WAGESREITER, Leon",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 25,
-        "games": 4,
+        "value": 28,
+        "games": 5,
         "attempts": null,
-        "perGame": 6.25
+        "perGame": 5.6
       },
       {
         "rank": 5,
@@ -534,6 +541,16 @@
       },
       {
         "rank": 9,
+        "name": "BRCINA, Alexandro",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 19,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.8
+      },
+      {
+        "rank": 10,
         "name": "REINGRUBER-KOLAR, Fabio",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -541,16 +558,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 8.5
-      },
-      {
-        "rank": 10,
-        "name": "BRCINA, Alexandro",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
-        "value": 17,
-        "games": 4,
-        "attempts": null,
-        "perGame": 4.25
       },
       {
         "rank": 11,
@@ -574,6 +581,16 @@
       },
       {
         "rank": 13,
+        "name": "STASTNY, Noah",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 16,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.2
+      },
+      {
+        "rank": 14,
         "name": "HERBST, Julian",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -583,7 +600,7 @@
         "perGame": 3.75
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "PEIN, Xaver",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -593,7 +610,7 @@
         "perGame": 3.75
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "ROTHENBURGER, Tim Georg",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -603,17 +620,27 @@
         "perGame": 3.5
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "HERGHELEGIU, Leon",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 13,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 6.5
+        "perGame": 4.33
       },
       {
-        "rank": 17,
+        "rank": 18,
+        "name": "DJENO, Karlo",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 13,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.25
+      },
+      {
+        "rank": 19,
         "name": "HOCHSTÖGER, Maximilian",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -623,7 +650,7 @@
         "perGame": 3
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "HAIN, Valentin",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -633,17 +660,37 @@
         "perGame": 3.67
       },
       {
-        "rank": 19,
-        "name": "DJENO, Karlo",
+        "rank": 21,
+        "name": "GRAFENEDER, Emilio",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 11,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.75
+      },
+      {
+        "rank": 22,
+        "name": "LEYERER, Maximilian",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 11,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.2
+      },
+      {
+        "rank": 23,
+        "name": "KAPISTORI, Theo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
         "value": 10,
-        "games": 3,
+        "games": 5,
         "attempts": null,
-        "perGame": 3.33
+        "perGame": 2
       },
       {
-        "rank": 20,
+        "rank": 24,
         "name": "PEJAK, Andre",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -653,27 +700,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 21,
-        "name": "GRAFENEDER, Emilio",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
-        "value": 9,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 22,
-        "name": "MAHLER-HUTTER, Oliver",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
-        "value": 9,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 23,
+        "rank": 25,
         "name": "ISAK, Lorenz",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -683,8 +710,8 @@
         "perGame": 2.25
       },
       {
-        "rank": 24,
-        "name": "LEYERER, Maximilian",
+        "rank": 26,
+        "name": "MAHLER-HUTTER, Oliver",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
         "value": 9,
@@ -693,7 +720,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "Mihalcic, Marko",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -703,17 +730,37 @@
         "perGame": 2.25
       },
       {
-        "rank": 26,
-        "name": "STASTNY, Noah",
+        "rank": 28,
+        "name": "BARDI, Peter",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 9,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 2.25
+        "perGame": 1.8
       },
       {
-        "rank": 27,
+        "rank": 29,
+        "name": "GRIEßLER, Vincenz Julius",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 9,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.8
+      },
+      {
+        "rank": 30,
+        "name": "PLETNEV, Konstantin",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 31,
         "name": "KLEINHAGAUER, Matteo",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -723,7 +770,7 @@
         "perGame": 2
       },
       {
-        "rank": 28,
+        "rank": 32,
         "name": "MUSLIC, Tarik",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -733,7 +780,7 @@
         "perGame": 2
       },
       {
-        "rank": 29,
+        "rank": 33,
         "name": "BÖSCH, Levi Johannes",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -743,7 +790,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 30,
+        "rank": 34,
         "name": "JOVANOVIC, Lazar",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -753,7 +800,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 31,
+        "rank": 35,
         "name": "SAMPT, Samuel",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -763,7 +810,7 @@
         "perGame": 6
       },
       {
-        "rank": 32,
+        "rank": 36,
         "name": "LOTTER, Xaver",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -773,17 +820,7 @@
         "perGame": 2
       },
       {
-        "rank": 33,
-        "name": "BARDI, Peter",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 6,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 34,
+        "rank": 37,
         "name": "Caesar, Leopold",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -791,36 +828,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 1.5
-      },
-      {
-        "rank": 35,
-        "name": "GRIEßLER, Vincenz Julius",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 6,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 36,
-        "name": "KAPISTORI, Theo",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
-        "value": 6,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 37,
-        "name": "PLETNEV, Konstantin",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
       },
       {
         "rank": 38,
@@ -884,16 +891,36 @@
       },
       {
         "rank": 44,
-        "name": "WEBER, Leo",
+        "name": "KLEINOSCHEG, Ruben",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 45,
+        "name": "WEISER, Lorenz",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 46,
+        "name": "SCHLEIFER, Leo",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
         "value": 3,
         "games": 2,
         "attempts": null,
         "perGame": 1.5
       },
       {
-        "rank": 45,
+        "rank": 47,
         "name": "TOSSEL, Lukas",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -903,8 +930,8 @@
         "perGame": 1
       },
       {
-        "rank": 46,
-        "name": "WEISER, Lorenz",
+        "rank": 48,
+        "name": "WEBER, Leo",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 3,
@@ -913,7 +940,7 @@
         "perGame": 1
       },
       {
-        "rank": 47,
+        "rank": 49,
         "name": "Feldhofer, Leo",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -923,7 +950,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 48,
+        "rank": 50,
         "name": "JANISCH, Jonas",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -933,7 +960,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 49,
+        "rank": 51,
         "name": "EPPICH, Bruno",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -943,7 +970,17 @@
         "perGame": 2
       },
       {
-        "rank": 50,
+        "rank": 52,
+        "name": "PINTER-MUHELJIC, Dzemal",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 53,
         "name": "Rosenberg, Joris",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -953,37 +990,27 @@
         "perGame": 2
       },
       {
-        "rank": 51,
-        "name": "SCHLEIFER, Leo",
+        "rank": 54,
+        "name": "PROFANT, David",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 52,
-        "name": "KLEINOSCHEG, Ruben",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 53,
-        "name": "SCHINDELE, Robin",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 2,
         "games": 4,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 54,
+        "rank": 55,
+        "name": "SCHINDELE, Robin",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 56,
         "name": "ROTH, Julian",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -993,7 +1020,7 @@
         "perGame": 1
       },
       {
-        "rank": 55,
+        "rank": 57,
         "name": "ZEBA, Lukas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -1003,17 +1030,7 @@
         "perGame": 1
       },
       {
-        "rank": 56,
-        "name": "CENANOVIC, Tarik",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 57,
+        "rank": 58,
         "name": "HOCHSTÖGER, Alexander",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -1023,7 +1040,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 58,
+        "rank": 59,
         "name": "MOHR, Finn Hu",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -1033,7 +1050,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 59,
+        "rank": 60,
         "name": "PEJAK, Paul",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -1043,18 +1060,18 @@
         "perGame": 0.5
       },
       {
-        "rank": 60,
-        "name": "MAYR, Gregor",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
+        "rank": 61,
+        "name": "CENANOVIC, Tarik",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33
       },
       {
-        "rank": 61,
-        "name": "PROFANT, David",
+        "rank": 62,
+        "name": "MAYR, Gregor",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
         "value": 1,
@@ -1091,8 +1108,8 @@
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 4,
         "games": null,
-        "attempts": 8,
-        "perGame": 1
+        "attempts": 9,
+        "perGame": 0.8
       },
       {
         "rank": 4,
@@ -1126,6 +1143,16 @@
       },
       {
         "rank": 7,
+        "name": "WAGESREITER, Leon",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 3,
+        "games": null,
+        "attempts": 4,
+        "perGame": 0.6
+      },
+      {
+        "rank": 8,
         "name": "HAIN, Valentin",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -1135,30 +1162,20 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "ZÖCHLING, Timo",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.5
-      },
-      {
-        "rank": 9,
-        "name": "MAHLER-HUTTER, Oliver",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
-        "value": 2,
-        "games": null,
-        "attempts": 3,
-        "perGame": 0.67
+        "perGame": 0.4
       },
       {
         "rank": 10,
-        "name": "WAGESREITER, Leon",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "name": "MAHLER-HUTTER, Oliver",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
         "value": 2,
         "games": null,
         "attempts": 3,
@@ -1196,17 +1213,17 @@
       },
       {
         "rank": 14,
-        "name": "DJENO, Karlo",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
+        "name": "GRIEßLER, Vincenz Julius",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 1,
         "games": null,
-        "attempts": 2,
-        "perGame": 0.33
+        "attempts": 1,
+        "perGame": 0.2
       },
       {
         "rank": 15,
-        "name": "BRCINA, Alexandro",
+        "name": "DJENO, Karlo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
         "value": 1,
@@ -1216,6 +1233,16 @@
       },
       {
         "rank": 16,
+        "name": "BRCINA, Alexandro",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.2
+      },
+      {
+        "rank": 17,
         "name": "PEJAK, Andre",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -1225,7 +1252,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "PEIN, Xaver",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1278,27 +1305,27 @@
       },
       {
         "rank": 5,
-        "name": "GRAFENEDER, Emilio",
+        "name": "KAPISTORI, Theo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
-        "value": 2,
-        "games": 3,
+        "value": 3,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.66667
+        "perGame": 0.6
       },
       {
         "rank": 6,
-        "name": "ISAK, Lorenz",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 2,
-        "games": 4,
+        "name": "ZÖCHLING, Timo",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 3,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.6
       },
       {
         "rank": 7,
-        "name": "KAPISTORI, Theo",
+        "name": "GRAFENEDER, Emilio",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
         "value": 2,
@@ -1308,9 +1335,9 @@
       },
       {
         "rank": 8,
-        "name": "LEYERER, Maximilian",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten 2",
+        "name": "ISAK, Lorenz",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 2,
         "games": 4,
         "attempts": null,
@@ -1338,16 +1365,6 @@
       },
       {
         "rank": 11,
-        "name": "STASTNY, Noah",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 12,
         "name": "PALMISANO, Luca",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -1357,7 +1374,27 @@
         "perGame": 0.5
       },
       {
+        "rank": 12,
+        "name": "LEYERER, Maximilian",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
         "rank": 13,
+        "name": "STASTNY, Noah",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 14,
         "name": "Kilzer, Simon Valentin",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1367,7 +1404,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "LOTTER, Xaver",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -1377,7 +1414,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "MAYR, Gregor",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten 2",
@@ -1387,7 +1424,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "OLLMAIER, Lorenz",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1395,16 +1432,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
-      },
-      {
-        "rank": 17,
-        "name": "BARDI, Peter",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
       },
       {
         "rank": 18,
@@ -1418,9 +1445,9 @@
       },
       {
         "rank": 19,
-        "name": "GRIEßLER, Vincenz Julius",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "name": "DJENO, Karlo",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -1448,6 +1475,16 @@
       },
       {
         "rank": 22,
+        "name": "KLEINOSCHEG, Ruben",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 23,
         "name": "Odobasic, Mario",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1457,20 +1494,10 @@
         "perGame": 0.25
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "ROTHENBURGER, Tim Georg",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 24,
-        "name": "SCHINDELE, Robin",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -1488,29 +1515,69 @@
       },
       {
         "rank": 26,
+        "name": "BARDI, Peter",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 27,
+        "name": "BRCINA, Alexandro",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 28,
+        "name": "GRIEßLER, Vincenz Julius",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 29,
+        "name": "SCHINDELE, Robin",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 30,
         "name": "WEISER, Konrad",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 27,
-        "name": "ZÖCHLING, Timo",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ],
     "gelb": [],
     "rot": [
       {
         "rank": 1,
+        "name": "GRAFENEDER, Emilio",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten 2",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 2,
         "name": "Pantelic, Darijo",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1524,30 +1591,30 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 10,
+      "games": 11,
       "scheduled": 20,
-      "goals": 556,
-      "sevenMAttempts": 69,
-      "sevenMGoals": 44,
-      "twoMin": 42,
+      "goals": 605,
+      "sevenMAttempts": 73,
+      "sevenMGoals": 46,
+      "twoMin": 48,
       "yellow": 0,
-      "red": 1,
+      "red": 2,
       "spectators": null,
-      "homeWins": 3,
+      "homeWins": 4,
       "awayWins": 7,
       "draws": 0
     },
     "teams": [
       {
         "name": "HC FIVERS WAT Margareten 2",
-        "games": 4,
+        "games": 5,
         "scheduled": 8,
-        "goals": 107,
-        "sevenMAttempts": 13,
+        "goals": 129,
+        "sevenMAttempts": 14,
         "sevenMGoals": 7,
-        "twoMin": 9,
+        "twoMin": 13,
         "yellow": 0,
-        "red": 0,
+        "red": 1,
         "spectators": null,
         "homeWins": 1,
         "awayWins": 2,
@@ -1585,16 +1652,16 @@
       },
       {
         "name": "Sportunion DIE FALKEN St. Pölten",
-        "games": 4,
+        "games": 5,
         "scheduled": 8,
-        "goals": 129,
-        "sevenMAttempts": 13,
-        "sevenMGoals": 8,
-        "twoMin": 8,
+        "goals": 156,
+        "sevenMAttempts": 16,
+        "sevenMGoals": 10,
+        "twoMin": 10,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 2,
         "draws": 0
       },
