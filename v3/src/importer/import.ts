@@ -1,7 +1,9 @@
 import { createHash } from "node:crypto";
 import { groupFileSchema, reportSchema, venueSchema, type GroupFile, type Match, type Report, type StatRow, type Venue } from "../domain/schema";
+import { todayInVienna } from "../lib/format";
 import { assignRounds } from "../lib/rounds";
 import { STAT_KINDS, sourceUrls, type GroupRef, type StatKind } from "./config";
+import type { Getter } from "./fetcher";
 import { STAT_VALUE_HEADER, isEmptyReport, parseGroupStats, parseReport, parseSchedule, parseStandings, parseStats, parseVenue } from "./parse";
 
 /**
@@ -59,8 +61,22 @@ const withoutTime = (g: GroupFile) => JSON.stringify({ ...g, source: { ...g.sour
  * venues are never refetched, statistics only when results changed, and an unchanged group
  * keeps its importedAt so its files stay byte-identical. Throws instead of returning invalid data.
  */
+/**
+ * Final-result rule (add-archive-cups-density, design 3): a score is final only with an approved report
+ * or when it was observed on a later Vienna day than the match date; a 0:0 without report is never a score.
+ * Provisional matches lose score, halftime and report link until a later run sees them final.
+ */
+export function finalizeResults(matches: Match[], observedDay: string) {
+  for (const m of matches) {
+    if (!m.score) continue;
+    const placeholder = m.score.home === 0 && m.score.away === 0 && !m.reportId;
+    const final = !placeholder && (m.reportApproved === true || observedDay > m.date);
+    if (!final) Object.assign(m, { score: null, halftime: null, status: "scheduled", reportId: null, reportApproved: null });
+  }
+}
+
 export async function importGroup(
-  ref: GroupRef, get: (url: string) => Promise<string>, stored: StoredGroup | null,
+  ref: GroupRef, get: Getter, stored: StoredGroup | null,
   knownVenues: Set<string>, removed: Set<string>, now = new Date()
 ): Promise<GroupImport> {
   let requests = 0;
@@ -70,6 +86,9 @@ export async function importGroup(
   const raw = parseSchedule(await fetch(sourceUrls.schedule(ref)));
   const teamCount = standings.length || new Set(raw.flatMap((m) => [m.home, m.away])).size;
   const matches = assignRounds(raw, teamCount);
+  // Observation time of the schedule page, not the run start (a long run or a cached match-day page must not finalize).
+  const observedDay = todayInVienna(new Date(get.observedAt?.(sourceUrls.schedule(ref)) ?? now.getTime()));
+  finalizeResults(matches, observedDay);
   // An empty page where data was stored before means nuLiga or the parser broke, not a real reset.
   if ((stored?.group.standings.length && !standings.length) || (stored?.group.matches.length && !matches.length)) {
     throw new Error("Source lost its table or schedule; keeping the stored data");
@@ -79,12 +98,19 @@ export async function importGroup(
   for (const m of matches) {
     if (!m.reportId) continue;
     const kept = stored?.reports[m.reportId];
-    if (kept?.approved) { reports[m.reportId] = kept; continue; }
-    const html = await fetch(sourceUrls.report(ref, m.reportId));
-    // A linked but empty report counts as no report until nuLiga fills it.
-    if (isEmptyReport(html)) { m.reportId = null; m.reportApproved = null; continue; }
-    reports[m.reportId] = parseReport(html, m.reportId);
+    let report = kept?.approved ? kept : null;
+    if (!report) {
+      const html = await fetch(sourceUrls.report(ref, m.reportId));
+      // A linked but empty report counts as no report until nuLiga fills it.
+      if (isEmptyReport(html)) { m.reportId = null; m.reportApproved = null; continue; }
+      report = parseReport(html, m.reportId);
+    }
+    // One finality decision for schedule and report: an approved report's score is shown everywhere.
+    if (report.approved) Object.assign(m, { score: report.score, halftime: report.halftime ?? m.halftime });
+    reports[m.reportId] = report;
   }
+  // Again after the reports: a 0:0 whose linked report turned out empty is a placeholder too (StHV, 2026-12-13).
+  finalizeResults(matches, observedDay);
 
   let stats = stored?.group.stats ?? {};
   let groupStats = stored?.group.groupStats ?? null;

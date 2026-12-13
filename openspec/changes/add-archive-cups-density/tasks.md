@@ -6,11 +6,11 @@ Revised 2026-12-13 after the Codex adversarial review of the plan (design decisi
 - [x] 0.1 Read-only discovery pilot 16/17–25/26 (leaguePages only, no writes): status, groups, groupings per championship; record numbers in design.md — 2026-12-13: 120 pages, 2,212 direct groups + 456 groupings, International from 20/21, see design 14
 
 ## 1. Final results (roast bugs) [R1][R2]
-- [ ] 1.1 Fetcher returns the observation time (cache keeps the original fetch time)
-- [ ] 1.2 Finality rule: approved report, or score observed on a later Vienna day than the match date; 0:0 without report never a score; provisional = scheduled, no score, no report link
-- [ ] 1.3 Reports stored/linked only for final matches; schedule vs approved report mismatch → report score wins, report refetched once
-- [ ] 1.4 Tests: 12.12. placeholder, delayed match at 20:05, cached match-day page next day, multi-hour run, approved report same evening, held score report URL 404, mismatch
-- [ ] 1.5 Re-import affected groups, verify
+- [x] 1.1 Fetcher returns the observation time (cache keeps the original fetch time)
+- [x] 1.2 Finality rule: approved report, or score observed on a later Vienna day than the match date; 0:0 without report never a score; provisional = scheduled, no score, no report link
+- [x] 1.3 Reports stored/linked only for final matches; schedule vs approved report mismatch → approved report score shown everywhere (no refetch)
+- [x] 1.4 Tests: 12.12. placeholder, delayed match at 20:05, cached match-day page next day, multi-hour run, approved report same evening, held score report URL 404, mismatch
+- [x] 1.5 Re-import affected groups, verify — 13 groups re-imported 2026-12-13, 0 placeholders left, verify OK (found: 0:0 with an empty linked report → finalize runs again after reports)
 
 ## 2. Knockout stages [R5]
 - [ ] 2.1 `stage` in `parseSchedule` (only table-split headings inside the schedule table, "Weitere Spiele" before the first heading) + `matchSchema` (default null)

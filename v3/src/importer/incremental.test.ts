@@ -3,7 +3,8 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { createAllowlist, type GroupRef } from "./config";
-import { applyRemovalsToReport, importGroup, removalHash, type StoredGroup } from "./import";
+import { applyRemovalsToReport, finalizeResults, importGroup, removalHash, type StoredGroup } from "./import";
+import type { Match } from "../domain/schema";
 import { isEmptyReport, parseGroupStats, parseReport, parseSchedule, parseStandings, parseStats } from "./parse";
 import { indexEntry, loadStoredGroup, saveGroup } from "./store";
 
@@ -202,5 +203,65 @@ describe("tables without goals columns (HNDBL3BEAT, 2026-12-09)", () => {
     expect(rows.length).toBeGreaterThanOrEqual(2);
     expect(rows.every((r) => r.goalsFor === null && r.goalsAgainst === null && r.goalDiff === null)).toBe(true);
     expect(rows[0].rank).toBe(1);
+  });
+});
+
+describe("final results only (add-archive-cups-density, design 3/4)", () => {
+  const m = (o: Partial<Match>): Match => ({
+    number: 1, round: 1, date: "2026-12-12", time: "18:00", venue: null, venueId: null, home: "A", away: "B",
+    status: "played", score: { home: 14, away: 12 }, halftime: null, reportId: null, reportApproved: null, note: null, ...o
+  } as Match);
+
+  it("a 0:0 without report is never a score (12.12. placeholder)", () => {
+    const x = [m({ score: { home: 0, away: 0 } })];
+    finalizeResults(x, "2026-12-13");
+    expect(x[0]).toMatchObject({ score: null, status: "scheduled" });
+  });
+
+  it("a 0:0 whose linked report is empty is a placeholder as well", async () => {
+    const pages = await hlaPages();
+    pages["displayDetail=meetings"] = pages["displayDetail=meetings"].replace(/37:35/, "0:0");
+    const s = await site(HLA, pages);
+    const empty = await fixture("report-empty.html");
+    const get = async (url: string) => (url.includes("meeting=93135") ? empty : s.get(url));
+    const r = await importGroup(HLA, get, null, new Set(), new Set(), new Date("2026-11-01T17:00:00Z"));
+    expect(r.group.matches.find((x) => x.number === 23)).toMatchObject({ score: null, reportId: null });
+  });
+
+  it("a score seen on match day is provisional, also late in the evening", () => {
+    const x = [m({}), m({ number: 2, reportId: "5", reportApproved: false })];
+    finalizeResults(x, "2026-12-12");
+    expect(x.map((y) => y.score)).toEqual([null, null]);
+    expect(x[1]).toMatchObject({ reportId: null, reportApproved: null });
+  });
+
+  it("a score seen on a later day is final; an approved report makes it final the same evening", () => {
+    const x = [m({}), m({ number: 2, reportId: "5", reportApproved: true })];
+    finalizeResults([x[0]], "2026-12-13");
+    finalizeResults([x[1]], "2026-12-12");
+    expect(x.map((y) => y.score)).toEqual([{ home: 14, away: 12 }, { home: 14, away: 12 }]);
+  });
+
+  it("uses the schedule page's observation time, not the run start (cached match-day page next day)", async () => {
+    const pages = await hlaPages();
+    const s = await site(HLA, pages);
+    // Every schedule page observed on 31.10. (match day of Nr. 23) although the run happens on 01.11.
+    const get = Object.assign(s.get, { observedAt: () => Date.parse("2026-10-31T19:30:00Z") });
+    const r = await importGroup(HLA, get, null, new Set(), new Set(), new Date("2026-11-01T17:00:00Z"));
+    const m23 = r.group.matches.find((x) => x.number === 23)!;
+    expect(m23.score).toBeNull();
+    expect(r.reports["93135"]).toBeUndefined();
+    expect(r.group.matches.find((x) => x.number === 1)!.score).not.toBeNull();
+  });
+
+  it("an approved report's score wins over the schedule", async () => {
+    const s = await site(HLA, await hlaPages());
+    const r = await importGroup(HLA, s.get, null, new Set(), new Set(), new Date("2026-11-01T17:00:00Z"));
+    // The fake serves report 93135 (37:35) approved for every other meeting: their schedule scores give way to it.
+    const approved = r.group.matches.filter((x) => x.reportApproved && x.reportId !== "93135");
+    expect(approved.length).toBeGreaterThan(0);
+    expect(approved.every((x) => x.score?.home === 37 && x.score?.away === 35)).toBe(true);
+    // Report 93135 itself is unapproved: its schedule score stays.
+    expect(r.group.matches.find((x) => x.number === 23)!.score).toEqual({ home: 37, away: 35 });
   });
 });

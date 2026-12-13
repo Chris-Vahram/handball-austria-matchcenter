@@ -30,16 +30,23 @@ export const defaultDeps = (cacheDir: string, isAllowed: (url: string) => boolea
   sleep: (ms) => new Promise((r) => setTimeout(r, ms))
 });
 
-/** Cached, rate-limited, allowlisted fetcher (ADR-004). One instance per import run. */
-export function createFetcher(deps: FetcherDeps) {
-  let lastRequestAt = -Infinity;
+/** A page getter that also tells when each page was observed at the source (cached pages keep their fetch time). */
+export type Getter = ((url: string) => Promise<string>) & { observedAt?: (url: string) => number | undefined };
 
-  return async function get(url: string): Promise<string> {
+/** Cached, rate-limited, allowlisted fetcher (ADR-004). One instance per import run. */
+export function createFetcher(deps: FetcherDeps): Getter {
+  let lastRequestAt = -Infinity;
+  const observed = new Map<string, number>();
+
+  const get = async function get(url: string): Promise<string> {
     if (!deps.isAllowed(url)) throw new Error(`Not allowlisted: ${url}`);
     const file = path.join(deps.cacheDir, createHash("sha256").update(url).digest("hex").slice(0, 32) + ".html");
     try {
       const info = await stat(file);
-      if (deps.now() - info.mtimeMs < IMPORT_LIMITS.cacheFreshnessMs) return readFile(file, "utf8");
+      if (deps.now() - info.mtimeMs < IMPORT_LIMITS.cacheFreshnessMs) {
+        observed.set(url, info.mtimeMs);
+        return readFile(file, "utf8");
+      }
     } catch { /* not cached */ }
 
     let lastError: unknown;
@@ -51,6 +58,7 @@ export function createFetcher(deps: FetcherDeps) {
         const body = await deps.transport(url);
         await mkdir(deps.cacheDir, { recursive: true });
         await writeFile(file, body);
+        observed.set(url, deps.now());
         return body;
       } catch (error) {
         lastError = error;
@@ -58,4 +66,5 @@ export function createFetcher(deps: FetcherDeps) {
     }
     throw new Error(`Failed after ${IMPORT_LIMITS.maximumRetries + 1} attempts: ${url}`, { cause: lastError });
   };
+  return Object.assign(get, { observedAt: (url: string) => observed.get(url) });
 }

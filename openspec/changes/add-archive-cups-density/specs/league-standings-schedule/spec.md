@@ -42,4 +42,4 @@ A match SHALL show a result only when it is final: it has an approved match repo
 
 #### Scenario: Schedule and report disagree
 - **WHEN** the schedule shows 28:33 but the approved report says 28:34
-- **THEN** 28:34 is shown everywhere and the report is fetched again once
+- **THEN** 28:34 is shown everywhere (schedule, report, team page, home)
