@@ -15,7 +15,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218698",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218698"
     ],
-    "importedAt": "2026-12-10T00:56:35.044Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
@@ -175,9 +175,15 @@
       "venueId": "18376",
       "home": "HC Linz AG Ladies (a.K.)",
       "away": "Hypo NÖ",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 18,
+        "away": 27
+      },
+      "halftime": {
+        "home": 10,
+        "away": 16
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -1053,7 +1059,7 @@
     "group": {
       "name": "Gruppenstatistik",
       "games": 5,
-      "scheduled": 12,
+      "scheduled": 11,
       "goals": 232,
       "sevenMAttempts": 43,
       "sevenMGoals": 26,
@@ -1069,7 +1075,7 @@
       {
         "name": "HC Linz AG Ladies",
         "games": 2,
-        "scheduled": 6,
+        "scheduled": 5,
         "goals": 45,
         "sevenMAttempts": 3,
         "sevenMGoals": 2,
@@ -1084,7 +1090,7 @@
       {
         "name": "Hypo NÖ",
         "games": 3,
-        "scheduled": 6,
+        "scheduled": 5,
         "goals": 80,
         "sevenMAttempts": 9,
         "sevenMGoals": 5,

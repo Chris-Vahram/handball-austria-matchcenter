@@ -6,6 +6,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94888&championship=THV+26%2F27&group=219430",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94896&championship=THV+26%2F27&group=219430",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94901&championship=THV+26%2F27&group=219430",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94902&championship=THV+26%2F27&group=219430",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94903&championship=THV+26%2F27&group=219430",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=THV+26%2F27&group=219430",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=THV+26%2F27&group=219430",
@@ -14,67 +15,67 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=THV+26%2F27&group=219430",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=THV+26%2F27&group=219430"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "ULZ Sparkasse Schwaz",
-      "played": 2,
-      "won": 2,
+      "played": 4,
+      "won": 4,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 86,
-      "goalsAgainst": 27,
-      "goalDiff": 59,
-      "points": 4
+      "goalsFor": 156,
+      "goalsAgainst": 50,
+      "goalDiff": 106,
+      "points": 8
     },
     {
       "rank": 2,
       "team": "UHC Absam",
-      "played": 2,
+      "played": 3,
       "won": 1,
       "drawn": 1,
-      "lost": 0,
-      "goalsFor": 47,
-      "goalsAgainst": 43,
-      "goalDiff": 4,
+      "lost": 1,
+      "goalsFor": 61,
+      "goalsAgainst": 70,
+      "goalDiff": -9,
       "points": 3
     },
     {
       "rank": 3,
       "team": "HIT (SMC Innsbruck Handball Tirol)",
-      "played": 1,
-      "won": 0,
+      "played": 3,
+      "won": 1,
       "drawn": 1,
-      "lost": 0,
-      "goalsFor": 21,
-      "goalsAgainst": 21,
-      "goalDiff": 0,
-      "points": 1
+      "lost": 1,
+      "goalsFor": 50,
+      "goalsAgainst": 76,
+      "goalDiff": -26,
+      "points": 3
     },
     {
       "rank": 4,
-      "team": "SG ASKÖ Handball Lions",
-      "played": 1,
-      "won": 0,
+      "team": "ULZ Sparkasse Schwaz II",
+      "played": 3,
+      "won": 1,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 7,
-      "goalsAgainst": 44,
-      "goalDiff": -37,
-      "points": 0
+      "lost": 2,
+      "goalsFor": 67,
+      "goalsAgainst": 89,
+      "goalDiff": -22,
+      "points": 2
     },
     {
       "rank": 5,
-      "team": "ULZ Sparkasse Schwaz II",
-      "played": 2,
+      "team": "SG ASKÖ Handball Lions",
+      "played": 3,
       "won": 0,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 42,
-      "goalsAgainst": 68,
-      "goalDiff": -26,
+      "lost": 3,
+      "goalsFor": 40,
+      "goalsAgainst": 89,
+      "goalDiff": -49,
       "points": 0
     }
   ],
@@ -176,11 +177,17 @@
       "venueId": "18613",
       "home": "HIT (SMC Innsbruck Handball Tirol)",
       "away": "SG ASKÖ Handball Lions",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 20,
+        "away": 12
+      },
+      "halftime": {
+        "home": 14,
+        "away": 8
+      },
+      "reportId": "94902",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -192,9 +199,15 @@
       "venueId": "18613",
       "home": "UHC Absam",
       "away": "ULZ Sparkasse Schwaz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 14,
+        "away": 27
+      },
+      "halftime": {
+        "home": 7,
+        "away": 12
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -208,9 +221,15 @@
       "venueId": "18613",
       "home": "ULZ Sparkasse Schwaz",
       "away": "HIT (SMC Innsbruck Handball Tirol)",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 43,
+        "away": 9
+      },
+      "halftime": {
+        "home": 21,
+        "away": 6
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -224,9 +243,15 @@
       "venueId": "18613",
       "home": "SG ASKÖ Handball Lions",
       "away": "ULZ Sparkasse Schwaz II",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 21,
+        "away": 25
+      },
+      "halftime": {
+        "home": 10,
+        "away": 13
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -431,178 +456,178 @@
         "name": "Dauber, Tobias",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "ULZ Sparkasse Schwaz",
-        "value": 44,
-        "games": 2,
+        "value": 65,
+        "games": 4,
         "attempts": null,
-        "perGame": 22
+        "perGame": 16.25
       },
       {
         "rank": 2,
-        "name": "RAUTH, Julian",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
-        "value": 14,
-        "games": 2,
+        "name": "Obermair, Jakob",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 26,
+        "games": 6,
         "attempts": null,
-        "perGame": 7
+        "perGame": 4.33
       },
       {
         "rank": 3,
-        "name": "SINT, Raphael",
+        "name": "Kurz, Peter",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 22,
+        "games": 6,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 4,
+        "name": "RAUTH, Julian",
         "club": "UHC Absam",
         "team": "UHC Absam",
-        "value": 14,
-        "games": 2,
+        "value": 21,
+        "games": 3,
         "attempts": null,
         "perGame": 7
       },
       {
-        "rank": 4,
-        "name": "Kurz, Peter",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "ULZ Sparkasse Schwaz",
-        "value": 14,
-        "games": 3,
-        "attempts": null,
-        "perGame": 4.67
-      },
-      {
         "rank": 5,
-        "name": "Gruber, Valentin",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "ULZ Sparkasse Schwaz",
-        "value": 11,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5.5
-      },
-      {
-        "rank": 6,
         "name": "Jauernik, Karl",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "ULZ Sparkasse Schwaz",
-        "value": 11,
-        "games": 2,
+        "value": 18,
+        "games": 4,
         "attempts": null,
-        "perGame": 5.5
+        "perGame": 4.5
+      },
+      {
+        "rank": 6,
+        "name": "SINT, Raphael",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 16,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5.33
       },
       {
         "rank": 7,
-        "name": "Kurz, Elias",
+        "name": "Aigner, Peter",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "ULZ Sparkasse Schwaz",
-        "value": 10,
-        "games": 3,
+        "value": 16,
+        "games": 4,
         "attempts": null,
-        "perGame": 3.33
+        "perGame": 4
       },
       {
         "rank": 8,
-        "name": "Klocker, Moritz",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "ULZ Sparkasse Schwaz",
-        "value": 8,
-        "games": 2,
+        "name": "Schmutzhard, Raphael",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 15,
+        "games": 3,
         "attempts": null,
-        "perGame": 4
+        "perGame": 5
       },
       {
         "rank": 9,
-        "name": "ZANGER, Samuel",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
-        "value": 8,
-        "games": 2,
+        "name": "Gruber, Valentin",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 15,
+        "games": 4,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3.75
       },
       {
         "rank": 10,
         "name": "Hergenits, Noah",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "ULZ Sparkasse Schwaz",
-        "value": 8,
-        "games": 3,
+        "value": 14,
+        "games": 6,
         "attempts": null,
-        "perGame": 2.67
+        "perGame": 2.33
       },
       {
         "rank": 11,
-        "name": "Obermair, Jakob",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "ULZ Sparkasse Schwaz",
-        "value": 8,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.67
-      },
-      {
-        "rank": 12,
-        "name": "Jamshidi, Benjamin",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 5,
-        "games": 1,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 13,
         "name": "Steurer, Gregor",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 5,
-        "games": 1,
+        "value": 13,
+        "games": 3,
         "attempts": null,
-        "perGame": 5
+        "perGame": 4.33
+      },
+      {
+        "rank": 12,
+        "name": "Klocker, Moritz",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 13,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.25
+      },
+      {
+        "rank": 13,
+        "name": "Kurz, Elias",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 12,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.4
       },
       {
         "rank": 14,
-        "name": "Aigner, Peter",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "ULZ Sparkasse Schwaz",
-        "value": 5,
-        "games": 2,
+        "name": "Jamshidi, Benjamin",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 11,
+        "games": 3,
         "attempts": null,
-        "perGame": 2.5
+        "perGame": 3.67
       },
       {
         "rank": 15,
         "name": "Moernaut Masson, Nolan",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 4,
-        "games": 1,
+        "value": 10,
+        "games": 3,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3.33
       },
       {
         "rank": 16,
-        "name": "FALKNER, Finn",
+        "name": "ZANGER, Samuel",
         "club": "UHC Absam",
         "team": "UHC Absam",
-        "value": 4,
-        "games": 2,
+        "value": 8,
+        "games": 3,
         "attempts": null,
-        "perGame": 2
+        "perGame": 2.67
       },
       {
         "rank": 17,
-        "name": "HOLZHAMMER, David",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
-        "value": 4,
-        "games": 2,
+        "name": "Neumann, Johanna",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 6,
+        "games": 1,
         "attempts": null,
-        "perGame": 2
+        "perGame": 6
       },
       {
         "rank": 18,
-        "name": "Baumgarten, Ole",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 3,
-        "games": 1,
+        "name": "Scheiber, Vincent",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 6,
+        "games": 2,
         "attempts": null,
         "perGame": 3
       },
@@ -611,33 +636,113 @@
         "name": "Brugger, Johannes",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
-        "value": 3,
-        "games": 1,
+        "value": 6,
+        "games": 3,
         "attempts": null,
-        "perGame": 3
+        "perGame": 2
       },
       {
         "rank": 20,
-        "name": "Schmutzhard, Raphael",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 3,
-        "games": 1,
+        "name": "FALKNER, Finn",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 5,
+        "games": 3,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.67
       },
       {
         "rank": 21,
+        "name": "HOLZHAMMER, David",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 22,
+        "name": "Janovsky, Benno",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 5,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.83
+      },
+      {
+        "rank": 23,
+        "name": "Baumgarten, Ole",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 24,
+        "name": "Pletzer, Simon",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 25,
+        "name": "Wieser, Maximilian",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 26,
         "name": "Poturalski, Nikodem",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "ULZ Sparkasse Schwaz",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 27,
+        "name": "Schiestel, Philip",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 28,
+        "name": "Weiß, Luigi",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
         "value": 3,
         "games": 3,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 22,
+        "rank": 29,
+        "name": "Klassen, Lea",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 30,
         "name": "Pfluger, James",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
@@ -647,7 +752,7 @@
         "perGame": 2
       },
       {
-        "rank": 23,
+        "rank": 31,
         "name": "PLATTNER, Noah",
         "club": "UHC Absam",
         "team": "UHC Absam",
@@ -657,17 +762,17 @@
         "perGame": 1
       },
       {
-        "rank": 24,
-        "name": "Janovsky, Benno",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "ULZ Sparkasse Schwaz",
+        "rank": 32,
+        "name": "Brugger, Jakob",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 2,
         "games": 3,
         "attempts": null,
         "perGame": 0.67
       },
       {
-        "rank": 25,
+        "rank": 33,
         "name": "Jäger, Paul",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "ULZ Sparkasse Schwaz",
@@ -677,54 +782,114 @@
         "perGame": 0.67
       },
       {
-        "rank": 26,
-        "name": "Schiestel, Philip",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "ULZ Sparkasse Schwaz",
+        "rank": 34,
+        "name": "Maier, Laurin",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 2,
         "games": 3,
         "attempts": null,
         "perGame": 0.67
       },
       {
-        "rank": 27,
+        "rank": 35,
+        "name": "SINT, Philip",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 36,
+        "name": "Klassen, Lea",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 37,
+        "name": "Melania, Hajdova",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 38,
+        "name": "Milosevic, Viktor",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 39,
+        "name": "Neumann, Johanna",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 40,
         "name": "Bertel, Tobias",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
         "value": 1,
-        "games": 1,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.33
       },
       {
-        "rank": 28,
-        "name": "Brugger, Jakob",
+        "rank": 41,
+        "name": "Matic, Mario",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 1,
-        "games": 1,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.33
       },
       {
-        "rank": 29,
-        "name": "Wieser, Maximilian",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 30,
-        "name": "SINT, Philip",
+        "rank": 42,
+        "name": "Milborn, David",
         "club": "UHC Absam",
         "team": "UHC Absam",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33
+      },
+      {
+        "rank": 43,
+        "name": "Pöhl, Rafael",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 44,
+        "name": "Wiedring, Noah",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
       }
     ],
     "7m": [
@@ -736,37 +901,37 @@
         "value": 4,
         "games": null,
         "attempts": 5,
-        "perGame": 2
+        "perGame": 1.33
       },
       {
         "rank": 2,
+        "name": "Dauber, Tobias",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 3,
+        "games": null,
+        "attempts": 4,
+        "perGame": 0.75
+      },
+      {
+        "rank": 3,
         "name": "Obermair, Jakob",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "ULZ Sparkasse Schwaz",
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.67
+        "perGame": 0.33
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Steurer, Gregor",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 2
-      },
-      {
-        "rank": 4,
-        "name": "Dauber, Tobias",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "ULZ Sparkasse Schwaz",
-        "value": 2,
-        "games": null,
-        "attempts": 3,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
         "rank": 5,
@@ -776,23 +941,53 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
+        "perGame": 0.17
       },
       {
         "rank": 6,
-        "name": "Moernaut Masson, Nolan",
+        "name": "Jamshidi, Benjamin",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 1
+        "perGame": 0.33
+      },
+      {
+        "rank": 7,
+        "name": "Pletzer, Simon",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 8,
+        "name": "RAUTH, Julian",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 9,
+        "name": "Moernaut Masson, Nolan",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.33
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
-        "name": "Pfluger, James",
+        "name": "Klassen, Lea",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
         "value": 2,
@@ -802,55 +997,195 @@
       },
       {
         "rank": 2,
-        "name": "Wieser, Maximilian",
+        "name": "Pfluger, James",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
-        "value": 1,
+        "value": 2,
         "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 3,
+        "name": "Scheiber, Vincent",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 3,
-        "name": "Jauernik, Karl",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "ULZ Sparkasse Schwaz",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
         "rank": 4,
-        "name": "SCHINDLER, Frederik",
-        "club": "UHC Absam",
-        "team": "UHC Absam",
-        "value": 1,
-        "games": 2,
+        "name": "Pletzer, Simon",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.66667
       },
       {
         "rank": 5,
-        "name": "Obermair, Jakob",
+        "name": "Jauernik, Karl",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "ULZ Sparkasse Schwaz",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 6,
+        "name": "Switak, Paul",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 7,
+        "name": "Brugger, Jakob",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
+      },
+      {
+        "rank": 8,
+        "name": "FALKNER, Finn",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 9,
+        "name": "Matic, Mario",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 10,
+        "name": "Moernaut Masson, Nolan",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "HIT (SMC Innsbruck Handball Tirol)",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 11,
+        "name": "SCHINDLER, Frederik",
+        "club": "UHC Absam",
+        "team": "UHC Absam",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 12,
+        "name": "Schmutzhard, Raphael",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 13,
+        "name": "Wieser, Maximilian",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 14,
+        "name": "Gruber, Valentin",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 15,
+        "name": "Kurz, Elias",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 16,
+        "name": "Obermair, Jakob",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 17,
+        "name": "Poturalski, Nikodem",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       }
     ],
     "gelb": [
       {
         "rank": 1,
+        "name": "Wieser, Maximilian",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 2,
         "name": "Aigner, Peter",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "ULZ Sparkasse Schwaz",
         "value": 1,
-        "games": 2,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.25
+      },
+      {
+        "rank": 3,
+        "name": "Kurz, Peter",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "ULZ Sparkasse Schwaz",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       }
     ],
     "rot": []
@@ -858,44 +1193,44 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 4,
+      "games": 8,
       "scheduled": 20,
-      "goals": 203,
-      "sevenMAttempts": 21,
-      "sevenMGoals": 12,
-      "twoMin": 6,
-      "yellow": 1,
+      "goals": 374,
+      "sevenMAttempts": 31,
+      "sevenMGoals": 16,
+      "twoMin": 22,
+      "yellow": 3,
       "red": 0,
       "spectators": null,
-      "homeWins": 2,
-      "awayWins": 1,
+      "homeWins": 4,
+      "awayWins": 3,
       "draws": 1
     },
     "teams": [
       {
         "name": "HIT (SMC Innsbruck Handball Tirol)",
-        "games": 1,
+        "games": 3,
         "scheduled": 8,
-        "goals": 21,
-        "sevenMAttempts": 7,
-        "sevenMGoals": 3,
-        "twoMin": 0,
+        "goals": 50,
+        "sevenMAttempts": 9,
+        "sevenMGoals": 4,
+        "twoMin": 4,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 0,
         "draws": 1
       },
       {
         "name": "SG ASKÖ Handball Lions",
-        "games": 1,
+        "games": 3,
         "scheduled": 8,
-        "goals": 7,
-        "sevenMAttempts": 1,
-        "sevenMGoals": 0,
-        "twoMin": 3,
-        "yellow": 0,
+        "goals": 40,
+        "sevenMAttempts": 5,
+        "sevenMGoals": 1,
+        "twoMin": 8,
+        "yellow": 1,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
@@ -904,12 +1239,12 @@
       },
       {
         "name": "UHC Absam",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 47,
-        "sevenMAttempts": 6,
-        "sevenMGoals": 4,
-        "twoMin": 1,
+        "goals": 61,
+        "sevenMAttempts": 7,
+        "sevenMGoals": 5,
+        "twoMin": 2,
         "yellow": 0,
         "red": 0,
         "spectators": null,
@@ -919,32 +1254,32 @@
       },
       {
         "name": "ULZ Sparkasse Schwaz",
-        "games": 2,
+        "games": 4,
         "scheduled": 8,
-        "goals": 86,
-        "sevenMAttempts": 3,
-        "sevenMGoals": 2,
-        "twoMin": 2,
-        "yellow": 1,
+        "goals": 156,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 3,
+        "twoMin": 7,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
-        "homeWins": 1,
-        "awayWins": 1,
+        "homeWins": 2,
+        "awayWins": 2,
         "draws": 0
       },
       {
         "name": "ULZ Sparkasse Schwaz II",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 42,
-        "sevenMAttempts": 4,
+        "goals": 67,
+        "sevenMAttempts": 6,
         "sevenMGoals": 3,
-        "twoMin": 0,
+        "twoMin": 1,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       }
     ]

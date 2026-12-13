@@ -2,9 +2,15 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=THV+26%2F27&group=219713",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=THV+26%2F27&group=219713"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=THV+26%2F27&group=219713",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=THV+26%2F27&group=219713",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=THV+26%2F27&group=219713",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=THV+26%2F27&group=219713",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=THV+26%2F27&group=219713",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=THV+26%2F27&group=219713",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=THV+26%2F27&group=219713"
     ],
-    "importedAt": "2026-12-12T16:56:29.080Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [],
   "matches": [
@@ -12,13 +18,16 @@
       "number": 4,
       "round": 1,
       "date": "2026-12-12",
-      "time": "14:15",
+      "time": "00:00",
       "venue": "Mittelschule Kundl",
       "venueId": "20948",
-      "home": "Sparkasse Schwaz Handball Tirol",
-      "away": "SG Lions III",
-      "status": "scheduled",
-      "score": null,
+      "home": "SG Lions II",
+      "away": "HIT SMC Innsbruck",
+      "status": "played",
+      "score": {
+        "home": 5,
+        "away": 14
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -28,13 +37,16 @@
       "number": 3,
       "round": 1,
       "date": "2026-12-12",
-      "time": "14:00",
+      "time": "00:00",
       "venue": "Mittelschule Kundl",
       "venueId": "20948",
-      "home": "SG Lions I",
-      "away": "Sparkasse Schwaz Handball Tirol",
-      "status": "scheduled",
-      "score": null,
+      "home": "Sparkasse Schwaz Handball Tirol",
+      "away": "SG Lions I",
+      "status": "played",
+      "score": {
+        "home": 22,
+        "away": 0
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -44,13 +56,16 @@
       "number": 2,
       "round": 1,
       "date": "2026-12-12",
-      "time": "13:45",
+      "time": "00:00",
       "venue": "Mittelschule Kundl",
       "venueId": "20948",
-      "home": "HIT SMC Innsbruck 3",
-      "away": "Sparkasse Schwaz Handball Tirol III",
-      "status": "scheduled",
-      "score": null,
+      "home": "Sparkasse Schwaz Handball Tirol III",
+      "away": "HIT SMC Innsbruck 3",
+      "status": "played",
+      "score": {
+        "home": 15,
+        "away": 3
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -60,19 +75,28 @@
       "number": 1,
       "round": 1,
       "date": "2026-12-12",
-      "time": "13:30",
+      "time": "00:00",
       "venue": "Mittelschule Kundl",
       "venueId": "20948",
-      "home": "Sparkasse Schwaz Handball Tirol",
-      "away": "HIT SMC Innsbruck 2",
-      "status": "scheduled",
-      "score": null,
+      "home": "HIT SMC Innsbruck 2",
+      "away": "Sparkasse Schwaz Handball Tirol II",
+      "status": "played",
+      "score": {
+        "home": 6,
+        "away": 3
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
       "note": null
     }
   ],
-  "stats": {},
+  "stats": {
+    "tore": [],
+    "7m": [],
+    "zeitstrafen": [],
+    "gelb": [],
+    "rot": []
+  },
   "groupStats": null
 }

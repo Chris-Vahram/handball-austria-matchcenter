@@ -20,7 +20,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218575",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218575"
     ],
-    "importedAt": "2026-12-12T16:56:29.080Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
@@ -38,14 +38,14 @@
     {
       "rank": 2,
       "team": "SG Kärnten",
-      "played": 5,
-      "won": 4,
+      "played": 6,
+      "won": 5,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 149,
-      "goalsAgainst": 111,
-      "goalDiff": 38,
-      "points": 8
+      "goalsFor": 183,
+      "goalsAgainst": 141,
+      "goalDiff": 42,
+      "points": 10
     },
     {
       "rank": 3,
@@ -62,13 +62,13 @@
     {
       "rank": 4,
       "team": "Handball Sportunion Leoben",
-      "played": 4,
+      "played": 5,
       "won": 0,
       "drawn": 0,
-      "lost": 4,
-      "goalsFor": 83,
-      "goalsAgainst": 126,
-      "goalDiff": -43,
+      "lost": 5,
+      "goalsFor": 113,
+      "goalsAgainst": 160,
+      "goalDiff": -47,
       "points": 0
     }
   ],
@@ -302,9 +302,15 @@
       "venueId": "18486",
       "home": "SG Kärnten",
       "away": "Handball Sportunion Leoben",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 34,
+        "away": 30
+      },
+      "halftime": {
+        "home": 17,
+        "away": 13
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -413,10 +419,10 @@
         "name": "HÖLZL, Simon",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
-        "value": 53,
-        "games": 5,
+        "value": 66,
+        "games": 6,
         "attempts": null,
-        "perGame": 10.6
+        "perGame": 11
       },
       {
         "rank": 2,
@@ -460,6 +466,26 @@
       },
       {
         "rank": 6,
+        "name": "ARTUNJAK, David",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 25,
+        "games": 5,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 7,
+        "name": "LANGGNER, Luka",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 25,
+        "games": 6,
+        "attempts": null,
+        "perGame": 4.17
+      },
+      {
+        "rank": 8,
         "name": "Pajer, Paul",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -469,27 +495,17 @@
         "perGame": 4.6
       },
       {
-        "rank": 7,
-        "name": "ARTUNJAK, David",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 20,
-        "games": 4,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 8,
-        "name": "LANGGNER, Luka",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 20,
-        "games": 5,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
         "rank": 9,
+        "name": "ULLREICH, Benito",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 22,
+        "games": 6,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 10,
         "name": "MANN, Alexander",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -499,17 +515,17 @@
         "perGame": 3.33
       },
       {
-        "rank": 10,
-        "name": "ULLREICH, Benito",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
+        "rank": 11,
+        "name": "Baumann, Maximilian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
         "value": 19,
         "games": 5,
         "attempts": null,
         "perGame": 3.8
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Lindenthal, Oskar",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -519,7 +535,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "PHILIPP, Kilian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -529,7 +545,7 @@
         "perGame": 4.25
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "Hofstätter, Jakob",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -539,18 +555,38 @@
         "perGame": 4
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "Sorger, Gregor",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 14,
-        "games": 4,
+        "value": 16,
+        "games": 5,
         "attempts": null,
-        "perGame": 3.5
+        "perGame": 3.2
       },
       {
-        "rank": 15,
-        "name": "Baumann, Maximilian",
+        "rank": 16,
+        "name": "Prinz, Nico",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 15,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 17,
+        "name": "Wolfsberger, Timo",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 14,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.8
+      },
+      {
+        "rank": 18,
+        "name": "Kahr, Henrik",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 13,
@@ -559,7 +595,7 @@
         "perGame": 3.25
       },
       {
-        "rank": 16,
+        "rank": 19,
         "name": "Fellner, Leonard",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -569,7 +605,7 @@
         "perGame": 2.6
       },
       {
-        "rank": 17,
+        "rank": 20,
         "name": "Hainzl, Theodor",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -579,7 +615,7 @@
         "perGame": 2.6
       },
       {
-        "rank": 18,
+        "rank": 21,
         "name": "Thaler, Philipp",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -589,37 +625,37 @@
         "perGame": 2.6
       },
       {
-        "rank": 19,
-        "name": "Wolfsberger, Timo",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 12,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 20,
+        "rank": 22,
         "name": "Fister, Ben",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
-        "value": 12,
-        "games": 5,
+        "value": 13,
+        "games": 6,
         "attempts": null,
-        "perGame": 2.4
+        "perGame": 2.17
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "Bachkönig, Luca",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 9,
-        "games": 4,
+        "value": 11,
+        "games": 5,
         "attempts": null,
-        "perGame": 2.25
+        "perGame": 2.2
       },
       {
-        "rank": 22,
+        "rank": 24,
+        "name": "Rieder, Massimo",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 9,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4.5
+      },
+      {
+        "rank": 25,
         "name": "Donossa, Matthias",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -629,7 +665,7 @@
         "perGame": 4
       },
       {
-        "rank": 23,
+        "rank": 26,
         "name": "AHM, Lorenz",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -639,17 +675,7 @@
         "perGame": 2
       },
       {
-        "rank": 24,
-        "name": "Kahr, Henrik",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
-      },
-      {
-        "rank": 25,
+        "rank": 27,
         "name": "Zuccato, Luis",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -659,7 +685,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 26,
+        "rank": 28,
         "name": "Riemer, Aron",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -669,7 +695,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 27,
+        "rank": 29,
         "name": "HAUER, Nico",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -679,7 +705,7 @@
         "perGame": 1.17
       },
       {
-        "rank": 28,
+        "rank": 30,
         "name": "HEILMEIER, Alexander",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -689,7 +715,7 @@
         "perGame": 1.17
       },
       {
-        "rank": 29,
+        "rank": 31,
         "name": "Bruncko, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -699,17 +725,7 @@
         "perGame": 5
       },
       {
-        "rank": 30,
-        "name": "Holec, Jáchym",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 5,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.25
-      },
-      {
-        "rank": 31,
+        "rank": 32,
         "name": "Meier, Felix",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -719,17 +735,17 @@
         "perGame": 1.25
       },
       {
-        "rank": 32,
-        "name": "Rieder, Massimo",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 4,
-        "games": 1,
+        "rank": 33,
+        "name": "Holec, Jáchym",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 5,
+        "games": 5,
         "attempts": null,
-        "perGame": 4
+        "perGame": 1
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "Korbei, Moritz",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -739,7 +755,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "Stüfler, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -749,7 +765,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 35,
+        "rank": 36,
         "name": "WEIß, Isaak",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -759,17 +775,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 36,
-        "name": "Prinz, Nico",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
+        "rank": 37,
+        "name": "VERDERBER, Lorenz",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
         "value": 4,
         "games": 4,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 37,
+        "rank": 38,
         "name": "HEBENSTREIT, Anton",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -779,7 +795,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 38,
+        "rank": 39,
         "name": "Moyzisch, Maximilian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -787,16 +803,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 1.5
-      },
-      {
-        "rank": 39,
-        "name": "VERDERBER, Lorenz",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
       },
       {
         "rank": 40,
@@ -820,7 +826,17 @@
       },
       {
         "rank": 42,
-        "name": "Klemenc, Nico Raphael",
+        "name": "Knoll, Maximilian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 43,
+        "name": "KOGLER, Valentin",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
         "value": 2,
@@ -829,7 +845,17 @@
         "perGame": 1
       },
       {
-        "rank": 43,
+        "rank": 44,
+        "name": "Klemenc, Nico Raphael",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 45,
         "name": "SCHUCH, Mathias",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -839,7 +865,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 44,
+        "rank": 46,
         "name": "MAYR, Benedikt",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -849,7 +875,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 45,
+        "rank": 47,
         "name": "WUSTINGER, Nico",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -859,7 +885,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 46,
+        "rank": 48,
         "name": "HAUER, Marcel",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -867,26 +893,6 @@
         "games": 6,
         "attempts": null,
         "perGame": 0.33
-      },
-      {
-        "rank": 47,
-        "name": "Knoll, Maximilian",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 48,
-        "name": "KOGLER, Valentin",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
       },
       {
         "rank": 49,
@@ -945,10 +951,10 @@
         "name": "HÖLZL, Simon",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
-        "value": 17,
+        "value": 20,
         "games": null,
-        "attempts": 17,
-        "perGame": 3.4
+        "attempts": 21,
+        "perGame": 3.33
       },
       {
         "rank": 2,
@@ -962,6 +968,16 @@
       },
       {
         "rank": 3,
+        "name": "Prinz, Nico",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 7,
+        "games": null,
+        "attempts": 7,
+        "perGame": 1.4
+      },
+      {
+        "rank": 4,
         "name": "PHILIPP, Kilian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -971,7 +987,7 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Denk, Felix",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -981,16 +997,6 @@
         "perGame": 0.6
       },
       {
-        "rank": 5,
-        "name": "Prinz, Nico",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.5
-      },
-      {
         "rank": 6,
         "name": "LANGGNER, Luka",
         "club": "SC Ferlach",
@@ -998,7 +1004,7 @@
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.4
+        "perGame": 0.33
       },
       {
         "rank": 7,
@@ -1008,7 +1014,7 @@
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.67
+        "perGame": 0.5
       },
       {
         "rank": 8,
@@ -1018,7 +1024,7 @@
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.5
+        "perGame": 0.4
       },
       {
         "rank": 9,
@@ -1032,9 +1038,9 @@
       },
       {
         "rank": 10,
-        "name": "Klemenc, Nico Raphael",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
+        "name": "Knoll, Maximilian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -1042,6 +1048,16 @@
       },
       {
         "rank": 11,
+        "name": "Klemenc, Nico Raphael",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 12,
         "name": "SCHUCH, Mathias",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1051,7 +1067,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "Stüfler, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1061,7 +1077,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "Zuccato, Luis",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -1071,7 +1087,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 14,
+        "rank": 15,
+        "name": "ARTUNJAK, David",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 16,
         "name": "Hainzl, Theodor",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -1081,7 +1107,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "HEBENSTREIT, Anton",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1091,7 +1117,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "MAYR, Benedikt",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1101,7 +1127,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 17,
+        "rank": 19,
         "name": "FORSTHUBER, Philip",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1111,7 +1137,7 @@
         "perGame": 0.17
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "HAUER, Marcel",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1121,30 +1147,30 @@
         "perGame": 0.17
       },
       {
-        "rank": 19,
+        "rank": 21,
+        "name": "Fellner, Leonard",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.2
+      },
+      {
+        "rank": 22,
         "name": "Holec, Jáchym",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "Sorger, Gregor",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.25
-      },
-      {
-        "rank": 21,
-        "name": "Fellner, Leonard",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
         "value": 1,
         "games": null,
         "attempts": 2,
@@ -1164,16 +1190,26 @@
       },
       {
         "rank": 2,
+        "name": "Bachkönig, Luca",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 6,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.2
+      },
+      {
+        "rank": 3,
         "name": "Baumann, Maximilian",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 4,
-        "games": 4,
+        "value": 5,
+        "games": 5,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Baumgartner, Niclas",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1183,7 +1219,7 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Bruncko, Alexander",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1193,7 +1229,7 @@
         "perGame": 1
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "SCHLEGEL, Moritz",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1203,24 +1239,14 @@
         "perGame": 0.83333
       },
       {
-        "rank": 6,
-        "name": "Bachkönig, Luca",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
         "rank": 7,
         "name": "Prinz, Nico",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 3,
-        "games": 4,
+        "value": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.75
+        "perGame": 0.8
       },
       {
         "rank": 8,
@@ -1278,9 +1304,9 @@
         "club": "SC Ferlach",
         "team": "SG Kärnten",
         "value": 3,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.6
+        "perGame": 0.5
       },
       {
         "rank": 14,
@@ -1304,6 +1330,16 @@
       },
       {
         "rank": 16,
+        "name": "LANGGNER, Luka",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 17,
         "name": "MANN, Alexander",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1313,18 +1349,8 @@
         "perGame": 0.33333
       },
       {
-        "rank": 17,
-        "name": "STULLER, Louis",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
         "rank": 18,
-        "name": "VERDERBER, Lorenz",
+        "name": "Klemenc, Nico Raphael",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
         "value": 1,
@@ -1334,6 +1360,16 @@
       },
       {
         "rank": 19,
+        "name": "STULLER, Louis",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 20,
         "name": "Donninger, Matthäus",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1343,20 +1379,10 @@
         "perGame": 0.25
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "Hofstätter, Jakob",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 21,
-        "name": "Holec, Jáchym",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -1384,19 +1410,19 @@
       },
       {
         "rank": 24,
-        "name": "Denk, Felix",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 2",
+        "name": "VERDERBER, Lorenz",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
         "value": 1,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.25
       },
       {
         "rank": 25,
-        "name": "Fister, Ben",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
+        "name": "Denk, Felix",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN 2",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -1414,9 +1440,9 @@
       },
       {
         "rank": 27,
-        "name": "LANGGNER, Luka",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
+        "name": "Holec, Jáchym",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -1454,6 +1480,16 @@
       },
       {
         "rank": 31,
+        "name": "Fister, Ben",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 32,
         "name": "FORSTHUBER, Philip",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1463,7 +1499,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 32,
+        "rank": 33,
         "name": "HAUER, Marcel",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1473,7 +1509,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "HAUER, Nico",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1486,16 +1522,36 @@
     "gelb": [
       {
         "rank": 1,
-        "name": "Baumann, Maximilian",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 2,
-        "games": 4,
+        "name": "Rieder, Massimo",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 2,
         "attempts": null,
         "perGame": 0.5
       },
       {
         "rank": 2,
+        "name": "Baumann, Maximilian",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 3,
+        "name": "Bachkönig, Luca",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 4,
         "name": "Pajer, Paul",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -1505,7 +1561,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 3,
+        "rank": 5,
         "name": "Riemer, Aron",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 2",
@@ -1515,7 +1571,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 4,
+        "rank": 6,
         "name": "SCHLEGEL, Moritz",
         "club": "UHC Eggenburg",
         "team": "UHC REMO Eggenburg",
@@ -1525,21 +1581,32 @@
         "perGame": 0.16667
       }
     ],
-    "rot": []
+    "rot": [
+      {
+        "rank": 1,
+        "name": "Bachkönig, Luca",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      }
+    ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 10,
+      "games": 11,
       "scheduled": 18,
-      "goals": 537,
-      "sevenMAttempts": 75,
-      "sevenMGoals": 58,
-      "twoMin": 61,
-      "yellow": 7,
-      "red": 0,
+      "goals": 601,
+      "sevenMAttempts": 86,
+      "sevenMGoals": 68,
+      "twoMin": 68,
+      "yellow": 9,
+      "red": 1,
       "spectators": null,
-      "homeWins": 6,
+      "homeWins": 7,
       "awayWins": 4,
       "draws": 0
     },
@@ -1561,14 +1628,14 @@
       },
       {
         "name": "Handball Sportunion Leoben",
-        "games": 4,
+        "games": 5,
         "scheduled": 9,
-        "goals": 83,
-        "sevenMAttempts": 14,
-        "sevenMGoals": 9,
-        "twoMin": 14,
-        "yellow": 2,
-        "red": 0,
+        "goals": 113,
+        "sevenMAttempts": 20,
+        "sevenMGoals": 15,
+        "twoMin": 19,
+        "yellow": 3,
+        "red": 1,
         "spectators": null,
         "homeWins": 0,
         "awayWins": 0,
@@ -1576,16 +1643,16 @@
       },
       {
         "name": "SG Kärnten",
-        "games": 5,
+        "games": 6,
         "scheduled": 9,
-        "goals": 149,
-        "sevenMAttempts": 22,
-        "sevenMGoals": 20,
-        "twoMin": 12,
-        "yellow": 0,
+        "goals": 183,
+        "sevenMAttempts": 27,
+        "sevenMGoals": 24,
+        "twoMin": 14,
+        "yellow": 1,
         "red": 0,
         "spectators": null,
-        "homeWins": 2,
+        "homeWins": 3,
         "awayWins": 2,
         "draws": 0
       },

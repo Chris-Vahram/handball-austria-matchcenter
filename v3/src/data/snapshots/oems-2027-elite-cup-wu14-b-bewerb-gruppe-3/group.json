@@ -6,6 +6,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92849&championship=%C3%96MS+2027&group=219110",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92851&championship=%C3%96MS+2027&group=219110",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92854&championship=%C3%96MS+2027&group=219110",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92856&championship=%C3%96MS+2027&group=219110",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92857&championship=%C3%96MS+2027&group=219110",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92858&championship=%C3%96MS+2027&group=219110",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92864&championship=%C3%96MS+2027&group=219110",
@@ -16,20 +17,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=219110",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=219110"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "UHC Graz",
-      "played": 4,
-      "won": 4,
+      "played": 5,
+      "won": 5,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 105,
-      "goalsAgainst": 77,
-      "goalDiff": 28,
-      "points": 8
+      "goalsFor": 141,
+      "goalsAgainst": 92,
+      "goalDiff": 49,
+      "points": 10
     },
     {
       "rank": 2,
@@ -70,13 +71,13 @@
     {
       "rank": 5,
       "team": "SG SU EDELWEISS Linz / SK Traun",
-      "played": 3,
+      "played": 4,
       "won": 0,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 56,
-      "goalsAgainst": 77,
-      "goalDiff": -21,
+      "lost": 4,
+      "goalsFor": 71,
+      "goalsAgainst": 113,
+      "goalDiff": -42,
       "points": 0
     }
   ],
@@ -222,11 +223,17 @@
       "venueId": "18646",
       "home": "UHC Graz",
       "away": "SG SU EDELWEISS Linz / SK Traun",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 36,
+        "away": 15
+      },
+      "halftime": {
+        "home": 14,
+        "away": 7
+      },
+      "reportId": "92856",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -442,56 +449,66 @@
     "tore": [
       {
         "rank": 1,
-        "name": "GAPPMAYR, Lilly",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "SG SU EDELWEISS Linz / SK Traun",
-        "value": 27,
-        "games": 3,
-        "attempts": null,
-        "perGame": 9
-      },
-      {
-        "rank": 2,
         "name": "LAURE, Anna",
         "club": "UHC Graz",
         "team": "UHC Graz",
-        "value": 26,
+        "value": 34,
+        "games": 5,
+        "attempts": null,
+        "perGame": 6.8
+      },
+      {
+        "rank": 2,
+        "name": "GAPPMAYR, Lilly",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "SG SU EDELWEISS Linz / SK Traun",
+        "value": 32,
         "games": 4,
         "attempts": null,
-        "perGame": 6.5
+        "perGame": 8
       },
       {
         "rank": 3,
         "name": "MLACNIK, Johanna",
         "club": "UHC Graz",
         "team": "UHC Graz",
-        "value": 23,
-        "games": 4,
+        "value": 29,
+        "games": 5,
         "attempts": null,
-        "perGame": 5.75
+        "perGame": 5.8
       },
       {
         "rank": 4,
         "name": "SCHLÜSSELBERGER, Lena",
         "club": "UHC Graz",
         "team": "UHC Graz",
-        "value": 21,
-        "games": 4,
-        "attempts": null,
-        "perGame": 5.25
-      },
-      {
-        "rank": 5,
-        "name": "Sliskovic, Nicole",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "SG SU EDELWEISS Linz / SK Traun",
-        "value": 15,
-        "games": 3,
+        "value": 25,
+        "games": 5,
         "attempts": null,
         "perGame": 5
       },
       {
+        "rank": 5,
+        "name": "PERNITSCH, Klara",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 17,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4.25
+      },
+      {
         "rank": 6,
+        "name": "Sliskovic, Nicole",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "SG SU EDELWEISS Linz / SK Traun",
+        "value": 17,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4.25
+      },
+      {
+        "rank": 7,
         "name": "HAAS, Daria",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -501,7 +518,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "MACHACEK, Marlene",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -511,7 +528,17 @@
         "perGame": 6
       },
       {
-        "rank": 8,
+        "rank": 9,
+        "name": "KUMPITSCH, Emilia",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 12,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 10,
         "name": "ZÖHRER, Sarah",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -521,17 +548,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 9,
-        "name": "PERNITSCH, Klara",
-        "club": "UHC Graz",
-        "team": "UHC Graz",
-        "value": 11,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3.67
-      },
-      {
-        "rank": 10,
+        "rank": 11,
         "name": "MARJANOVIC, Lena",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -541,17 +558,17 @@
         "perGame": 5
       },
       {
-        "rank": 11,
-        "name": "KUMPITSCH, Emilia",
+        "rank": 12,
+        "name": "SPECHT, Marie",
         "club": "UHC Graz",
         "team": "UHC Graz",
         "value": 9,
-        "games": 3,
+        "games": 5,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.8
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "JÄGER, Marie",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Handball Damen",
@@ -561,7 +578,27 @@
         "perGame": 8
       },
       {
-        "rank": 13,
+        "rank": 14,
+        "name": "WAKOLBINGER, Luise",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "SG SU EDELWEISS Linz / SK Traun",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 15,
+        "name": "PAJICIC, Emma",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 16,
         "name": "BEISCHROTH, Jasmin",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -571,7 +608,7 @@
         "perGame": 7
       },
       {
-        "rank": 14,
+        "rank": 17,
         "name": "BERGER, Ella",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -581,17 +618,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 15,
-        "name": "SPECHT, Marie",
-        "club": "UHC Graz",
-        "team": "UHC Graz",
-        "value": 6,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 16,
+        "rank": 18,
         "name": "BARISIC, Sara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -601,7 +628,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 17,
+        "rank": 19,
         "name": "ELGANAYNY, Sandy",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -611,7 +638,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "FRASEL, Sarah",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -621,17 +648,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 19,
-        "name": "WAKOLBINGER, Luise",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "SG SU EDELWEISS Linz / SK Traun",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 20,
+        "rank": 21,
         "name": "WINKLER, Valentina",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -641,17 +658,27 @@
         "perGame": 2
       },
       {
-        "rank": 21,
-        "name": "PAJICIC, Emma",
+        "rank": 22,
+        "name": "GROIER, Nora",
         "club": "UHC Graz",
         "team": "UHC Graz",
         "value": 4,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.33
+        "perGame": 1
       },
       {
-        "rank": 22,
+        "rank": 23,
+        "name": "RADMAN, Tamara",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "SG SU EDELWEISS Linz / SK Traun",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 24,
         "name": "CHINI, Victoria",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Handball Damen",
@@ -661,7 +688,7 @@
         "perGame": 3
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "KRISER, Emilia",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Handball Damen",
@@ -671,17 +698,7 @@
         "perGame": 3
       },
       {
-        "rank": 24,
-        "name": "RUDINGER, Eva-Maria",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "SG SU EDELWEISS Linz / SK Traun",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 25,
+        "rank": 26,
         "name": "Wrohlich, Lone",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -691,7 +708,7 @@
         "perGame": 3
       },
       {
-        "rank": 26,
+        "rank": 27,
         "name": "BRAUNSTEINER, Lena",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -701,27 +718,47 @@
         "perGame": 1.5
       },
       {
-        "rank": 27,
+        "rank": 28,
+        "name": "RUDINGER, Eva-Maria",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "SG SU EDELWEISS Linz / SK Traun",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 29,
         "name": "BADESCU, Natalia Adelina",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
         "value": 3,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
-        "rank": 28,
+        "rank": 30,
+        "name": "BANJSKA, Akida",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "SG SU EDELWEISS Linz / SK Traun",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 31,
         "name": "SCHINNERL, Clara",
         "club": "UHC Graz",
         "team": "UHC Graz",
         "value": 3,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
-        "rank": 29,
+        "rank": 32,
         "name": "GLETTHOFER, Anna",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Handball Damen",
@@ -731,7 +768,7 @@
         "perGame": 2
       },
       {
-        "rank": 30,
+        "rank": 33,
         "name": "AVDIC, Dilara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -741,7 +778,7 @@
         "perGame": 1
       },
       {
-        "rank": 31,
+        "rank": 34,
         "name": "GREILINGER-STUDENY, Magdalena",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -751,7 +788,7 @@
         "perGame": 1
       },
       {
-        "rank": 32,
+        "rank": 35,
         "name": "STREITHOFER, Marie",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -759,36 +796,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 1
-      },
-      {
-        "rank": 33,
-        "name": "BANJSKA, Akida",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "SG SU EDELWEISS Linz / SK Traun",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 34,
-        "name": "GROIER, Nora",
-        "club": "UHC Graz",
-        "team": "UHC Graz",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 35,
-        "name": "RADMAN, Tamara",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "SG SU EDELWEISS Linz / SK Traun",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
       },
       {
         "rank": 36,
@@ -899,6 +906,16 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 47,
+        "name": "HANDLOS, Chiara",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "SG SU EDELWEISS Linz / SK Traun",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
       }
     ],
     "7m": [
@@ -907,9 +924,9 @@
         "name": "MLACNIK, Johanna",
         "club": "UHC Graz",
         "team": "UHC Graz",
-        "value": 8,
+        "value": 10,
         "games": null,
-        "attempts": 10,
+        "attempts": 13,
         "perGame": 2
       },
       {
@@ -924,6 +941,16 @@
       },
       {
         "rank": 3,
+        "name": "GAPPMAYR, Lilly",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "SG SU EDELWEISS Linz / SK Traun",
+        "value": 3,
+        "games": null,
+        "attempts": 5,
+        "perGame": 0.75
+      },
+      {
+        "rank": 4,
         "name": "BARISIC, Sara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -933,7 +960,7 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "MARJANOVIC, Lena",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -943,17 +970,17 @@
         "perGame": 1
       },
       {
-        "rank": 5,
-        "name": "GAPPMAYR, Lilly",
+        "rank": 6,
+        "name": "Sliskovic, Nicole",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.67
+        "perGame": 0.5
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "WITTMANN, Mathea",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -963,7 +990,7 @@
         "perGame": 1
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Wrohlich, Lone",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -973,7 +1000,7 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "BRAUNSTEINER, Lena",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -983,20 +1010,10 @@
         "perGame": 0.5
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "GREILINGER-STUDENY, Magdalena",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.5
-      },
-      {
-        "rank": 10,
-        "name": "WAKOLBINGER, Luise",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "SG SU EDELWEISS Linz / SK Traun",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -1010,17 +1027,27 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
         "rank": 12,
-        "name": "Sliskovic, Nicole",
+        "name": "WAKOLBINGER, Luise",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
         "value": 1,
         "games": null,
         "attempts": 2,
         "perGame": 0.33
+      },
+      {
+        "rank": 13,
+        "name": "PERNITSCH, Klara",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.25
       }
     ],
     "zeitstrafen": [
@@ -1029,10 +1056,10 @@
         "name": "WAKOLBINGER, Luise",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
-        "value": 3,
-        "games": 2,
+        "value": 5,
+        "games": 3,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 1.66667
       },
       {
         "rank": 2,
@@ -1096,16 +1123,36 @@
       },
       {
         "rank": 8,
+        "name": "Sliskovic, Nicole",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "SG SU EDELWEISS Linz / SK Traun",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 9,
+        "name": "KUMPITSCH, Emilia",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 10,
         "name": "RADMAN, Tamara",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
         "value": 2,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.66667
+        "perGame": 0.5
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "BARISIC, Sara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1115,7 +1162,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "BERGER, Ella",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1125,7 +1172,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "Eckerstorfer, Lisa",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1135,7 +1182,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "GREILINGER-STUDENY, Magdalena",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1145,7 +1192,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "MACHACEK, Marlene",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1155,58 +1202,38 @@
         "perGame": 0.5
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "BADESCU, Natalia Adelina",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "GAPPMAYR, Lilly",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
-        "rank": 16,
-        "name": "KUMPITSCH, Emilia",
-        "club": "UHC Graz",
-        "team": "UHC Graz",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 17,
+        "rank": 18,
         "name": "PAJICIC, Emma",
         "club": "UHC Graz",
         "team": "UHC Graz",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 18,
-        "name": "Sliskovic, Nicole",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "SG SU EDELWEISS Linz / SK Traun",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
         "rank": 19,
-        "name": "MLACNIK, Johanna",
+        "name": "PERNITSCH, Klara",
         "club": "UHC Graz",
         "team": "UHC Graz",
         "value": 1,
@@ -1216,23 +1243,43 @@
       },
       {
         "rank": 20,
+        "name": "LAURE, Anna",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 21,
+        "name": "MLACNIK, Johanna",
+        "club": "UHC Graz",
+        "team": "UHC Graz",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 22,
         "name": "SCHLÜSSELBERGER, Lena",
         "club": "UHC Graz",
         "team": "UHC Graz",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "STRAHWALD, Lena",
         "club": "UHC Graz",
         "team": "UHC Graz",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ],
     "gelb": [
@@ -1272,9 +1319,9 @@
         "club": "UHC Graz",
         "team": "UHC Graz",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       }
     ],
     "rot": []
@@ -1282,16 +1329,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 6,
+      "games": 7,
       "scheduled": 20,
-      "goals": 279,
-      "sevenMAttempts": 35,
-      "sevenMGoals": 24,
-      "twoMin": 28,
-      "yellow": 6,
+      "goals": 330,
+      "sevenMAttempts": 46,
+      "sevenMGoals": 29,
+      "twoMin": 35,
+      "yellow": 7,
       "red": 0,
       "spectators": null,
-      "homeWins": 2,
+      "homeWins": 3,
       "awayWins": 4,
       "draws": 0
     },
@@ -1313,13 +1360,13 @@
       },
       {
         "name": "SG SU EDELWEISS Linz / SK Traun",
-        "games": 3,
+        "games": 4,
         "scheduled": 8,
-        "goals": 56,
-        "sevenMAttempts": 6,
-        "sevenMGoals": 4,
-        "twoMin": 8,
-        "yellow": 0,
+        "goals": 71,
+        "sevenMAttempts": 11,
+        "sevenMGoals": 6,
+        "twoMin": 12,
+        "yellow": 1,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
@@ -1343,16 +1390,16 @@
       },
       {
         "name": "UHC Graz",
-        "games": 4,
+        "games": 5,
         "scheduled": 8,
-        "goals": 105,
-        "sevenMAttempts": 15,
-        "sevenMGoals": 9,
-        "twoMin": 5,
+        "goals": 141,
+        "sevenMAttempts": 21,
+        "sevenMGoals": 12,
+        "twoMin": 8,
         "yellow": 3,
         "red": 0,
         "spectators": null,
-        "homeWins": 1,
+        "homeWins": 2,
         "awayWins": 3,
         "draws": 0
       },

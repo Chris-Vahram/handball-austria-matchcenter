@@ -2,23 +2,108 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=THV+26%2F27&group=219710",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=THV+26%2F27&group=219710"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=THV+26%2F27&group=219710",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=THV+26%2F27&group=219710",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=THV+26%2F27&group=219710",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=THV+26%2F27&group=219710",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=THV+26%2F27&group=219710",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=THV+26%2F27&group=219710",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=THV+26%2F27&group=219710"
     ],
-    "importedAt": "2026-12-12T16:56:29.080Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [],
   "matches": [
     {
-      "number": 2,
+      "number": 6,
       "round": 1,
       "date": "2026-12-12",
-      "time": "13:45",
+      "time": "00:00",
+      "venue": "Mittelschule Kundl",
+      "venueId": "20948",
+      "home": "HIT/SVO/USSVI 1",
+      "away": "Sparkasse Schwaz Handball Tirol II",
+      "status": "played",
+      "score": {
+        "home": 8,
+        "away": 14
+      },
+      "halftime": null,
+      "reportId": null,
+      "reportApproved": null,
+      "note": null
+    },
+    {
+      "number": 5,
+      "round": 1,
+      "date": "2026-12-12",
+      "time": "00:00",
+      "venue": "Mittelschule Kundl",
+      "venueId": "20948",
+      "home": "Sparkasse Schwaz Handball Tirol III",
+      "away": "Sparkasse Schwaz Handball Tirol",
+      "status": "played",
+      "score": {
+        "home": 19,
+        "away": 9
+      },
+      "halftime": null,
+      "reportId": null,
+      "reportApproved": null,
+      "note": null
+    },
+    {
+      "number": 4,
+      "round": 1,
+      "date": "2026-12-12",
+      "time": "00:00",
       "venue": "Mittelschule Kundl",
       "venueId": "20948",
       "home": "SG Lions III",
       "away": "HIT/SVO/USSVI 3",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 7,
+        "away": 11
+      },
+      "halftime": null,
+      "reportId": null,
+      "reportApproved": null,
+      "note": null
+    },
+    {
+      "number": 3,
+      "round": 1,
+      "date": "2026-12-12",
+      "time": "00:00",
+      "venue": "Mittelschule Kundl",
+      "venueId": "20948",
+      "home": "HIT/SVO/USSVI 4",
+      "away": "HIT/SVO/USSVI 2",
+      "status": "played",
+      "score": {
+        "home": 4,
+        "away": 8
+      },
+      "halftime": null,
+      "reportId": null,
+      "reportApproved": null,
+      "note": null
+    },
+    {
+      "number": 2,
+      "round": 1,
+      "date": "2026-12-12",
+      "time": "00:00",
+      "venue": "Mittelschule Kundl",
+      "venueId": "20948",
+      "home": "SG Lions II",
+      "away": "HIT/SVO/USSVI 5",
+      "status": "played",
+      "score": {
+        "home": 10,
+        "away": 6
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
@@ -28,35 +113,28 @@
       "number": 1,
       "round": 1,
       "date": "2026-12-12",
-      "time": "13:45",
-      "venue": "Mittelschule Kundl",
-      "venueId": "20948",
-      "home": "HIT/SVO/USSVI 4",
-      "away": "HIT/SVO/USSVI 2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
-      "note": null
-    },
-    {
-      "number": 6,
-      "round": 1,
-      "date": "2026-12-12",
-      "time": "13:30",
+      "time": "00:00",
       "venue": "Mittelschule Kundl",
       "venueId": "20948",
       "home": "HIT/SVO/USSVI 6",
       "away": "SG Lions I",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 5,
+        "away": 7
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,
       "note": null
     }
   ],
-  "stats": {},
+  "stats": {
+    "tore": [],
+    "7m": [],
+    "zeitstrafen": [],
+    "gelb": [],
+    "rot": []
+  },
   "groupStats": null
 }

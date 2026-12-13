@@ -4,6 +4,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=%C3%96HB+26%2F27&group=219193",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=%C3%96HB+26%2F27&group=219193",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93562&championship=%C3%96HB+26%2F27&group=219193",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93564&championship=%C3%96HB+26%2F27&group=219193",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93568&championship=%C3%96HB+26%2F27&group=219193",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93571&championship=%C3%96HB+26%2F27&group=219193",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93577&championship=%C3%96HB+26%2F27&group=219193",
@@ -16,7 +17,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96HB+26%2F27&group=219193",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96HB+26%2F27&group=219193"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
@@ -33,15 +34,15 @@
     },
     {
       "rank": 2,
-      "team": "Post SV Wien",
-      "played": 2,
+      "team": "UHC Schmolengruber Gänserndorf",
+      "played": 3,
       "won": 1,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 1,
-      "goalsFor": 54,
-      "goalsAgainst": 52,
-      "goalDiff": 2,
-      "points": 2
+      "goalsFor": 84,
+      "goalsAgainst": 78,
+      "goalDiff": 6,
+      "points": 3
     },
     {
       "rank": 3,
@@ -57,15 +58,15 @@
     },
     {
       "rank": 4,
-      "team": "UHC Schmolengruber Gänserndorf",
-      "played": 2,
-      "won": 0,
-      "drawn": 1,
-      "lost": 1,
-      "goalsFor": 48,
-      "goalsAgainst": 54,
-      "goalDiff": -6,
-      "points": 1
+      "team": "Post SV Wien",
+      "played": 3,
+      "won": 1,
+      "drawn": 0,
+      "lost": 2,
+      "goalsFor": 78,
+      "goalsAgainst": 88,
+      "goalDiff": -10,
+      "points": 2
     },
     {
       "rank": 5,
@@ -222,11 +223,17 @@
       "venueId": "18468",
       "home": "UHC Schmolengruber Gänserndorf",
       "away": "Post SV Wien",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 36,
+        "away": 24
+      },
+      "halftime": {
+        "home": 19,
+        "away": 12
+      },
+      "reportId": "93564",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -442,6 +449,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "Braun, Leon",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 23,
+        "games": 3,
+        "attempts": null,
+        "perGame": 7.67
+      },
+      {
+        "rank": 2,
         "name": "LORENZ, Manuel",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -451,7 +468,27 @@
         "perGame": 7.67
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "name": "SCHÖNNER, Benedikt",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 19,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6.33
+      },
+      {
+        "rank": 4,
+        "name": "PETRAS, Jaroslav",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 15,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7.5
+      },
+      {
+        "rank": 5,
         "name": "HAUCK, Simon",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -461,7 +498,7 @@
         "perGame": 5
       },
       {
-        "rank": 3,
+        "rank": 6,
         "name": "SCHOBERT, Moritz",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -471,7 +508,7 @@
         "perGame": 5
       },
       {
-        "rank": 4,
+        "rank": 7,
         "name": "BONIC, Dominic",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -481,7 +518,7 @@
         "perGame": 7
       },
       {
-        "rank": 5,
+        "rank": 8,
         "name": "DEMOVIC, Radoslav",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -491,7 +528,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "Duckert, Bjarne",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -501,17 +538,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 7,
-        "name": "Braun, Leon",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 12,
-        "games": 2,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 8,
+        "rank": 10,
         "name": "AMANN, Linus",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -521,7 +548,7 @@
         "perGame": 4
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "AUTHERITH, Maximilian",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -531,17 +558,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 10,
-        "name": "SCHÖNNER, Benedikt",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Schmolengruber Gänserndorf",
-        "value": 11,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5.5
-      },
-      {
-        "rank": 11,
+        "rank": 12,
         "name": "WOTTAWA, Philipp",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -551,7 +568,27 @@
         "perGame": 3.33
       },
       {
-        "rank": 12,
+        "rank": 13,
+        "name": "DENGLER, Simon",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 14,
+        "name": "HENZL, Johannes",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 15,
         "name": "LUTZ, Marlon",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -559,36 +596,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 2.67
-      },
-      {
-        "rank": 13,
-        "name": "PETRAS, Jaroslav",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Schmolengruber Gänserndorf",
-        "value": 7,
-        "games": 1,
-        "attempts": null,
-        "perGame": 7
-      },
-      {
-        "rank": 14,
-        "name": "DENGLER, Simon",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Schmolengruber Gänserndorf",
-        "value": 7,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3.5
-      },
-      {
-        "rank": 15,
-        "name": "ORESCHNIK, Bernhard",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 7,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3.5
       },
       {
         "rank": 16,
@@ -602,6 +609,26 @@
       },
       {
         "rank": 17,
+        "name": "HIELLE, Jakob",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 18,
+        "name": "ORESCHNIK, Bernhard",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 19,
         "name": "WANEK, Leander",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -611,7 +638,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "WOLFFHARDT, Maximilian",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -621,7 +648,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "SYKORA, Johannes",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -631,8 +658,8 @@
         "perGame": 6
       },
       {
-        "rank": 20,
-        "name": "HENZL, Johannes",
+        "rank": 22,
+        "name": "ILIC, Leo",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
         "value": 6,
@@ -641,7 +668,17 @@
         "perGame": 3
       },
       {
-        "rank": 21,
+        "rank": 23,
+        "name": "TRIBELNIG, Sebastian",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 24,
         "name": "ARTNER, Kevin",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -651,7 +688,7 @@
         "perGame": 2
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "HOHENECKER, Jakob",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -661,7 +698,17 @@
         "perGame": 2
       },
       {
-        "rank": 23,
+        "rank": 26,
+        "name": "PACHOWSKY, Jakob",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 27,
         "name": "PFAFFINGER, Jürgen",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -671,17 +718,7 @@
         "perGame": 5
       },
       {
-        "rank": 24,
-        "name": "HIELLE, Jakob",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 25,
+        "rank": 28,
         "name": "INFÜHR, Tobias",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -691,7 +728,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 26,
+        "rank": 29,
+        "name": "PIERMAYR, Daniel",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 30,
         "name": "WAIBEL, Nikolai",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -701,7 +748,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 27,
+        "rank": 31,
         "name": "SCHWANZER, Jakob",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -711,17 +758,7 @@
         "perGame": 4
       },
       {
-        "rank": 28,
-        "name": "TRIBELNIG, Sebastian",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 29,
+        "rank": 32,
         "name": "WEISS, Paul",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -731,7 +768,7 @@
         "perGame": 4
       },
       {
-        "rank": 30,
+        "rank": 33,
         "name": "EICHWALDER, Sebastian",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -741,7 +778,7 @@
         "perGame": 2
       },
       {
-        "rank": 31,
+        "rank": 34,
         "name": "JÄGER, Lukas",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -751,7 +788,7 @@
         "perGame": 2
       },
       {
-        "rank": 32,
+        "rank": 35,
         "name": "KITZLER, Johannes",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -761,7 +798,17 @@
         "perGame": 2
       },
       {
-        "rank": 33,
+        "rank": 36,
+        "name": "von Hummel, Leon",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 37,
         "name": "WEISER, Julian",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -771,37 +818,27 @@
         "perGame": 2
       },
       {
-        "rank": 34,
-        "name": "BILLWEIN, Matthias",
+        "rank": 38,
+        "name": "FREITAG, Philipp",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
-        "value": 3,
-        "games": 1,
+        "value": 4,
+        "games": 3,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.33
       },
       {
-        "rank": 35,
-        "name": "ILIC, Leo",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Schmolengruber Gänserndorf",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 36,
-        "name": "NOSS, Christoph",
+        "rank": 39,
+        "name": "Pirrung, Maximilian",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
-        "value": 3,
-        "games": 1,
+        "value": 4,
+        "games": 3,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.33
       },
       {
-        "rank": 37,
+        "rank": 40,
         "name": "STEINHAUSER, Moritz",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -811,8 +848,8 @@
         "perGame": 3
       },
       {
-        "rank": 38,
-        "name": "PACHOWSKY, Jakob",
+        "rank": 41,
+        "name": "BILLWEIN, Matthias",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
         "value": 3,
@@ -821,18 +858,8 @@
         "perGame": 1.5
       },
       {
-        "rank": 39,
-        "name": "PIERMAYR, Daniel",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Schmolengruber Gänserndorf",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 40,
-        "name": "Pirrung, Maximilian",
+        "rank": 42,
+        "name": "NOSS, Christoph",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
         "value": 3,
@@ -841,7 +868,27 @@
         "perGame": 1.5
       },
       {
-        "rank": 41,
+        "rank": 43,
+        "name": "RAUSCHER, Simeon",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 44,
+        "name": "SCHEIDL, Raphael",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 45,
         "name": "STRÜMPF, Lukas",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -851,7 +898,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 42,
+        "rank": 46,
+        "name": "Poncelet, Jannis",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 47,
         "name": "BÜCHL, Lukas",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -861,7 +918,7 @@
         "perGame": 2
       },
       {
-        "rank": 43,
+        "rank": 48,
         "name": "KASTNER, Michael",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -871,7 +928,7 @@
         "perGame": 2
       },
       {
-        "rank": 44,
+        "rank": 49,
         "name": "STIGLITZ, Wendelin",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -881,27 +938,17 @@
         "perGame": 2
       },
       {
-        "rank": 45,
-        "name": "von Hummel, Leon",
+        "rank": 50,
+        "name": "Cramer, Felix",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 46,
-        "name": "FREITAG, Philipp",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Schmolengruber Gänserndorf",
         "value": 2,
         "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 47,
+        "rank": 51,
         "name": "FUCHS, Erik",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -911,7 +958,7 @@
         "perGame": 1
       },
       {
-        "rank": 48,
+        "rank": 52,
         "name": "HOCHHAUSER, David",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -921,17 +968,17 @@
         "perGame": 1
       },
       {
-        "rank": 49,
-        "name": "Poncelet, Jannis",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
+        "rank": 53,
+        "name": "PRAGER, Valentin",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
         "value": 2,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
-        "rank": 50,
+        "rank": 54,
         "name": "BAREIS, Dominik",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -941,17 +988,7 @@
         "perGame": 1
       },
       {
-        "rank": 51,
-        "name": "Cramer, Felix",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 52,
+        "rank": 55,
         "name": "GUGERELL, Lukas",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -961,7 +998,7 @@
         "perGame": 1
       },
       {
-        "rank": 53,
+        "rank": 56,
         "name": "HAUSER, Fabian",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -971,7 +1008,7 @@
         "perGame": 1
       },
       {
-        "rank": 54,
+        "rank": 57,
         "name": "PFEFFERKORN, Liam",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -981,17 +1018,7 @@
         "perGame": 1
       },
       {
-        "rank": 55,
-        "name": "RAUSCHER, Simeon",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 56,
+        "rank": 58,
         "name": "SCHNEEBERGER, Raphael",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1001,7 +1028,7 @@
         "perGame": 1
       },
       {
-        "rank": 57,
+        "rank": 59,
         "name": "STIERSCHNEIDER, Jonas",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1011,7 +1038,7 @@
         "perGame": 1
       },
       {
-        "rank": 58,
+        "rank": 60,
         "name": "URBAN, Cedrik",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1021,7 +1048,7 @@
         "perGame": 1
       },
       {
-        "rank": 59,
+        "rank": 61,
         "name": "ZEINDL, Tobias",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -1031,7 +1058,7 @@
         "perGame": 1
       },
       {
-        "rank": 60,
+        "rank": 62,
         "name": "ABLEIDINGER, Moritz",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -1041,7 +1068,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 61,
+        "rank": 63,
         "name": "BITTNER, Julian",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
@@ -1051,7 +1078,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 62,
+        "rank": 64,
         "name": "KOVAC, Nicolas",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1061,7 +1088,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 63,
+        "rank": 65,
         "name": "NICOLUSSI, Johannes",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1071,27 +1098,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 64,
-        "name": "RYBAR, Juraj",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Schmolengruber Gänserndorf",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 65,
-        "name": "WEINDL, Felix",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Schmolengruber Gänserndorf",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
         "rank": 66,
+        "name": "Schuster, Daniel",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 67,
         "name": "ZELLNER, Christopher",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -1099,6 +1116,36 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 68,
+        "name": "RYBAR, Juraj",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 69,
+        "name": "Schmidberger, Moritz",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 70,
+        "name": "WEINDL, Felix",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
       }
     ],
     "7m": [
@@ -1114,6 +1161,16 @@
       },
       {
         "rank": 2,
+        "name": "PETRAS, Jaroslav",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 8,
+        "games": null,
+        "attempts": 9,
+        "perGame": 4
+      },
+      {
+        "rank": 3,
         "name": "LORENZ, Manuel",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1123,7 +1180,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "name": "Braun, Leon",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 7,
+        "games": null,
+        "attempts": 11,
+        "perGame": 2.33
+      },
+      {
+        "rank": 5,
         "name": "AMANN, Linus",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1131,26 +1198,6 @@
         "games": null,
         "attempts": 5,
         "perGame": 1.67
-      },
-      {
-        "rank": 4,
-        "name": "Braun, Leon",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 4,
-        "games": null,
-        "attempts": 6,
-        "perGame": 2
-      },
-      {
-        "rank": 5,
-        "name": "PETRAS, Jaroslav",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Schmolengruber Gänserndorf",
-        "value": 3,
-        "games": null,
-        "attempts": 4,
-        "perGame": 3
       },
       {
         "rank": 6,
@@ -1200,16 +1247,36 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
         "rank": 11,
+        "name": "PRAGER, Valentin",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 12,
         "name": "SCHOBERT, Moritz",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
         "value": 1,
         "games": null,
         "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 13,
+        "name": "Schmidberger, Moritz",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
         "perGame": 0.33
       }
     ],
@@ -1226,16 +1293,6 @@
       },
       {
         "rank": 2,
-        "name": "TRIBELNIG, Sebastian",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 3,
         "name": "FLATSCHART, Alexander",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1245,17 +1302,37 @@
         "perGame": 1.5
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "PIERMAYR, Daniel",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
         "value": 3,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Schmidberger, Moritz",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
       },
       {
         "rank": 5,
+        "name": "SCHÖNNER, Benedikt",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 6,
         "name": "WAIBEL, Nikolai",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1265,7 +1342,7 @@
         "perGame": 1
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "ABLEIDINGER, Moritz",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -1275,7 +1352,7 @@
         "perGame": 1
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "GRAUSENBURGER, Jakob",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1285,8 +1362,8 @@
         "perGame": 1
       },
       {
-        "rank": 8,
-        "name": "SCHÖNNER, Benedikt",
+        "rank": 9,
+        "name": "ILIC, Leo",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
         "value": 2,
@@ -1295,17 +1372,27 @@
         "perGame": 1
       },
       {
-        "rank": 9,
-        "name": "Cramer, Felix",
+        "rank": 10,
+        "name": "TRIBELNIG, Sebastian",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 10,
+        "rank": 11,
+        "name": "von Hummel, Leon",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 12,
         "name": "FRANK, Tobias",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
@@ -1315,7 +1402,7 @@
         "perGame": 1
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "HAUSER, Fabian",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1325,7 +1412,7 @@
         "perGame": 1
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "PFEFFERKORN, Liam",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1335,7 +1422,7 @@
         "perGame": 1
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "STIERSCHNEIDER, Jonas",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1345,7 +1432,7 @@
         "perGame": 1
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "SYKORA, Johannes",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1355,17 +1442,17 @@
         "perGame": 1
       },
       {
-        "rank": 15,
-        "name": "von Hummel, Leon",
+        "rank": 17,
+        "name": "HIELLE, Jakob",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.66667
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "WANEK, Leander",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1375,7 +1462,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 17,
+        "rank": 19,
         "name": "WOLFFHARDT, Maximilian",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1385,7 +1472,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "BITTNER, Julian",
         "club": "UHC Gänserndorf",
         "team": "UHC Schmolengruber Gänserndorf",
@@ -1395,28 +1482,8 @@
         "perGame": 0.5
       },
       {
-        "rank": 19,
-        "name": "Duckert, Bjarne",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 20,
-        "name": "GRINNINGER, Benjamin",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
         "rank": 21,
-        "name": "HIELLE, Jakob",
+        "name": "Cramer, Felix",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
         "value": 1,
@@ -1426,7 +1493,7 @@
       },
       {
         "rank": 22,
-        "name": "Pirrung, Maximilian",
+        "name": "Duckert, Bjarne",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
         "value": 1,
@@ -1436,6 +1503,26 @@
       },
       {
         "rank": 23,
+        "name": "GRINNINGER, Benjamin",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 24,
+        "name": "PETRAS, Jaroslav",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Schmolengruber Gänserndorf",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 25,
         "name": "RESCH, Paul",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -1445,17 +1532,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 24,
-        "name": "Schmidberger, Moritz",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 25,
+        "rank": 26,
         "name": "STRÜMPF, Lukas",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -1465,7 +1542,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 26,
+        "rank": 27,
         "name": "WEISER, Julian",
         "club": "Union Handball Horn",
         "team": "Union Sparkasse Horn",
@@ -1475,7 +1552,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 27,
+        "rank": 28,
         "name": "ARTNER, Kevin",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1485,7 +1562,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "HAUCK, Simon",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1495,7 +1572,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "HOHENECKER, Jakob",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1505,7 +1582,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 30,
+        "rank": 31,
         "name": "LORENZ, Manuel",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1515,7 +1592,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 31,
+        "rank": 32,
         "name": "LUTZ, Marlon",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1525,7 +1602,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 32,
+        "rank": 33,
+        "name": "Pirrung, Maximilian",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 34,
         "name": "WOTTAWA, Philipp",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1552,16 +1639,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 6,
+      "games": 7,
       "scheduled": 20,
-      "goals": 328,
-      "sevenMAttempts": 57,
-      "sevenMGoals": 39,
-      "twoMin": 47,
+      "goals": 388,
+      "sevenMAttempts": 69,
+      "sevenMGoals": 49,
+      "twoMin": 55,
       "yellow": 4,
       "red": 1,
       "spectators": null,
-      "homeWins": 3,
+      "homeWins": 4,
       "awayWins": 2,
       "draws": 1
     },
@@ -1583,12 +1670,12 @@
       },
       {
         "name": "Post SV Wien",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 54,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 7,
-        "twoMin": 8,
+        "goals": 78,
+        "sevenMAttempts": 18,
+        "sevenMGoals": 11,
+        "twoMin": 12,
         "yellow": 0,
         "red": 0,
         "spectators": null,
@@ -1613,16 +1700,16 @@
       },
       {
         "name": "UHC Schmolengruber Gänserndorf",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 48,
-        "sevenMAttempts": 5,
-        "sevenMGoals": 4,
-        "twoMin": 7,
+        "goals": 84,
+        "sevenMAttempts": 11,
+        "sevenMGoals": 10,
+        "twoMin": 11,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 0,
         "draws": 1
       },

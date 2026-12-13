@@ -3,6 +3,7 @@
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=%C3%96MS+2027&group=218540",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=%C3%96MS+2027&group=218540",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93226&championship=%C3%96MS+2027&group=218540",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93227&championship=%C3%96MS+2027&group=218540",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93231&championship=%C3%96MS+2027&group=218540",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96MS+2027&group=218540",
@@ -12,7 +13,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218540",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218540"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
@@ -29,6 +30,18 @@
     },
     {
       "rank": 2,
+      "team": "SSV Dornbirn Schoren",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "goalsFor": 53,
+      "goalsAgainst": 67,
+      "goalDiff": -14,
+      "points": 2
+    },
+    {
+      "rank": 3,
       "team": "HC BW Feldkirch",
       "played": 0,
       "won": 0,
@@ -40,27 +53,15 @@
       "points": 0
     },
     {
-      "rank": 3,
-      "team": "SSV Dornbirn Schoren",
-      "played": 1,
-      "won": 0,
-      "drawn": 0,
-      "lost": 1,
-      "goalsFor": 17,
-      "goalsAgainst": 37,
-      "goalDiff": -20,
-      "points": 0
-    },
-    {
       "rank": 4,
       "team": "SG ASKÖ Handball Lions",
-      "played": 1,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 22,
-      "goalsAgainst": 47,
-      "goalDiff": -25,
+      "lost": 2,
+      "goalsFor": 52,
+      "goalsAgainst": 83,
+      "goalDiff": -31,
       "points": 0
     }
   ],
@@ -118,11 +119,17 @@
       "venueId": "18506",
       "home": "SSV Dornbirn Schoren",
       "away": "SG ASKÖ Handball Lions",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 36,
+        "away": 30
+      },
+      "halftime": {
+        "home": 18,
+        "away": 17
+      },
+      "reportId": "93226",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -284,6 +291,36 @@
       },
       {
         "rank": 2,
+        "name": "Keck, Mia",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 17,
+        "games": 2,
+        "attempts": null,
+        "perGame": 8.5
+      },
+      {
+        "rank": 3,
+        "name": "WETT, Mia",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 14,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 4,
+        "name": "Hauser, Emilia",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 12,
+        "games": 2,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 5,
         "name": "Zubcic, Lena",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -293,7 +330,7 @@
         "perGame": 6
       },
       {
-        "rank": 3,
+        "rank": 6,
         "name": "Nedeljkovic, Nikolina",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -303,7 +340,27 @@
         "perGame": 5.5
       },
       {
-        "rank": 4,
+        "rank": 7,
+        "name": "Patka, Liana",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 10,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 8,
+        "name": "Bösch, Jana",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 9,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4.5
+      },
+      {
+        "rank": 9,
         "name": "Dürr, Madlen",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -313,17 +370,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 5,
-        "name": "Hauser, Emilia",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 8,
-        "games": 1,
-        "attempts": null,
-        "perGame": 8
-      },
-      {
-        "rank": 6,
+        "rank": 10,
         "name": "Baljak, Ornella",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -333,7 +380,27 @@
         "perGame": 4
       },
       {
-        "rank": 7,
+        "rank": 11,
+        "name": "Mairitsch, Mia-Sophie",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 6,
+        "games": 1,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 12,
+        "name": "Margreiter, Lina",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 13,
         "name": "Mesic, Hana",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -343,17 +410,7 @@
         "perGame": 3
       },
       {
-        "rank": 8,
-        "name": "WETT, Mia",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 5,
-        "games": 1,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 9,
+        "rank": 14,
         "name": "Dorn, Annika",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -363,17 +420,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 10,
-        "name": "Bösch, Jana",
-        "club": "SSV Dornbirn Schoren",
-        "team": "SSV Dornbirn Schoren",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 11,
+        "rank": 15,
         "name": "Hämmerle, Jona-Lilly",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -383,8 +430,8 @@
         "perGame": 4
       },
       {
-        "rank": 12,
-        "name": "Keck, Mia",
+        "rank": 16,
+        "name": "Schmollngruber, Mia-Lena",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
         "value": 4,
@@ -393,17 +440,7 @@
         "perGame": 4
       },
       {
-        "rank": 13,
-        "name": "Patka, Liana",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 14,
+        "rank": 17,
         "name": "Amann, Amaia",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -413,7 +450,7 @@
         "perGame": 2
       },
       {
-        "rank": 15,
+        "rank": 18,
         "name": "Huber, Lotta",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -423,7 +460,17 @@
         "perGame": 2
       },
       {
-        "rank": 16,
+        "rank": 19,
+        "name": "Oberladstätter, Elena",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 20,
         "name": "Drechsel, Maya",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -433,17 +480,27 @@
         "perGame": 1.5
       },
       {
-        "rank": 17,
-        "name": "Astner, Raphaela",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 2,
-        "games": 1,
+        "rank": 21,
+        "name": "Gmeiner, Lia",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.5
       },
       {
-        "rank": 18,
+        "rank": 22,
+        "name": "Kaufmann, Pia",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 23,
         "name": "Seidl, Melina",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -453,7 +510,37 @@
         "perGame": 2
       },
       {
-        "rank": 19,
+        "rank": 24,
+        "name": "Astner, Raphaela",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 25,
+        "name": "Dragojevic, Angelina",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 26,
+        "name": "Fröhlich, Vanessa",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 27,
         "name": "Hodzic, Hana",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -463,7 +550,7 @@
         "perGame": 1
       },
       {
-        "rank": 20,
+        "rank": 28,
         "name": "Brändle, Anna",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -473,18 +560,8 @@
         "perGame": 1
       },
       {
-        "rank": 21,
-        "name": "Fröhlich, Vanessa",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 22,
-        "name": "Gmeiner, Lia",
+        "rank": 29,
+        "name": "Lubenik, Sophie",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
         "value": 1,
@@ -493,27 +570,7 @@
         "perGame": 1
       },
       {
-        "rank": 23,
-        "name": "Margreiter, Lina",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 24,
-        "name": "Oberladstätter, Elena",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 25,
+        "rank": 30,
         "name": "Susic, Nikolina",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -523,7 +580,7 @@
         "perGame": 1
       },
       {
-        "rank": 26,
+        "rank": 31,
         "name": "Wu, Johanna",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -533,10 +590,30 @@
         "perGame": 1
       },
       {
-        "rank": 27,
+        "rank": 32,
         "name": "Aykac, Ela",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 33,
+        "name": "Forer-Pernthaler, Isabella",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 34,
+        "name": "Schneider, Zoe",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -556,6 +633,36 @@
       },
       {
         "rank": 2,
+        "name": "Keck, Mia",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
+        "name": "Margreiter, Lina",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Schmollngruber, Mia-Lena",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 5,
         "name": "Mesic, Hana",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -565,7 +672,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 3,
+        "rank": 6,
+        "name": "Patka, Liana",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 7,
         "name": "Nedeljkovic, Nikolina",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -591,8 +708,8 @@
         "name": "Bratek, Chiara",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
@@ -601,8 +718,8 @@
         "name": "Forer-Pernthaler, Isabella",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
@@ -611,8 +728,8 @@
         "name": "Hauser, Emilia",
         "club": "ASKÖ Handball Kirchbichl / Bad Häring",
         "team": "SG ASKÖ Handball Lions",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
@@ -621,43 +738,23 @@
         "name": "Kaufmann, Pia",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 6,
-        "name": "Keck, Mia",
-        "club": "SSV Dornbirn Schoren",
-        "team": "SSV Dornbirn Schoren",
-        "value": 1,
-        "games": 1,
+        "name": "Margreiter, Lina",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 7,
-        "name": "Margreiter, Lina",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 8,
-        "name": "Schneider, Zoe",
-        "club": "SSV Dornbirn Schoren",
-        "team": "SSV Dornbirn Schoren",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 9,
         "name": "Seidl, Melina",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -667,7 +764,7 @@
         "perGame": 1
       },
       {
-        "rank": 10,
+        "rank": 8,
         "name": "Susic, Nikolina",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -677,17 +774,7 @@
         "perGame": 1
       },
       {
-        "rank": 11,
-        "name": "WETT, Mia",
-        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
-        "team": "SG ASKÖ Handball Lions",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 12,
+        "rank": 9,
         "name": "Drechsel, Maya",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
@@ -697,10 +784,50 @@
         "perGame": 0.5
       },
       {
-        "rank": 13,
+        "rank": 10,
+        "name": "Gmeiner, Lia",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 11,
         "name": "Huber, Lotta",
         "club": "Alpla HC Hard",
         "team": "Alpla HC Hard",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 12,
+        "name": "Keck, Mia",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 13,
+        "name": "Schneider, Zoe",
+        "club": "SSV Dornbirn Schoren",
+        "team": "SSV Dornbirn Schoren",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 14,
+        "name": "WETT, Mia",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -717,6 +844,16 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 2,
+        "name": "Patka, Liana",
+        "club": "ASKÖ Handball Kirchbichl / Bad Häring",
+        "team": "SG ASKÖ Handball Lions",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
       }
     ],
     "rot": []
@@ -724,16 +861,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 2,
+      "games": 3,
       "scheduled": 12,
-      "goals": 123,
-      "sevenMAttempts": 8,
-      "sevenMGoals": 4,
-      "twoMin": 15,
-      "yellow": 2,
+      "goals": 189,
+      "sevenMAttempts": 15,
+      "sevenMGoals": 10,
+      "twoMin": 21,
+      "yellow": 4,
       "red": 0,
       "spectators": null,
-      "homeWins": 1,
+      "homeWins": 2,
       "awayWins": 1,
       "draws": 0
     },
@@ -770,13 +907,13 @@
       },
       {
         "name": "SG ASKÖ Handball Lions",
-        "games": 1,
+        "games": 2,
         "scheduled": 6,
-        "goals": 22,
-        "sevenMAttempts": 1,
-        "sevenMGoals": 0,
-        "twoMin": 4,
-        "yellow": 1,
+        "goals": 52,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 3,
+        "twoMin": 7,
+        "yellow": 3,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
@@ -785,16 +922,16 @@
       },
       {
         "name": "SSV Dornbirn Schoren",
-        "games": 1,
+        "games": 2,
         "scheduled": 6,
-        "goals": 17,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 5,
+        "goals": 53,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 3,
+        "twoMin": 8,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 0,
         "draws": 0
       }

@@ -22,7 +22,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218912"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
@@ -360,9 +360,15 @@
       "venueId": "18659",
       "home": "HSG XeNTiS Lipizzanerheimat",
       "away": "Sportunion DIE FALKEN St. Pölten",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 33,
+        "away": 36
+      },
+      "halftime": {
+        "home": 20,
+        "away": 19
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null
@@ -376,8 +382,11 @@
       "venueId": "18649",
       "home": "HIB Handball Graz",
       "away": "SG Kärnten",
-      "status": "scheduled",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 8,
+        "away": 13
+      },
       "halftime": null,
       "reportId": null,
       "reportApproved": null,

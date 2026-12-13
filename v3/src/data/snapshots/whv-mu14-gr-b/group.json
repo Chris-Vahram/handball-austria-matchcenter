@@ -4,6 +4,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94987&championship=WHV+26%2F27&group=218863",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94992&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94993&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94998&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95000&championship=WHV+26%2F27&group=218863",
@@ -16,7 +17,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218863",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218863"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
@@ -198,11 +199,17 @@
       "venueId": "18368",
       "home": "SG Handball Wölfe/Post/WAT20",
       "away": "HC FIVERS WAT Margareten /2ak (a.K.)",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 28,
+        "away": 25
+      },
+      "halftime": {
+        "home": 10,
+        "away": 9
+      },
+      "reportId": "94992",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -848,7 +855,7 @@
     "group": {
       "name": "Gruppenstatistik",
       "games": 3,
-      "scheduled": 17,
+      "scheduled": 16,
       "goals": 179,
       "sevenMAttempts": 13,
       "sevenMGoals": 10,
@@ -879,7 +886,7 @@
       {
         "name": "HC FIVERS WAT Margareten /2ak",
         "games": 0,
-        "scheduled": 7,
+        "scheduled": 6,
         "goals": 0,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,
@@ -909,7 +916,7 @@
       {
         "name": "SG Handball Wölfe/Post/WAT20",
         "games": 2,
-        "scheduled": 7,
+        "scheduled": 6,
         "goals": 47,
         "sevenMAttempts": 5,
         "sevenMGoals": 3,

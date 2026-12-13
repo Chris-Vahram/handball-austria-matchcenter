@@ -5,6 +5,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91602&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91604&championship=N%C3%96HV+26%2F27&group=218694",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91607&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91610&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91611&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91614&championship=N%C3%96HV+26%2F27&group=218694",
@@ -28,6 +29,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91659&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91666&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91667&championship=N%C3%96HV+26%2F27&group=218694",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91668&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91672&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91677&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91680&championship=N%C3%96HV+26%2F27&group=218694",
@@ -48,11 +50,23 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218694",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218694"
     ],
-    "importedAt": "2026-12-12T16:56:29.080Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
       "rank": 1,
+      "team": "Handball Mödling",
+      "played": 7,
+      "won": 7,
+      "drawn": 0,
+      "lost": 0,
+      "goalsFor": 228,
+      "goalsAgainst": 121,
+      "goalDiff": 107,
+      "points": 14
+    },
+    {
+      "rank": 2,
       "team": "UHC Stockerau",
       "played": 8,
       "won": 7,
@@ -64,31 +78,31 @@
       "points": 14
     },
     {
-      "rank": 2,
-      "team": "Handball Mödling",
-      "played": 6,
-      "won": 6,
-      "drawn": 0,
-      "lost": 0,
-      "goalsFor": 194,
-      "goalsAgainst": 101,
-      "goalDiff": 93,
-      "points": 12
-    },
-    {
       "rank": 3,
-      "team": "Union Tigers Korneuburg",
-      "played": 6,
+      "team": "Brixton Fire Krems Langenlois",
+      "played": 7,
       "won": 4,
       "drawn": 1,
-      "lost": 1,
-      "goalsFor": 145,
-      "goalsAgainst": 114,
-      "goalDiff": 31,
+      "lost": 2,
+      "goalsFor": 191,
+      "goalsAgainst": 147,
+      "goalDiff": 44,
       "points": 9
     },
     {
       "rank": 4,
+      "team": "Union Tigers Korneuburg",
+      "played": 7,
+      "won": 4,
+      "drawn": 1,
+      "lost": 2,
+      "goalsFor": 165,
+      "goalsAgainst": 148,
+      "goalDiff": 17,
+      "points": 9
+    },
+    {
+      "rank": 5,
       "team": "Perchtoldsdorf Devils",
       "played": 9,
       "won": 4,
@@ -100,7 +114,7 @@
       "points": 9
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "Union Handball Club Tulln",
       "played": 6,
       "won": 4,
@@ -112,28 +126,16 @@
       "points": 8
     },
     {
-      "rank": 6,
+      "rank": 7,
       "team": "SG Horn / Eggenburg",
-      "played": 7,
+      "played": 8,
       "won": 4,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 152,
-      "goalsAgainst": 168,
-      "goalDiff": -16,
+      "lost": 4,
+      "goalsFor": 177,
+      "goalsAgainst": 201,
+      "goalDiff": -24,
       "points": 8
-    },
-    {
-      "rank": 7,
-      "team": "Brixton Fire Krems Langenlois",
-      "played": 6,
-      "won": 3,
-      "drawn": 1,
-      "lost": 2,
-      "goalsFor": 158,
-      "goalsAgainst": 122,
-      "goalDiff": 36,
-      "points": 7
     },
     {
       "rank": 8,
@@ -1046,11 +1048,17 @@
       "venueId": "18450",
       "home": "Handball Mödling",
       "away": "Union Tigers Korneuburg",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 34,
+        "away": 20
+      },
+      "halftime": {
+        "home": 15,
+        "away": 13
+      },
+      "reportId": "91607",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -1062,11 +1070,17 @@
       "venueId": "18467",
       "home": "SG Horn / Eggenburg",
       "away": "Brixton Fire Krems Langenlois",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 25,
+        "away": 33
+      },
+      "halftime": {
+        "home": 14,
+        "away": 16
+      },
+      "reportId": "91668",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -2208,6 +2222,26 @@
       },
       {
         "rank": 4,
+        "name": "APPELTAUER, Johannes",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
+        "value": 51,
+        "games": 7,
+        "attempts": null,
+        "perGame": 7.29
+      },
+      {
+        "rank": 5,
+        "name": "GRATZL, Benjamin",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 51,
+        "games": 7,
+        "attempts": null,
+        "perGame": 7.29
+      },
+      {
+        "rank": 6,
         "name": "KALENSKY, Rudolf",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2217,27 +2251,27 @@
         "perGame": 8.17
       },
       {
-        "rank": 5,
-        "name": "GRATZL, Benjamin",
+        "rank": 7,
+        "name": "HUSANOVIC, Adnan",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
-        "value": 45,
-        "games": 6,
+        "value": 42,
+        "games": 7,
         "attempts": null,
-        "perGame": 7.5
+        "perGame": 6
       },
       {
-        "rank": 6,
-        "name": "APPELTAUER, Johannes",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
+        "rank": 8,
+        "name": "LEOPOLD, Elias",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
         "value": 39,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 6.5
+        "perGame": 5.57
       },
       {
-        "rank": 7,
+        "rank": 9,
         "name": "REINECKE, Toni",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2247,17 +2281,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 8,
-        "name": "HUSANOVIC, Adnan",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 37,
-        "games": 6,
-        "attempts": null,
-        "perGame": 6.17
-      },
-      {
-        "rank": 9,
+        "rank": 10,
         "name": "GRUBER, Levi",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2267,7 +2291,17 @@
         "perGame": 4.11
       },
       {
-        "rank": 10,
+        "rank": 11,
+        "name": "DIETL, Matthias",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 36,
+        "games": 7,
+        "attempts": null,
+        "perGame": 5.14
+      },
+      {
+        "rank": 12,
         "name": "SCHÖFMANN, Lorenz",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2277,7 +2311,7 @@
         "perGame": 5.14
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "SINGER, Florian",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2287,7 +2321,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "WAGESREITER, Henry",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2297,7 +2331,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "VÖLKL, Leopold",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2307,7 +2341,7 @@
         "perGame": 4.25
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "HOFSTÄTTER, Josef",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2317,27 +2351,47 @@
         "perGame": 3.78
       },
       {
-        "rank": 15,
-        "name": "LEOPOLD, Elias",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 32,
-        "games": 6,
-        "attempts": null,
-        "perGame": 5.33
-      },
-      {
-        "rank": 16,
+        "rank": 17,
         "name": "BRENNER, Florian",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
-        "value": 31,
-        "games": 6,
+        "value": 32,
+        "games": 7,
         "attempts": null,
-        "perGame": 5.17
+        "perGame": 4.57
       },
       {
-        "rank": 17,
+        "rank": 18,
+        "name": "KINNER, Moritz",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
+        "value": 32,
+        "games": 7,
+        "attempts": null,
+        "perGame": 4.57
+      },
+      {
+        "rank": 19,
+        "name": "TIKALE, Lukas",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 32,
+        "games": 7,
+        "attempts": null,
+        "perGame": 4.57
+      },
+      {
+        "rank": 20,
+        "name": "STEINER, Otto",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 30,
+        "games": 7,
+        "attempts": null,
+        "perGame": 4.29
+      },
+      {
+        "rank": 21,
         "name": "FRANTA, Jacob",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2347,37 +2401,17 @@
         "perGame": 3.75
       },
       {
-        "rank": 18,
-        "name": "KINNER, Moritz",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
+        "rank": 22,
+        "name": "SOLAR, Liam",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
         "value": 29,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 4.83
+        "perGame": 4.14
       },
       {
-        "rank": 19,
-        "name": "TIKALE, Lukas",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 29,
-        "games": 6,
-        "attempts": null,
-        "perGame": 4.83
-      },
-      {
-        "rank": 20,
-        "name": "DIETL, Matthias",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 28,
-        "games": 6,
-        "attempts": null,
-        "perGame": 4.67
-      },
-      {
-        "rank": 21,
+        "rank": 23,
         "name": "ZWICKL, Ben",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2387,7 +2421,7 @@
         "perGame": 4
       },
       {
-        "rank": 22,
+        "rank": 24,
         "name": "KLEEDORFER, Leo",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2397,17 +2431,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 23,
-        "name": "STEINER, Otto",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 27,
-        "games": 6,
-        "attempts": null,
-        "perGame": 4.5
-      },
-      {
-        "rank": 24,
+        "rank": 25,
         "name": "PAYAMI, Kian",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -2417,17 +2441,27 @@
         "perGame": 4.33
       },
       {
-        "rank": 25,
-        "name": "SOLAR, Liam",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 24,
-        "games": 6,
+        "rank": 26,
+        "name": "SOKOL, Simon",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
+        "value": 26,
+        "games": 7,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3.71
       },
       {
-        "rank": 26,
+        "rank": 27,
+        "name": "KIRBY, Liam",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 24,
+        "games": 7,
+        "attempts": null,
+        "perGame": 3.43
+      },
+      {
+        "rank": 28,
         "name": "JESCHEK, Lukas",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2437,17 +2471,17 @@
         "perGame": 4.6
       },
       {
-        "rank": 27,
-        "name": "SOKOL, Simon",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
+        "rank": 29,
+        "name": "DALLINGER, Tim",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
         "value": 23,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 3.83
+        "perGame": 3.29
       },
       {
-        "rank": 28,
+        "rank": 30,
         "name": "FORRAI, Benjamin",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2457,7 +2491,17 @@
         "perGame": 2.75
       },
       {
-        "rank": 29,
+        "rank": 31,
+        "name": "PRAHL, Paul",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 21,
+        "games": 7,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 32,
         "name": "SIMIKIC, Milijan",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2467,7 +2511,7 @@
         "perGame": 3
       },
       {
-        "rank": 30,
+        "rank": 33,
         "name": "SCHMID, Simon",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -2477,7 +2521,7 @@
         "perGame": 3.17
       },
       {
-        "rank": 31,
+        "rank": 34,
         "name": "HARY, Jonas",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2487,7 +2531,17 @@
         "perGame": 2.71
       },
       {
-        "rank": 32,
+        "rank": 35,
+        "name": "KELLER, Luka",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 18,
+        "games": 7,
+        "attempts": null,
+        "perGame": 2.57
+      },
+      {
+        "rank": 36,
         "name": "SEVCIK, Gregor",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2497,7 +2551,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 33,
+        "rank": 37,
         "name": "FLEISCHHACKER, Jonas",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -2507,7 +2561,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 34,
+        "rank": 38,
         "name": "KOLLER, Luis",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
@@ -2517,7 +2571,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 35,
+        "rank": 39,
         "name": "SHARAPOV, Kyrylo",
         "club": "Union Handball Horn",
         "team": "SG Horn / Eggenburg",
@@ -2527,27 +2581,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 36,
-        "name": "KIRBY, Liam",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 17,
-        "games": 6,
-        "attempts": null,
-        "perGame": 2.83
-      },
-      {
-        "rank": 37,
-        "name": "PRAHL, Paul",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 17,
-        "games": 6,
-        "attempts": null,
-        "perGame": 2.83
-      },
-      {
-        "rank": 38,
+        "rank": 40,
         "name": "WEITLANER, Emilian",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -2557,7 +2591,7 @@
         "perGame": 2.83
       },
       {
-        "rank": 39,
+        "rank": 41,
         "name": "MÜLLNER, Benedikt",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -2567,27 +2601,17 @@
         "perGame": 3.2
       },
       {
-        "rank": 40,
-        "name": "DALLINGER, Tim",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 16,
-        "games": 6,
-        "attempts": null,
-        "perGame": 2.67
-      },
-      {
-        "rank": 41,
-        "name": "KELLER, Luka",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
+        "rank": 42,
+        "name": "FERTL, Severin",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
         "value": 15,
         "games": 6,
         "attempts": null,
         "perGame": 2.5
       },
       {
-        "rank": 42,
+        "rank": 43,
         "name": "PEROUTKA, Benedikt",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -2597,7 +2621,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 43,
+        "rank": 44,
         "name": "NEUBAUER, Leo",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2607,7 +2631,7 @@
         "perGame": 1.88
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "BERNTHALER, Max",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2617,8 +2641,8 @@
         "perGame": 4.67
       },
       {
-        "rank": 45,
-        "name": "ERNST, Jonathan",
+        "rank": 46,
+        "name": "TILSNER, Nicolas",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
         "value": 14,
@@ -2627,7 +2651,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 46,
+        "rank": 47,
+        "name": "ERNST, Jonathan",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 14,
+        "games": 7,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 48,
         "name": "SEEHOFER, Florian",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2637,7 +2671,27 @@
         "perGame": 2
       },
       {
-        "rank": 47,
+        "rank": 49,
+        "name": "KÜHNEL-NEUMANN, Felix",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 13,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.6
+      },
+      {
+        "rank": 50,
+        "name": "FISCHER, Konstantin",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 13,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.17
+      },
+      {
+        "rank": 51,
         "name": "REISKY, Henrik",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -2647,27 +2701,7 @@
         "perGame": 3
       },
       {
-        "rank": 48,
-        "name": "BABACA, Stelian Theodor",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 12,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.4
-      },
-      {
-        "rank": 49,
-        "name": "FERTL, Severin",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 12,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.4
-      },
-      {
-        "rank": 50,
+        "rank": 52,
         "name": "GSCHAIDER, Martin",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2677,17 +2711,37 @@
         "perGame": 2.4
       },
       {
-        "rank": 51,
-        "name": "CECCONI, Ennio",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
+        "rank": 53,
+        "name": "BABACA, Stelian Theodor",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
         "value": 12,
         "games": 6,
         "attempts": null,
         "perGame": 2
       },
       {
-        "rank": 52,
+        "rank": 54,
+        "name": "NAGEL, Leonard",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 12,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 55,
+        "name": "CECCONI, Ennio",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 12,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.71
+      },
+      {
+        "rank": 56,
         "name": "FLANDORFER-NIEDERMAIR, Vitus",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2697,7 +2751,27 @@
         "perGame": 1.71
       },
       {
-        "rank": 53,
+        "rank": 57,
+        "name": "KRÖLL, Jannik",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
+        "value": 12,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.71
+      },
+      {
+        "rank": 58,
+        "name": "Thurner-Ivankovic, David",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 12,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.71
+      },
+      {
+        "rank": 59,
         "name": "WAGNER, Jonathan",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2707,7 +2781,7 @@
         "perGame": 1.71
       },
       {
-        "rank": 54,
+        "rank": 60,
         "name": "GAPPMAYER, Daniel",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2717,57 +2791,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 55,
-        "name": "FISCHER, Konstantin",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 11,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.2
-      },
-      {
-        "rank": 56,
-        "name": "NAGEL, Leonard",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 11,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.2
-      },
-      {
-        "rank": 57,
+        "rank": 61,
         "name": "HASANOVIC, Tarik",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
         "value": 11,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 1.83
+        "perGame": 1.57
       },
       {
-        "rank": 58,
-        "name": "KRÖLL, Jannik",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 11,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.83
-      },
-      {
-        "rank": 59,
-        "name": "Thurner-Ivankovic, David",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 11,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.83
-      },
-      {
-        "rank": 60,
+        "rank": 62,
         "name": "REITER, Sebastian",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2777,17 +2811,7 @@
         "perGame": 2
       },
       {
-        "rank": 61,
-        "name": "FORST, Elijah",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 10,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 62,
+        "rank": 63,
         "name": "FLUCH, Julian",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2797,17 +2821,17 @@
         "perGame": 1.43
       },
       {
-        "rank": 63,
-        "name": "KÜHNEL-NEUMANN, Felix",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 9,
-        "games": 4,
+        "rank": 64,
+        "name": "FORST, Elijah",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 10,
+        "games": 7,
         "attempts": null,
-        "perGame": 2.25
+        "perGame": 1.43
       },
       {
-        "rank": 64,
+        "rank": 65,
         "name": "NACZAS, Alexander",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2817,7 +2841,17 @@
         "perGame": 1.8
       },
       {
-        "rank": 65,
+        "rank": 66,
+        "name": "REINDL, Florian",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 9,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.29
+      },
+      {
+        "rank": 67,
         "name": "KIENBÖCK, Samuel",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2827,7 +2861,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 66,
+        "rank": 68,
         "name": "GOLLMER, Constantin",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -2837,7 +2871,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 67,
+        "rank": 69,
         "name": "KOROLKOV, Oleksandr",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -2847,7 +2881,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 68,
+        "rank": 70,
         "name": "KRAMMER, LUCA-MATTEO",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2857,7 +2891,7 @@
         "perGame": 1.14
       },
       {
-        "rank": 69,
+        "rank": 71,
         "name": "MICK, Benjamin",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2867,7 +2901,7 @@
         "perGame": 1.14
       },
       {
-        "rank": 70,
+        "rank": 72,
         "name": "SETZNAGEL, Thomas",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2877,17 +2911,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 71,
-        "name": "TILSNER, Nicolas",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 7,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.4
-      },
-      {
-        "rank": 72,
+        "rank": 73,
         "name": "LUDWIG, Colin Niklas",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2897,20 +2921,10 @@
         "perGame": 1.17
       },
       {
-        "rank": 73,
+        "rank": 74,
         "name": "MITTERBÖCK, Lukas",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 7,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.17
-      },
-      {
-        "rank": 74,
-        "name": "REINDL, Florian",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
         "value": 7,
         "games": 6,
         "attempts": null,
@@ -2928,6 +2942,16 @@
       },
       {
         "rank": 76,
+        "name": "JORDAN, Samuel",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
+        "value": 7,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 77,
         "name": "SEEHOFER, Simon",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2937,7 +2961,7 @@
         "perGame": 1
       },
       {
-        "rank": 77,
+        "rank": 78,
         "name": "WEISER, MIKA",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2947,7 +2971,7 @@
         "perGame": 1
       },
       {
-        "rank": 78,
+        "rank": 79,
         "name": "KOVARIK, Maximilian",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -2957,7 +2981,7 @@
         "perGame": 0.88
       },
       {
-        "rank": 79,
+        "rank": 80,
         "name": "BERGER, Fritz",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -2967,7 +2991,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 80,
+        "rank": 81,
         "name": "REINDL, Jakob",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -2977,7 +3001,7 @@
         "perGame": 1.2
       },
       {
-        "rank": 81,
+        "rank": 82,
         "name": "SCHNEEWEIß, Seraphin",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2985,16 +3009,6 @@
         "games": 6,
         "attempts": null,
         "perGame": 1
-      },
-      {
-        "rank": 82,
-        "name": "JORDAN, Samuel",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 5,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.83
       },
       {
         "rank": 83,
@@ -3008,6 +3022,16 @@
       },
       {
         "rank": 84,
+        "name": "HÖSCH, Johannes",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 5,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.71
+      },
+      {
+        "rank": 85,
         "name": "HOLJEVAC, Eric Jonas",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3017,20 +3041,10 @@
         "perGame": 0.63
       },
       {
-        "rank": 85,
+        "rank": 86,
         "name": "GRADINGER, Arthur",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
-        "value": 4,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 86,
-        "name": "HÖSCH, Johannes",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
         "value": 4,
         "games": 6,
         "attempts": null,
@@ -3068,6 +3082,16 @@
       },
       {
         "rank": 90,
+        "name": "KEPLINGER, Felix",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 91,
         "name": "SOWADE, Frederik",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -3077,7 +3101,17 @@
         "perGame": 0.75
       },
       {
-        "rank": 91,
+        "rank": 92,
+        "name": "WOLFRAM, David",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 93,
         "name": "AULENBACH, Fabio",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -3087,7 +3121,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 92,
+        "rank": 94,
         "name": "WINGLHOFER, Jakob",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -3097,7 +3131,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 93,
+        "rank": 95,
         "name": "WEBER, Luis",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -3107,7 +3141,7 @@
         "perGame": 0.38
       },
       {
-        "rank": 94,
+        "rank": 96,
         "name": "ZEHETNER, Johannes",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -3117,7 +3151,7 @@
         "perGame": 2
       },
       {
-        "rank": 95,
+        "rank": 97,
         "name": "FLEISCHMANN, Robert",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -3127,7 +3161,7 @@
         "perGame": 1
       },
       {
-        "rank": 96,
+        "rank": 98,
         "name": "RAUSCHER, Moritz",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -3137,7 +3171,7 @@
         "perGame": 1
       },
       {
-        "rank": 97,
+        "rank": 99,
         "name": "KERNSTOCK, Sebastian",
         "club": "Union Handball Horn",
         "team": "SG Horn / Eggenburg",
@@ -3145,26 +3179,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 0.67
-      },
-      {
-        "rank": 98,
-        "name": "WOLFRAM, David",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 99,
-        "name": "WAIDMANN, Matthias",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
       },
       {
         "rank": 100,
@@ -3183,10 +3197,10 @@
         "name": "APPELTAUER, Johannes",
         "club": "Union Handball Horn",
         "team": "SG Horn / Eggenburg",
-        "value": 14,
+        "value": 18,
         "games": null,
-        "attempts": 16,
-        "perGame": 2.33
+        "attempts": 20,
+        "perGame": 2.57
       },
       {
         "rank": 2,
@@ -3250,6 +3264,26 @@
       },
       {
         "rank": 8,
+        "name": "STEINER, Otto",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 5,
+        "games": null,
+        "attempts": 9,
+        "perGame": 0.71
+      },
+      {
+        "rank": 9,
+        "name": "TIKALE, Lukas",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 4,
+        "games": null,
+        "attempts": 5,
+        "perGame": 0.57
+      },
+      {
+        "rank": 10,
         "name": "FRANTA, Jacob",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -3259,7 +3293,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "ROCKENBAUER, Jan",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -3269,17 +3303,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 10,
-        "name": "STEINER, Otto",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 4,
-        "games": null,
-        "attempts": 7,
-        "perGame": 0.67
-      },
-      {
-        "rank": 11,
+        "rank": 12,
         "name": "KOLLER, Luis",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
@@ -3287,16 +3311,6 @@
         "games": null,
         "attempts": 3,
         "perGame": 0.6
-      },
-      {
-        "rank": 12,
-        "name": "TIKALE, Lukas",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 3,
-        "games": null,
-        "attempts": 4,
-        "perGame": 0.5
       },
       {
         "rank": 13,
@@ -3330,6 +3344,16 @@
       },
       {
         "rank": 16,
+        "name": "LEOPOLD, Elias",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.29
+      },
+      {
+        "rank": 17,
         "name": "SIMIKIC, Milijan",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -3339,7 +3363,7 @@
         "perGame": 0.29
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "JESCHEK, Lukas",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -3349,27 +3373,27 @@
         "perGame": 0.4
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "CECCONI, Ennio",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.33
+        "perGame": 0.29
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Thurner-Ivankovic, David",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.33
+        "perGame": 0.29
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "FLEISCHHACKER, Jonas",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -3379,7 +3403,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "ZEHETNER, Johannes",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -3389,7 +3413,7 @@
         "perGame": 1
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "BERGER, Fritz",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -3399,7 +3423,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "HOKE, Severin",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3407,16 +3431,6 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.25
-      },
-      {
-        "rank": 24,
-        "name": "BABACA, Stelian Theodor",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
       },
       {
         "rank": 25,
@@ -3430,9 +3444,9 @@
       },
       {
         "rank": 26,
-        "name": "FISCHER, Konstantin",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
+        "name": "LYCH, Vitali",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -3470,9 +3484,9 @@
       },
       {
         "rank": 30,
-        "name": "DIETL, Matthias",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
+        "name": "BABACA, Stelian Theodor",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -3480,37 +3494,7 @@
       },
       {
         "rank": 31,
-        "name": "KINNER, Moritz",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.17
-      },
-      {
-        "rank": 32,
-        "name": "KRÖLL, Jannik",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.17
-      },
-      {
-        "rank": 33,
-        "name": "KÖCK, Noel",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.17
-      },
-      {
-        "rank": 34,
-        "name": "LEOPOLD, Elias",
+        "name": "FISCHER, Konstantin",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
         "value": 1,
@@ -3519,7 +3503,17 @@
         "perGame": 0.17
       },
       {
-        "rank": 35,
+        "rank": 32,
+        "name": "KERBL, Kurt",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 33,
         "name": "SCHMID, Simon",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -3529,7 +3523,7 @@
         "perGame": 0.17
       },
       {
-        "rank": 36,
+        "rank": 34,
         "name": "WEITLANER, Emilian",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -3537,6 +3531,26 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.17
+      },
+      {
+        "rank": 35,
+        "name": "DIETL, Matthias",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.14
+      },
+      {
+        "rank": 36,
+        "name": "KINNER, Moritz",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.14
       },
       {
         "rank": 37,
@@ -3550,6 +3564,26 @@
       },
       {
         "rank": 38,
+        "name": "KRÖLL, Jannik",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.14
+      },
+      {
+        "rank": 39,
+        "name": "KÖCK, Noel",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.14
+      },
+      {
+        "rank": 40,
         "name": "SEEHOFER, Simon",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -3559,7 +3593,7 @@
         "perGame": 0.14
       },
       {
-        "rank": 39,
+        "rank": 41,
         "name": "WAGNER, Jonathan",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -3569,7 +3603,7 @@
         "perGame": 0.14
       },
       {
-        "rank": 40,
+        "rank": 42,
         "name": "SEVCIK, Gregor",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3579,7 +3613,7 @@
         "perGame": 0.13
       },
       {
-        "rank": 41,
+        "rank": 43,
         "name": "GSCHAIDER, Martin",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -3589,7 +3623,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 42,
+        "rank": 44,
         "name": "MICK, Benjamin",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -3599,7 +3633,7 @@
         "perGame": 0.14
       },
       {
-        "rank": 43,
+        "rank": 45,
         "name": "SCHÖFMANN, Lorenz",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -3609,7 +3643,7 @@
         "perGame": 0.14
       },
       {
-        "rank": 44,
+        "rank": 46,
         "name": "NEUBAUER, Leo",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -3619,7 +3653,7 @@
         "perGame": 0.13
       },
       {
-        "rank": 45,
+        "rank": 47,
         "name": "VÖLKL, Leopold",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -3629,7 +3663,7 @@
         "perGame": 0.13
       },
       {
-        "rank": 46,
+        "rank": 48,
         "name": "HANSLAUER, Jonas",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3682,16 +3716,6 @@
       },
       {
         "rank": 5,
-        "name": "TILSNER, Nicolas",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 4,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.8
-      },
-      {
-        "rank": 6,
         "name": "SIMIKIC, Milijan",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -3699,6 +3723,16 @@
         "games": 7,
         "attempts": null,
         "perGame": 0.71429
+      },
+      {
+        "rank": 6,
+        "name": "TILSNER, Nicolas",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
       },
       {
         "rank": 7,
@@ -3722,16 +3756,6 @@
       },
       {
         "rank": 9,
-        "name": "TIKALE, Lukas",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 3,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 10,
         "name": "SANDER, Jakob",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3741,7 +3765,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "REINECKE, Toni",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3751,7 +3775,7 @@
         "perGame": 0.44444
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "SEEHOFER, Florian",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -3761,10 +3785,20 @@
         "perGame": 0.42857
       },
       {
-        "rank": 13,
+        "rank": 12,
         "name": "SEEHOFER, Simon",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 3,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.42857
+      },
+      {
+        "rank": 13,
+        "name": "TIKALE, Lukas",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
         "value": 3,
         "games": 7,
         "attempts": null,
@@ -3812,9 +3846,9 @@
       },
       {
         "rank": 18,
-        "name": "BRENNER, Florian",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
+        "name": "BABACA, Stelian Theodor",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
         "value": 2,
         "games": 6,
         "attempts": null,
@@ -3822,26 +3856,6 @@
       },
       {
         "rank": 19,
-        "name": "GRATZL, Benjamin",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 20,
-        "name": "HASANOVIC, Tarik",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 21,
         "name": "KALENSKY, Rudolf",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -3851,17 +3865,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 22,
-        "name": "KELLER, Luka",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 23,
+        "rank": 20,
         "name": "KOROLKOV, Oleksandr",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -3871,7 +3875,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 24,
+        "rank": 21,
+        "name": "NAGEL, Leonard",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 22,
         "name": "PEROUTKA, Benedikt",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -3881,17 +3895,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 25,
-        "name": "SOKOL, Simon",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 26,
+        "rank": 23,
         "name": "BERNTHALER, Max",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -3901,14 +3905,44 @@
         "perGame": 0.33333
       },
       {
-        "rank": 27,
-        "name": "KEPLINGER, Felix",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 1,
-        "games": 3,
+        "rank": 24,
+        "name": "BRENNER, Florian",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 2,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.28571
+      },
+      {
+        "rank": 25,
+        "name": "GRATZL, Benjamin",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 26,
+        "name": "HASANOVIC, Tarik",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 27,
+        "name": "KELLER, Luka",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
       },
       {
         "rank": 28,
@@ -3922,6 +3956,16 @@
       },
       {
         "rank": 29,
+        "name": "REINDL, Florian",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 30,
         "name": "SCHÖFMANN, Lorenz",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -3931,7 +3975,17 @@
         "perGame": 0.28571
       },
       {
-        "rank": 30,
+        "rank": 31,
+        "name": "SOKOL, Simon",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 32,
         "name": "ZWICKL, Ben",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -3941,7 +3995,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 31,
+        "rank": 33,
         "name": "NEUBAUER, Leo",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -3951,7 +4005,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 32,
+        "rank": 34,
         "name": "BERGER, Fritz",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -3961,7 +4015,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 33,
+        "rank": 35,
         "name": "HOKE, Severin",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3971,7 +4025,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 34,
+        "rank": 36,
+        "name": "KEPLINGER, Felix",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 37,
         "name": "REISKY, Henrik",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -3981,7 +4045,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 35,
+        "rank": 38,
         "name": "SCHWAIGER, Emil",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -3991,7 +4055,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 36,
+        "rank": 39,
         "name": "RUCKENSTEINER, Raphael",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -4001,40 +4065,10 @@
         "perGame": 0.22222
       },
       {
-        "rank": 37,
+        "rank": 40,
         "name": "AULENBACH, Fabio",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 38,
-        "name": "BABACA, Stelian Theodor",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 39,
-        "name": "FERTL, Severin",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 40,
-        "name": "FISCHER, Konstantin",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -4062,16 +4096,6 @@
       },
       {
         "rank": 43,
-        "name": "NAGEL, Leonard",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 44,
         "name": "REINDL, Jakob",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
@@ -4081,7 +4105,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 45,
+        "rank": 44,
         "name": "WINGLHOFER, Jakob",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -4091,10 +4115,20 @@
         "perGame": 0.2
       },
       {
+        "rank": 45,
+        "name": "FERTL, Severin",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
         "rank": 46,
-        "name": "DALLINGER, Tim",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
+        "name": "FISCHER, Konstantin",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -4102,36 +4136,6 @@
       },
       {
         "rank": 47,
-        "name": "DIETL, Matthias",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 48,
-        "name": "FORST, Elijah",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 49,
-        "name": "HUSANOVIC, Adnan",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 50,
         "name": "KALTENECKER, Moritz",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -4141,27 +4145,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 51,
-        "name": "KRÖLL, Jannik",
-        "club": "Union Handball Horn",
-        "team": "SG Horn / Eggenburg",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 52,
-        "name": "REINDL, Florian",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 53,
+        "rank": 48,
         "name": "REISSNER, Simon",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -4171,17 +4155,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 54,
-        "name": "SOLAR, Liam",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 55,
+        "rank": 49,
         "name": "BALOGH, Frederik",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -4191,10 +4165,70 @@
         "perGame": 0.14286
       },
       {
-        "rank": 56,
+        "rank": 50,
+        "name": "DALLINGER, Tim",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 51,
+        "name": "DIETL, Matthias",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 52,
+        "name": "ERNST, Jonathan",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 53,
+        "name": "FORST, Elijah",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 54,
         "name": "HANSLAUER, Jonas",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 55,
+        "name": "HUSANOVIC, Adnan",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 56,
+        "name": "KRÖLL, Jannik",
+        "club": "Union Handball Horn",
+        "team": "SG Horn / Eggenburg",
         "value": 1,
         "games": 7,
         "attempts": null,
@@ -4222,6 +4256,26 @@
       },
       {
         "rank": 59,
+        "name": "SOLAR, Liam",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 60,
+        "name": "STEINER, Otto",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 61,
         "name": "WAGNER, Jonathan",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -4231,7 +4285,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 60,
+        "rank": 62,
         "name": "WEISER, MIKA",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -4241,7 +4295,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 61,
+        "rank": 63,
         "name": "FORRAI, Benjamin",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -4251,7 +4305,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 62,
+        "rank": 64,
         "name": "FRANTA, Jacob",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -4261,7 +4315,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 63,
+        "rank": 65,
         "name": "GAPPMAYER, Daniel",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -4271,7 +4325,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 64,
+        "rank": 66,
         "name": "JUST-SZIGETVARI, Jannik",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -4281,7 +4335,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 65,
+        "rank": 67,
         "name": "ROCKENBAUER, Jan",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -4291,7 +4345,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 66,
+        "rank": 68,
         "name": "WAGESREITER, Henry",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -4301,7 +4355,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 67,
+        "rank": 69,
         "name": "HOFSTÄTTER, Josef",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -4348,9 +4402,9 @@
         "club": "Union Handball Horn",
         "team": "SG Horn / Eggenburg",
         "value": 1,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.16667
+        "perGame": 0.14286
       },
       {
         "rank": 5,
@@ -4399,47 +4453,47 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 38,
+      "games": 40,
       "scheduled": 110,
-      "goals": 1708,
-      "sevenMAttempts": 170,
-      "sevenMGoals": 116,
-      "twoMin": 124,
+      "goals": 1820,
+      "sevenMAttempts": 181,
+      "sevenMGoals": 125,
+      "twoMin": 129,
       "yellow": 9,
       "red": 4,
-      "spectators": 1029,
-      "homeWins": 22,
-      "awayWins": 14,
+      "spectators": 1079,
+      "homeWins": 23,
+      "awayWins": 15,
       "draws": 2
     },
     "teams": [
       {
         "name": "Brixton Fire Krems Langenlois",
-        "games": 6,
+        "games": 7,
         "scheduled": 20,
-        "goals": 158,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 8,
-        "twoMin": 8,
+        "goals": 191,
+        "sevenMAttempts": 15,
+        "sevenMGoals": 10,
+        "twoMin": 9,
         "yellow": 1,
         "red": 1,
-        "spectators": 164,
+        "spectators": 194,
         "homeWins": 2,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 1
       },
       {
         "name": "Handball Mödling",
-        "games": 6,
+        "games": 7,
         "scheduled": 20,
-        "goals": 194,
-        "sevenMAttempts": 5,
+        "goals": 228,
+        "sevenMAttempts": 6,
         "sevenMGoals": 3,
-        "twoMin": 10,
+        "twoMin": 12,
         "yellow": 0,
         "red": 0,
-        "spectators": 136,
-        "homeWins": 3,
+        "spectators": 156,
+        "homeWins": 4,
         "awayWins": 3,
         "draws": 0
       },
@@ -4475,15 +4529,15 @@
       },
       {
         "name": "SG Horn / Eggenburg",
-        "games": 6,
+        "games": 7,
         "scheduled": 20,
-        "goals": 140,
-        "sevenMAttempts": 22,
-        "sevenMGoals": 18,
-        "twoMin": 5,
+        "goals": 165,
+        "sevenMAttempts": 26,
+        "sevenMGoals": 22,
+        "twoMin": 6,
         "yellow": 1,
         "red": 0,
-        "spectators": 102,
+        "spectators": 132,
         "homeWins": 2,
         "awayWins": 1,
         "draws": 0
@@ -4565,15 +4619,15 @@
       },
       {
         "name": "Union Tigers Korneuburg",
-        "games": 6,
+        "games": 7,
         "scheduled": 20,
-        "goals": 145,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 8,
-        "twoMin": 12,
+        "goals": 165,
+        "sevenMAttempts": 15,
+        "sevenMGoals": 11,
+        "twoMin": 13,
         "yellow": 1,
         "red": 0,
-        "spectators": 85,
+        "spectators": 105,
         "homeWins": 3,
         "awayWins": 1,
         "draws": 1

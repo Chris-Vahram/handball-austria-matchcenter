@@ -12,6 +12,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94947&championship=StHV+26%2F27&group=218779",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94949&championship=StHV+26%2F27&group=218779",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94951&championship=StHV+26%2F27&group=218779",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94957&championship=StHV+26%2F27&group=218779",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94959&championship=StHV+26%2F27&group=218779",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=StHV+26%2F27&group=218779",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=StHV+26%2F27&group=218779",
@@ -20,20 +21,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=StHV+26%2F27&group=218779",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=StHV+26%2F27&group=218779"
     ],
-    "importedAt": "2026-12-12T16:56:29.080Z"
+    "importedAt": "2026-12-13T16:02:50.094Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HB Feldkirchen",
-      "played": 3,
-      "won": 3,
+      "played": 4,
+      "won": 4,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 91,
-      "goalsAgainst": 57,
-      "goalDiff": 34,
-      "points": 6
+      "goalsFor": 113,
+      "goalsAgainst": 73,
+      "goalDiff": 40,
+      "points": 8
     },
     {
       "rank": 2,
@@ -49,18 +50,6 @@
     },
     {
       "rank": 3,
-      "team": "SG TV Gleisdorf/HC Weiz",
-      "played": 3,
-      "won": 2,
-      "drawn": 0,
-      "lost": 1,
-      "goalsFor": 108,
-      "goalsAgainst": 77,
-      "goalDiff": 31,
-      "points": 4
-    },
-    {
-      "rank": 4,
       "team": "UHC Graz 1",
       "played": 3,
       "won": 2,
@@ -69,6 +58,18 @@
       "goalsFor": 108,
       "goalsAgainst": 78,
       "goalDiff": 30,
+      "points": 4
+    },
+    {
+      "rank": 4,
+      "team": "SG TV Gleisdorf/HC Weiz",
+      "played": 4,
+      "won": 2,
+      "drawn": 0,
+      "lost": 2,
+      "goalsFor": 124,
+      "goalsAgainst": 99,
+      "goalDiff": 25,
       "points": 4
     },
     {
@@ -397,12 +398,15 @@
       "away": "SG TV Gleisdorf/HC Weiz",
       "status": "played",
       "score": {
-        "home": 5,
-        "away": 3
+        "home": 22,
+        "away": 16
       },
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "halftime": {
+        "home": 11,
+        "away": 8
+      },
+      "reportId": "94957",
+      "reportApproved": false,
       "note": null
     },
     {
@@ -830,6 +834,16 @@
       },
       {
         "rank": 3,
+        "name": "AXNIX, Elisabeth",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 21,
+        "games": 3,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 4,
         "name": "Marjanovic, Renata",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -839,17 +853,17 @@
         "perGame": 6.67
       },
       {
-        "rank": 4,
-        "name": "AXNIX, Elisabeth",
-        "club": "TV Gleisdorf",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 16,
-        "games": 2,
+        "rank": 5,
+        "name": "SENITZA, Luisa Marina",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 17,
+        "games": 4,
         "attempts": null,
-        "perGame": 8
+        "perGame": 4.25
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "LATTACHER, Zoe - Valentina",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -859,20 +873,10 @@
         "perGame": 5.33
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Leithold, Maria",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 16,
-        "games": 3,
-        "attempts": null,
-        "perGame": 5.33
-      },
-      {
-        "rank": 7,
-        "name": "SENITZA, Luisa Marina",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
         "value": 16,
         "games": 3,
         "attempts": null,
@@ -910,6 +914,26 @@
       },
       {
         "rank": 11,
+        "name": "KÖLDORFER, Vera",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 15,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.75
+      },
+      {
+        "rank": 12,
+        "name": "Windisch, Emma Kristin",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 15,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.75
+      },
+      {
+        "rank": 13,
         "name": "Winter, Viktoria",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -919,27 +943,27 @@
         "perGame": 7
       },
       {
-        "rank": 12,
-        "name": "KÖLDORFER, Vera",
+        "rank": 14,
+        "name": "KAVALAR, Anna-Maria",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 14,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 4.67
+        "perGame": 3.5
       },
       {
-        "rank": 13,
-        "name": "Windisch, Emma Kristin",
-        "club": "TV Gleisdorf",
-        "team": "SG TV Gleisdorf/HC Weiz",
+        "rank": 15,
+        "name": "STICH, Angelika",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
         "value": 14,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 4.67
+        "perGame": 3.5
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "SCHWEIGHOFER, Franziska",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -949,7 +973,17 @@
         "perGame": 6.5
       },
       {
-        "rank": 15,
+        "rank": 17,
+        "name": "Treffner, Marina",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 13,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.25
+      },
+      {
+        "rank": 18,
         "name": "HANKIC-KOSA, Reka",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -959,8 +993,8 @@
         "perGame": 4
       },
       {
-        "rank": 16,
-        "name": "Treffner, Marina",
+        "rank": 19,
+        "name": "MANEßINER, Nina",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 12,
@@ -969,7 +1003,7 @@
         "perGame": 4
       },
       {
-        "rank": 17,
+        "rank": 20,
         "name": "Leithold, Yara",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -979,7 +1013,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 18,
+        "rank": 21,
         "name": "HAINDLER, Fabienne",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -989,7 +1023,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 19,
+        "rank": 22,
         "name": "JURIC-WOSATKA, Jelena",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -999,7 +1033,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "ARZTMANN, Nina",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1009,7 +1043,7 @@
         "perGame": 9
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "KRATZER, Theresa",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1019,7 +1053,7 @@
         "perGame": 9
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "Fritz, Anna",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1029,17 +1063,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 23,
-        "name": "MANEßINER, Nina",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 9,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4.5
-      },
-      {
-        "rank": 24,
+        "rank": 26,
         "name": "RUß, Chiara",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1049,7 +1073,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "Smon, Magdalena",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1059,7 +1083,17 @@
         "perGame": 4.5
       },
       {
-        "rank": 26,
+        "rank": 28,
+        "name": "FÜHRER, Anna",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 29,
         "name": "Janisch, Katja Marina",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1069,17 +1103,7 @@
         "perGame": 3
       },
       {
-        "rank": 27,
-        "name": "STICH, Angelika",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 9,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 28,
+        "rank": 30,
         "name": "Regenye, Melanie",
         "club": "UHC Graz",
         "team": "UHC Graz 2",
@@ -1089,7 +1113,7 @@
         "perGame": 4
       },
       {
-        "rank": 29,
+        "rank": 31,
         "name": "RITTER, Judith",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1099,7 +1123,7 @@
         "perGame": 4
       },
       {
-        "rank": 30,
+        "rank": 32,
         "name": "GRASCH, Samantha",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1109,7 +1133,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 31,
+        "rank": 33,
         "name": "Hricisonova, Martina",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1119,7 +1143,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 32,
+        "rank": 34,
         "name": "DJUKIC, Lea",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1129,7 +1153,7 @@
         "perGame": 7
       },
       {
-        "rank": 33,
+        "rank": 35,
         "name": "EBNER, Sophia",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1139,17 +1163,17 @@
         "perGame": 3.5
       },
       {
-        "rank": 34,
-        "name": "KAVALAR, Anna-Maria",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
+        "rank": 36,
+        "name": "KOBER, Barbara",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
         "value": 7,
-        "games": 3,
+        "games": 2,
         "attempts": null,
-        "perGame": 2.33
+        "perGame": 3.5
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "Siller, Gesine",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1159,7 +1183,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 36,
+        "rank": 38,
         "name": "ARZTMANN, Nina",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1169,7 +1193,7 @@
         "perGame": 3
       },
       {
-        "rank": 37,
+        "rank": 39,
         "name": "GRASSL, Amy Sophie",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1179,7 +1203,27 @@
         "perGame": 3
       },
       {
-        "rank": 38,
+        "rank": 40,
+        "name": "GAMSLER, Vivien",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 41,
+        "name": "Haslauer, Ilvi",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 42,
         "name": "MAIER, Claudia",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1189,7 +1233,17 @@
         "perGame": 2
       },
       {
-        "rank": 39,
+        "rank": 43,
+        "name": "WINTER, Pia",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 44,
         "name": "Bachmann-Tschutschenthaler, Carmen",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1199,7 +1253,7 @@
         "perGame": 5
       },
       {
-        "rank": 40,
+        "rank": 45,
         "name": "BAGARIC, Viktoria",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1209,7 +1263,7 @@
         "perGame": 5
       },
       {
-        "rank": 41,
+        "rank": 46,
         "name": "RITTER, Judith",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1219,7 +1273,7 @@
         "perGame": 5
       },
       {
-        "rank": 42,
+        "rank": 47,
         "name": "Ackerl, Pauline",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1229,37 +1283,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 43,
-        "name": "GAMSLER, Vivien",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 44,
-        "name": "Haslauer, Ilvi",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 45,
-        "name": "WINTER, Pia",
-        "club": "TV Gleisdorf",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 46,
+        "rank": 48,
         "name": "WOLKINGER, Hannah",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1269,7 +1293,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 47,
+        "rank": 49,
         "name": "IBRAHIMOVIC, Merisa",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1279,8 +1303,8 @@
         "perGame": 1.67
       },
       {
-        "rank": 48,
-        "name": "KOCH, Hannah",
+        "rank": 50,
+        "name": "Koch, Tania",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 5,
@@ -1289,7 +1313,17 @@
         "perGame": 1.67
       },
       {
-        "rank": 49,
+        "rank": 51,
+        "name": "KOCH, Hannah",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 52,
         "name": "Schloffer, Zoe Marie",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1299,40 +1333,10 @@
         "perGame": 4
       },
       {
-        "rank": 50,
-        "name": "FÜHRER, Anna",
-        "club": "TV Gleisdorf",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 51,
-        "name": "Koch, Tania",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 52,
+        "rank": 53,
         "name": "KUMPITSCH, Clara",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 53,
-        "name": "Wieser, Franziska",
-        "club": "TV Gleisdorf",
-        "team": "SG TV Gleisdorf/HC Weiz",
         "value": 4,
         "games": 2,
         "attempts": null,
@@ -1350,19 +1354,19 @@
       },
       {
         "rank": 55,
-        "name": "KNITTELFELDER, Nina",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 3,
-        "games": 1,
+        "name": "Wieser, Franziska",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 4,
+        "games": 3,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.33
       },
       {
         "rank": 56,
-        "name": "KOBER, Barbara",
-        "club": "TV Gleisdorf",
-        "team": "SG TV Gleisdorf/HC Weiz",
+        "name": "KNITTELFELDER, Nina",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 3,
         "games": 1,
         "attempts": null,
@@ -1410,16 +1414,6 @@
       },
       {
         "rank": 61,
-        "name": "Heiglauer, Theresa",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 62,
         "name": "Ilvy, SCHOKLITSCH",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1429,7 +1423,7 @@
         "perGame": 2
       },
       {
-        "rank": 63,
+        "rank": 62,
         "name": "KROPFITSCH, Christina",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1439,7 +1433,7 @@
         "perGame": 2
       },
       {
-        "rank": 64,
+        "rank": 63,
         "name": "KUMPITSCH, Clara",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1449,7 +1443,7 @@
         "perGame": 2
       },
       {
-        "rank": 65,
+        "rank": 64,
         "name": "NITTMANN, Jil",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1459,7 +1453,7 @@
         "perGame": 2
       },
       {
-        "rank": 66,
+        "rank": 65,
         "name": "ROHRER, Lucia",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1469,7 +1463,7 @@
         "perGame": 2
       },
       {
-        "rank": 67,
+        "rank": 66,
         "name": "ZENZ, Laura Vanessa",
         "club": "UHC Graz",
         "team": "UHC Graz 2",
@@ -1479,7 +1473,7 @@
         "perGame": 2
       },
       {
-        "rank": 68,
+        "rank": 67,
         "name": "HANEL, Martina",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1489,8 +1483,8 @@
         "perGame": 1
       },
       {
-        "rank": 69,
-        "name": "Morak, Liliana",
+        "rank": 68,
+        "name": "Heiglauer, Theresa",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 2,
@@ -1499,7 +1493,7 @@
         "perGame": 1
       },
       {
-        "rank": 70,
+        "rank": 69,
         "name": "HERING, Anne",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1509,10 +1503,20 @@
         "perGame": 0.67
       },
       {
-        "rank": 71,
+        "rank": 70,
         "name": "KRASNIQI, Dafina",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 71,
+        "name": "Morak, Liliana",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
         "value": 2,
         "games": 3,
         "attempts": null,
@@ -1660,6 +1664,16 @@
       },
       {
         "rank": 86,
+        "name": "VERDERBER, Miriam",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 87,
         "name": "LAMBACHER, Katharina",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1669,7 +1683,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 87,
+        "rank": 88,
         "name": "MUCKE, Maria",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1722,6 +1736,16 @@
       },
       {
         "rank": 5,
+        "name": "STICH, Angelika",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 5,
+        "games": null,
+        "attempts": 8,
+        "perGame": 1.25
+      },
+      {
+        "rank": 6,
         "name": "BAGARIC, Viktoria",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1731,23 +1755,13 @@
         "perGame": 4
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "LATTACHER, Zoe - Valentina",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
         "value": 4,
         "games": null,
         "attempts": 4,
-        "perGame": 1.33
-      },
-      {
-        "rank": 7,
-        "name": "STICH, Angelika",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 4,
-        "games": null,
-        "attempts": 5,
         "perGame": 1.33
       },
       {
@@ -1762,7 +1776,7 @@
       },
       {
         "rank": 9,
-        "name": "Windisch, Emma Kristin",
+        "name": "FÜHRER, Anna",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
         "value": 3,
@@ -1772,6 +1786,26 @@
       },
       {
         "rank": 10,
+        "name": "KÖLDORFER, Vera",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 3,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.75
+      },
+      {
+        "rank": 11,
+        "name": "Windisch, Emma Kristin",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 3,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.75
+      },
+      {
+        "rank": 12,
         "name": "Dornhofer, Magdalena",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1781,7 +1815,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "SCHWEIGHOFER, Franziska",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1791,17 +1825,7 @@
         "perGame": 1
       },
       {
-        "rank": 12,
-        "name": "KÖLDORFER, Vera",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.67
-      },
-      {
-        "rank": 13,
+        "rank": 14,
         "name": "Leithold, Maria",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1811,7 +1835,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "ROSSMANN, Hannah",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1821,7 +1845,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "RITTER, Judith",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1831,7 +1855,7 @@
         "perGame": 2
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "MAIER, Claudia",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1841,7 +1865,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Smon, Magdalena",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1851,7 +1875,7 @@
         "perGame": 1
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "HANKIC-KOSA, Reka",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1861,7 +1885,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "ZENZ, Laura Vanessa",
         "club": "UHC Graz",
         "team": "UHC Graz 2",
@@ -1871,7 +1895,7 @@
         "perGame": 1
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "KUMPITSCH, Clara",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -1881,7 +1905,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "JURIC-WOSATKA, Jelena",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1891,7 +1915,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "KRASNIQI, Dafina",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1901,7 +1925,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "LAMBACHER, Katharina",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1911,7 +1935,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "Siller, Gesine",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1921,7 +1945,17 @@
         "perGame": 0.33
       },
       {
-        "rank": 25,
+        "rank": 26,
+        "name": "KAVALAR, Anna-Maria",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.25
+      },
+      {
+        "rank": 27,
         "name": "NITTMANN, Jil",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -1929,26 +1963,6 @@
         "games": null,
         "attempts": 2,
         "perGame": 1
-      },
-      {
-        "rank": 26,
-        "name": "Haslauer, Ilvi",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.5
-      },
-      {
-        "rank": 27,
-        "name": "Wieser, Franziska",
-        "club": "TV Gleisdorf",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.5
       },
       {
         "rank": 28,
@@ -1962,6 +1976,26 @@
       },
       {
         "rank": 29,
+        "name": "Haslauer, Ilvi",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 30,
+        "name": "Wieser, Franziska",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 31,
         "name": "TREFFNER, Verena",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -2104,16 +2138,6 @@
       },
       {
         "rank": 14,
-        "name": "KOCH, Hannah",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 15,
         "name": "LAMBACHER, Katharina",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2123,7 +2147,47 @@
         "perGame": 0.66667
       },
       {
+        "rank": 15,
+        "name": "KAVALAR, Anna-Maria",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
         "rank": 16,
+        "name": "KOCH, Hannah",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 17,
+        "name": "STICH, Angelika",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 18,
+        "name": "KOBER, Barbara",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 19,
         "name": "Leithold, Yara",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2133,17 +2197,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 17,
-        "name": "Morak, Liliana",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 18,
+        "rank": 20,
         "name": "Preiss, Theresa",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2153,7 +2207,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "SCHWEIGHOFER, Franziska",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -2163,7 +2217,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 20,
+        "rank": 22,
         "name": "AUGUSTIN, Viktoria",
         "club": "UHC Graz",
         "team": "UHC Graz 1",
@@ -2173,7 +2227,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 21,
+        "rank": 23,
+        "name": "FÜHRER, Anna",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 24,
         "name": "GRASCH, Samantha",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2183,7 +2247,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 22,
+        "rank": 25,
+        "name": "Haslauer, Ilvi",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 26,
         "name": "Janisch, Katja Marina",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -2193,7 +2267,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 23,
+        "rank": 27,
         "name": "Kljajic, Katja",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2203,7 +2277,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 24,
+        "rank": 28,
         "name": "KRASNIQI, Dafina",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -2213,7 +2287,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 25,
+        "rank": 29,
         "name": "LATTACHER, Zoe - Valentina",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2223,7 +2297,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 26,
+        "rank": 30,
         "name": "Leithold, Maria",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -2233,7 +2307,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 27,
+        "rank": 31,
         "name": "MAIER, Claudia",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2243,7 +2317,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 28,
+        "rank": 32,
+        "name": "Morak, Liliana",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 33,
         "name": "MUCKE, Maria",
         "club": "ASKÖ SVVW Klagenfurt",
         "team": "ASKÖ SVVW Klagenfurt",
@@ -2253,34 +2337,24 @@
         "perGame": 0.33333
       },
       {
-        "rank": 29,
-        "name": "STICH, Angelika",
-        "club": "HB Feldkirchen",
-        "team": "HB Feldkirchen",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 30,
+        "rank": 34,
         "name": "Treffner, Marina",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
-        "rank": 31,
+        "rank": 35,
         "name": "Windisch, Emma Kristin",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       }
     ],
     "gelb": [
@@ -2360,9 +2434,19 @@
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
+      },
+      {
+        "rank": 9,
+        "name": "Windisch, Emma Kristin",
+        "club": "TV Gleisdorf",
+        "team": "SG TV Gleisdorf/HC Weiz",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "rot": [
@@ -2372,9 +2456,9 @@
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
         "rank": 2,
@@ -2401,16 +2485,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 10,
+      "games": 11,
       "scheduled": 42,
-      "goals": 566,
-      "sevenMAttempts": 97,
-      "sevenMGoals": 71,
-      "twoMin": 41,
-      "yellow": 8,
+      "goals": 604,
+      "sevenMAttempts": 105,
+      "sevenMGoals": 77,
+      "twoMin": 47,
+      "yellow": 9,
       "red": 3,
       "spectators": null,
-      "homeWins": 7,
+      "homeWins": 8,
       "awayWins": 2,
       "draws": 1
     },
@@ -2447,16 +2531,16 @@
       },
       {
         "name": "HB Feldkirchen",
-        "games": 3,
+        "games": 4,
         "scheduled": 12,
-        "goals": 91,
-        "sevenMAttempts": 14,
-        "sevenMGoals": 8,
-        "twoMin": 6,
+        "goals": 113,
+        "sevenMAttempts": 19,
+        "sevenMGoals": 11,
+        "twoMin": 10,
         "yellow": 1,
         "red": 0,
         "spectators": null,
-        "homeWins": 2,
+        "homeWins": 3,
         "awayWins": 1,
         "draws": 0
       },
@@ -2477,13 +2561,13 @@
       },
       {
         "name": "SG TV Gleisdorf/HC Weiz",
-        "games": 3,
+        "games": 4,
         "scheduled": 12,
-        "goals": 108,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 10,
-        "twoMin": 5,
-        "yellow": 0,
+        "goals": 124,
+        "sevenMAttempts": 15,
+        "sevenMGoals": 13,
+        "twoMin": 7,
+        "yellow": 1,
         "red": 1,
         "spectators": null,
         "homeWins": 2,
