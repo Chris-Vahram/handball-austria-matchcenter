@@ -10,6 +10,15 @@ type Unrounded = Omit<Match, "round">;
  * grouping by calendar week (Mon–Sun) in date order.
  */
 export function assignRounds(matches: Unrounded[], teamCount: number): Match[] {
+  // Knockout stages (add-archive-cups-density, design 2): rounds follow the stages in chronological order
+  // (nuLiga lists the newest stage first), ties in reversed nuLiga order.
+  if (matches.some((m) => m.stage)) {
+    const seen = [...new Set(matches.map((m) => m.stage ?? ""))];
+    // Earliest kick-off (date + time): finals days put Halbfinale before Finale on the same date.
+    const first = (s: string) => matches.filter((m) => (m.stage ?? "") === s).map((m) => `${m.date} ${m.time ?? "99:99"}`).sort()[0];
+    const order = seen.map((s, i) => ({ s, i })).sort((a, b) => first(a.s).localeCompare(first(b.s)) || b.i - a.i).map((x) => x.s);
+    return matches.map((m) => ({ ...m, round: order.indexOf(m.stage ?? "") + 1 }));
+  }
   const perRound = Math.floor(teamCount / 2);
   const numbers = matches.map((m) => m.number).sort((a, b) => a - b);
   const contiguous = perRound > 0 && numbers.every((n, i) => n === i + 1) && numbers.length % perRound === 0;
@@ -36,4 +45,25 @@ export const isOverdue = (m: Match, today = todayInVienna()) => m.status === "sc
 
 export function roundsOf(matches: Match[]): number[] {
   return [...new Set(matches.map((m) => m.round))].sort((a, b) => a - b);
+}
+
+const slug = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const stageOf = (matches: Pick<Match, "round" | "stage">[], round: number) => matches.find((m) => m.round === round)?.stage ?? null;
+
+/** "Achtelfinale" for knockout stages, else "Runde 7". */
+export const roundLabel = (matches: Pick<Match, "round" | "stage">[], round: number) => stageOf(matches, round) ?? `Runde ${round}`;
+
+/** URL value for a round: the stage slug (stable when nuLiga adds a stage), else the number. */
+export const roundParam = (matches: Pick<Match, "round" | "stage">[], round: number) => {
+  const s = stageOf(matches, round);
+  return s ? slug(s) : String(round);
+};
+
+/** Round from a `?runde=` value: stage slug or number; null when unknown. */
+export function roundFromParam(matches: Pick<Match, "round" | "stage">[], value: string | undefined): number | null {
+  if (!value) return null;
+  const byStage = matches.find((m) => m.stage && slug(m.stage) === value);
+  if (byStage) return byStage.round;
+  const n = Number(value);
+  return roundsOf(matches as Match[]).includes(n) ? n : null;
 }

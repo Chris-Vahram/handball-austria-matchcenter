@@ -26,7 +26,9 @@ export const matchSchema = z.object({
   halftime: score.nullable(),
   reportId: z.string().regex(/^\d+$/).nullable(),
   reportApproved: z.boolean().nullable(),
-  note: z.enum(["verlegt", "Heimrecht getauscht"]).nullable()
+  note: z.enum(["verlegt", "Heimrecht getauscht"]).nullable(),
+  /** nuLiga's schedule section ("2. Runde", "Achtelfinale", "Finale"); null for leagues without sections. */
+  stage: z.string().min(1).nullable().default(null)
 }).strict();
 
 export const reportPlayerSchema = z.object({
@@ -145,6 +147,8 @@ export const indexEntrySchema = z.object({
   phase: z.string().nullable(),
   round: count,
   rounds: count,
+  /** Current knockout stage name ("Achtelfinale"); null for numbered rounds. */
+  roundName: z.string().nullable().default(null),
   leader: z.string().nullable(),
   teams: z.array(z.string().min(1)),
   hasTable: z.boolean(),

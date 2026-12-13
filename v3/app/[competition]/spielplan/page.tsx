@@ -4,7 +4,7 @@ import { RoundMatches, RoundPicker } from "@ui/schedule";
 import { NO_MATCHES } from "@ui/directory";
 import { Footer, Header } from "@ui/shell";
 import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
-import { currentRound, roundsOf } from "@/lib/rounds";
+import { currentRound, roundFromParam, roundsOf } from "@/lib/rounds";
 
 type Props = { params: Promise<{ competition: string }>; searchParams: Promise<{ runde?: string | string[] }> };
 
@@ -23,9 +23,9 @@ export default async function SchedulePage({ params, searchParams }: Props) {
   const c = getEntry(competition)!;
   const data = getDataset(competition);
   const raw = (await searchParams).runde;
-  const requested = Number(Array.isArray(raw) ? raw[0] : raw);
+  const requested = data ? roundFromParam(data.matches, Array.isArray(raw) ? raw[0] : raw) : null;
   const rounds = data ? roundsOf(data.matches) : [];
-  const round = rounds.includes(requested) ? requested : data ? currentRound(data.matches) : 1;
+  const round = requested ?? (data ? currentRound(data.matches) : 1);
 
   return (
     <>

@@ -9,6 +9,7 @@ import type { ReportTeam, TimelineEvent } from "@/domain/schema";
 import { mapsUrl } from "@/lib/dashboard";
 import { displayName, formatDay } from "@/lib/format";
 import { reportSummary } from "@/lib/report";
+import { roundLabel, roundParam } from "@/lib/rounds";
 
 type Props = { params: Promise<{ competition: string; meeting: string }> };
 
@@ -137,7 +138,7 @@ export default async function ReportPage({ params }: Props) {
       <main className="page report">
         <section className="panel scoreboard" aria-labelledby="h-match">
           <h1 className="sr-only" id="h-match">Spielbericht {r.home.name} gegen {r.away.name}, Spiel Nr. {r.number}</h1>
-          <Link className="back" href={`/${x.competition}/spielplan?runde=${match.round}`}><Chevron d={LEFT} size={16} />Runde {match.round}</Link>
+          <Link className="back" href={`/${x.competition}/spielplan?runde=${roundParam(data.matches, match.round)}`}><Chevron d={LEFT} size={16} />{roundLabel(data.matches, match.round)}</Link>
           <div className="teams">
             <p className={homeWin ? "win" : undefined} data-team={teamKey(x.competition, r.home.name)}>{r.home.name}</p>
             <p className="score" aria-label={`Endstand ${r.score.home} zu ${r.score.away}`}>

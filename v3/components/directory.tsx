@@ -33,7 +33,7 @@ export function BewerbRow({ e }: { e: IndexEntry }) {
         <span>
           <strong><BewerbName e={e} /></strong>
           <small>
-            {hasNoMatches(e) ? NO_MATCHES : <>{e.phase && `${e.phase} `}{e.season} · Runde {e.round} von {e.rounds}{e.leader && <> · Erster: {e.leader}</>}</>}
+            {hasNoMatches(e) ? NO_MATCHES : <>{e.phase && `${e.phase} `}{e.season} · {e.roundName ?? `Runde ${e.round} von ${e.rounds}`}{e.leader && <> · Erster: {e.leader}</>}</>}
           </small>
         </span>
         <Chevron d={RIGHT} size={16} />

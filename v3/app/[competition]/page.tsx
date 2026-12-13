@@ -6,7 +6,7 @@ import { RoundMatches } from "@ui/schedule";
 import { Footer, Header } from "@ui/shell";
 import { Standings } from "@ui/standings";
 import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
-import { currentRound } from "@/lib/rounds";
+import { currentRound, roundLabel, roundParam } from "@/lib/rounds";
 import { teamSlug } from "@/lib/teams";
 
 type Props = { params: Promise<{ competition: string }> };
@@ -46,9 +46,9 @@ export default async function LigaPage({ params }: Props) {
               <p className="legend">Tabelle nach Punktestand, wie auf nuLiga. Nach Saisonende entscheidet der direkte Vergleich.<span className="form-hint"> Form: letzte 5 Spiele, neuestes rechts (S Sieg, U Unentschieden, N Niederlage).</span></p>
             </section>
             <section className="panel" aria-labelledby="h-runde">
-              <h2 className="section-title" id="h-runde">Aktuelle Runde <small>Runde {round}</small></h2>
+              <h2 className="section-title" id="h-runde">Aktuelle Runde <small>{data ? roundLabel(data.matches, round) : `Runde ${round}`}</small></h2>
               <RoundMatches id={competition} data={data} round={round} />
-              <Link className="more" href={`/${competition}/spielplan?runde=${round}`}>Ganzer Spielplan<Chevron d={RIGHT} size={16} /></Link>
+              <Link className="more" href={`/${competition}/spielplan?runde=${data ? roundParam(data.matches, round) : round}`}>Ganzer Spielplan<Chevron d={RIGHT} size={16} /></Link>
             </section>
           </>
         )}

@@ -34,7 +34,8 @@ test.describe("Suche", () => {
     await page.goto("/hla-challenge-west");
     const box = page.getByRole("combobox", { name: "Team oder Spieler suchen" });
     await box.fill("hali");
-    const option = page.getByRole("option", { name: /Halilovic, Maid/ });
+    // He plays in HLA West and the ÖHB Cup (test data): one suggestion per Bewerb.
+    const option = page.getByRole("option", { name: /Halilovic, Maid/ }).first();
     await expect(option).toBeVisible();
     await box.press("ArrowDown");
     await box.press("Enter");

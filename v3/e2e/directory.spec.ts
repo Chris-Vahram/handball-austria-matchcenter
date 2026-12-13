@@ -48,6 +48,13 @@ test.describe("Bewerbe at national scale (expand-v3-austria)", () => {
     await expect(page.locator(".tabs a")).not.toContainText(["Tabelle"]);
     await expect(page.locator(".tabs a").first()).toHaveText("Spielplan");
     await expect(page.locator("#spielplan .match").first()).toBeVisible();
+    // Knockout stages by name, in bracket order; stable stage links (add-archive-cups-density).
+    const options = await page.locator("#runde option").allTextContents();
+    expect(options.map((o) => o.split(" · ")[0])).toEqual(["1. Runde", "2. Runde"]);
+    await page.goto("/oehb-cup-maenner/spielplan?runde=1-runde");
+    await expect(page.locator("#runde")).toHaveValue("1-runde");
+    await expect(page.getByRole("link", { name: "2. Runde" })).toBeVisible();
+    await expect(page.locator(".foot .pdf")).toHaveCount(0);
   });
 
   test("a tournament day without matches is listed and says so (owner 1a)", async ({ page }) => {

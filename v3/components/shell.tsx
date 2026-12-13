@@ -99,7 +99,7 @@ export function SubHeader({ id, importedAt, crumb }: { id: CompetitionId; import
 export function Footer({ id, importedAt, pdf = false }: { id?: CompetitionId; importedAt?: string | null; pdf?: boolean }) {
   return (
     <footer className="foot">
-      {id && pdf && <a className="link-action pdf" href={`/${id}/druck`}>Tabelle &amp; Spielplan als PDF</a>}
+      {id && pdf && getEntry(id)?.hasTable && <a className="link-action pdf" href={`/${id}/druck`}>Tabelle &amp; Spielplan als PDF</a>}
       <span>
         Quelle: {id && groupRefOf(id) ? <a href={sourceUrls.groupPage(groupRefOf(id)!)} rel="noopener noreferrer">nuLiga ({getEntry(id)!.nuligaName})</a> : "nuLiga"}
         {id && importedAt && <> · Stand {formatStand(importedAt)}</>}.

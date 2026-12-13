@@ -66,6 +66,7 @@ export function indexEntry(slug: string, d: DiscoveredGroup, group: GroupFile, c
     name: curated?.name ?? shortName(d.name), fullName: curated?.fullName ?? d.name, nuligaName: d.name,
     season: seasonOf(d.championship), phase: curated?.phase ?? null,
     round: group.matches.length ? currentRound(group.matches) : 0, rounds: roundsOf(group.matches).length,
+    roundName: group.matches.length ? group.matches.find((m) => m.round === currentRound(group.matches))?.stage ?? null : null,
     leader: group.standings[0]?.team ?? null, teams,
     hasTable: group.standings.length > 0,
     hasStats: Object.values(group.stats).some((rows) => rows.length > 0),

@@ -8,7 +8,7 @@ import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import { mapsUrl, resinRule, teamKey, venueOf } from "@/lib/dashboard";
 import { lastFive } from "@/lib/form";
 import { displayName, formatDay, formatDiff } from "@/lib/format";
-import { isOverdue, isUpcoming } from "@/lib/rounds";
+import { isOverdue, isUpcoming, roundLabel } from "@/lib/rounds";
 import { homeAway, nextMatch, teamBySlug, teamMatches, teamPlayers, teamSlug } from "@/lib/teams";
 
 type Props = { params: Promise<{ competition: string; slug: string }> };
@@ -90,7 +90,7 @@ export default async function TeamPage({ params }: Props) {
             )}
             <p className="nc-meta">
               {nextVenue && nextVenue.address.length > 0 && <a className="nc-route" href={mapsUrl(nextVenue.address, nextVenue.name)} target="_blank" rel="noopener noreferrer">Route planen</a>}
-              <span>Runde {next.round}{resin && <> · Harz {resin.rule}</>} · <Link href={`/${x.competition}/vorschau/${next.number}`}>Vorschau</Link></span>
+              <span>{roundLabel(data.matches, next.round)}{resin && <> · Harz {resin.rule}</>} · <Link href={`/${x.competition}/vorschau/${next.number}`}>Vorschau</Link></span>
             </p>
           </section>
         )}

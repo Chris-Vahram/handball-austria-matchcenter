@@ -3,9 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Footer, TopBar } from "@ui/shell";
 import { Chevron, RIGHT } from "@ui/chevron";
-import { getEntry } from "@/data";
+import { getDataset, getEntry } from "@/data";
 import { curatedVenueIds, mapsUrl, resinRule, venueWithMatches } from "@/lib/dashboard";
 import { formatDay } from "@/lib/format";
+import { roundLabel, roundParam } from "@/lib/rounds";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -49,10 +50,10 @@ export default async function VenuePage({ params }: Props) {
           <ul className="comp-list">
             {upcoming.slice(0, 12).map(({ competitionId, match: m }) => (
               <li key={`${competitionId}-${m.number}`}>
-                <Link href={`/${competitionId}/spielplan?runde=${m.round}`}>
+                <Link href={`/${competitionId}/spielplan?runde=${roundParam(getDataset(competitionId)!.matches, m.round)}`}>
                   <span>
                     <strong>{m.home} – {m.away}</strong>
-                    <small>{formatDay(m.date)}{m.time && `, ${m.time}`} · {getEntry(competitionId)!.name}, Runde {m.round}</small>
+                    <small>{formatDay(m.date)}{m.time && `, ${m.time}`} · {getEntry(competitionId)!.name}, {roundLabel(getDataset(competitionId)!.matches, m.round)}</small>
                   </span>
                   <Chevron d={RIGHT} size={16} />
                 </Link>

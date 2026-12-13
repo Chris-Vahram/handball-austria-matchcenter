@@ -8,6 +8,7 @@ import { teamKey } from "@/lib/favorites";
 import { displayName, formatDay, formatShortDate } from "@/lib/format";
 import { matchPreview } from "@/lib/preview";
 import { teamSlug } from "@/lib/teams";
+import { roundLabel } from "@/lib/rounds";
 
 type Props = { params: Promise<{ competition: string; nummer: string }> };
 
@@ -57,7 +58,7 @@ export default async function PreviewPage({ params }: Props) {
             <p data-team={teamKey(x.competition, m.away)}>{m.away}</p>
           </div>
           <p className="facts">
-            Spiel Nr. {m.number} · Runde {m.round}
+            Spiel Nr. {m.number} · {roundLabel(data.matches, m.round)}
             {m.score && <> · Endstand {m.score.home}:{m.score.away}</>}
           </p>
           {venue && (

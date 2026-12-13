@@ -13,10 +13,10 @@ Revised 2026-12-13 after the Codex adversarial review of the plan (design decisi
 - [x] 1.5 Re-import affected groups, verify — 13 groups re-imported 2026-12-13, 0 placeholders left, verify OK (found: 0:0 with an empty linked report → finalize runs again after reports)
 
 ## 2. Knockout stages [R5]
-- [ ] 2.1 `stage` in `parseSchedule` (only table-split headings inside the schedule table, "Weitere Spiele" before the first heading) + `matchSchema` (default null)
-- [ ] 2.2 Stage order by earliest match date; `roundLabel`; stage-slug URLs (`?runde=<stage>`) with numeric fallback for leagues; replace every "Runde N" text
-- [ ] 2.3 Tests on the reversed fixture: forward navigation, stable link after inserting a later stage; e2e cup Spielplan shows stage names
-- [ ] 2.4 Re-import cup groups
+- [x] 2.1 `stage` in `parseSchedule` (only table-split headings inside the schedule table, "Weitere Spiele" before the first heading) + `matchSchema` (default null)
+- [x] 2.2 Stage order by earliest match date; `roundLabel`; stage-slug URLs (`?runde=<stage>`) with numeric fallback for leagues; replace every "Runde N" text
+- [x] 2.3 Tests on the reversed fixture: forward navigation, stable link after inserting a later stage; e2e cup Spielplan shows stage names
+- [x] 2.4 Re-import cup groups — 46 cup/tournament groups 2026-12-13, 38 with stages; stage order by date + kick-off time (ÖMS finals day: Halbfinale … Finale); only h2 rows are headings (leagues use tr.table-split on match rows)
 
 ## 3. Season archive [R3][R4][R6][R7]
 - [ ] 3.1 ADR-004 amendment: archive allowlist (seasons × championships, manual runs only); season ownership incl. ÖMS 20yy+1
@@ -34,7 +34,7 @@ Revised 2026-12-13 after the Codex adversarial review of the plan (design decisi
 - [ ] 4.1 Team page: one-line result and upcoming rows (names may wrap), no venue in results, compact player rows; ≥ 15 % shorter; test 320/390 px
 - [ ] 4.2 Report: Heim/Gast native radios (focus visible, no-JS, CSS-off both lineups, 899/900 px), compact rows, muted rows without entries, shirt order
 - [ ] 4.3 Verband page: compact rows for Bewerbe without matches
-- [ ] 4.4 PDF link only with table; Teamvergleich header at 390 px
+- [ ] 4.4 PDF link only with table (done 2026-12-13); Teamvergleich header at 390 px
 - [ ] 4.5 Measure heights at 390 px before/after, screenshots
 
 ## 5. Verify

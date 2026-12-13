@@ -137,7 +137,7 @@ describe("stat team resolution", () => {
 });
 
 describe("rounds", () => {
-  const base = { time: null, venue: null, venueId: null, status: "played" as const, score: null, halftime: null, reportId: null, reportApproved: null, note: null };
+  const base = { time: null, venue: null, venueId: null, status: "played" as const, score: null, halftime: null, reportId: null, reportApproved: null, note: null, stage: null };
   it("falls back to calendar weeks when numbering is not contiguous", () => {
     const out = assignRounds([
       { ...base, number: 3, date: "2026-10-17", home: "A", away: "B" },

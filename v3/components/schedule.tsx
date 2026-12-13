@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Dataset, Match } from "@/domain/schema";
 import { teamKey } from "@/lib/favorites";
-import { isOverdue } from "@/lib/rounds";
+import { isOverdue, roundLabel, roundParam } from "@/lib/rounds";
 import { formatDay, formatShortDate, formatWeekdayDate, todayInVienna } from "@/lib/format";
 import { roundsOf } from "@/lib/rounds";
 import { Chevron, LEFT, RIGHT } from "./chevron";
@@ -44,20 +44,20 @@ export function RoundPicker({ id, data, round }: { id: string; data: Dataset; ro
   const rounds = roundsOf(data.matches);
   const prev = rounds.filter((r) => r < round).at(-1);
   const next = rounds.find((r) => r > round);
-  const href = (r: number) => `/${id}/spielplan?runde=${r}`;
+  const href = (r: number) => `/${id}/spielplan?runde=${roundParam(data.matches, r)}`;
   return (
     <div className="round-nav">
-      {prev ? <Link href={href(prev)} aria-label={`Runde ${prev}`} scroll={false}><Chevron d={LEFT} /></Link> : <span className="off" aria-hidden="true"><Chevron d={LEFT} /></span>}
+      {prev ? <Link href={href(prev)} aria-label={roundLabel(data.matches, prev)} scroll={false}><Chevron d={LEFT} /></Link> : <span className="off" aria-hidden="true"><Chevron d={LEFT} /></span>}
       <form method="get" action={`/${id}/spielplan`} className="round-pick">
         <label htmlFor="runde" className="sr-only">Runde wählen</label>
-        <AutoSubmitSelect id="runde" name="runde" defaultValue={String(round)} key={round}>
+        <AutoSubmitSelect id="runde" name="runde" defaultValue={roundParam(data.matches, round)} key={round}>
           {rounds.map((r) => (
-            <option key={r} value={r}>Runde {r} · {span(data.matches.filter((m) => m.round === r))}</option>
+            <option key={r} value={roundParam(data.matches, r)}>{roundLabel(data.matches, r)} · {span(data.matches.filter((m) => m.round === r))}</option>
           ))}
         </AutoSubmitSelect>
         <noscript><button type="submit">Anzeigen</button></noscript>
       </form>
-      {next ? <Link href={href(next)} aria-label={`Runde ${next}`} scroll={false}><Chevron d={RIGHT} /></Link> : <span className="off" aria-hidden="true"><Chevron d={RIGHT} /></span>}
+      {next ? <Link href={href(next)} aria-label={roundLabel(data.matches, next)} scroll={false}><Chevron d={RIGHT} /></Link> : <span className="off" aria-hidden="true"><Chevron d={RIGHT} /></span>}
     </div>
   );
 }

@@ -86,8 +86,14 @@ export function parseSchedule(html: string): RawMatch[] {
     ["Datum", "Zeit", "Ort", "Nr.", "Heimmannschaft", "Gastmannschaft", "Tore"].map(col);
   let date = "";
   let dataRows = 0;
+  let stage: string | null = null;
   const out: RawMatch[] = [];
   for (const tr of table.querySelectorAll("tr")) {
+    // Section headings inside the schedule table name knockout stages (cups: "1. Runde", "Achtelfinale").
+    // Bye sections ("Freilose …") list no numbered matches, so they never end up as a stage.
+    // Leagues use tr.table-split on ordinary match rows (round breaks); only a row with an h2 is a heading.
+    const heading = tr.querySelector("h2");
+    if (heading) { stage = text(heading) || stage; continue; }
     // Expand colspan so column indexes stay aligned ("Termin offen" spans Tag + Datum).
     const tds = tr.querySelectorAll("td").flatMap((td) => Array<HTMLElement>(Math.max(1, Number(td.getAttribute("colspan")) || 1)).fill(td));
     if (tds.length <= scoreCol) continue;
@@ -121,9 +127,12 @@ export function parseSchedule(html: string): RawMatch[] {
       halftime: score ? pair(halftimeTitle.replace(" zur Halbzeit", "").trim()) : null,
       reportId: score && link ? /meeting=(\d+)/.exec(link)?.[1] ?? null : null,
       reportApproved: score && link ? rowAlts.includes("Spielbericht genehmigt") : null,
-      note: rowAlts.some((a) => a.startsWith("verlegt")) ? "verlegt" : rowAlts.includes("Heimrecht getauscht") ? "Heimrecht getauscht" : null
+      note: rowAlts.some((a) => a.startsWith("verlegt")) ? "verlegt" : rowAlts.includes("Heimrecht getauscht") ? "Heimrecht getauscht" : null,
+      stage
     });
   }
+  // In a sectioned table, matches above the first heading get a neutral section of their own.
+  if (out.some((m) => m.stage)) for (const m of out) m.stage ??= "Weitere Spiele";
   // A table without any data row is broken markup; rows that are all non-matches (tournament-day lists) are real.
   if (!dataRows) throw new Error("Schedule table has no matches");
   return out;

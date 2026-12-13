@@ -265,3 +265,36 @@ describe("final results only (add-archive-cups-density, design 3/4)", () => {
     expect(r.group.matches.find((x) => x.number === 23)!.score).toEqual({ home: 37, away: 35 });
   });
 });
+
+describe("knockout stages (add-archive-cups-density, design 1/2)", () => {
+  it("keeps nuLiga's section headings as stages; byes and outside headings never become stages", async () => {
+    const matches = parseSchedule(await fixture("schedule-cup.html"));
+    expect([...new Set(matches.map((m) => m.stage))].sort()).toEqual(["1. Runde", "2. Runde"]);
+  });
+
+  it("orders stages chronologically although nuLiga lists the newest first", async () => {
+    const { assignRounds, roundLabel, roundParam, roundFromParam } = await import("../lib/rounds");
+    const matches = assignRounds(parseSchedule(await fixture("schedule-cup.html")), 0);
+    expect(roundLabel(matches, 1)).toBe("1. Runde");
+    expect(roundLabel(matches, 2)).toBe("2. Runde");
+    expect(roundParam(matches, 2)).toBe("2-runde");
+    expect(roundFromParam(matches, "2-runde")).toBe(2);
+  });
+
+  it("a stage link stays valid when nuLiga adds a later stage above it", async () => {
+    const { assignRounds, roundFromParam, roundLabel } = await import("../lib/rounds");
+    const raw = parseSchedule(await fixture("schedule-cup.html"));
+    const later = { ...raw[0], number: 999, date: "2027-03-01", stage: "Achtelfinale" };
+    const matches = assignRounds([later, ...raw], 0);
+    expect(roundLabel(matches, roundFromParam(matches, "2-runde")!)).toBe("2. Runde");
+    expect(roundLabel(matches, 3)).toBe("Achtelfinale");
+  });
+
+  it("leagues keep numbered rounds", async () => {
+    const { assignRounds, roundLabel, roundParam } = await import("../lib/rounds");
+    const matches = assignRounds(parseSchedule(await fixture("schedule.html")), 8);
+    expect(matches.every((m) => m.stage === null)).toBe(true);
+    expect(roundLabel(matches, 7)).toBe("Runde 7");
+    expect(roundParam(matches, 7)).toBe("7");
+  });
+});

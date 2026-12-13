@@ -1,3 +1,4 @@
+import { roundLabel } from "./rounds";
 import type { Dataset } from "../domain/schema";
 import { teamMatches } from "./teams";
 
@@ -21,7 +22,7 @@ export function teamCalendar(data: Dataset, team: string, competitionName: strin
       ...when,
       `SUMMARY:${esc(`${m.home} – ${m.away}${result}`)}`,
       `LOCATION:${esc(location)}`,
-      `DESCRIPTION:${esc(`${competitionName}, Spiel Nr. ${m.number}, Runde ${m.round}. Quelle: nuLiga.`)}`,
+      `DESCRIPTION:${esc(`${competitionName}, Spiel Nr. ${m.number}, ${roundLabel(data.matches, m.round)}. Quelle: nuLiga.`)}`,
       "END:VEVENT"
     ].join("\r\n");
   });
