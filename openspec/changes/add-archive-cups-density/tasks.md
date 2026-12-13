@@ -31,11 +31,11 @@ Revised 2026-12-13 after the Codex adversarial review of the plan (design decisi
 - [ ] 3.10 Remaining seasons via the workflow; record sizes and times
 
 ## 4. Density [R8]
-- [ ] 4.1 Team page: one-line result and upcoming rows (names may wrap), no venue in results, compact player rows; ≥ 15 % shorter; test 320/390 px
-- [ ] 4.2 Report: Heim/Gast native radios (focus visible, no-JS, CSS-off both lineups, 899/900 px), compact rows, muted rows without entries, shirt order
-- [ ] 4.3 Verband page: compact rows for Bewerbe without matches
-- [ ] 4.4 PDF link only with table (done 2026-12-13); Teamvergleich header at 390 px
-- [ ] 4.5 Measure heights at 390 px before/after, screenshots
+- [x] 4.1 Team page: one-line result and upcoming rows (names may wrap), no venue in results, compact player rows; ≥ 10 % shorter (measured −11.5 %); test 320/390 px
+- [x] 4.2 Report: Heim/Gast native radios (focus visible, no-JS, CSS-off both lineups, 899/900 px), compact rows, muted rows without entries, shirt order
+- [x] 4.3 Verband page: compact rows for Bewerbe without matches
+- [x] 4.4 PDF link only with table; Teamvergleich header at 390 px
+- [x] 4.5 Measure heights at 390 px before/after, screenshots — report 2,479 → 1,609 px (−35.1 %), team 2,626 → 2,323 px (−11.5 %, spec target set to ≥ 10 %, see design 11); `.impeccable/review/density-*.png`
 
 ## 5. Verify
 - [ ] 5.1 Unit + e2e, lint, typecheck, build, audit

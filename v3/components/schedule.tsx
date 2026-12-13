@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Dataset, Match } from "@/domain/schema";
 import { teamKey } from "@/lib/favorites";
 import { isOverdue, roundLabel, roundParam } from "@/lib/rounds";
-import { formatDay, formatShortDate, formatWeekdayDate, todayInVienna } from "@/lib/format";
+import { formatDay, formatShortDate, formatShortDay, formatWeekdayDate, todayInVienna } from "@/lib/format";
 import { roundsOf } from "@/lib/rounds";
 import { Chevron, LEFT, RIGHT } from "./chevron";
 import { AutoSubmitSelect } from "./client/auto-submit";
@@ -95,20 +95,25 @@ export function MatchRow({ id, m, data, showDate = false }: { id: string; m: Mat
  * Team-page fixture row: the team itself is implied, so the row names only the opponent with
  * H (Heim) / A (Auswärts), the own score first. Played rows link to the report.
  */
-export function FixtureRow({ id, m, data, team }: { id: string; m: Match; data: Dataset; team: string }) {
+/**
+ * Team page rows (add-archive-cups-density, design 11): `compact` puts the date on one line ("Sa 12.12.");
+ * `result` (played matches) drops the venue, upcoming compact rows keep it and show the kick-off time on the right.
+ */
+export function FixtureRow({ id, m, data, team, result = false, compact = result }: { id: string; m: Match; data: Dataset; team: string; result?: boolean; compact?: boolean }) {
   const atHome = m.home === team;
   const opponent = atHome ? m.away : m.home;
   const own = m.score ? (atHome ? m.score.home : m.score.away) : null;
   const other = m.score ? (atHome ? m.score.away : m.score.home) : null;
   const venue = m.venueId ? data.venues[m.venueId] : undefined;
   return (
-    <div className="fixture linked">
-      <time dateTime={`${m.date}${m.time ? `T${m.time}` : ""}`}>{formatWeekdayDate(m.date)}<br />{m.time ?? "–"}</time>
+    <div className={compact ? "fixture linked compact" : "fixture linked"}>
+      <time dateTime={`${m.date}${m.time ? `T${m.time}` : ""}`}>{compact ? formatShortDay(m.date) : <>{formatWeekdayDate(m.date)}<br />{m.time ?? "–"}</>}</time>
       <span className="ha" title={atHome ? "Heimspiel" : "Auswärtsspiel"}><span aria-hidden="true">{atHome ? "H" : "A"}</span><span className="sr-only">{atHome ? "Heimspiel gegen" : "Auswärts bei"}</span></span>
       <span className="opp">{opponent}
-        <small>{venue ? <Link href={`/halle/${venue.id}`} className="venue">{venue.name}</Link> : m.venue}{m.note && <> · {m.note}</>}</small>
+        {result ? m.note && <small>{m.note}</small> : <small>{venue ? <Link href={`/halle/${venue.id}`} className="venue">{venue.name}</Link> : m.venue}{m.note && <> · {m.note}</>}</small>}
       </span>
       {own !== null && <span className="s">{own}:{other}<Pending m={m} /></span>}
+      {compact && !result && own === null && !isOverdue(m) && <span className="s kick">{m.time ?? "–"}</span>}
       {isOverdue(m) && <span className="s pending">Ergebnis ausständig</span>}
       <Link className="stretch" href={m.reportId ? `/${id}/spiel/${m.reportId}` : `/${id}/vorschau/${m.number}`}
         aria-label={m.reportId ? `${opponent}, ${own}:${other} – Spielbericht` : `${atHome ? "Heim gegen" : "Auswärts bei"} ${opponent} – Vorschau`}>

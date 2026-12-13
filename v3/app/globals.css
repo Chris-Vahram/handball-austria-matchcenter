@@ -124,7 +124,7 @@ a.match:hover { background: #fafafa; }
 .lineup .section-title.me { color: var(--red-ink); }
 .roster { width: 100%; border-collapse: collapse; }
 .roster thead th { font-size: 12px; font-weight: 600; color: var(--mute); padding: 6px 2px; text-align: center; }
-.roster td, .roster tbody th { border-top: 1px solid var(--line); padding: 8px 2px; font-size: 14px; text-align: center; height: 40px; }
+.roster td, .roster tbody th { border-top: 1px solid var(--line); padding: 5px 2px; font-size: 14px; text-align: center; height: 34px; }
 .roster .nr { width: 40px; padding-left: 12px; text-align: left; color: var(--mute); font-weight: 600; }
 .roster .nm { text-align: left; font-weight: 500; font-size: 14px; line-height: 18px; }
 .roster thead .nm { font-size: 12px; }
@@ -557,3 +557,32 @@ body:has(.entry) .app-head .search { display: none; }
 /* Bewerb names: short on phones, long from 900 px (expand-v3-austria). */
 .n-long { display: none; }
 @media (min-width: 900px) { .n-short { display: none; } .n-long { display: inline; } }
+
+/* Team page results: one line per match (add-archive-cups-density, design 11). Long opponent names wrap, never cut. */
+.fixture.compact { grid-template-columns: 62px 16px 1fr auto 18px; min-height: 44px; padding-top: 6px; padding-bottom: 6px; }
+.fixture .s.kick { font-family: inherit; font-weight: 600; font-size: 14px; color: var(--mute); }
+.fixture.compact time { white-space: nowrap; }
+.fixture.compact .opp { overflow-wrap: anywhere; }
+
+/* Report lineups (add-archive-cups-density, design 10): Heim | Gast switch below 900 px, shirt order kept. */
+.side-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 12px var(--gutter) 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--w); }
+.side-switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.side-switch label { padding: 10px 8px; text-align: center; font-size: 14px; font-weight: 600; cursor: pointer; color: var(--mute); overflow-wrap: anywhere; }
+.side-switch input:checked + label { background: var(--ink); color: #fff; }
+.side-switch input:focus-visible + label { outline: 3px solid var(--red); outline-offset: -3px; }
+.lineups:has(#side-heim:checked) .lineup.gast, .lineups:has(#side-gast:checked) .lineup.heim { display: none; }
+.roster tr.quiet td, .roster tr.quiet th { color: var(--mute); font-weight: 400; }
+@media (min-width: 900px) {
+  .side-switch { display: none; }
+  .lineups:has(#side-heim:checked) .lineup.gast, .lineups:has(#side-gast:checked) .lineup.heim { display: block; }
+}
+
+/* Verband pages: Bewerbe without matches as one compact muted line (owner "1a": still listed). */
+.comp-list li.no-matches a { min-height: 40px; padding-top: 6px; padding-bottom: 6px; }
+.comp-list li.no-matches strong { display: inline; font-size: 14px; font-weight: 500; color: var(--mute); }
+.comp-list li.no-matches small { display: inline; margin-left: 6px; font-size: 12px; }
+/* Teamvergleich header: keep each label on one line at 390 px. */
+.compare thead th { white-space: nowrap; padding-left: 6px; }
+.fixture.compact .opp { font-size: 14px; }
+.fixture.compact .s { font-size: 18px; }
+.fixture.compact .s.pending { font-family: inherit; font-size: 12px; font-weight: 600; white-space: normal; max-width: 76px; text-align: right; line-height: 1.2; }

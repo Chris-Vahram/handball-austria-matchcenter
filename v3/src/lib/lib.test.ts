@@ -68,3 +68,11 @@ describe("displayName", async () => {
     expect(displayName("McDONALD, Al")).toBe("McDONALD, Al");
   });
 });
+
+describe("compact date (add-archive-cups-density)", () => {
+  it("formats one line without weekday dot", async () => {
+    const { formatShortDay } = await import("./format");
+    expect(formatShortDay("2026-12-12")).toBe("Sa 12.12.");
+    expect(formatShortDay("2027-01-31")).toBe("So 31.01.");
+  });
+});

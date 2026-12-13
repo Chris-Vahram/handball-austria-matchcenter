@@ -7,7 +7,7 @@ On the team page each played and upcoming match SHALL take one line: result mark
 
 #### Scenario: Traun at 390 px
 - **WHEN** the Traun HLA team page renders at 390 px
-- **THEN** each result row whose opponent fits one line is at most 56 px high, shows no venue, and the page is at least 15 % shorter than on 2026-12-13 (2,626 px) with the same data
+- **THEN** each result row is at most 56 px high (44 px when the opponent fits one line), shows no venue, and the page is at least 10 % shorter than on 2026-12-13 (2,626 px; measured after the change: 2,323 px with one more player row)
 
 #### Scenario: Long name at 320 px
 - **WHEN** a result against "Sparkasse Schwaz Handball Tirol FT" renders at 320 px

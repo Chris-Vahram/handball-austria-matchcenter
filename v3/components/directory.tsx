@@ -28,7 +28,7 @@ export function AreaList({ withIds = false }: { withIds?: boolean }) {
 /** One Bewerb row: name (short on phones, long on desktop) and phase/round/leader or the "no matches" note (owner "1a"). */
 export function BewerbRow({ e }: { e: IndexEntry }) {
   return (
-    <li id={e.slug}>
+    <li id={e.slug} className={hasNoMatches(e) ? "no-matches" : undefined}>
       <Link href={`/${e.slug}`}>
         <span>
           <strong><BewerbName e={e} /></strong>

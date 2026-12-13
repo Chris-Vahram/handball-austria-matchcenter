@@ -41,7 +41,7 @@ const Card = ({ color, edge, label }: { color: string; edge: string; label: stri
 
 function Lineup({ team, side, competition }: { team: ReportTeam; side: string; competition: string }) {
   return (
-    <section className="panel lineup" aria-labelledby={`h-${side}`}>
+    <section className={`panel lineup ${side === "Heim" ? "heim" : "gast"}`} aria-labelledby={`h-${side}`}>
       <h2 className="section-title" data-team={teamKey(competition, team.name)} id={`h-${side}`}>
         {team.name}<span className="side">· {side}</span>
       </h2>
@@ -60,7 +60,7 @@ function Lineup({ team, side, competition }: { team: ReportTeam; side: string; c
         </thead>
         <tbody>
           {team.players.map((p) => (
-            <tr key={p.shirt + p.name}>
+            <tr key={p.shirt + p.name} className={p.goals || p.sevenMAttempts || p.twoMin || p.yellow || p.disqualified ? undefined : "quiet"}>
               <td className="nr">{p.shirt}</td>
               <th scope="row" className="nm">{displayName(p.name)}</th>
               <td className="g">{p.goals || ""}</td>
@@ -171,6 +171,14 @@ export default async function ReportPage({ params }: Props) {
           </div>
         </section>
         <div className="lineups">
+          {/* Phones: one lineup at a time via native radios (no JS needed, keyboard operable); from 900 px both side by side. */}
+          <fieldset className="side-switch">
+            <legend className="sr-only">Aufstellung zeigen</legend>
+            <input type="radio" name="side" id="side-heim" value="heim" defaultChecked />
+            <label htmlFor="side-heim">Heim<span className="sr-only">: {r.home.name}</span></label>
+            <input type="radio" name="side" id="side-gast" value="gast" />
+            <label htmlFor="side-gast">Gast<span className="sr-only">: {r.away.name}</span></label>
+          </fieldset>
           <Lineup team={r.home} side="Heim" competition={x.competition} />
           <Lineup team={r.away} side="Gast" competition={x.competition} />
         </div>

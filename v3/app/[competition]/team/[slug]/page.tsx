@@ -103,14 +103,14 @@ export default async function TeamPage({ params }: Props) {
               <h2 className="section-title" id="h-results">Ergebnisse <small>{played.filter((m) => m.score).length} Spiele</small></h2>
               {played.length === 0 && <p className="empty">Noch keine Spiele gespielt.</p>}
               {played.map((m) => {
-                if (!m.score) return <div key={m.number} className="result-row"><span className="chip" aria-hidden="true">–</span><FixtureRow id={x.competition} m={m} data={data} team={team} /></div>;
+                if (!m.score) return <div key={m.number} className="result-row"><span className="chip" aria-hidden="true">–</span><FixtureRow id={x.competition} m={m} data={data} team={team} result /></div>;
                 const own = m.home === team ? m.score.home : m.score.away;
                 const other = m.home === team ? m.score.away : m.score.home;
                 const r = result(own, other);
                 return (
                   <div key={m.number} className="result-row">
                     <span className={`chip f-${r}`} title={RESULT[r]}><span aria-hidden="true">{r}</span><span className="sr-only">{RESULT[r]}</span></span>
-                    <FixtureRow id={x.competition} m={m} data={data} team={team} />
+                    <FixtureRow id={x.competition} m={m} data={data} team={team} result />
                   </div>
                 );
               })}
@@ -119,11 +119,11 @@ export default async function TeamPage({ params }: Props) {
             <section className="panel" aria-labelledby="h-upcoming">
               <h2 className="section-title" id="h-upcoming">Danach <small>{later.length} weitere Spiele</small></h2>
               {later.length === 0 && <p className="empty">Keine weiteren Spiele in dieser Phase.</p>}
-              {later.slice(0, 3).map((m) => <FixtureRow key={m.number} id={x.competition} m={m} data={data} team={team} />)}
+              {later.slice(0, 3).map((m) => <FixtureRow key={m.number} id={x.competition} m={m} data={data} team={team} compact />)}
               {later.length > 3 && (
                 <details className="more-games">
                   <summary>Alle {later.length} Spiele anzeigen</summary>
-                  {later.slice(3).map((m) => <FixtureRow key={m.number} id={x.competition} m={m} data={data} team={team} />)}
+                  {later.slice(3).map((m) => <FixtureRow key={m.number} id={x.competition} m={m} data={data} team={team} compact />)}
                 </details>
               )}
             </section>
