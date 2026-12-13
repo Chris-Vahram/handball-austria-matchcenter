@@ -586,3 +586,6 @@ body:has(.entry) .app-head .search { display: none; }
 .fixture.compact .opp { font-size: 14px; }
 .fixture.compact .s { font-size: 18px; }
 .fixture.compact .s.pending { font-family: inherit; font-size: 12px; font-weight: 600; white-space: normal; max-width: 76px; text-align: right; line-height: 1.2; }
+
+/* Archive season label (add-archive-cups-density). */
+.season-tag { display: block; font-family: inherit; font-size: 13px; font-weight: 600; color: var(--mute); text-transform: none; letter-spacing: 0; }

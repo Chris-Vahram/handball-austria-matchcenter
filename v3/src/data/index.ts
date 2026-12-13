@@ -1,10 +1,11 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
+import { gunzipSync } from "node:zlib";
 import {
   datasetSchema, groupFileSchema, indexFileSchema, reportSchema, searchFileSchema, venueMatchesFileSchema, venuesFileSchema,
   type Dataset, type IndexEntry, type SearchFile
 } from "../domain/schema";
-import { AREAS, championshipOf, type GroupRef } from "../importer/config";
+import { AREAS, ARCHIVE_SEASONS, archiveSeasonOf, championshipOf, seasonKey, type ArchiveSeason, type GroupRef } from "../importer/config";
 
 export const STALE_AFTER_MS = 7 * 24 * 60 * 60 * 1000;
 
@@ -24,7 +25,20 @@ const once = <T>(key: string, load: () => T): T => {
 
 /** All Bewerbe in nuLiga order (championship order, then leaguePage order). */
 export const getIndex = (): IndexEntry[] => once("index", () => indexFileSchema.parse(readJson("index.json")));
-export const getEntry = (id: string): IndexEntry | undefined => once("bySlug", () => new Map(getIndex().map((e) => [e.slug, e]))).get(id);
+
+/** Bewerbe of one archived season (add-archive-cups-density); empty when that season is not imported. */
+export const getArchiveIndex = (season: ArchiveSeason): IndexEntry[] => once(`archive:${season}`, () => {
+  const file = path.join(DATA_DIR, "archive", seasonKey(season), "index.json");
+  return existsSync(file) ? indexFileSchema.parse(JSON.parse(readFileSync(file, "utf8"))) : [];
+});
+/** Archived seasons that have Bewerbe, newest first. */
+export const archivedSeasons = (): ArchiveSeason[] => [...ARCHIVE_SEASONS].reverse().filter((s) => getArchiveIndex(s).length > 0);
+export const seasonFromKey = (key: string): ArchiveSeason | undefined => ARCHIVE_SEASONS.find((s) => seasonKey(s) === key);
+
+/** A slug lives in exactly one source (verify): the current index first, else an archived season. */
+export const getEntry = (id: string): IndexEntry | undefined => once("bySlug", () => new Map(
+  [...ARCHIVE_SEASONS.flatMap(getArchiveIndex), ...getIndex()].map((e) => [e.slug, e])
+)).get(id);
 export const isCompetitionId = (value: string): value is CompetitionId => getEntry(value) !== undefined;
 
 /** Verband/area of a Bewerb (both ÖMS seasons share "ÖMS"). */
@@ -32,7 +46,10 @@ export const areaOf = (e: IndexEntry) => AREAS.find((a) => a.slug === championsh
 
 /** nuLiga group of a slug, for the source link. */
 export function groupRefOf(id: CompetitionId): GroupRef | undefined {
-  const registry = once("registry", () => readJson("registry.json") as Record<string, string>);
+  const registry = once("registry", () => Object.assign({}, ...ARCHIVE_SEASONS.map((s) => {
+    const file = path.join(DATA_DIR, "archive", seasonKey(s), "registry.json");
+    return existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {};
+  }), readJson("registry.json")) as Record<string, string>);
   const key = Object.keys(registry).find((k) => registry[k] === id);
   if (!key) return undefined;
   const [championship, group] = key.split("|");
@@ -51,6 +68,7 @@ export function getDataset(id: CompetitionId): Dataset | null {
   return once(`dataset:${id}`, () => {
     const entry = getEntry(id);
     if (!entry) return null;
+    if (entry.archived) return archivedDataset(entry);
     const group = groupFileSchema.parse(readJson("snapshots", id, "group.json"));
     const venues = getVenues();
     const reportIds = group.matches.map((m) => m.reportId).filter((r): r is string => r !== null);
@@ -76,3 +94,18 @@ export const curatedIds = (): CompetitionId[] => once("curated", () => {
   const registry = readJson("registry.json") as Record<string, string>;
   return Object.keys(names).map((k) => registry[k]).filter((slug) => slug && isCompetitionId(slug));
 });
+
+/** Dataset of an archived Bewerb from its gzip bundle (group + reports in one file). */
+function archivedDataset(entry: IndexEntry): Dataset {
+  const season = archiveSeasonOf(entry.championship)!;
+  const raw = JSON.parse(gunzipSync(readFileSync(path.join(DATA_DIR, "archive", seasonKey(season), `${entry.slug}.json.gz`))).toString("utf8"));
+  const group = groupFileSchema.parse(raw.group);
+  const venueIds = new Set(group.matches.map((m) => m.venueId).filter((v): v is string => v !== null));
+  return datasetSchema.parse({
+    competitionId: entry.slug,
+    source: { urls: group.source.urls, importedAt: entry.checkedAt },
+    standings: group.standings, matches: group.matches, stats: group.stats, groupStats: group.groupStats,
+    reports: Object.fromEntries(Object.entries(raw.reports).map(([id, r]) => [id, reportSchema.parse(r)])),
+    venues: Object.fromEntries(Object.entries(getVenues()).filter(([v]) => venueIds.has(v)))
+  });
+}

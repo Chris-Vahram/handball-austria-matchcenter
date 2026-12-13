@@ -49,9 +49,14 @@ const refOf = (href: string): GroupRef | null => {
 interface Allowlist { allowGroup: (g: GroupRef) => void; allowGrouping: (url: string) => void }
 
 /** All groups of the configured championships. A failing championship is reported, not fatal. */
-export async function discover(get: (url: string) => Promise<string>, allowlist: Allowlist, championships = CHAMPIONSHIPS.map((c) => c.championship)) {
+export async function discover(get: (url: string) => Promise<string>, allowlist: Allowlist, championships: string[] = CHAMPIONSHIPS.map((c) => c.championship)) {
   const groups: DiscoveredGroup[] = [];
-  const failed: { url: string; error: string }[] = [];
+  // `absent`: the page answered HTTP 404 (confirmed absence); every other failure is retried later.
+  const failed: { url: string; error: string; absent: boolean }[] = [];
+  const failure = (url: string, error: unknown) => ({
+    url, error: error instanceof Error ? error.message : String(error),
+    absent: error instanceof Error && error.cause instanceof Error && /^HTTP 404 /.test(error.cause.message)
+  });
   const seen = new Set<string>();
   const add = (championship: string, href: string, name: string, heading: string, grouping: string | null) => {
     const ref = refOf(href);
@@ -72,11 +77,11 @@ export async function discover(get: (url: string) => Promise<string>, allowlist:
         try {
           for (const g of parseGroupingPage(await get(e.href))) add(championship, g.href, g.name, e.heading, e.name);
         } catch (error) {
-          failed.push({ url: e.href, error: error instanceof Error ? error.message : String(error) });
+          failed.push(failure(e.href, error));
         }
       }
     } catch (error) {
-      failed.push({ url, error: error instanceof Error ? error.message : String(error) });
+      failed.push(failure(url, error));
     }
   }
   return { groups, failed };

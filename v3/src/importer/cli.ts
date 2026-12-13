@@ -1,6 +1,7 @@
 import path from "node:path";
 import { indexFileSchema, venuesFileSchema, type IndexEntry, type Venue } from "../domain/schema";
-import { CHAMPIONSHIPS, createAllowlist } from "./config";
+import { ARCHIVE_SEASONS, CHAMPIONSHIPS, createAllowlist } from "./config";
+import { importArchiveSeason, repairArchive } from "./archive";
 import { assignSlugs, discover, registryKey, type CuratedName } from "./discover";
 import { createFetcher, defaultDeps } from "./fetcher";
 import { importGroup, removalHash, removalNameKey } from "./import";
@@ -15,6 +16,8 @@ import { buildIndex, importOrder, indexEntry, json, loadStoredGroup, readJson, s
  *   npm run import -- removal-hash "<name>" "<team>"   entry for src/data/removals.json
  *   npm run import -- reindex             rebuild index.json, search.json, venue-matches.json (no network)
  *   npm run import -- verify              pre-commit check: referenced reports exist, no suppressed player remains
+ *   npm run import -- archive <yy/yy> [--budget N] [--rebuild slug,slug]   one archive season (manual only)
+ *   npm run import -- archive-repair <yy/yy>                              rebuild archive index/status offline
  */
 const argv = process.argv.slice(2);
 const budgetAt = argv.indexOf("--budget");
@@ -37,6 +40,26 @@ const dataDir = path.join(root, "src/data");
 const file = (name: string) => path.join(dataDir, name);
 if (args[0] === "reindex") {
   void writeDerived(dataDir).then((n) => console.log(`Reindexed ${n} Bewerbe.`));
+} else if (args[0] === "archive" || args[0] === "archive-repair") {
+  const season = ARCHIVE_SEASONS.find((s) => s === args[1]);
+  if (!season) { console.error(`Season must be one of: ${ARCHIVE_SEASONS.join(", ")}`); process.exit(1); }
+  if (args[0] === "archive-repair") {
+    void repairArchive(dataDir, season).then((n) => console.log(`Repaired ${n} bundles of ${season}.`));
+  } else {
+    const rebuildAt = args.indexOf("--rebuild");
+    void (async () => {
+      const run = await importArchiveSeason({
+        dataDir, season,
+        makeGet: (isAllowed) => createFetcher(defaultDeps(path.join(root, "data/import-cache"), isAllowed)),
+        removed: new Set(await readJson<string[]>(file("removals.json"), [])),
+        deadline: Date.now() + budgetMinutes * 60_000,
+        rebuild: rebuildAt >= 0 ? args[rebuildAt + 1].split(",") : [],
+        log: (line) => console.log(line)
+      });
+      console.log(`Archive ${season}: ${run.imported} imported (${run.adopted} adopted), ${run.skipped} already complete, ${run.failed.length} failed, absent: ${run.absent.join(", ") || "–"}, ${run.requests} source pages read.`);
+      if (run.failed.length) { console.error(`Failed: ${run.failed.join(", ")}`); process.exitCode = 1; }
+    })();
+  }
 } else if (args[0] === "verify") {
   void verifyData(dataDir).then((problems) => {
     for (const p of problems) console.error(p);

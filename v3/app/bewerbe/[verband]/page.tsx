@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { BewerbRow } from "@ui/directory";
+import { VerbandBody } from "@ui/directory";
 import { Footer, TopBar } from "@ui/shell";
 import { AREAS } from "@/importer/config";
 import { areaSections } from "@/lib/overview";
@@ -25,20 +25,10 @@ export default async function VerbandPage({ params }: Props) {
   const { verband } = await params;
   const area = AREAS.find((a) => a.slug === verband);
   if (!area) notFound();
-  const sections = areaSections(area.slug);
   return (
     <>
       <header className="app-head"><TopBar /></header>
-      <main className="page bewerbe">
-        <h1 className="page-title">{area.code} – {area.label}</h1>
-        {!sections.length && <section className="panel"><p className="empty">Auf nuLiga sind für {area.code} derzeit keine Bewerbe veröffentlicht.</p></section>}
-        {sections.map((s, i) => (
-          <section key={s.heading} className="panel" aria-labelledby={`h-s${i}`}>
-            <h2 className="day assoc" id={`h-s${i}`}>{s.heading}</h2>
-            <ul className="comp-list">{s.entries.map((e) => <BewerbRow key={e.slug} e={e} />)}</ul>
-          </section>
-        ))}
-      </main>
+      <VerbandBody code={area.code} label={area.label} sections={areaSections(area.slug)} />
       <Footer />
     </>
   );

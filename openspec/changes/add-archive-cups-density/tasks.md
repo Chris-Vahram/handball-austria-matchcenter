@@ -19,14 +19,14 @@ Revised 2026-12-13 after the Codex adversarial review of the plan (design decisi
 - [x] 2.4 Re-import cup groups — 46 cup/tournament groups 2026-12-13, 38 with stages; stage order by date + kick-off time (ÖMS finals day: Halbfinale … Finale); only h2 rows are headings (leagues use tr.table-split on match rows)
 
 ## 3. Season archive [R3][R4][R6][R7]
-- [ ] 3.1 ADR-004 amendment: archive allowlist (seasons × championships, manual runs only); season ownership incl. ÖMS 20yy+1
-- [ ] 3.2 Disjoint configs `CURRENT` / `ARCHIVE[season]`, allowlist and discovery per mode; test: nightly never requests an archive championship
-- [ ] 3.3 Removals: name-only entries; removal pass + verify over archive bundles; ops doc for history rewrite and deleting old deployments; fixture test — **gate before any archive import**
-- [ ] 3.4 Storage: gzip bundles, per-season index/registry/status, write order bundle → index → status, `archive-repair`, `--rebuild <slug>`, absent only on 404; tracing `./src/data/**/*.json.gz`
-- [ ] 3.5 Loader: current index first, else archive; slug in exactly one source (verify)
-- [ ] 3.6 `npm run import -- archive <season> [--budget]`; tests: resume, interruption + repair, 200 without matrix → failed, empty matrix rechecked
-- [ ] 3.7 UI: season choice on /bewerbe, /bewerbe/archiv/<season>[/<verband>], "Saison … · Archiv", no "veraltet"
-- [ ] 3.8 `import-archive.yml` (dispatch only, shared concurrency group, budget, verify, pull --rebase + push retry, artifact on push failure); nightly gets the same push retry
+- [x] 3.1 ADR-004 amendment: archive allowlist (seasons × championships, manual runs only); season ownership incl. ÖMS 20yy+1
+- [x] 3.2 Disjoint configs `CURRENT` / `ARCHIVE[season]`, allowlist and discovery per mode; test: nightly never requests an archive championship
+- [x] 3.3 Removals: name-only entries; removal pass + verify over archive bundles; ops doc for history rewrite and deleting old deployments; fixture test — **gate before any archive import**
+- [x] 3.4 Storage: gzip bundles, per-season index/registry/status, write order bundle → index → status, `archive-repair`, `--rebuild <slug>`, absent only on 404; tracing `./src/data/**/*.json.gz`
+- [x] 3.5 Loader: current index first, else archive; slug in exactly one source (verify)
+- [x] 3.6 `npm run import -- archive <season> [--budget]`; tests: resume, interruption + repair, 200 without matrix → failed, empty matrix rechecked
+- [x] 3.7 UI: season choice on /bewerbe, /bewerbe/archiv/<season>[/<verband>], "Saison … · Archiv", no "veraltet"
+- [x] 3.8 `import-archive.yml` (dispatch only, shared concurrency group, budget, verify, pull --rebase + push retry, artifact on push failure); nightly gets the same push retry
 - [ ] 3.9 Import 25/26 (incl. ÖMS 2026 transition), preview deploy, cold archived report renders, record function size — **gate before further seasons**
 - [ ] 3.10 Remaining seasons via the workflow; record sizes and times
 

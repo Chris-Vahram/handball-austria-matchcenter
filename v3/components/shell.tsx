@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { areaOf, getEntry, groupRefOf, isStale, type CompetitionId } from "@/data";
 import type { IndexEntry } from "@/domain/schema";
-import { sourceUrls } from "@/importer/config";
+import { archiveSeasonOf, seasonKey, sourceUrls } from "@/importer/config";
 import { formatStand } from "@/lib/format";
 import { Chevron, LEFT } from "./chevron";
 import { FollowStar } from "./client/favorites";
@@ -49,6 +49,8 @@ function Tabs({ id, tab }: { id: CompetitionId; tab: Tab }) {
 
 function StandLine({ id, importedAt }: { id: CompetitionId; importedAt: string | null }) {
   const c = getEntry(id)!;
+  // Archived seasons are finished: season label instead of "Stand" and never "veraltet".
+  if (c.archived) return <>{c.phase && `${c.phase} `}Saison {c.season} · Archiv</>;
   return (
     <>
       {c.phase && `${c.phase} `}{c.season}
@@ -67,7 +69,7 @@ export function Header({ id, importedAt, tab }: { id: CompetitionId; importedAt:
         <TopBar />
         <div className="head-inner">
           <div className="title">
-            <p className="verband"><Link href={`/bewerbe/${areaOf(e).slug}`}>{areaOf(e).code}</Link><span aria-hidden="true"> › </span><span className="sr-only">, </span>{e.name}</p>
+            <p className="verband"><Link href={e.archived ? `/bewerbe/archiv/${seasonKey(archiveSeasonOf(e.championship)!)}/${areaOf(e).slug}` : `/bewerbe/${areaOf(e).slug}`}>{areaOf(e).code}</Link><span aria-hidden="true"> › </span><span className="sr-only">, </span>{e.name}</p>
             <div className="title-row"><h1 className="h1"><BewerbName e={e} /></h1><FollowStar kind="competition" id={id} label={e.name} /></div>
             <p><StandLine id={id} importedAt={importedAt} /></p>
           </div>

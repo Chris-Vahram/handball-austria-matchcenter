@@ -56,7 +56,17 @@ jobs:
           git add src/data
           if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
           git commit -m "data(v3): nuLiga import $(TZ=Europe/Vienna date +%F)"
-          git push
+          # Another run (archive job, manual push) may have moved main: rebase and retry (add-archive-cups-density, design 9).
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
+
+      - name: Keep data if the push failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nuliga-data-${{ github.run_id }}
+          path: v3/src/data
+          retention-days: 7
 
       - name: Report failures
         if: always() && (steps.import.outputs.status != '0' || steps.validate.outcome != 'success')

@@ -2,9 +2,8 @@ import { areaOf, getIndex, hasNoMatches } from "../data";
 import type { IndexEntry } from "../domain/schema";
 import { AREAS } from "../importer/config";
 
-/** Every Verband/area in nuLiga order with its number of Bewerbe (areas without Bewerbe stay listed with 0). */
-export function areasWithCounts() {
-  const index = getIndex();
+/** Every Verband/area in nuLiga order with its number of Bewerbe (areas without Bewerbe stay listed with 0). `index`: a season's Bewerbe. */
+export function areasWithCounts(index: IndexEntry[] = getIndex()) {
   return AREAS.map((a) => ({ ...a, count: index.filter((e) => areaOf(e).slug === a.slug).length }));
 }
 
@@ -12,8 +11,8 @@ export function areasWithCounts() {
  * One area's Bewerbe under nuLiga's category headings, in nuLiga order. Areas spanning two
  * championships (ÖMS 2027 + 2026) name the season in the heading.
  */
-export function areaSections(slug: string): { heading: string; entries: IndexEntry[] }[] {
-  const entries = getIndex().filter((e) => areaOf(e).slug === slug);
+export function areaSections(slug: string, index: IndexEntry[] = getIndex()): { heading: string; entries: IndexEntry[] }[] {
+  const entries = index.filter((e) => areaOf(e).slug === slug);
   const multi = new Set(entries.map((e) => e.championship)).size > 1;
   const sections = new Map<string, IndexEntry[]>();
   for (const e of entries) {

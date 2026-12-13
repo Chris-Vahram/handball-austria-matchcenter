@@ -155,7 +155,9 @@ export const indexEntrySchema = z.object({
   hasStats: z.boolean(),
   importedAt: z.iso.datetime(),
   /** Last successful import run for this group (drives "Stand"/"veraltet"). */
-  checkedAt: z.iso.datetime()
+  checkedAt: z.iso.datetime(),
+  /** Finished earlier season, served from a gzip bundle (add-archive-cups-density). */
+  archived: z.boolean().default(false)
 }).strict();
 export const indexFileSchema = z.array(indexEntrySchema);
 

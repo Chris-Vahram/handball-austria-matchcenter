@@ -3,7 +3,7 @@ import path from "node:path";
 import { groupFileSchema, indexFileSchema, reportSchema, type GroupFile, type IndexEntry, type SearchFile } from "../domain/schema";
 import { clubAliases } from "../lib/search";
 import { currentRound, roundsOf } from "../lib/rounds";
-import { CHAMPIONSHIPS, championshipOf } from "./config";
+import { ARCHIVE_SEASONS, CHAMPIONSHIPS, championshipOf } from "./config";
 import { seasonOf, shortName, type CuratedName, type DiscoveredGroup } from "./discover";
 import { applyRemovalsToReport, applyRemovalsToStats, isRemoved, type StoredGroup } from "./import";
 
@@ -70,7 +70,7 @@ export function indexEntry(slug: string, d: DiscoveredGroup, group: GroupFile, c
     leader: group.standings[0]?.team ?? null, teams,
     hasTable: group.standings.length > 0,
     hasStats: Object.values(group.stats).some((rows) => rows.length > 0),
-    importedAt: group.source.importedAt, checkedAt
+    importedAt: group.source.importedAt, checkedAt, archived: false
   };
 }
 
@@ -113,6 +113,9 @@ export async function writeDerived(dataDir: string) {
     for (const m of group.matches) if (m.venueId) (venueMatches[m.venueId] ??= []).push({ slug: e.slug, number: m.number });
   }
   await writeIfChanged(file("index.json"), json(indexFileSchema.parse(index)));
+  // Removals also rewrite archive bundles (add-archive-cups-density, design 8); dynamic import avoids a module cycle.
+  const { applyRemovalsToArchive } = await import("./archive");
+  for (const season of ARCHIVE_SEASONS) await applyRemovalsToArchive(dataDir, season, removed);
   await writeIfChanged(file("search.json"), json(search));
   await writeIfChanged(file("venue-matches.json"), json(Object.fromEntries(Object.entries(venueMatches).sort(([a], [b]) => a.localeCompare(b)))));
   return index.length;
@@ -144,6 +147,31 @@ export async function verifyData(dataDir: string): Promise<string[]> {
   }
   const search = await readJson<{ players: { name: string; team: string }[] }>(path.join(dataDir, "search.json"), { players: [] });
   if (search.players.some((p) => suppressed(p.name, p.team))) problems.push("search.json: suppressed player");
+
+  // Archive bundles: valid, complete, no suppressed player; every slug in exactly one source.
+  const { archiveDir, listBundles, readBundle } = await import("./archive");
+  const sources = new Map<string, string>();
+  for (const e of indexFileSchema.parse(await readJson(path.join(dataDir, "index.json"), []))) sources.set(e.slug, "current");
+  for (const season of ARCHIVE_SEASONS) {
+    const dir = archiveDir(dataDir, season);
+    for (const e of indexFileSchema.parse(await readJson(path.join(dir, "index.json"), []))) {
+      if (sources.has(e.slug)) problems.push(`${e.slug}: in ${sources.get(e.slug)} and archive ${season}`);
+      sources.set(e.slug, `archive ${season}`);
+    }
+    for (const slug of await listBundles(dir)) {
+      try {
+        const b = (await readBundle(dir, slug))!;
+        for (const m of b.group.matches) if (m.reportId && !b.reports[m.reportId]) problems.push(`archive ${season}/${slug}: report ${m.reportId} missing`);
+        for (const rows of Object.values(b.group.stats)) for (const r of rows) if (suppressed(r.name, r.team)) problems.push(`archive ${season}/${slug}: suppressed player in rankings`);
+        for (const r of Object.values(b.reports)) {
+          for (const side of ["home", "away"] as const) if (r[side].players.some((p) => suppressed(p.name, r[side].name))) problems.push(`archive ${season}/${slug}: suppressed player in report ${r.id}`);
+          if (r.timeline.some((t) => suppressed(t.name, r[t.side].name))) problems.push(`archive ${season}/${slug}: suppressed player in report ${r.id} timeline`);
+        }
+      } catch (error) {
+        problems.push(`archive ${season}/${slug}: ${error instanceof Error ? error.message.split("\n")[0] : String(error)}`);
+      }
+    }
+  }
   return problems;
 }
 
