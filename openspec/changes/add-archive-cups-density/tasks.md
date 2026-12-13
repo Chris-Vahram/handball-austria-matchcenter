@@ -1,30 +1,43 @@
 # Tasks: add-archive-cups-density
 
-## 1. Correct results (roast bugs)
-- [ ] 1.1 Final-result rule in the importer (0:0 without report; kick-off + 2 h unless approved report); unit tests with the 12.12. case
-- [ ] 1.2 Re-import affected groups, verify
+Revised 2026-12-13 after the Codex adversarial review of the plan (design decisions marked [R1]–[R8]).
 
-## 2. Knockout stages
-- [ ] 2.1 `stage` in `parseSchedule` + `matchSchema` (default null); fixture `schedule-cup.html` tests (Achtelfinale … Finale, no "Freilose")
-- [ ] 2.2 `assignRounds` by stage order; `roundLabel`; replace every "Runde N" text (picker, stepper, team page, preview, report, print)
-- [ ] 2.3 Re-import cup groups; e2e: cup Spielplan shows stage names
+## 0. Pilot (before any archive data)
+- [x] 0.1 Read-only discovery pilot 16/17–25/26 (leaguePages only, no writes): status, groups, groupings per championship; record numbers in design.md — 2026-12-13: 120 pages, 2,212 direct groups + 456 groupings, International from 20/21, see design 14
 
-## 3. Season archive
-- [ ] 3.1 ADR-004 amendment (archive allowlist, manual runs only); config: seasons 16/17–25/26 × Verband codes + ÖMS/International
-- [ ] 3.2 Archive storage: gzip bundles + per-season index, loader (`getDataset` falls back to archive), removal pass + `verify` cover bundles
-- [ ] 3.3 `npm run import -- archive <season|all> [--budget]` resumable, `missing.json`; tests with fixtures (bundle round-trip, skip finished, 404 season)
-- [ ] 3.4 `/bewerbe` season choice, `/bewerbe/archiv/<season>[/<verband>]`, archive label in Bewerb header, no "veraltet"
-- [ ] 3.5 Workflow `import-archive.yml` (dispatch only, kill switch, budget, verify, commit)
-- [ ] 3.6 Import 25/26 first, measure size/time; then remaining seasons via the workflow
+## 1. Final results (roast bugs) [R1][R2]
+- [ ] 1.1 Fetcher returns the observation time (cache keeps the original fetch time)
+- [ ] 1.2 Finality rule: approved report, or score observed on a later Vienna day than the match date; 0:0 without report never a score; provisional = scheduled, no score, no report link
+- [ ] 1.3 Reports stored/linked only for final matches; schedule vs approved report mismatch → report score wins, report refetched once
+- [ ] 1.4 Tests: 12.12. placeholder, delayed match at 20:05, cached match-day page next day, multi-hour run, approved report same evening, held score report URL 404, mismatch
+- [ ] 1.5 Re-import affected groups, verify
 
-## 4. Density
-- [ ] 4.1 Team page one-line results without venue
-- [ ] 4.2 Report: Heim/Gast switch on phones (radio + CSS, no-JS safe), compact rows, muted rows without entries, shirt order
+## 2. Knockout stages [R5]
+- [ ] 2.1 `stage` in `parseSchedule` (only table-split headings inside the schedule table, "Weitere Spiele" before the first heading) + `matchSchema` (default null)
+- [ ] 2.2 Stage order by earliest match date; `roundLabel`; stage-slug URLs (`?runde=<stage>`) with numeric fallback for leagues; replace every "Runde N" text
+- [ ] 2.3 Tests on the reversed fixture: forward navigation, stable link after inserting a later stage; e2e cup Spielplan shows stage names
+- [ ] 2.4 Re-import cup groups
+
+## 3. Season archive [R3][R4][R6][R7]
+- [ ] 3.1 ADR-004 amendment: archive allowlist (seasons × championships, manual runs only); season ownership incl. ÖMS 20yy+1
+- [ ] 3.2 Disjoint configs `CURRENT` / `ARCHIVE[season]`, allowlist and discovery per mode; test: nightly never requests an archive championship
+- [ ] 3.3 Removals: name-only entries; removal pass + verify over archive bundles; ops doc for history rewrite and deleting old deployments; fixture test — **gate before any archive import**
+- [ ] 3.4 Storage: gzip bundles, per-season index/registry/status, write order bundle → index → status, `archive-repair`, `--rebuild <slug>`, absent only on 404; tracing `./src/data/**/*.json.gz`
+- [ ] 3.5 Loader: current index first, else archive; slug in exactly one source (verify)
+- [ ] 3.6 `npm run import -- archive <season> [--budget]`; tests: resume, interruption + repair, 200 without matrix → failed, empty matrix rechecked
+- [ ] 3.7 UI: season choice on /bewerbe, /bewerbe/archiv/<season>[/<verband>], "Saison … · Archiv", no "veraltet"
+- [ ] 3.8 `import-archive.yml` (dispatch only, shared concurrency group, budget, verify, pull --rebase + push retry, artifact on push failure); nightly gets the same push retry
+- [ ] 3.9 Import 25/26 (incl. ÖMS 2026 transition), preview deploy, cold archived report renders, record function size — **gate before further seasons**
+- [ ] 3.10 Remaining seasons via the workflow; record sizes and times
+
+## 4. Density [R8]
+- [ ] 4.1 Team page: one-line result and upcoming rows (names may wrap), no venue in results, compact player rows; ≥ 15 % shorter; test 320/390 px
+- [ ] 4.2 Report: Heim/Gast native radios (focus visible, no-JS, CSS-off both lineups, 899/900 px), compact rows, muted rows without entries, shirt order
 - [ ] 4.3 Verband page: compact rows for Bewerbe without matches
 - [ ] 4.4 PDF link only with table; Teamvergleich header at 390 px
-- [ ] 4.5 Measure page heights at 390 px before/after (team, report), screenshots
+- [ ] 4.5 Measure heights at 390 px before/after, screenshots
 
 ## 5. Verify
-- [ ] 5.1 Unit + e2e (cup stages, archive navigation, report switch without JS, team rows), lint, typecheck, build, audit
+- [ ] 5.1 Unit + e2e, lint, typecheck, build, audit
 - [ ] 5.2 Pre-mortem of the site, fixes in this change
 - [ ] 5.3 Codex review of the diff; commit/PR/merge, deploy
