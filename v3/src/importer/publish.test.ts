@@ -77,3 +77,17 @@ describe("time budget priority order (design decision 18)", () => {
     expect(importOrder(["newer-quiet", "active"], previous, at("2026-12-14"), "2026-12-10")).toEqual(["newer-quiet", "active"]);
   });
 });
+
+describe("name-only removals (add-archive-cups-density, design 8)", () => {
+  it("removes a player under any team, and verify finds leftovers", async () => {
+    const { removalNameKey } = await import("./import");
+    const dir = await copyOfTestData();
+    await writeFile(path.join(dir, "removals.json"), JSON.stringify([removalNameKey("strauch,  TORE")]));
+    expect((await verifyData(dir)).some((p) => p.includes("suppressed"))).toBe(true);
+    await writeDerived(dir);
+    expect(await verifyData(dir)).toEqual([]);
+    for (const f of ["snapshots/hla-challenge-west/group.json", "snapshots/hla-challenge-west/reports/93135.json", "search.json"]) {
+      expect(await readFile(path.join(dir, f), "utf8")).not.toContain("STRAUCH");
+    }
+  });
+});

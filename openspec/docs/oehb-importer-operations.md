@@ -79,3 +79,18 @@ importer only.
 - Removal request: `npm run import -- removal-hash "<name>" "<team>"`, add the
   printed hash to `v3/src/data/removals.json`, run the import, commit. Rewrite Git history of
   the affected files only if the requester insists.
+
+### Removal request across seasons and versions (add-archive-cups-density)
+
+1. Entry: `npm run import -- removal-hash "<name>" --name-only` (every team and season,
+   also archive bundles; homonyms are removed too) or `removal-hash "<name>" "<team>"`
+   (one team). Add the printed value to `v3/src/data/removals.json`.
+2. `npm run import -- reindex` (applies the list offline to current files and archive
+   bundles), then `npm run import -- verify` must print "Data OK". Commit.
+3. Git history (only if the requester insists): find the affected files with
+   `git log --all -S '<name>' --name-only -- v3/src/data` (archive bundles are gzip: use
+   `git log --all --name-only -- v3/src/data/archive` and check bundles with
+   `zcat`), rewrite exactly those paths with `git filter-repo --path <file> --invert-paths`
+   followed by re-adding the cleaned current file, force-push after the owner's OK.
+4. Deployments: delete Vercel deployments built before the removal commit
+   (Vercel → Deployments → ⋯ → Delete), keep the current production one.

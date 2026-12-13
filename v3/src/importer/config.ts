@@ -53,7 +53,38 @@ export const AREAS: { slug: string; code: string; label: string }[] = [
   { slug: "oems", code: "ÖMS", label: "Österreichische Meisterschaften" },
   { slug: "international", code: "International", label: "Internationale Bewerbe" }
 ];
-export const championshipOf = (name: string | null) => CHAMPIONSHIPS.find((c) => c.championship === name);
+export interface Championship { championship: string; federation: string; slug: string; area: string }
+
+/**
+ * Archive seasons (add-archive-cups-density, design 5): manual runs only, never nightly. Checked
+ * 2026-12-13: nuLiga has league pages 16/17–25/26 (14/15 answers 404).
+ */
+export const ARCHIVE_SEASONS = ["16/17", "17/18", "18/19", "19/20", "20/21", "21/22", "22/23", "23/24", "24/25", "25/26"] as const;
+export type ArchiveSeason = (typeof ARCHIVE_SEASONS)[number];
+/** "25/26" → "25-26" (directory and URL form). */
+export const seasonKey = (season: string) => season.replace("/", "-");
+
+/**
+ * Championships a past season owns: the ten Verbände's `<code> yy/yy`, `International 20yy/yy` and
+ * `ÖMS 20yy+1` (the youth championship played in that season). Slugs carry the season.
+ */
+export function archiveChampionships(season: ArchiveSeason): Championship[] {
+  const [a, b] = season.split("/");
+  const verbaende = CHAMPIONSHIPS.filter((c) => !["oems", "international"].includes(c.area))
+    .map((c) => ({ championship: `${c.championship.replace(/ \d{2}\/\d{2}$/, "")} ${season}`, federation: c.federation, slug: `${c.slug}-${a}-${b}`, area: c.area }));
+  return [
+    ...verbaende,
+    { championship: `ÖMS 20${b}`, federation: "ÖHB", slug: `oems-20${b}`, area: "oems" },
+    { championship: `International 20${a}/${b}`, federation: "ÖHB", slug: `international-${a}-${b}`, area: "international" }
+  ];
+}
+
+const ALL: Championship[] = [...CHAMPIONSHIPS, ...ARCHIVE_SEASONS.flatMap(archiveChampionships).filter((c) => !CHAMPIONSHIPS.some((x) => x.championship === c.championship))];
+/** Any known championship (current or archive), for labels, areas and venue federations. */
+export const championshipOf = (name: string | null) => ALL.find((c) => c.championship === name);
+/** Archive season that owns a championship, or null for the current season. */
+export const archiveSeasonOf = (name: string): ArchiveSeason | null =>
+  CHAMPIONSHIPS.some((c) => c.championship === name) ? null : ARCHIVE_SEASONS.find((s) => archiveChampionships(s).some((c) => c.championship === name)) ?? null;
 
 export const USER_AGENT = "handball-austria-matchcenter-import/1.0 (+https://github.com/Chris-Vahram/handball-austria-matchcenter)";
 
@@ -79,7 +110,8 @@ export const sourceUrls = {
  * linked from them, and subpages of groups discovered from either. Discovery calls
  * allowGrouping/allowGroup as it parses; nothing else is ever fetched.
  */
-export function createAllowlist(seed: GroupRef[] = []) {
+/** `scope`: the championships this run may touch — nightly runs use CHAMPIONSHIPS, archive runs one season's list. */
+export function createAllowlist(seed: GroupRef[] = [], scope: readonly { championship: string; federation: string }[] = CHAMPIONSHIPS) {
   const groups = new Set(seed.map((g) => `${g.championship}|${g.group}`));
   const groupings = new Set<string>();
   const groupingKey = (p: URLSearchParams) => `${p.get("championship")}|${p.get("league")}|${p.get("leagueMatrixGrouping")}`;
@@ -91,7 +123,7 @@ export function createAllowlist(seed: GroupRef[] = []) {
     const page = url.pathname.replace("/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/", "");
     const p = url.searchParams;
     const keys = [...p.keys()].sort().join(",");
-    const configured = championshipOf(p.get("championship"));
+    const configured = scope.find((c) => c.championship === p.get("championship"));
     if (!configured) return false;
     switch (page) {
       case "leaguePage":

@@ -5,7 +5,7 @@ import { clubAliases } from "../lib/search";
 import { currentRound, roundsOf } from "../lib/rounds";
 import { CHAMPIONSHIPS, championshipOf } from "./config";
 import { seasonOf, shortName, type CuratedName, type DiscoveredGroup } from "./discover";
-import { applyRemovalsToReport, applyRemovalsToStats, removalHash, type StoredGroup } from "./import";
+import { applyRemovalsToReport, applyRemovalsToStats, isRemoved, type StoredGroup } from "./import";
 
 /*
  * expand-v3-austria file layout under src/data (design decision 4):
@@ -125,7 +125,7 @@ export async function writeDerived(dataDir: string) {
 export async function verifyData(dataDir: string): Promise<string[]> {
   const problems: string[] = [];
   const removed = new Set(await readJson<string[]>(path.join(dataDir, "removals.json"), []));
-  const suppressed = (name: string | null, team: string) => name !== null && removed.has(removalHash(name, team));
+  const suppressed = (name: string | null, team: string) => name !== null && isRemoved(removed, name, team);
   for (const e of indexFileSchema.parse(await readJson(path.join(dataDir, "index.json"), []))) {
     try {
       const { group, reports } = (await loadStoredGroup(dataDir, e.slug)) ?? { group: null, reports: {} };

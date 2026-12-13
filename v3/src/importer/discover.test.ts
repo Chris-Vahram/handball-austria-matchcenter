@@ -144,3 +144,23 @@ describe("slug registry", () => {
     expect(slugify("Hubert Fürstberger Cup – Ö/ß")).toBe("hubert-fuerstberger-cup-oe-ss");
   });
 });
+
+describe("archive scope (add-archive-cups-density, design 5)", () => {
+  it("the nightly allowlist never accepts an archive championship; an archive run accepts only its season", async () => {
+    const { archiveChampionships } = await import("./config");
+    const nightly = createAllowlist();
+    expect(nightly.isAllowed(sourceUrls.leaguePage("OÖHV 25/26"))).toBe(false);
+    expect(nightly.isAllowed(sourceUrls.leaguePage("ÖMS 2025"))).toBe(false);
+    const archive = createAllowlist([], archiveChampionships("25/26"));
+    expect(archive.isAllowed(sourceUrls.leaguePage("OÖHV 25/26"))).toBe(true);
+    expect(archive.isAllowed(sourceUrls.leaguePage("International 2025/26"))).toBe(true);
+    expect(archive.isAllowed(sourceUrls.leaguePage("OÖHV 26/27"))).toBe(false);
+    expect(archive.isAllowed(sourceUrls.leaguePage("OÖHV 24/25"))).toBe(false);
+  });
+
+  it("each season owns its ÖMS of the following calendar year", async () => {
+    const { archiveChampionships } = await import("./config");
+    expect(archiveChampionships("24/25").map((c) => c.championship)).toContain("ÖMS 2025");
+    expect(archiveChampionships("16/17").map((c) => c.slug)).toContain("ooehv-16-17");
+  });
+});

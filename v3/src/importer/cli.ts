@@ -3,7 +3,7 @@ import { indexFileSchema, venuesFileSchema, type IndexEntry, type Venue } from "
 import { CHAMPIONSHIPS, createAllowlist } from "./config";
 import { assignSlugs, discover, registryKey, type CuratedName } from "./discover";
 import { createFetcher, defaultDeps } from "./fetcher";
-import { importGroup, removalHash } from "./import";
+import { importGroup, removalHash, removalNameKey } from "./import";
 import { todayInVienna } from "../lib/format";
 import { buildIndex, importOrder, indexEntry, json, loadStoredGroup, readJson, saveGroup, storedMatches, verifyData, writeDerived, writeIfChanged } from "./store";
 
@@ -22,8 +22,9 @@ const budgetMinutes = budgetAt >= 0 ? Number(argv[budgetAt + 1]) : Infinity;
 if (budgetAt >= 0 && !(budgetMinutes > 0)) { console.error("--budget needs a number of minutes"); process.exit(1); }
 const args = budgetAt >= 0 ? argv.filter((_, i) => i !== budgetAt && i !== budgetAt + 1) : argv;
 if (args[0] === "removal-hash") {
-  if (args.length !== 3) { console.error('Usage: npm run import -- removal-hash "<name>" "<team>"'); process.exit(1); }
-  console.log(removalHash(args[1], args[2]));
+  // `removal-hash "<name>" "<team>"` (one team) or `removal-hash "<name>" --name-only` (every team and season).
+  if (args.length !== 3) { console.error('Usage: npm run import -- removal-hash "<name>" "<team>" | removal-hash "<name>" --name-only'); process.exit(1); }
+  console.log(args[2] === "--name-only" ? removalNameKey(args[1]) : removalHash(args[1], args[2]));
   process.exit(0);
 }
 if (!args.length) {

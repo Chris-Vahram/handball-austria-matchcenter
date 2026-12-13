@@ -36,18 +36,28 @@ const normalize = (s: string) => s.normalize("NFC").toLowerCase().replace(/\s+/g
 export const removalHash = (name: string, team: string) =>
   createHash("sha256").update(`${normalize(name)}|${normalize(team)}`).digest("hex");
 
+/**
+ * Name-only entry (add-archive-cups-density, design 8): removes the player in every team and season,
+ * also under a former team; homonyms are removed too (accepted, privacy first).
+ */
+export const removalNameKey = (name: string) => `name:${createHash("sha256").update(normalize(name)).digest("hex")}`;
+
+/** Whether a player is on the suppression list, by name+team or by name only. */
+export const isRemoved = (removed: Set<string>, name: string, team: string) =>
+  removed.size > 0 && (removed.has(removalHash(name, team)) || removed.has(removalNameKey(name)));
+
 /** Drops removed players from a report: lineup rows go, timeline events stay without the name. */
 export function applyRemovalsToReport(report: Report, removed: Set<string>): Report {
   if (!removed.size) return report;
-  const side = (s: "home" | "away") => ({ ...report[s], players: report[s].players.filter((p) => !removed.has(removalHash(p.name, report[s].name))) });
+  const side = (s: "home" | "away") => ({ ...report[s], players: report[s].players.filter((p) => !isRemoved(removed, p.name, report[s].name)) });
   return {
     ...report, home: side("home"), away: side("away"),
-    timeline: report.timeline.map((e) => (e.name && removed.has(removalHash(e.name, report[e.side].name)) ? { ...e, name: null } : e))
+    timeline: report.timeline.map((e) => (e.name && isRemoved(removed, e.name, report[e.side].name) ? { ...e, name: null } : e))
   };
 }
 
 export const applyRemovalsToStats = (stats: Record<string, StatRow[]>, removed: Set<string>) => !removed.size ? stats :
-  Object.fromEntries(Object.entries(stats).map(([k, rows]) => [k, rows.filter((r) => !removed.has(removalHash(r.name, r.team)))]));
+  Object.fromEntries(Object.entries(stats).map(([k, rows]) => [k, rows.filter((r) => !isRemoved(removed, r.name, r.team))]));
 
 export interface StoredGroup { group: GroupFile; reports: Record<string, Report> }
 export interface GroupImport { group: GroupFile; reports: Record<string, Report>; venues: Record<string, Venue>; requests: number }

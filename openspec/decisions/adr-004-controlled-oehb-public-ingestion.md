@@ -136,3 +136,13 @@ immediately.
 **Privacy.** Never-stored list unchanged (contacts, referees/officials,
 birthdates, source person IDs, portraits). Removal requests are enforced on
 every run via `v3/src/data/removals.json` (hashes only).
+
+## Amendment 2026-12-13: Season archive (v3, change `add-archive-cups-density`)
+
+**Status:** accepted by the owner ("Saison-Archiv … Alles, was nuLiga hat", 2026-12-13).
+
+**Allowlist (archive runs only).** For each season `16/17 … 25/26` (checked 2026-12-13: 14/15 answers 404): the leaguePages of the ten Verbände `<code> yy/yy`, `International 20yy/yy` and `ÖMS 20yy+1`, the grouping pages linked from them and, for discovered groups, the same subpages and parameters as the 2026-12-01 amendment. Archive runs use only that season's list (`createAllowlist(…, archiveChampionships(season))`); the nightly job's allowlist never contains an archive championship (unit test).
+
+**Limits unchanged:** ≥ 1.5 s between sequential requests, max 2 retries, 24 h cache, no login, same User-Agent. Archive runs are **manual only** (`import-archive.yml`, `workflow_dispatch`), share the nightly job's concurrency group and kill switch `IMPORT_ENABLED`, and fetch each finished group once (status ledger per season).
+
+**Privacy.** ADR-005 rules unchanged (youth like adult). Before the first archive import, name-only removal entries and the history/deployment removal steps must exist (operations doc); `verify` covers archive bundles.
