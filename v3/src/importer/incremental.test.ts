@@ -141,14 +141,11 @@ describe("reports and rankings met in the first full import (2026-12-04)", () =>
     expect(r.score).toEqual({ home: 27, away: 27 });
   });
 
-  it("accepts fewer lineup goals than the score (unattributed goal), rejects more", async () => {
+  it("accepts lineup goals above or below the score (federation results, unattributed goals)", async () => {
     const html = await fixture("report-93135.html");
-    const r = parseReport(html, "93135");
-    const scorer = r.away.players.find((p) => p.goals > 0 && p.shirt === "3")!;
-    // Report 93135: away shirt 3 scored 12; one goal fewer in the lineup is real nuLiga data elsewhere.
-    expect(scorer.goals).toBe(12);
+    expect(parseReport(html, "93135").away.players.find((p) => p.shirt === "3")!.goals).toBe(12);
     expect(() => parseReport(html.replace(/(<td>\s*3\s*<\/td>[\s\S]*?<td[^>]*>\s*)12(\s*<\/td>)/, "$111$2"), "93135")).not.toThrow();
-    expect(() => parseReport(html.replace(/(<td>\s*3\s*<\/td>[\s\S]*?<td[^>]*>\s*)12(\s*<\/td>)/, "$199$2"), "93135")).toThrow(/lineup goals/);
+    expect(() => parseReport(html.replace(/(<td>\s*3\s*<\/td>[\s\S]*?<td[^>]*>\s*)12(\s*<\/td>)/, "$199$2"), "93135")).not.toThrow();
   });
 
   it("an empty linked report counts as no report", async () => {

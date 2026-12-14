@@ -27,7 +27,7 @@ Revised 2026-12-13 after the Codex adversarial review of the plan (design decisi
 - [x] 3.6 `npm run import -- archive <season> [--budget]`; tests: resume, interruption + repair, 200 without matrix → failed, empty matrix rechecked
 - [x] 3.7 UI: season choice on /bewerbe, /bewerbe/archiv/<season>[/<verband>], "Saison … · Archiv", no "veraltet"
 - [x] 3.8 `import-archive.yml` (dispatch only, shared concurrency group, budget, verify, pull --rebase + push retry, artifact on push failure); nightly gets the same push retry
-- [ ] 3.9 Import 25/26 (incl. ÖMS 2026 transition), preview deploy, cold archived report renders, record function size — **gate before further seasons**
+- [ ] 3.9 Import 25/26 (incl. ÖMS 2026 transition), preview deploy, cold archived report renders, record function size — **gate before further seasons** — 2026-12-13/14: 376 groups (65 ÖMS 2026 adopted offline), 5,924 + 316 pages, 2 h 33 min locally, 6.1 MB gzip; ÖMS 2026 left the nightly list in the same commit; local prod build: archive pages 200, 377 bundles traced; preview deploy pending (Vercel login expired)
 - [ ] 3.10 Remaining seasons via the workflow; record sizes and times
 
 ## 4. Density [R8]

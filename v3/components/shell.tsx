@@ -15,7 +15,8 @@ export function TopBar({ query = "", children }: { query?: string; children?: Re
     <div className="bar">
       <Link href="/" className="brand" aria-label="Matchcenter Startseite">Match<span>center</span></Link>
       {children}
-      <SearchBox initial={query} />
+      {/* Short placeholder: "Team oder Spieler" was cut at 320 px (pre-mortem); the label keeps the full text. */}
+      <SearchBox initial={query} placeholder="Suchen" label="Team oder Spieler" />
     </div>
   );
 }

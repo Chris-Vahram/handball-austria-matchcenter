@@ -61,7 +61,8 @@ export function parseStandings(html: string): StandingRow[] {
   const hasGoals = headersOf(table).includes("Tore");
   const [goals, diff] = hasGoals ? [col("Tore"), col("+/-")] : [-1, -1];
   const rows = table.querySelectorAll("tr").filter((tr) => tr.querySelectorAll("td").length > points);
-  if (rows.length < 2) throw new Error("Standings table has fewer than 2 teams");
+  // One team is real (archive 25/26: single-team groups); a table without any team row is broken markup.
+  if (rows.length < 1) throw new Error("Standings table has no teams");
   return rows.map((tr) => {
     const cells = tr.querySelectorAll("td").map((td) => text(td));
     const g = hasGoals ? pair(cells[goals].replace(/\s/g, "")) : null;
@@ -188,12 +189,9 @@ export function parseReport(html: string, id: string): Report {
   const result = /^(\d+:\d+)(?:\s*\((\d+:\d+)\))?/.exec(after("Ergebnis"));
   const score = result ? pair(result[1]) : null;
   if (!score) throw new Error(`Report ${id}: no result`);
-  // More lineup goals than the score means misread columns. Fewer is real nuLiga data (an unattributed goal,
-  // or no lineup at all for a result set by the federation: reports 83798, 93486 in the 2026-12-04 import).
-  for (const [team, goals] of [[teams[0], score.home], [teams[1], score.away]] as const) {
-    const sum = team.players.reduce((s, p) => s + p.goals, 0);
-    if (sum > goals) throw new Error(`Report ${id}: ${team.name} lineup goals ${sum} > score ${goals} (malformed lineup?)`);
-  }
+  // Lineup goals and score disagree in both directions in real nuLiga data (unattributed goals, results set by
+  // the federation such as 12:0 with 26 lineup goals: reports 83798, 93486, 85054, 83358, 81526). Broken markup is
+  // caught by the 12-cell row check above and the Spielverlauf cross-check below, not by the sum.
   const dateCell = after("Datum");
   const timeline = parseTimeline(rows);
   // Cross-check: every shirt in the Spielverlauf must be in that team's lineup (a lost lineup row shows up here).

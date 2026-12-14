@@ -9,7 +9,7 @@ type Entry = { label: string; sub: string; href: string; kind: "Bewerb" | "Team"
  * Header search: a plain GET form to /suche (works without JS) that suggests Bewerbe, teams and
  * players while typing (ARIA combobox). Suggestions are filtered on the server (/suche/vorschlaege, ≤ 8).
  */
-export function SearchBox({ initial = "", placeholder = "Team oder Spieler", className = "search" }: { initial?: string; placeholder?: string; className?: string }) {
+export function SearchBox({ initial = "", placeholder = "Team oder Spieler", label = placeholder, className = "search" }: { initial?: string; placeholder?: string; label?: string; className?: string }) {
   const router = useRouter();
   const [q, setQ] = useState(initial);
   const [hits, setHits] = useState<Entry[]>([]);
@@ -41,7 +41,7 @@ export function SearchBox({ initial = "", placeholder = "Team oder Spieler", cla
   return (
     <form ref={box} className={className} action="/suche" method="get" role="search"
       onSubmit={(e) => { if (active >= 0 && hits[active]) { e.preventDefault(); go(hits[active].href); } }}>
-      <label htmlFor={inputId} className="sr-only">{placeholder} suchen</label>
+      <label htmlFor={inputId} className="sr-only">{label} suchen</label>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
       <input id={inputId} name="q" type="search" placeholder={placeholder} autoComplete="off" value={q} minLength={2} required
         role="combobox" aria-expanded={open && hits.length > 0} aria-controls={listId} aria-autocomplete="list"

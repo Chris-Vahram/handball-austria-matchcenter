@@ -34,7 +34,7 @@ export const CHAMPIONSHIPS = [
   { championship: "VHV 26/27", federation: "VHV", slug: "vhv", area: "vhv" },
   { championship: "HVB 26/27", federation: "HVB", slug: "hvb", area: "hvb" },
   { championship: "ÖMS 2027", federation: "ÖHB", slug: "oems-2027", area: "oems" },
-  { championship: "ÖMS 2026", federation: "ÖHB", slug: "oems-2026", area: "oems" },
+  // ÖMS 2026 (finished) moved to the 25/26 archive on 2026-12-13 (add-archive-cups-density, design 5).
   { championship: "International 2026/27", federation: "ÖHB", slug: "international", area: "international" }
 ] as const;
 

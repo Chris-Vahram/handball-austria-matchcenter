@@ -89,7 +89,8 @@ describe("discovery", () => {
 
   it("rejects unconfigured championships, unlisted groupings, login, club, person and region pages", () => {
     const { isAllowed } = createAllowlist([{ championship: "ÖHB 26/27", group: "218583" }]);
-    expect(isAllowed(sourceUrls.leaguePage("ÖMS 2026"))).toBe(true);
+    expect(isAllowed(sourceUrls.leaguePage("ÖMS 2027"))).toBe(true);
+    expect(isAllowed(sourceUrls.leaguePage("ÖMS 2026"))).toBe(false);
     expect(isAllowed(sourceUrls.leaguePage("ÖMS 2025"))).toBe(false);
     expect(isAllowed(`${B}/leaguePage?championship=%C3%96HB+26%2F27&x=1`)).toBe(false);
     expect(isAllowed(HLA_CHALLENGE)).toBe(false);

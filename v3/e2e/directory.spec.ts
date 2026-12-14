@@ -4,7 +4,7 @@ test.describe("Bewerbe at national scale (expand-v3-austria)", () => {
   test("directory → Verband → Bewerb; coverage line; empty Verband says so", async ({ page }) => {
     await page.goto("/bewerbe");
     await expect(page.locator(".scope")).toContainText(/\d+ Bewerbe aus nuLiga/);
-    await expect(page.locator(".comp-list li")).toHaveCount(12);
+    await expect(page.locator("section[aria-label=Verbände] .comp-list li")).toHaveCount(12);
     await page.locator("#ooehv a").click();
     await expect(page).toHaveURL(/\/bewerbe\/ooehv$/);
     await expect(page.locator("h1")).toHaveText("OÖHV – Oberösterreich");
@@ -65,5 +65,11 @@ test.describe("Bewerbe at national scale (expand-v3-austria)", () => {
     await row.getByRole("link").click();
     await expect(page).toHaveURL(/\/ooehv-s2-08-11-2026\/spielplan$/);
     await expect(page.locator("#spielplan .empty")).toHaveText("Keine Spiele auf nuLiga veröffentlicht.");
+  });
+
+  test("unknown pages answer 404 in German with a way back (pre-mortem)", async ({ page }) => {
+    expect((await page.goto("/gibt-es-nicht"))?.status()).toBe(404);
+    await expect(page.locator("h1")).toHaveText("Seite nicht gefunden");
+    await expect(page.getByRole("link", { name: "Alle Bewerbe" })).toHaveAttribute("href", "/bewerbe");
   });
 });
