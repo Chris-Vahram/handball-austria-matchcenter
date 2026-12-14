@@ -7,6 +7,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93442&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93445&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93446&championship=%C3%96MS+2027&group=218912",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93448&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93449&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93450&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93453&championship=%C3%96MS+2027&group=218912",
@@ -15,6 +16,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93456&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93457&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93458&championship=%C3%96MS+2027&group=218912",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93459&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=%C3%96MS+2027&group=218912",
@@ -22,43 +24,43 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218912",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218912"
     ],
-    "importedAt": "2026-12-13T16:02:50.094Z"
+    "importedAt": "2026-12-14T17:30:45.607Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HSG XeNTiS Lipizzanerheimat",
-      "played": 5,
+      "played": 6,
       "won": 4,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 205,
-      "goalsAgainst": 168,
-      "goalDiff": 37,
+      "lost": 2,
+      "goalsFor": 238,
+      "goalsAgainst": 205,
+      "goalDiff": 33,
       "points": 8
     },
     {
       "rank": 2,
       "team": "SG Kärnten",
-      "played": 3,
-      "won": 3,
+      "played": 4,
+      "won": 4,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 106,
-      "goalsAgainst": 85,
-      "goalDiff": 21,
-      "points": 6
+      "goalsFor": 140,
+      "goalsAgainst": 115,
+      "goalDiff": 25,
+      "points": 8
     },
     {
       "rank": 3,
       "team": "HIB Handball Graz",
-      "played": 5,
+      "played": 6,
       "won": 2,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 152,
-      "goalsAgainst": 162,
-      "goalDiff": -10,
+      "lost": 4,
+      "goalsFor": 182,
+      "goalsAgainst": 196,
+      "goalDiff": -14,
       "points": 4
     },
     {
@@ -76,14 +78,14 @@
     {
       "rank": 5,
       "team": "Sportunion DIE FALKEN St. Pölten",
-      "played": 5,
-      "won": 1,
+      "played": 6,
+      "won": 2,
       "drawn": 0,
       "lost": 4,
-      "goalsFor": 144,
-      "goalsAgainst": 170,
-      "goalDiff": -26,
-      "points": 2
+      "goalsFor": 181,
+      "goalsAgainst": 203,
+      "goalDiff": -22,
+      "points": 4
     }
   ],
   "matches": [
@@ -375,14 +377,14 @@
       "status": "played",
       "score": {
         "home": 33,
-        "away": 36
+        "away": 37
       },
       "halftime": {
         "home": 20,
         "away": 19
       },
-      "reportId": null,
-      "reportApproved": null,
+      "reportId": "93459",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -397,12 +399,15 @@
       "away": "SG Kärnten",
       "status": "played",
       "score": {
-        "home": 8,
-        "away": 13
+        "home": 30,
+        "away": 34
       },
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "halftime": {
+        "home": 17,
+        "away": 17
+      },
+      "reportId": "93448",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -526,13 +531,23 @@
         "name": "STANIC, Petar",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
-        "value": 36,
-        "games": 3,
+        "value": 46,
+        "games": 4,
         "attempts": null,
-        "perGame": 12
+        "perGame": 11.5
       },
       {
         "rank": 3,
+        "name": "Nöres, Tim",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 41,
+        "games": 6,
+        "attempts": null,
+        "perGame": 6.83
+      },
+      {
+        "rank": 4,
         "name": "BROCZA, Raphael",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -542,7 +557,27 @@
         "perGame": 5.83
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "name": "ROSENBERGER, Jakob",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 33,
+        "games": 5,
+        "attempts": null,
+        "perGame": 6.6
+      },
+      {
+        "rank": 6,
+        "name": "RIEDL, Jakob",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 33,
+        "games": 6,
+        "attempts": null,
+        "perGame": 5.5
+      },
+      {
+        "rank": 7,
         "name": "Pölzl, Jonas",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -552,7 +587,7 @@
         "perGame": 6.4
       },
       {
-        "rank": 5,
+        "rank": 8,
         "name": "BOLTABAEV, Sardar",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -562,17 +597,17 @@
         "perGame": 5.33
       },
       {
-        "rank": 6,
-        "name": "Nöres, Tim",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 31,
-        "games": 5,
+        "rank": 9,
+        "name": "SPANNBERGER, Georg",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 32,
+        "games": 6,
         "attempts": null,
-        "perGame": 6.2
+        "perGame": 5.33
       },
       {
-        "rank": 7,
+        "rank": 10,
         "name": "Kolroser, Moritz",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -582,47 +617,67 @@
         "perGame": 6
       },
       {
-        "rank": 8,
+        "rank": 11,
         "name": "KLUG, Raphael",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 28,
-        "games": 5,
+        "value": 30,
+        "games": 6,
         "attempts": null,
-        "perGame": 5.6
-      },
-      {
-        "rank": 9,
-        "name": "SPANNBERGER, Georg",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 27,
-        "games": 5,
-        "attempts": null,
-        "perGame": 5.4
-      },
-      {
-        "rank": 10,
-        "name": "ROSENBERGER, Jakob",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 26,
-        "games": 4,
-        "attempts": null,
-        "perGame": 6.5
-      },
-      {
-        "rank": 11,
-        "name": "STACHELBERGER, TIM",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 23,
-        "games": 3,
-        "attempts": null,
-        "perGame": 7.67
+        "perGame": 5
       },
       {
         "rank": 12,
+        "name": "STACHELBERGER, TIM",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 28,
+        "games": 4,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 13,
+        "name": "Plattner, Clemens",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 27,
+        "games": 6,
+        "attempts": null,
+        "perGame": 4.5
+      },
+      {
+        "rank": 14,
+        "name": "WEISER, Oskar",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 27,
+        "games": 6,
+        "attempts": null,
+        "perGame": 4.5
+      },
+      {
+        "rank": 15,
+        "name": "Maier, David",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 26,
+        "games": 5,
+        "attempts": null,
+        "perGame": 5.2
+      },
+      {
+        "rank": 16,
+        "name": "FEISTRITZER, Max",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 23,
+        "games": 4,
+        "attempts": null,
+        "perGame": 5.75
+      },
+      {
+        "rank": 17,
         "name": "TEUFL, Clemens",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -632,27 +687,27 @@
         "perGame": 4.6
       },
       {
-        "rank": 13,
+        "rank": 18,
         "name": "EHAMMER, Julian",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 22,
-        "games": 4,
-        "attempts": null,
-        "perGame": 5.5
-      },
-      {
-        "rank": 14,
-        "name": "WEISER, Oskar",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 22,
         "games": 5,
         "attempts": null,
         "perGame": 4.4
       },
       {
-        "rank": 15,
+        "rank": 19,
+        "name": "Plattner, Felix",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 22,
+        "games": 6,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 20,
         "name": "HERGHELEGIU, Mateo",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -662,37 +717,37 @@
         "perGame": 5.25
       },
       {
-        "rank": 16,
-        "name": "RIEDL, Jakob",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 21,
-        "games": 5,
+        "rank": 21,
+        "name": "Kelih, Markus",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 19,
+        "games": 3,
         "attempts": null,
-        "perGame": 4.2
+        "perGame": 6.33
       },
       {
-        "rank": 17,
-        "name": "Plattner, Clemens",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 20,
-        "games": 5,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 18,
-        "name": "Maier, David",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
+        "rank": 22,
+        "name": "EBNER, Laurin",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
         "value": 19,
         "games": 4,
         "attempts": null,
         "perGame": 4.75
       },
       {
-        "rank": 19,
+        "rank": 23,
+        "name": "Kerber, Laurenz",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 19,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.8
+      },
+      {
+        "rank": 24,
         "name": "VONDRAK, Collin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -702,17 +757,7 @@
         "perGame": 3.17
       },
       {
-        "rank": 20,
-        "name": "EBNER, Laurin",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 18,
-        "games": 3,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 21,
+        "rank": 25,
         "name": "Forcher, Alexander",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -722,27 +767,7 @@
         "perGame": 3.6
       },
       {
-        "rank": 22,
-        "name": "Plattner, Felix",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 18,
-        "games": 5,
-        "attempts": null,
-        "perGame": 3.6
-      },
-      {
-        "rank": 23,
-        "name": "FEISTRITZER, Max",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 17,
-        "games": 3,
-        "attempts": null,
-        "perGame": 5.67
-      },
-      {
-        "rank": 24,
+        "rank": 26,
         "name": "HINTERSTEINER, Clemens",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -752,7 +777,17 @@
         "perGame": 4.25
       },
       {
-        "rank": 25,
+        "rank": 27,
+        "name": "MOZETIC, Fabian",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 16,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 28,
         "name": "SCHMIDT, Sebastian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -762,17 +797,27 @@
         "perGame": 5
       },
       {
-        "rank": 26,
-        "name": "Kerber, Laurenz",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 15,
-        "games": 4,
+        "rank": 29,
+        "name": "TIEFENBACHER, Johannes",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 14,
+        "games": 3,
         "attempts": null,
-        "perGame": 3.75
+        "perGame": 4.67
       },
       {
-        "rank": 27,
+        "rank": 30,
+        "name": "BESSER, Noel",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 13,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.33
+      },
+      {
+        "rank": 31,
         "name": "HERR, Valentin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -782,7 +827,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 28,
+        "rank": 32,
         "name": "JESACHER, Michael",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -792,7 +837,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 29,
+        "rank": 33,
         "name": "JOZIC, Luka",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -802,67 +847,57 @@
         "perGame": 2
       },
       {
-        "rank": 30,
-        "name": "MOZETIC, Fabian",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 11,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3.67
-      },
-      {
-        "rank": 31,
+        "rank": 34,
         "name": "MOUSAVI, Salek",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 11,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 2.2
-      },
-      {
-        "rank": 32,
-        "name": "PRANDL, Lukas",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 10,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 33,
-        "name": "Kelih, Markus",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 9,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4.5
-      },
-      {
-        "rank": 34,
-        "name": "TIEFENBACHER, Johannes",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 9,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4.5
+        "perGame": 1.83
       },
       {
         "rank": 35,
-        "name": "BESSER, Noel",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 8,
-        "games": 2,
+        "name": "PRANDL, Lukas",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 11,
+        "games": 6,
         "attempts": null,
-        "perGame": 4
+        "perGame": 1.83
       },
       {
         "rank": 36,
+        "name": "BERTOVIC, Nikolaus",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 10,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 37,
+        "name": "PÖLZL, Tim",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 38,
+        "name": "NEMETH, Zsombor",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 7,
+        "games": 1,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 39,
         "name": "HINTERMANN, Lukas",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -872,7 +907,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 37,
+        "rank": 40,
         "name": "NOWAK, Artur",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -882,27 +917,27 @@
         "perGame": 2
       },
       {
-        "rank": 38,
-        "name": "BERTOVIC, Nikolaus",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 5,
-        "games": 3,
+        "rank": 41,
+        "name": "GWIS, Alexander",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 6,
+        "games": 5,
         "attempts": null,
-        "perGame": 1.67
+        "perGame": 1.2
       },
       {
-        "rank": 39,
+        "rank": 42,
         "name": "YOUSSFI, Youssef",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 5,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.83
       },
       {
-        "rank": 40,
+        "rank": 43,
         "name": "BUCHBAUER, Markus",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -912,17 +947,17 @@
         "perGame": 4
       },
       {
-        "rank": 41,
-        "name": "PÖLZL, Tim",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
+        "rank": 44,
+        "name": "GÖSCHL, Maciej",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
         "value": 4,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.33
       },
       {
-        "rank": 42,
+        "rank": 45,
         "name": "BOSNJAK, Mario",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -932,7 +967,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 43,
+        "rank": 46,
         "name": "EHRENBRANDTNER, Henok",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -942,17 +977,7 @@
         "perGame": 1
       },
       {
-        "rank": 44,
-        "name": "GWIS, Alexander",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 45,
+        "rank": 47,
         "name": "Jazbisek, Filip Luka",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -962,7 +987,7 @@
         "perGame": 2
       },
       {
-        "rank": 46,
+        "rank": 48,
         "name": "Meldt, Maximilian",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -972,7 +997,7 @@
         "perGame": 2
       },
       {
-        "rank": 47,
+        "rank": 49,
         "name": "Gielg, Thomas",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -982,7 +1007,7 @@
         "perGame": 1
       },
       {
-        "rank": 48,
+        "rank": 50,
         "name": "Bachatz, Noah",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -992,7 +1017,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 49,
+        "rank": 51,
         "name": "HRASSNIG, Ilai",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1002,7 +1027,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 50,
+        "rank": 52,
         "name": "LUMPLECKER, Xaver",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1012,7 +1037,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 51,
+        "rank": 53,
         "name": "TRIEBL, Luis",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1022,17 +1047,17 @@
         "perGame": 0.67
       },
       {
-        "rank": 52,
+        "rank": 54,
         "name": "SCHWARZ, Maximilian",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 2,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.4
       },
       {
-        "rank": 53,
+        "rank": 55,
         "name": "Steinmann, Tobias",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1042,17 +1067,7 @@
         "perGame": 1
       },
       {
-        "rank": 54,
-        "name": "GÖSCHL, Maciej",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 55,
+        "rank": 56,
         "name": "Petrin, Jasper",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1062,7 +1077,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 56,
+        "rank": 57,
         "name": "DURAN, Emin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1072,17 +1087,27 @@
         "perGame": 0.33
       },
       {
-        "rank": 57,
-        "name": "SCHAWARZ, Luca",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
+        "rank": 58,
+        "name": "PRESCHAN, Matthias",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33
       },
       {
-        "rank": 58,
+        "rank": 59,
+        "name": "SCHAWARZ, Luca",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 60,
         "name": "BERGER, Jakob",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1092,24 +1117,24 @@
         "perGame": 0.2
       },
       {
-        "rank": 59,
+        "rank": 61,
         "name": "Höfer, Sebastian",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.17
       },
       {
-        "rank": 60,
+        "rank": 62,
         "name": "SCHNEIDER, Valentin",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.17
       }
     ],
     "7m": [
@@ -1138,13 +1163,23 @@
         "name": "SPANNBERGER, Georg",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 8,
+        "value": 9,
         "games": null,
-        "attempts": 15,
-        "perGame": 1.6
+        "attempts": 18,
+        "perGame": 1.5
       },
       {
         "rank": 4,
+        "name": "STANIC, Petar",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 7,
+        "games": null,
+        "attempts": 7,
+        "perGame": 1.75
+      },
+      {
+        "rank": 5,
         "name": "HERR, Valentin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1152,16 +1187,6 @@
         "games": null,
         "attempts": 9,
         "perGame": 2.33
-      },
-      {
-        "rank": 5,
-        "name": "STANIC, Petar",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
-        "value": 5,
-        "games": null,
-        "attempts": 5,
-        "perGame": 1.67
       },
       {
         "rank": 6,
@@ -1181,7 +1206,7 @@
         "value": 4,
         "games": null,
         "attempts": 7,
-        "perGame": 1.33
+        "perGame": 1
       },
       {
         "rank": 8,
@@ -1201,7 +1226,7 @@
         "value": 3,
         "games": null,
         "attempts": 4,
-        "perGame": 0.6
+        "perGame": 0.5
       },
       {
         "rank": 10,
@@ -1221,10 +1246,30 @@
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.4
+        "perGame": 0.33
       },
       {
         "rank": 12,
+        "name": "TIEFENBACHER, Johannes",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 2,
+        "games": null,
+        "attempts": 4,
+        "perGame": 0.67
+      },
+      {
+        "rank": 13,
+        "name": "ROSENBERGER, Jakob",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 2,
+        "games": null,
+        "attempts": 5,
+        "perGame": 0.4
+      },
+      {
+        "rank": 14,
         "name": "Steinmann, Tobias",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1234,27 +1279,27 @@
         "perGame": 1
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "EBNER, Laurin",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "EHAMMER, Julian",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "Pölzl, Jonas",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1264,7 +1309,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "BOSNJAK, Mario",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1274,17 +1319,17 @@
         "perGame": 0.17
       },
       {
-        "rank": 17,
-        "name": "TIEFENBACHER, Johannes",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "rank": 19,
+        "name": "Plattner, Felix",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
         "games": null,
-        "attempts": 2,
-        "perGame": 0.5
+        "attempts": 1,
+        "perGame": 0.17
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "EHRENBRANDTNER, Henok",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1294,23 +1339,23 @@
         "perGame": 0.33
       },
       {
-        "rank": 19,
-        "name": "FEISTRITZER, Max",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "rank": 21,
+        "name": "Kelih, Markus",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
         "value": 1,
         "games": null,
         "attempts": 2,
         "perGame": 0.33
       },
       {
-        "rank": 20,
-        "name": "ROSENBERGER, Jakob",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
+        "rank": 22,
+        "name": "FEISTRITZER, Max",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 1,
         "games": null,
-        "attempts": 3,
+        "attempts": 2,
         "perGame": 0.25
       }
     ],
@@ -1327,6 +1372,26 @@
       },
       {
         "rank": 2,
+        "name": "MOZETIC, Fabian",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 3,
+        "name": "STACHELBERGER, TIM",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
         "name": "HERR, Valentin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1336,8 +1401,8 @@
         "perGame": 1
       },
       {
-        "rank": 3,
-        "name": "MOZETIC, Fabian",
+        "rank": 5,
+        "name": "Kelih, Markus",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
         "value": 3,
@@ -1346,17 +1411,7 @@
         "perGame": 1
       },
       {
-        "rank": 4,
-        "name": "STACHELBERGER, TIM",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 5,
+        "rank": 6,
         "name": "BUCHBAUER, Markus",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
@@ -1366,50 +1421,40 @@
         "perGame": 1
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "SPANNBERGER, Georg",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 4,
-        "games": 5,
+        "value": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.8
+        "perGame": 0.83333
       },
       {
-        "rank": 7,
-        "name": "Kerber, Laurenz",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
+        "rank": 8,
+        "name": "FEISTRITZER, Max",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 3,
         "games": 4,
         "attempts": null,
         "perGame": 0.75
       },
       {
-        "rank": 8,
-        "name": "DURAN, Emin",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
         "rank": 9,
-        "name": "EBNER, Laurin",
+        "name": "STANIC, Petar",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
-        "value": 2,
-        "games": 3,
+        "value": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.66667
+        "perGame": 0.75
       },
       {
         "rank": 10,
-        "name": "FEISTRITZER, Max",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "name": "DURAN, Emin",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 2,
         "games": 3,
         "attempts": null,
@@ -1427,9 +1472,9 @@
       },
       {
         "rank": 12,
-        "name": "STANIC, Petar",
-        "club": "SC Ferlach",
-        "team": "SG Kärnten",
+        "name": "TIEFENBACHER, Johannes",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 2,
         "games": 3,
         "attempts": null,
@@ -1437,6 +1482,16 @@
       },
       {
         "rank": 13,
+        "name": "EHAMMER, Julian",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 14,
         "name": "Forcher, Alexander",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1446,8 +1501,8 @@
         "perGame": 0.6
       },
       {
-        "rank": 14,
-        "name": "KLUG, Raphael",
+        "rank": 15,
+        "name": "Kerber, Laurenz",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 3,
@@ -1456,7 +1511,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "BOLTABAEV, Sardar",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1466,22 +1521,12 @@
         "perGame": 0.5
       },
       {
-        "rank": 16,
-        "name": "EHAMMER, Julian",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
         "rank": 17,
-        "name": "ROSENBERGER, Jakob",
+        "name": "KLUG, Raphael",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 2,
-        "games": 4,
+        "value": 3,
+        "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
@@ -1490,23 +1535,33 @@
         "name": "Nöres, Tim",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 2,
-        "games": 5,
+        "value": 3,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.4
+        "perGame": 0.5
       },
       {
         "rank": 19,
-        "name": "PRANDL, Lukas",
-        "club": "Sportunion DIE FALKEN St. Pölten",
-        "team": "Sportunion DIE FALKEN St. Pölten",
+        "name": "EBNER, Laurin",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 20,
+        "name": "ROSENBERGER, Jakob",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 2,
         "games": 5,
         "attempts": null,
         "perGame": 0.4
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "BROCZA, Raphael",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1516,7 +1571,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "JOZIC, Luka",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1526,7 +1581,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 22,
+        "rank": 23,
+        "name": "PRANDL, Lukas",
+        "club": "Sportunion DIE FALKEN St. Pölten",
+        "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 24,
         "name": "HRASSNIG, Ilai",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1536,7 +1601,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "TRIEBL, Luis",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1546,7 +1611,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 24,
+        "rank": 26,
         "name": "HINTERMANN, Lukas",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1556,7 +1621,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "HINTERSTEINER, Clemens",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1566,28 +1631,8 @@
         "perGame": 0.25
       },
       {
-        "rank": 26,
-        "name": "Maier, David",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 27,
-        "name": "MOUSAVI, Salek",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
         "rank": 28,
-        "name": "Plattner, Felix",
+        "name": "Maier, David",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
@@ -1607,16 +1652,6 @@
       },
       {
         "rank": 30,
-        "name": "SCHNEIDER, Valentin",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 31,
         "name": "TEUFL, Clemens",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1626,17 +1661,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 32,
-        "name": "YOUSSFI, Youssef",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 33,
+        "rank": 31,
         "name": "BAUER, Elias",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1646,10 +1671,50 @@
         "perGame": 0.16667
       },
       {
+        "rank": 32,
+        "name": "MOUSAVI, Salek",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 33,
+        "name": "Plattner, Felix",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
         "rank": 34,
+        "name": "SCHNEIDER, Valentin",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 35,
         "name": "VONDRAK, Collin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 36,
+        "name": "YOUSSFI, Youssef",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -1673,13 +1738,35 @@
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
         "rank": 3,
         "name": "STANIC, Petar",
+        "club": "SC Ferlach",
+        "team": "SG Kärnten",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 4,
+        "name": "ROSENBERGER, Jakob",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      }
+    ],
+    "rot": [
+      {
+        "rank": 1,
+        "name": "Kelih, Markus",
         "club": "SC Ferlach",
         "team": "SG Kärnten",
         "value": 1,
@@ -1688,19 +1775,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 4,
-        "name": "ROSENBERGER, Jakob",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      }
-    ],
-    "rot": [
-      {
-        "rank": 1,
+        "rank": 2,
         "name": "SCHMIDT, Sebastian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1710,7 +1785,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "HINTERSTEINER, Clemens",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1720,10 +1795,20 @@
         "perGame": 0.25
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "JOZIC, Luka",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 5,
+        "name": "MOUSAVI, Salek",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -1734,30 +1819,30 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 12,
+      "games": 14,
       "scheduled": 20,
-      "goals": 799,
-      "sevenMAttempts": 95,
-      "sevenMGoals": 68,
-      "twoMin": 67,
-      "yellow": 10,
-      "red": 3,
+      "goals": 933,
+      "sevenMAttempts": 106,
+      "sevenMGoals": 75,
+      "twoMin": 80,
+      "yellow": 11,
+      "red": 5,
       "spectators": null,
       "homeWins": 7,
-      "awayWins": 5,
+      "awayWins": 7,
       "draws": 0
     },
     "teams": [
       {
         "name": "HIB Handball Graz",
-        "games": 5,
+        "games": 6,
         "scheduled": 8,
-        "goals": 152,
-        "sevenMAttempts": 21,
-        "sevenMGoals": 11,
-        "twoMin": 18,
+        "goals": 182,
+        "sevenMAttempts": 26,
+        "sevenMGoals": 13,
+        "twoMin": 20,
         "yellow": 1,
-        "red": 0,
+        "red": 1,
         "spectators": null,
         "homeWins": 2,
         "awayWins": 0,
@@ -1765,12 +1850,12 @@
       },
       {
         "name": "HSG XeNTiS Lipizzanerheimat",
-        "games": 5,
+        "games": 6,
         "scheduled": 8,
-        "goals": 205,
-        "sevenMAttempts": 13,
-        "sevenMGoals": 12,
-        "twoMin": 10,
+        "goals": 238,
+        "sevenMAttempts": 14,
+        "sevenMGoals": 13,
+        "twoMin": 11,
         "yellow": 1,
         "red": 0,
         "spectators": null,
@@ -1795,32 +1880,32 @@
       },
       {
         "name": "SG Kärnten",
-        "games": 3,
+        "games": 4,
         "scheduled": 8,
-        "goals": 106,
-        "sevenMAttempts": 10,
-        "sevenMGoals": 7,
-        "twoMin": 10,
-        "yellow": 3,
-        "red": 0,
+        "goals": 140,
+        "sevenMAttempts": 13,
+        "sevenMGoals": 10,
+        "twoMin": 16,
+        "yellow": 4,
+        "red": 1,
         "spectators": null,
         "homeWins": 2,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {
         "name": "Sportunion DIE FALKEN St. Pölten",
-        "games": 5,
+        "games": 6,
         "scheduled": 8,
-        "goals": 144,
-        "sevenMAttempts": 25,
-        "sevenMGoals": 16,
-        "twoMin": 9,
+        "goals": 181,
+        "sevenMAttempts": 27,
+        "sevenMGoals": 17,
+        "twoMin": 13,
         "yellow": 3,
         "red": 1,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       }
     ]

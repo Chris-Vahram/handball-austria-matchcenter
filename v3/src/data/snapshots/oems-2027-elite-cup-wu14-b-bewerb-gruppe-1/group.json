@@ -5,6 +5,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=%C3%96MS+2027&group=218560",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92815&championship=%C3%96MS+2027&group=218560",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92816&championship=%C3%96MS+2027&group=218560",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92821&championship=%C3%96MS+2027&group=218560",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92822&championship=%C3%96MS+2027&group=218560",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92825&championship=%C3%96MS+2027&group=218560",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92830&championship=%C3%96MS+2027&group=218560",
@@ -15,7 +16,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218560",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218560"
     ],
-    "importedAt": "2026-12-13T16:02:50.094Z"
+    "importedAt": "2026-12-14T17:30:45.607Z"
   },
   "standings": [
     {
@@ -44,27 +45,27 @@
     },
     {
       "rank": 3,
-      "team": "UHC Admira Wien",
-      "played": 2,
+      "team": "SG Gleisdorf / Weiz",
+      "played": 3,
       "won": 1,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 61,
-      "goalsAgainst": 69,
+      "lost": 2,
+      "goalsFor": 92,
+      "goalsAgainst": 100,
       "goalDiff": -8,
       "points": 2
     },
     {
       "rank": 4,
-      "team": "SG Gleisdorf / Weiz",
-      "played": 2,
-      "won": 0,
+      "team": "UHC Admira Wien",
+      "played": 3,
+      "won": 1,
       "drawn": 0,
       "lost": 2,
-      "goalsFor": 56,
-      "goalsAgainst": 70,
+      "goalsFor": 91,
+      "goalsAgainst": 105,
       "goalDiff": -14,
-      "points": 0
+      "points": 2
     }
   ],
   "matches": [
@@ -194,15 +195,15 @@
       "away": "SG Gleisdorf / Weiz",
       "status": "played",
       "score": {
-        "home": 25,
-        "away": 28
+        "home": 30,
+        "away": 36
       },
       "halftime": {
         "home": 17,
         "away": 20
       },
-      "reportId": null,
-      "reportApproved": null,
+      "reportId": "92821",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -415,6 +416,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "CAUSEVIC, Mia",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
+        "value": 34,
+        "games": 3,
+        "attempts": null,
+        "perGame": 11.33
+      },
+      {
+        "rank": 2,
         "name": "RESCH, Emely",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -424,7 +435,7 @@
         "perGame": 10.67
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "DANIS, Luise",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -434,7 +445,7 @@
         "perGame": 9.67
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "KARPFINGER, Lea",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -444,17 +455,17 @@
         "perGame": 8.67
       },
       {
-        "rank": 4,
-        "name": "CAUSEVIC, Mia",
+        "rank": 5,
+        "name": "HOFBAUER, Sophie",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
-        "value": 24,
-        "games": 2,
+        "value": 23,
+        "games": 3,
         "attempts": null,
-        "perGame": 12
+        "perGame": 7.67
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "TOTH, Julia",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -464,7 +475,17 @@
         "perGame": 7.33
       },
       {
-        "rank": 6,
+        "rank": 7,
+        "name": "Gradwohl, Elisabeth",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
+        "value": 19,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6.33
+      },
+      {
+        "rank": 8,
         "name": "Ederer, Helena",
         "club": "HC Weiz",
         "team": "SG Gleisdorf / Weiz",
@@ -474,17 +495,7 @@
         "perGame": 8.5
       },
       {
-        "rank": 7,
-        "name": "HOFBAUER, Sophie",
-        "club": "UHC Admira Wien",
-        "team": "UHC Admira Wien",
-        "value": 17,
-        "games": 2,
-        "attempts": null,
-        "perGame": 8.5
-      },
-      {
-        "rank": 8,
+        "rank": 9,
         "name": "MOLL, Eugenia",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -494,7 +505,7 @@
         "perGame": 5.33
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "SCHRIMPL, Annelie",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -504,7 +515,7 @@
         "perGame": 7
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "MOLL, Smaragda",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -514,7 +525,7 @@
         "perGame": 4.67
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Hierhold, Emma",
         "club": "HC Weiz",
         "team": "SG Gleisdorf / Weiz",
@@ -524,7 +535,7 @@
         "perGame": 12
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "STEFFAL, Emily",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -534,17 +545,17 @@
         "perGame": 4
       },
       {
-        "rank": 13,
-        "name": "Gradwohl, Elisabeth",
+        "rank": 14,
+        "name": "Schuller, Nora Maria",
         "club": "HC Weiz",
         "team": "SG Gleisdorf / Weiz",
-        "value": 10,
+        "value": 11,
         "games": 2,
         "attempts": null,
-        "perGame": 5
+        "perGame": 5.5
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "TRGALOVIC, Hanna",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -554,7 +565,27 @@
         "perGame": 4.5
       },
       {
-        "rank": 15,
+        "rank": 16,
+        "name": "BERGHOFER, Anna",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 17,
+        "name": "Herbst, Clara",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 18,
         "name": "AUGUSTIN, Carina",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -564,7 +595,27 @@
         "perGame": 2.67
       },
       {
-        "rank": 16,
+        "rank": 19,
+        "name": "KARAGAN, Nisa",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
+        "value": 8,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 20,
+        "name": "Heuberger, Lena",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
+        "value": 7,
+        "games": 1,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 21,
         "name": "TVRDONOVA, Lea",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -574,7 +625,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 17,
+        "rank": 22,
+        "name": "Weitzer, Emma",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 23,
         "name": "ZEHETNER, Julia",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -584,8 +645,8 @@
         "perGame": 2
       },
       {
-        "rank": 18,
-        "name": "BERGHOFER, Anna",
+        "rank": 24,
+        "name": "MORADI, Fatemah",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
         "value": 5,
@@ -594,27 +655,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 19,
+        "rank": 25,
         "name": "Winter, Antonia",
         "club": "HC Weiz",
         "team": "SG Gleisdorf / Weiz",
         "value": 5,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 2.5
+        "perGame": 1.67
       },
       {
-        "rank": 20,
-        "name": "Schuller, Nora Maria",
-        "club": "HC Weiz",
-        "team": "SG Gleisdorf / Weiz",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 21,
+        "rank": 26,
         "name": "DA SILVA MOURA, Paula",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -624,8 +675,8 @@
         "perGame": 1.33
       },
       {
-        "rank": 22,
-        "name": "MORADI, Fatemah",
+        "rank": 27,
+        "name": "SALUBSRI, Sriareeya",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
         "value": 3,
@@ -634,7 +685,17 @@
         "perGame": 3
       },
       {
-        "rank": 23,
+        "rank": 28,
+        "name": "Thomasser, Marit",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 29,
         "name": "FRIES, Anja",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -644,27 +705,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 24,
-        "name": "Herbst, Clara",
-        "club": "HC Weiz",
-        "team": "SG Gleisdorf / Weiz",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 25,
-        "name": "KARAGAN, Nisa",
-        "club": "UHC Admira Wien",
-        "team": "UHC Admira Wien",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 26,
+        "rank": 30,
         "name": "MOLL, Liselotte Vienna",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -674,7 +715,7 @@
         "perGame": 1
       },
       {
-        "rank": 27,
+        "rank": 31,
         "name": "Absenger, Mia Sylvie",
         "club": "HC Weiz",
         "team": "SG Gleisdorf / Weiz",
@@ -684,7 +725,7 @@
         "perGame": 2
       },
       {
-        "rank": 28,
+        "rank": 32,
         "name": "BOTOS, Isabella-Mihaela",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -694,7 +735,7 @@
         "perGame": 2
       },
       {
-        "rank": 29,
+        "rank": 33,
         "name": "SIMIKIC, Andjela",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -704,7 +745,7 @@
         "perGame": 2
       },
       {
-        "rank": 30,
+        "rank": 34,
         "name": "TITZ, Melissa",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -714,17 +755,7 @@
         "perGame": 1
       },
       {
-        "rank": 31,
-        "name": "Weitzer, Emma",
-        "club": "HC Weiz",
-        "team": "SG Gleisdorf / Weiz",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 32,
+        "rank": 35,
         "name": "BEIER, Franziska",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -734,7 +765,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 33,
+        "rank": 36,
         "name": "BRIX, Sophie",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -744,7 +775,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 34,
+        "rank": 37,
         "name": "Pucher, Hellena",
         "club": "HC Weiz",
         "team": "SG Gleisdorf / Weiz",
@@ -763,7 +794,7 @@
         "value": 4,
         "games": null,
         "attempts": 5,
-        "perGame": 2
+        "perGame": 1.33
       },
       {
         "rank": 2,
@@ -817,19 +848,19 @@
       },
       {
         "rank": 7,
-        "name": "HOFBAUER, Sophie",
-        "club": "UHC Admira Wien",
-        "team": "UHC Admira Wien",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.5
-      },
-      {
-        "rank": 8,
         "name": "AUGUSTIN, Carina",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 8,
+        "name": "HOFBAUER, Sophie",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -854,6 +885,16 @@
         "games": null,
         "attempts": 2,
         "perGame": 1
+      },
+      {
+        "rank": 11,
+        "name": "Schuller, Nora Maria",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
       }
     ],
     "zeitstrafen": [
@@ -869,56 +910,46 @@
       },
       {
         "rank": 2,
-        "name": "CAUSEVIC, Mia",
-        "club": "UHC Admira Wien",
-        "team": "UHC Admira Wien",
-        "value": 2,
-        "games": 2,
+        "name": "Winter, Antonia",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
+        "value": 3,
+        "games": 3,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 3,
-        "name": "HOFBAUER, Sophie",
+        "name": "SALUBSRI, Sriareeya",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
-        "value": 2,
-        "games": 2,
+        "value": 1,
+        "games": 1,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 4,
-        "name": "Weitzer, Emma",
-        "club": "HC Weiz",
-        "team": "SG Gleisdorf / Weiz",
+        "name": "CAUSEVIC, Mia",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
         "value": 2,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.66667
       },
       {
         "rank": 5,
-        "name": "IVKOVIC, Petra",
+        "name": "HOFBAUER, Sophie",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.66667
       },
       {
         "rank": 6,
-        "name": "Schuller, Nora Maria",
-        "club": "HC Weiz",
-        "team": "SG Gleisdorf / Weiz",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 7,
         "name": "MOLL, Smaragda",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -928,7 +959,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "TOTH, Julia",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -938,17 +969,17 @@
         "perGame": 0.66667
       },
       {
-        "rank": 9,
-        "name": "BERGHOFER, Anna",
-        "club": "UHC Admira Wien",
-        "team": "UHC Admira Wien",
-        "value": 1,
-        "games": 2,
+        "rank": 8,
+        "name": "Weitzer, Emma",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.66667
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "Ederer, Helena",
         "club": "HC Weiz",
         "team": "SG Gleisdorf / Weiz",
@@ -958,10 +989,20 @@
         "perGame": 0.5
       },
       {
+        "rank": 10,
+        "name": "IVKOVIC, Petra",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
         "rank": 11,
-        "name": "Gradwohl, Elisabeth",
-        "club": "HC Weiz",
-        "team": "SG Gleisdorf / Weiz",
+        "name": "SCHRIMPL, Annelie",
+        "club": "UHC Stockerau",
+        "team": "SG Stockerau-Hollabrunn",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -969,9 +1010,9 @@
       },
       {
         "rank": 12,
-        "name": "SCHRIMPL, Annelie",
-        "club": "UHC Stockerau",
-        "team": "SG Stockerau-Hollabrunn",
+        "name": "Schuller, Nora Maria",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -989,16 +1030,6 @@
       },
       {
         "rank": 14,
-        "name": "Winter, Antonia",
-        "club": "HC Weiz",
-        "team": "SG Gleisdorf / Weiz",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 15,
         "name": "AUGUSTIN, Carina",
         "club": "UHC Stockerau",
         "team": "SG Stockerau-Hollabrunn",
@@ -1008,7 +1039,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "BEIER, Franziska",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1018,7 +1049,27 @@
         "perGame": 0.33333
       },
       {
+        "rank": 16,
+        "name": "BERGHOFER, Anna",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
         "rank": 17,
+        "name": "Gradwohl, Elisabeth",
+        "club": "HC Weiz",
+        "team": "SG Gleisdorf / Weiz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 18,
         "name": "KARPFINGER, Lea",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1035,9 +1086,9 @@
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       }
     ],
     "rot": [
@@ -1066,33 +1117,33 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 5,
+      "games": 6,
       "scheduled": 18,
-      "goals": 322,
-      "sevenMAttempts": 36,
-      "sevenMGoals": 25,
-      "twoMin": 24,
+      "goals": 388,
+      "sevenMAttempts": 39,
+      "sevenMGoals": 26,
+      "twoMin": 27,
       "yellow": 1,
       "red": 2,
       "spectators": null,
       "homeWins": 3,
-      "awayWins": 2,
+      "awayWins": 3,
       "draws": 0
     },
     "teams": [
       {
         "name": "SG Gleisdorf / Weiz",
-        "games": 2,
+        "games": 3,
         "scheduled": 9,
-        "goals": 56,
-        "sevenMAttempts": 6,
-        "sevenMGoals": 4,
-        "twoMin": 6,
+        "goals": 92,
+        "sevenMAttempts": 9,
+        "sevenMGoals": 5,
+        "twoMin": 8,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       },
       {
@@ -1112,12 +1163,12 @@
       },
       {
         "name": "UHC Admira Wien",
-        "games": 2,
+        "games": 3,
         "scheduled": 9,
-        "goals": 61,
+        "goals": 91,
         "sevenMAttempts": 6,
         "sevenMGoals": 5,
-        "twoMin": 7,
+        "twoMin": 8,
         "yellow": 1,
         "red": 0,
         "spectators": null,
