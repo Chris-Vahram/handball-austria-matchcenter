@@ -76,13 +76,20 @@ const withoutTime = (g: GroupFile) => JSON.stringify({ ...g, source: { ...g.sour
  * or when it was observed on a later Vienna day than the match date; a 0:0 without report is never a score.
  * Provisional matches lose score, halftime and report link until a later run sees them final.
  */
-export function finalizeResults(matches: Match[], observedDay: string) {
+export function finalizeResults(matches: Match[], observedDay: string, approvedReports: Set<string> = new Set()) {
+  let held = 0;
   for (const m of matches) {
     if (!m.score) continue;
     const placeholder = m.score.home === 0 && m.score.away === 0 && !m.reportId;
-    const final = !placeholder && (m.reportApproved === true || observedDay > m.date);
-    if (!final) Object.assign(m, { score: null, halftime: null, status: "scheduled", reportId: null, reportApproved: null });
+    // Approval comes from the report page itself, never from the schedule's marker (Codex review 2026-12-14).
+    const approved = !!m.reportId && approvedReports.has(m.reportId);
+    const final = !placeholder && (approved || observedDay > m.date);
+    if (!final) {
+      if (!placeholder) held++;
+      Object.assign(m, { score: null, halftime: null, status: "scheduled", reportId: null, reportApproved: null });
+    }
   }
+  return held;
 }
 
 export async function importGroup(
@@ -98,15 +105,16 @@ export async function importGroup(
   const matches = assignRounds(raw, teamCount);
   // Observation time of the schedule page, not the run start (a long run or a cached match-day page must not finalize).
   const observedDay = todayInVienna(new Date(get.observedAt?.(sourceUrls.schedule(ref)) ?? now.getTime()));
-  finalizeResults(matches, observedDay);
   // An empty page where data was stored before means nuLiga or the parser broke, not a real reset.
   if ((stored?.group.standings.length && !standings.length) || (stored?.group.matches.length && !matches.length)) {
     throw new Error("Source lost its table or schedule; keeping the stored data");
   }
 
+  // Reports first, then one finality decision (design 3/4): the candidate report link is kept until the report
+  // page says whether it is approved; an approved report's score is shown everywhere.
   const reports: Record<string, Report> = {};
   for (const m of matches) {
-    if (!m.reportId) continue;
+    if (!m.reportId || !m.score) continue;
     const kept = stored?.reports[m.reportId];
     let report = kept?.approved ? kept : null;
     if (!report) {
@@ -115,16 +123,22 @@ export async function importGroup(
       if (isEmptyReport(html)) { m.reportId = null; m.reportApproved = null; continue; }
       report = parseReport(html, m.reportId);
     }
-    // One finality decision for schedule and report: an approved report's score is shown everywhere.
+    m.reportApproved = report.approved;
     if (report.approved) Object.assign(m, { score: report.score, halftime: report.halftime ?? m.halftime });
     reports[m.reportId] = report;
   }
-  // Again after the reports: a 0:0 whose linked report turned out empty is a placeholder too (StHV, 2026-12-13).
-  finalizeResults(matches, observedDay);
+  const approved = new Set(Object.values(reports).filter((r) => r.approved).map((r) => r.id));
+  const held = finalizeResults(matches, observedDay, approved);
+  // Reports of provisional matches are not stored (their link was removed).
+  for (const id of Object.keys(reports)) if (!matches.some((m) => m.reportId === id)) delete reports[id];
 
   let stats = stored?.group.stats ?? {};
   let groupStats = stored?.group.groupStats ?? null;
-  if (resultKey(matches) !== resultKey(stored?.group.matches ?? [])) {
+  // While a score is held back, nuLiga's table and statistics may already count it: keep the last
+  // verified table and aggregates until the next run sees the match final (Codex review 2026-12-14).
+  const holdAggregates = held > 0 && !!stored;
+  if (holdAggregates) standings.splice(0, standings.length, ...stored.group.standings);
+  if (!holdAggregates && resultKey(matches) !== resultKey(stored?.group.matches ?? [])) {
     stats = {};
     const teamOf = teamResolver(Object.values(reports));
     for (const kind of Object.keys(STAT_KINDS) as StatKind[]) {

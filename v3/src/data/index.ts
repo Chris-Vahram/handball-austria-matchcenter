@@ -106,6 +106,7 @@ function archivedDataset(entry: IndexEntry): Dataset {
     source: { urls: group.source.urls, importedAt: entry.checkedAt },
     standings: group.standings, matches: group.matches, stats: group.stats, groupStats: group.groupStats,
     reports: Object.fromEntries(Object.entries(raw.reports).map(([id, r]) => [id, reportSchema.parse(r)])),
-    venues: Object.fromEntries(Object.entries(getVenues()).filter(([v]) => venueIds.has(v)))
+    // Newer bundles carry their venues; older ones fall back to the shared venues.json.
+    venues: { ...Object.fromEntries(Object.entries(getVenues()).filter(([v]) => venueIds.has(v))), ...(raw.venues ?? {}) }
   });
 }

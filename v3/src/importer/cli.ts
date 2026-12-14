@@ -56,8 +56,10 @@ if (args[0] === "reindex") {
         rebuild: rebuildAt >= 0 ? args[rebuildAt + 1].split(",") : [],
         log: (line) => console.log(line)
       });
-      console.log(`Archive ${season}: ${run.imported} imported (${run.adopted} adopted), ${run.skipped} already complete, ${run.failed.length} failed, absent: ${run.absent.join(", ") || "–"}, ${run.requests} source pages read.`);
-      if (run.failed.length) { console.error(`Failed: ${run.failed.join(", ")}`); process.exitCode = 1; }
+      console.log(`Archive ${season}: ${run.imported} imported, ${run.skipped} already complete, ${run.failed.length} failed, absent: ${run.absent.join(", ") || "–"}, ${run.requests} source pages read.`);
+      for (const url of run.discoveryFailed) console.error(`discovery failed: ${url}`);
+      if (run.failed.length) console.error(`Failed: ${run.failed.join(", ")}`);
+      if (run.failed.length || run.discoveryFailed.length) process.exitCode = 1;
     })();
   }
 } else if (args[0] === "verify") {

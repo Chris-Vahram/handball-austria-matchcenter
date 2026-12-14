@@ -53,17 +53,20 @@ const stageOf = (matches: Pick<Match, "round" | "stage">[], round: number) => ma
 /** "Achtelfinale" for knockout stages, else "Runde 7". */
 export const roundLabel = (matches: Pick<Match, "round" | "stage">[], round: number) => stageOf(matches, round) ?? `Runde ${round}`;
 
-/** URL value for a round: the stage slug (stable when nuLiga adds a stage), else the number. */
+/**
+ * URL value for a round: the stage slug (stable when nuLiga adds a stage), else the number. Two stages whose
+ * names slug alike ("Platz 3/4", "Platz 3–4") get the round appended, so every value maps back to one round.
+ */
 export const roundParam = (matches: Pick<Match, "round" | "stage">[], round: number) => {
   const s = stageOf(matches, round);
-  return s ? slug(s) : String(round);
+  if (!s) return String(round);
+  const twin = [...new Set(matches.map((m) => m.stage).filter((x): x is string => !!x && x !== s))].some((x) => slug(x) === slug(s));
+  return twin ? `${slug(s)}-${round}` : slug(s);
 };
 
 /** Round from a `?runde=` value: stage slug or number; null when unknown. */
 export function roundFromParam(matches: Pick<Match, "round" | "stage">[], value: string | undefined): number | null {
   if (!value) return null;
-  const byStage = matches.find((m) => m.stage && slug(m.stage) === value);
-  if (byStage) return byStage.round;
-  const n = Number(value);
-  return roundsOf(matches as Match[]).includes(n) ? n : null;
+  // Exact inverse of roundParam, so a picker value always opens the round that produced it.
+  return roundsOf(matches as Match[]).find((r) => roundParam(matches, r) === value) ?? null;
 }

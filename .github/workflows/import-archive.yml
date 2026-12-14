@@ -58,7 +58,16 @@ jobs:
           git add src/data
           if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
           git commit -m "data(v3): nuLiga archive ${{ inputs.season }} $(TZ=Europe/Vienna date +%F)"
-          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          # After a rebase the tree differs from what was verified (e.g. a new removals.json upstream):
+          # reapply removals/derived files and verify the exact commit before every push; stop on conflicts.
+          for i in 1 2 3; do
+            git pull --rebase || { git rebase --abort; echo "Rebase conflict: data kept as artifact."; exit 1; }
+            npm run import -- reindex && npm run import -- verify || exit 1
+            git add src/data
+            git diff --cached --quiet || git commit --amend --no-edit
+            git push && exit 0
+            sleep 10
+          done
           exit 1
 
       - name: Keep data if the push failed

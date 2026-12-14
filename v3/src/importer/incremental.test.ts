@@ -235,7 +235,7 @@ describe("final results only (add-archive-cups-density, design 3/4)", () => {
   it("a score seen on a later day is final; an approved report makes it final the same evening", () => {
     const x = [m({}), m({ number: 2, reportId: "5", reportApproved: true })];
     finalizeResults([x[0]], "2026-12-13");
-    finalizeResults([x[1]], "2026-12-12");
+    finalizeResults([x[1]], "2026-12-12", new Set(["5"]));
     expect(x.map((y) => y.score)).toEqual([{ home: 14, away: 12 }, { home: 14, away: 12 }]);
   });
 
@@ -293,5 +293,50 @@ describe("knockout stages (add-archive-cups-density, design 1/2)", () => {
     expect(matches.every((m) => m.stage === null)).toBe(true);
     expect(roundLabel(matches, 7)).toBe("Runde 7");
     expect(roundParam(matches, 7)).toBe("7");
+  });
+});
+
+describe("one finality decision (Codex code review 2026-12-14)", () => {
+  it("an approved report wins although the schedule still shows the unapproved marker (same day)", async () => {
+    const pages = await hlaPages();
+    const s = await site(HLA, pages);
+    // All schedule pages observed on match day 31.10.; reports other than 93135 are approved in the fake.
+    const get = Object.assign(s.get, { observedAt: () => Date.parse("2026-10-31T19:30:00Z") });
+    const r = await importGroup(HLA, get, null, new Set(), new Set(), new Date("2026-10-31T20:00:00Z"));
+    const sameDay = r.group.matches.filter((m) => m.date === "2026-10-31");
+    // 93135 (unapproved) is held; the approved ones of that day are final with their report linked.
+    expect(sameDay.find((m) => m.number === 23)!.score).toBeNull();
+    const approvedSameDay = sameDay.filter((m) => m.reportId);
+    expect(approvedSameDay.length).toBeGreaterThan(0);
+    expect(approvedSameDay.every((m) => m.reportApproved === true && r.reports[m.reportId!])).toBe(true);
+    expect(r.reports["93135"]).toBeUndefined();
+  });
+
+  it("while a score is held, the stored table and statistics stay (nuLiga may already count it)", async () => {
+    const first = await importTwice();
+    const pages = await hlaPages();
+    const s = await site(HLA, pages);
+    const get = Object.assign(s.get, { observedAt: () => Date.parse("2026-10-31T19:30:00Z") });
+    const stored = { group: { ...first.stored.group, standings: first.stored.group.standings.map((x) => ({ ...x, points: 99 })) }, reports: first.stored.reports };
+    const r = await importGroup(HLA, get, stored, new Set(), new Set(), new Date("2026-10-31T20:00:00Z"));
+    expect(r.group.standings.every((x) => x.points === 99)).toBe(true);
+    expect(s.requested.some((u) => u.includes("groupMeetingStatistics"))).toBe(false);
+  });
+});
+
+
+describe("stage URLs are unique (Codex code review 2026-12-14)", () => {
+  it("stages that slug alike get distinct values and every value resolves to its own round", async () => {
+    const { assignRounds, roundFromParam, roundParam, roundsOf } = await import("../lib/rounds");
+    const base = { time: "10:00", venue: null, venueId: null, status: "scheduled" as const, score: null, halftime: null, reportId: null, reportApproved: null, note: null, home: "A", away: "B" };
+    const matches = assignRounds([
+      { ...base, number: 1, date: "2027-06-01", stage: "Spiel um Platz 3/4" },
+      { ...base, number: 2, date: "2027-06-02", stage: "Spiel um Platz 3–4" },
+      { ...base, number: 3, date: "2027-06-03", stage: "Finale" }
+    ], 0);
+    const values = roundsOf(matches).map((r) => roundParam(matches, r));
+    expect(new Set(values).size).toBe(3);
+    for (const r of roundsOf(matches)) expect(roundFromParam(matches, roundParam(matches, r))).toBe(r);
+    expect(roundParam(matches, 3)).toBe("finale");
   });
 });

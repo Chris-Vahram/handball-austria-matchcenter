@@ -2,12 +2,12 @@ import { mkdir, readdir, readFile, rename, rm, writeFile } from "node:fs/promise
 import path from "node:path";
 import { gunzipSync, gzipSync } from "node:zlib";
 import { z } from "zod";
-import { groupFileSchema, indexFileSchema, reportSchema, venuesFileSchema, type IndexEntry, type Venue } from "../domain/schema";
+import { groupFileSchema, indexFileSchema, reportSchema, venueSchema, venuesFileSchema, type IndexEntry } from "../domain/schema";
 import { archiveChampionships, createAllowlist, seasonKey, type ArchiveSeason } from "./config";
 import { assignSlugs, discover, registryKey, type DiscoveredGroup } from "./discover";
 import type { Getter } from "./fetcher";
 import { applyRemovalsToReport, applyRemovalsToStats, importGroup } from "./import";
-import { indexEntry, json, loadStoredGroup, readJson, writeIfChanged } from "./store";
+import { indexEntry, json, readJson, writeIfChanged } from "./store";
 
 /*
  * Season archive (add-archive-cups-density, design 5–7). Per season under src/data/archive/<yy-yy>/:
@@ -21,7 +21,12 @@ const metaSchema = z.object({
   name: z.string().min(1), heading: z.string().min(1), grouping: z.string().nullable(), order: z.number().int().min(0),
   checkedAt: z.iso.datetime()
 }).strict();
-export const bundleSchema = z.object({ meta: metaSchema, group: groupFileSchema, reports: z.record(z.string(), reportSchema) }).strict();
+// `venues`: the group's venue facts travel in the bundle, so archive runs never write the shared venues.json
+// (avoids rebase conflicts with the nightly job). Older bundles without it fall back to venues.json.
+export const bundleSchema = z.object({
+  meta: metaSchema, group: groupFileSchema, reports: z.record(z.string(), reportSchema),
+  venues: z.record(z.string(), venueSchema).default({})
+}).strict();
 export type Bundle = z.infer<typeof bundleSchema>;
 
 const statusSchema = z.object({
@@ -103,12 +108,12 @@ export async function applyRemovalsToArchive(dataDir: string, season: string, re
   return changed;
 }
 
-export interface ArchiveRun { imported: number; failed: string[]; skipped: number; absent: string[]; requests: number; adopted: number }
+export interface ArchiveRun { imported: number; failed: string[]; skipped: number; absent: string[]; requests: number; discoveryFailed: string[] }
 
 /**
- * Imports one archive season (manual runs only). Finished groups are never fetched again; `rebuild`
- * re-imports named slugs. Groups of the current registry (ÖMS 2026 transition) keep their slugs and are
- * adopted from the stored current snapshot without network access.
+ * Imports one archive season (manual runs only). Complete groups (bundle readable) are never fetched again;
+ * `rebuild` re-imports named slugs. Groups of the current registry (ÖMS 2026 transition) keep their slugs but
+ * are always fetched fresh, so finality and stages are applied (Codex review 2026-12-14: no blind adoption).
  */
 export async function importArchiveSeason(opts: {
   dataDir: string; season: ArchiveSeason; makeGet: (isAllowed: (url: string) => boolean) => Getter;
@@ -120,17 +125,20 @@ export async function importArchiveSeason(opts: {
   const allowlist = createAllowlist([], scope);
   const get = opts.makeGet(allowlist.isAllowed);
   const status = await loadStatus(dir);
-  const run: ArchiveRun = { imported: 0, failed: [], skipped: 0, absent: [], requests: 0, adopted: 0 };
+  const run: ArchiveRun = { imported: 0, failed: [], skipped: 0, absent: [], requests: 0, discoveryFailed: [] };
 
   // Confirmed-absent championships (HTTP 404) are not asked again; everything else is (rediscovery is cheap).
   const ask = scope.map((c) => c.championship).filter((c) => status.championships[c]?.state !== "absent");
   const discovery = await discover(get, allowlist, ask);
   for (const c of ask) {
-    const f = discovery.failed.find((x) => new URL(x.url).searchParams.get("championship") === c && x.url.includes("/leaguePage?"));
-    status.championships[c] = f
-      ? { state: f.absent ? "absent" : "failed", error: f.error.slice(0, 200) }
-      : { state: "discovered", groups: discovery.groups.filter((g) => g.championship === c).length };
-    if (f?.absent) run.absent.push(c);
+    // Any failed page of a championship (leaguePage or a grouping page) leaves it incomplete: "failed", retried
+    // next run, and reported, while its discovered groups are still imported (Codex review 2026-12-14).
+    const own = discovery.failed.filter((x) => new URL(x.url).searchParams.get("championship") === c);
+    const league = own.find((x) => x.url.includes("/leaguePage?"));
+    const groups = discovery.groups.filter((g) => g.championship === c).length;
+    if (league?.absent) { status.championships[c] = { state: "absent", error: league.error.slice(0, 200) }; run.absent.push(c); continue; }
+    status.championships[c] = own.length ? { state: "failed", groups, error: own[0].error.slice(0, 200) } : { state: "discovered", groups };
+    run.discoveryFailed.push(...own.map((x) => x.url));
   }
   await writeIfChanged(path.join(dir, "status.json"), json(statusSchema.parse(status)));
 
@@ -144,24 +152,19 @@ export async function importArchiveSeason(opts: {
   await mkdir(dir, { recursive: true });
   await writeIfChanged(path.join(dir, "registry.json"), json(registry));
 
-  const venues: Record<string, Venue> = venuesFileSchema.parse(await readJson(path.join(dataDir, "venues.json"), {}));
+  const shared = venuesFileSchema.parse(await readJson(path.join(dataDir, "venues.json"), {}));
   for (const g of discovery.groups) {
     const slug = registry[registryKey(g)];
-    if (status.groups[slug] === "complete" && !rebuild.includes(slug)) { run.skipped++; continue; }
+    // "complete" in the ledger counts only with a readable bundle; otherwise the group is imported again.
+    if (status.groups[slug] === "complete" && !rebuild.includes(slug) && await readBundle(dir, slug).catch(() => null)) { run.skipped++; continue; }
     if (Date.now() >= deadline) break;
     try {
       const meta = { slug, ...pick(g), checkedAt: now.toISOString() };
-      const stored = current[registryKey(g)] ? await loadStoredGroup(dataDir, slug) : null;
-      let bundle: Bundle;
-      if (stored && !rebuild.includes(slug)) {
-        bundle = { meta, group: stored.group, reports: stored.reports };
-        run.adopted++;
-      } else {
-        const result = await importGroup(g, get, null, new Set(Object.keys(venues)), removed, now);
-        Object.assign(venues, result.venues);
-        run.requests += result.requests;
-        bundle = { meta, group: result.group, reports: result.reports };
-      }
+      const result = await importGroup(g, get, null, new Set(Object.keys(shared)), removed, now);
+      run.requests += result.requests;
+      const ids = new Set(result.group.matches.map((m) => m.venueId).filter((v): v is string => v !== null));
+      const venues = { ...Object.fromEntries(Object.entries(shared).filter(([id]) => ids.has(id))), ...result.venues };
+      const bundle: Bundle = { meta, group: result.group, reports: result.reports, venues };
       // Complete only if every referenced report is in the bundle.
       const missing = bundle.group.matches.filter((m) => m.reportId && !bundle.reports[m.reportId]);
       if (missing.length) throw new Error(`reports missing: ${missing.map((m) => m.reportId).join(", ")}`);
@@ -176,8 +179,6 @@ export async function importArchiveSeason(opts: {
       log(`${slug}: archive import failed. ${error instanceof Error ? error.message.split("\n")[0] : error}`);
     }
   }
-  await writeIfChanged(path.join(dataDir, "venues.json"), json(Object.fromEntries(Object.entries(venues).sort(([a], [b]) => a.localeCompare(b)))));
-
   // ÖMS 2026 transition (design 5): adopted groups now live in the archive only — drop them from the current
   // index and snapshots, so each slug resolves to exactly one source (verify).
   const finalStatus = await loadStatus(dir);

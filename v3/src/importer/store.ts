@@ -154,11 +154,17 @@ export async function verifyData(dataDir: string): Promise<string[]> {
   for (const e of indexFileSchema.parse(await readJson(path.join(dataDir, "index.json"), []))) sources.set(e.slug, "current");
   for (const season of ARCHIVE_SEASONS) {
     const dir = archiveDir(dataDir, season);
+    const bundles = new Set(await listBundles(dir));
+    const status = await readJson<{ groups?: Record<string, string> }>(path.join(dir, "status.json"), {});
     for (const e of indexFileSchema.parse(await readJson(path.join(dir, "index.json"), []))) {
       if (sources.has(e.slug)) problems.push(`${e.slug}: in ${sources.get(e.slug)} and archive ${season}`);
       sources.set(e.slug, `archive ${season}`);
+      if (!bundles.has(e.slug)) problems.push(`archive ${season}/${e.slug}: indexed but bundle missing`);
     }
-    for (const slug of await listBundles(dir)) {
+    for (const [slug, state] of Object.entries(status.groups ?? {})) {
+      if (state === "complete" && !bundles.has(slug) && !sources.has(slug)) problems.push(`archive ${season}/${slug}: complete but bundle missing`);
+    }
+    for (const slug of bundles) {
       try {
         const b = (await readBundle(dir, slug))!;
         for (const m of b.group.matches) if (m.reportId && !b.reports[m.reportId]) problems.push(`archive ${season}/${slug}: report ${m.reportId} missing`);

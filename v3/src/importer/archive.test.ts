@@ -88,7 +88,7 @@ describe("archive season import", () => {
 });
 
 describe("ÖMS 2026 transition (design 5)", () => {
-  it("adopts a current group into the archive without a request, keeps its slug and removes it from the current index", async () => {
+  it("moves a current group into the archive: fetched fresh (finality, stages), slug kept, removed from the current index", async () => {
     const { cp, writeFile } = await import("node:fs/promises");
     const dataDir = await mkdtemp(path.join(tmpdir(), "v3-adopt-"));
     await cp(path.join(__dirname, "../test-data"), dataDir, { recursive: true });
@@ -107,8 +107,8 @@ describe("ÖMS 2026 transition (design 5)", () => {
       return fixture("minis-group.html");
     };
     const r = await importArchiveSeason({ dataDir, season: "25/26", makeGet, removed: new Set(), deadline: Infinity });
-    expect(r.adopted).toBe(1);
-    expect(requested.some((u) => u.includes("group=218721"))).toBe(false);
+    expect(r.failed).toEqual([]);
+    expect(requested.some((u) => u.includes("group=218721"))).toBe(true);
     const index = JSON.parse(await readFile(path.join(dataDir, "index.json"), "utf8"));
     expect(index.map((e: { slug: string }) => e.slug)).not.toContain("landesliga-ooe");
     const archived = JSON.parse(await readFile(path.join(archiveDir(dataDir, "25/26"), "index.json"), "utf8"));
@@ -117,3 +117,27 @@ describe("ÖMS 2026 transition (design 5)", () => {
     expect(await verifyData(dataDir)).toEqual([]);
   });
 });
+
+describe("archive integrity (Codex code review 2026-12-14)", () => {
+  it("verify reports an indexed or complete group whose bundle is missing, and a rerun re-imports it", async () => {
+    const { verifyData } = await import("./store");
+    const dataDir = await mkdtemp(path.join(tmpdir(), "v3-archive-"));
+    await run(dataDir, await site());
+    const dir = archiveDir(dataDir, "25/26");
+    const slug = (await listBundles(dir))[0];
+    await rm(path.join(dir, `${slug}.json.gz`));
+    expect((await verifyData(dataDir)).some((p) => p.includes(slug) && p.includes("bundle missing"))).toBe(true);
+    const r = await run(dataDir, await site());
+    expect(r.imported).toBe(1);
+    expect((await verifyData(dataDir)).filter((p) => p.includes("archive"))).toEqual([]);
+  });
+
+  it("a failed grouping or league page is reported (exit code) and leaves the championship incomplete", async () => {
+    const dataDir = await mkdtemp(path.join(tmpdir(), "v3-archive-"));
+    const r = await run(dataDir, await site());
+    expect(r.discoveryFailed.some((u) => u.includes("N%C3%96HV"))).toBe(true);
+    const status = JSON.parse(await readFile(path.join(archiveDir(dataDir, "25/26"), "status.json"), "utf8"));
+    expect(status.championships["NÖHV 25/26"].state).toBe("failed");
+  });
+});
+
