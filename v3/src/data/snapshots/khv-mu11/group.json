@@ -3,6 +3,7 @@
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=KHV+26%2F27&group=218658",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=KHV+26%2F27&group=218658",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95703&championship=KHV+26%2F27&group=218658",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95710&championship=KHV+26%2F27&group=218658",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95713&championship=KHV+26%2F27&group=218658",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95718&championship=KHV+26%2F27&group=218658",
@@ -13,11 +14,23 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=KHV+26%2F27&group=218658",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=KHV+26%2F27&group=218658"
     ],
-    "importedAt": "2026-12-04T07:40:21.514Z"
+    "importedAt": "2026-12-15T21:44:26.813Z"
   },
   "standings": [
     {
       "rank": 1,
+      "team": "SCA St. Veit Mix",
+      "played": 3,
+      "won": 2,
+      "drawn": 1,
+      "lost": 0,
+      "goalsFor": 71,
+      "goalsAgainst": 62,
+      "goalDiff": 9,
+      "points": 5
+    },
+    {
+      "rank": 2,
       "team": "SC Ferlach",
       "played": 2,
       "won": 2,
@@ -29,28 +42,16 @@
       "points": 4
     },
     {
-      "rank": 2,
-      "team": "SCA St. Veit Mix",
-      "played": 2,
-      "won": 2,
-      "drawn": 0,
-      "lost": 0,
-      "goalsFor": 45,
-      "goalsAgainst": 36,
-      "goalDiff": 9,
-      "points": 4
-    },
-    {
       "rank": 3,
       "team": "KAC Handball Mix",
-      "played": 2,
+      "played": 3,
       "won": 1,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 1,
-      "goalsFor": 71,
-      "goalsAgainst": 33,
+      "goalsFor": 97,
+      "goalsAgainst": 59,
       "goalDiff": 38,
-      "points": 2
+      "points": 3
     },
     {
       "rank": 4,
@@ -202,28 +203,17 @@
       "venueId": "19066",
       "home": "SCA St. Veit Mix",
       "away": "KAC Handball Mix",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
-      "note": null,
-      "stage": null
-    },
-    {
-      "number": 22,
-      "round": 6,
-      "date": "2026-12-16",
-      "time": "17:30",
-      "venue": "Ballspielhalle Villach - Lind",
-      "venueId": "19046",
-      "home": "UHC Villach Mix",
-      "away": "SC Ferlach",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 26,
+        "away": 26
+      },
+      "halftime": {
+        "home": 16,
+        "away": 16
+      },
+      "reportId": "95703",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -436,6 +426,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "KOVAC, Lucas",
+        "club": "KAC Handball",
+        "team": "KAC Handball Mix",
+        "value": 23,
+        "games": 3,
+        "attempts": null,
+        "perGame": 7.67
+      },
+      {
+        "rank": 2,
         "name": "HERZOG, Xenia",
         "club": "KAC Handball",
         "team": "KAC Handball Mix",
@@ -445,7 +445,17 @@
         "perGame": 13
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "name": "POSCHL, Philipp",
+        "club": "KAC Handball",
+        "team": "KAC Handball Mix",
+        "value": 13,
+        "games": 2,
+        "attempts": null,
+        "perGame": 6.5
+      },
+      {
+        "rank": 4,
         "name": "SCHIFFER, Felix",
         "club": "KAC Handball",
         "team": "KAC Handball Mix",
@@ -455,7 +465,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 3,
+        "rank": 5,
         "name": "Stanic, Antonio",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -465,17 +475,37 @@
         "perGame": 6.5
       },
       {
-        "rank": 4,
-        "name": "KOVAC, Lucas",
+        "rank": 6,
+        "name": "Rainer, Constantin",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit Mix",
+        "value": 13,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.33
+      },
+      {
+        "rank": 7,
+        "name": "Rauter, Maximilian",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit Mix",
+        "value": 13,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.33
+      },
+      {
+        "rank": 8,
+        "name": "KOFLER, Mia",
         "club": "KAC Handball",
         "team": "KAC Handball Mix",
         "value": 12,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 6
+        "perGame": 4
       },
       {
-        "rank": 5,
+        "rank": 9,
         "name": "STRASSER, David",
         "club": "KAC Handball",
         "team": "KAC Handball Mix",
@@ -485,7 +515,7 @@
         "perGame": 5
       },
       {
-        "rank": 6,
+        "rank": 10,
         "name": "ZECHNER, Elias",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -495,17 +525,7 @@
         "perGame": 5
       },
       {
-        "rank": 7,
-        "name": "KOFLER, Mia",
-        "club": "KAC Handball",
-        "team": "KAC Handball Mix",
-        "value": 9,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4.5
-      },
-      {
-        "rank": 8,
+        "rank": 11,
         "name": "PÖLLINGER-SORRÉ, Maximilian",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -515,7 +535,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 9,
+        "rank": 12,
         "name": "Smolej, Lian",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -525,7 +545,7 @@
         "perGame": 7
       },
       {
-        "rank": 10,
+        "rank": 13,
         "name": "Kapidzic, Elyas",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -535,8 +555,8 @@
         "perGame": 3.5
       },
       {
-        "rank": 11,
-        "name": "Rauter, Maximilian",
+        "rank": 14,
+        "name": "Rachbauer, Jörg",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit Mix",
         "value": 7,
@@ -545,7 +565,17 @@
         "perGame": 3.5
       },
       {
-        "rank": 12,
+        "rank": 15,
+        "name": "Welik, Maximilian",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit Mix",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 16,
         "name": "BRKOVIC, Filip",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -555,7 +585,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 13,
+        "rank": 17,
         "name": "Köchl, Emma",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -565,17 +595,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 14,
-        "name": "POSCHL, Philipp",
+        "rank": 18,
+        "name": "PSCHERNIG-WANDERER, Toni",
         "club": "KAC Handball",
         "team": "KAC Handball Mix",
-        "value": 4,
-        "games": 1,
+        "value": 5,
+        "games": 3,
         "attempts": null,
-        "perGame": 4
+        "perGame": 1.67
       },
       {
-        "rank": 15,
+        "rank": 19,
         "name": "Adan, Velic",
         "club": "UHC Villach",
         "team": "UHC Villach",
@@ -585,7 +615,7 @@
         "perGame": 2
       },
       {
-        "rank": 16,
+        "rank": 20,
         "name": "Ofer, Isabella",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -595,27 +625,17 @@
         "perGame": 2
       },
       {
-        "rank": 17,
-        "name": "PSCHERNIG-WANDERER, Toni",
+        "rank": 21,
+        "name": "LINDNER, Moritz",
         "club": "KAC Handball",
         "team": "KAC Handball Mix",
         "value": 4,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.33
       },
       {
-        "rank": 18,
-        "name": "Rainer, Constantin",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit Mix",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 19,
+        "rank": 22,
         "name": "Hochsteiner, Julia",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -625,7 +645,7 @@
         "perGame": 3
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "JENKO, Anna-Lena",
         "club": "KAC Handball",
         "team": "KAC Handball Mix",
@@ -635,7 +655,7 @@
         "perGame": 3
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "Nau, Delia",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -645,7 +665,7 @@
         "perGame": 3
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "Preissl, Anna",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -655,17 +675,7 @@
         "perGame": 3
       },
       {
-        "rank": 23,
-        "name": "Rachbauer, Jörg",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit Mix",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 24,
+        "rank": 26,
         "name": "BERNEGGER, Felix",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -675,7 +685,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "Gutzinger, Ludwig",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -685,17 +695,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 26,
+        "rank": 28,
         "name": "Kogler, Luise",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit Mix",
         "value": 3,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 1
       },
       {
-        "rank": 27,
+        "rank": 29,
         "name": "ALIC, Izet",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -705,7 +715,7 @@
         "perGame": 1
       },
       {
-        "rank": 28,
+        "rank": 30,
         "name": "Auer, Liliana",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -715,17 +725,17 @@
         "perGame": 1
       },
       {
-        "rank": 29,
-        "name": "LINDNER, Moritz",
-        "club": "KAC Handball",
-        "team": "KAC Handball Mix",
+        "rank": 31,
+        "name": "Salbrechter, Magdalena",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit Mix",
         "value": 2,
         "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 30,
+        "rank": 32,
         "name": "Leitner, Julian",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -735,7 +745,7 @@
         "perGame": 1
       },
       {
-        "rank": 31,
+        "rank": 33,
         "name": "FENZL, Frederika",
         "club": "KAC Handball",
         "team": "KAC Handball Mix",
@@ -745,17 +755,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 32,
-        "name": "Meixner, Philip",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit Mix",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 33,
+        "rank": 34,
         "name": "MEJOR, Adanna",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -765,7 +765,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "Müller, Maximilian",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit Mix",
@@ -775,7 +775,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 35,
+        "rank": 36,
         "name": "Puschitz, Lukas",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -785,7 +785,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 36,
+        "rank": 37,
         "name": "TREJIC, Benjamin",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -793,6 +793,16 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 38,
+        "name": "Meixner, Philip",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit Mix",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
       }
     ],
     "7m": [
@@ -818,26 +828,6 @@
       },
       {
         "rank": 3,
-        "name": "Kogler, Luise",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit Mix",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.5
-      },
-      {
-        "rank": 4,
-        "name": "KOVAC, Lucas",
-        "club": "KAC Handball",
-        "team": "KAC Handball Mix",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.5
-      },
-      {
-        "rank": 5,
         "name": "Köchl, Emma",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -847,7 +837,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 6,
+        "rank": 4,
         "name": "PÖLLINGER-SORRÉ, Maximilian",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -857,7 +847,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 7,
+        "rank": 5,
         "name": "Stanic, Antonio",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -867,7 +857,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 8,
+        "rank": 6,
         "name": "STRASSER, David",
         "club": "KAC Handball",
         "team": "KAC Handball Mix",
@@ -877,13 +867,43 @@
         "perGame": 0.5
       },
       {
-        "rank": 9,
+        "rank": 7,
         "name": "TREJIC, Benjamin",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
         "value": 1,
         "games": null,
         "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 8,
+        "name": "Kogler, Luise",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit Mix",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 9,
+        "name": "KOVAC, Lucas",
+        "club": "KAC Handball",
+        "team": "KAC Handball Mix",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 10,
+        "name": "POSCHL, Philipp",
+        "club": "KAC Handball",
+        "team": "KAC Handball Mix",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
         "perGame": 0.5
       }
     ],
@@ -910,16 +930,6 @@
       },
       {
         "rank": 3,
-        "name": "PSCHERNIG-WANDERER, Toni",
-        "club": "KAC Handball",
-        "team": "KAC Handball Mix",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 4,
         "name": "Hochsteiner, Julia",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen Mix",
@@ -929,7 +939,7 @@
         "perGame": 1
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "Leitner, Julian",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -937,6 +947,16 @@
         "games": 1,
         "attempts": null,
         "perGame": 1
+      },
+      {
+        "rank": 5,
+        "name": "PSCHERNIG-WANDERER, Toni",
+        "club": "KAC Handball",
+        "team": "KAC Handball Mix",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
       },
       {
         "rank": 6,
@@ -999,6 +1019,36 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 2,
+        "name": "POSCHL, Philipp",
+        "club": "KAC Handball",
+        "team": "KAC Handball Mix",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 3,
+        "name": "PSCHERNIG-WANDERER, Toni",
+        "club": "KAC Handball",
+        "team": "KAC Handball Mix",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 4,
+        "name": "Rauter, Maximilian",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit Mix",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
       }
     ],
     "rot": [
@@ -1017,18 +1067,18 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 4,
+      "games": 5,
       "scheduled": 20,
-      "goals": 177,
-      "sevenMAttempts": 17,
-      "sevenMGoals": 9,
+      "goals": 229,
+      "sevenMAttempts": 19,
+      "sevenMGoals": 10,
       "twoMin": 14,
-      "yellow": 1,
+      "yellow": 4,
       "red": 1,
       "spectators": null,
       "homeWins": 2,
       "awayWins": 2,
-      "draws": 0
+      "draws": 1
     },
     "teams": [
       {
@@ -1048,18 +1098,18 @@
       },
       {
         "name": "KAC Handball Mix",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 71,
-        "sevenMAttempts": 4,
-        "sevenMGoals": 2,
+        "goals": 97,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 3,
         "twoMin": 5,
-        "yellow": 0,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
         "awayWins": 1,
-        "draws": 0
+        "draws": 1
       },
       {
         "name": "SC Ferlach",
@@ -1078,18 +1128,18 @@
       },
       {
         "name": "SCA St. Veit Mix",
-        "games": 1,
+        "games": 2,
         "scheduled": 8,
-        "goals": 19,
+        "goals": 45,
         "sevenMAttempts": 1,
         "sevenMGoals": 1,
         "twoMin": 0,
-        "yellow": 1,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
         "awayWins": 0,
-        "draws": 0
+        "draws": 1
       },
       {
         "name": "UHC Villach Mix",
