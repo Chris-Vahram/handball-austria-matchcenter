@@ -2,9 +2,16 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=VHV+26%2F27&group=219753",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=VHV+26%2F27&group=219753"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=VHV+26%2F27&group=219753",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96971&championship=VHV+26%2F27&group=219753",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=VHV+26%2F27&group=219753",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=VHV+26%2F27&group=219753",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=VHV+26%2F27&group=219753",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=VHV+26%2F27&group=219753",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=VHV+26%2F27&group=219753",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=VHV+26%2F27&group=219753"
     ],
-    "importedAt": "2026-12-13T19:50:53.221Z"
+    "importedAt": "2026-12-16T13:30:49.223Z"
   },
   "standings": [],
   "matches": [
@@ -45,12 +52,12 @@
     {
       "number": 3,
       "round": 2,
-      "date": "2029-01-01",
-      "time": "00:00",
+      "date": "2027-01-26",
+      "time": "17:15",
       "venue": "Messhalle 2 Dornbirn",
       "venueId": "18506",
       "home": "SSV Dornbirn Schoren",
-      "away": "Sieger Lustenau vs. Bregenz",
+      "away": "Bregenz Handball",
       "status": "scheduled",
       "score": null,
       "halftime": null,
@@ -68,15 +75,335 @@
       "venueId": "21608",
       "home": "HC Lustenau",
       "away": "Bregenz Handball",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 14,
+        "away": 19
+      },
+      "halftime": {
+        "home": 4,
+        "away": 9
+      },
+      "reportId": "96971",
+      "reportApproved": false,
       "note": null,
       "stage": "1. Runde"
     }
   ],
-  "stats": {},
-  "groupStats": null
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Aleksic, Nina",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 9,
+        "games": 1,
+        "attempts": null,
+        "perGame": 9
+      },
+      {
+        "rank": 2,
+        "name": "Morris, Louisa",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 7,
+        "games": 1,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 3,
+        "name": "Winder-Bilgeri, Pia",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 4,
+        "name": "Zehrer, Leonora",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 5,
+        "name": "Zeljko, Mia",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 6,
+        "name": "Lackovic, Valentina",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 7,
+        "name": "Peschl, Fina",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 8,
+        "name": "Bickel, Elena",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 9,
+        "name": "Haritonenko, Charlotte",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 10,
+        "name": "Winder, Rosa",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 11,
+        "name": "Zeilinger, Maylin",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "Morris, Louisa",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 2
+      },
+      {
+        "rank": 2,
+        "name": "Aleksic, Nina",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
+        "name": "Peschl, Fina",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Winder-Bilgeri, Pia",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "Lackovic, Valentina",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 2,
+        "name": "Aleksic, Nina",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
+        "name": "Morris, Louisa",
+        "club": "HC Lustenau",
+        "team": "HC Lustenau",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Winder-Bilgeri, Pia",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "Egbe, Rania",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "rot": [
+      {
+        "rank": 1,
+        "name": "Bergmayer, Zita",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ]
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 1,
+      "scheduled": 3,
+      "goals": 33,
+      "sevenMAttempts": 7,
+      "sevenMGoals": 5,
+      "twoMin": 5,
+      "yellow": 1,
+      "red": 1,
+      "spectators": null,
+      "homeWins": 0,
+      "awayWins": 1,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "Alpla HC Hard",
+        "games": 0,
+        "scheduled": 1,
+        "goals": 0,
+        "sevenMAttempts": 0,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "Bregenz Handball",
+        "games": 1,
+        "scheduled": 2,
+        "goals": 19,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 2,
+        "twoMin": 2,
+        "yellow": 1,
+        "red": 1,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 1,
+        "draws": 0
+      },
+      {
+        "name": "HC BW Feldkirch",
+        "games": 0,
+        "scheduled": 1,
+        "goals": 0,
+        "sevenMAttempts": 0,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "HC Lustenau",
+        "games": 1,
+        "scheduled": 1,
+        "goals": 14,
+        "sevenMAttempts": 5,
+        "sevenMGoals": 3,
+        "twoMin": 3,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "SSV Dornbirn Schoren",
+        "games": 0,
+        "scheduled": 1,
+        "goals": 0,
+        "sevenMAttempts": 0,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      }
+    ]
+  }
 }

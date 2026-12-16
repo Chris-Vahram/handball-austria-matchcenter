@@ -5,6 +5,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=KHV+26%2F27&group=218650",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95764&championship=KHV+26%2F27&group=218650",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95770&championship=KHV+26%2F27&group=218650",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95778&championship=KHV+26%2F27&group=218650",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95780&championship=KHV+26%2F27&group=218650",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=KHV+26%2F27&group=218650",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=KHV+26%2F27&group=218650",
@@ -13,20 +14,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=KHV+26%2F27&group=218650",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=KHV+26%2F27&group=218650"
     ],
-    "importedAt": "2026-12-15T21:44:26.813Z"
+    "importedAt": "2026-12-16T13:30:49.223Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "KAC Handball",
-      "played": 2,
-      "won": 2,
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 83,
-      "goalsAgainst": 51,
-      "goalDiff": 32,
-      "points": 4
+      "goalsFor": 116,
+      "goalsAgainst": 78,
+      "goalDiff": 38,
+      "points": 6
     },
     {
       "rank": 2,
@@ -43,13 +44,13 @@
     {
       "rank": 3,
       "team": "SCA St. Veit",
-      "played": 2,
+      "played": 3,
       "won": 0,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 64,
-      "goalsAgainst": 74,
-      "goalDiff": -10,
+      "lost": 3,
+      "goalsFor": 91,
+      "goalsAgainst": 107,
+      "goalDiff": -16,
       "points": 0
     }
   ],
@@ -132,11 +133,17 @@
       "venueId": "18487",
       "home": "KAC Handball",
       "away": "SCA St. Veit",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 33,
+        "away": 27
+      },
+      "halftime": {
+        "home": 15,
+        "away": 11
+      },
+      "reportId": "95778",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -284,53 +291,63 @@
         "name": "GLANTSCHNIG, Paul",
         "club": "KAC Handball",
         "team": "KAC Handball",
-        "value": 33,
-        "games": 2,
+        "value": 49,
+        "games": 3,
         "attempts": null,
-        "perGame": 16.5
+        "perGame": 16.33
       },
       {
         "rank": 2,
-        "name": "KLIMENT, Leonard",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 19,
-        "games": 2,
+        "name": "RABL, Simon",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 29,
+        "games": 3,
         "attempts": null,
-        "perGame": 9.5
+        "perGame": 9.67
       },
       {
         "rank": 3,
         "name": "VERDERBER, Lorenz",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
-        "value": 19,
-        "games": 2,
+        "value": 26,
+        "games": 3,
         "attempts": null,
-        "perGame": 9.5
+        "perGame": 8.67
       },
       {
         "rank": 4,
-        "name": "RABL, Simon",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 18,
-        "games": 2,
+        "name": "KLIMENT, Leonard",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 23,
+        "games": 3,
         "attempts": null,
-        "perGame": 9
+        "perGame": 7.67
       },
       {
         "rank": 5,
         "name": "WOHLFAHRT, Dorian",
         "club": "KAC Handball",
         "team": "KAC Handball",
-        "value": 12,
-        "games": 1,
+        "value": 17,
+        "games": 2,
         "attempts": null,
-        "perGame": 12
+        "perGame": 8.5
       },
       {
         "rank": 6,
+        "name": "SCHROTT, Jamie",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 12,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 7,
         "name": "Klemenc, Nico Raphael",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -340,7 +357,17 @@
         "perGame": 5.5
       },
       {
-        "rank": 7,
+        "rank": 8,
+        "name": "RAINER, Julius",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 9,
         "name": "WEIß, Isaak",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -350,27 +377,37 @@
         "perGame": 10
       },
       {
-        "rank": 8,
-        "name": "SCHROTT, Jamie",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
+        "rank": 10,
+        "name": "SCHWINGER, Luca",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 11,
+        "name": "Pirolt, Tobias",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
         "value": 9,
         "games": 2,
         "attempts": null,
         "perGame": 4.5
       },
       {
-        "rank": 9,
-        "name": "RAINER, Julius",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
+        "rank": 12,
+        "name": "VADNJAL, Lukas",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
         "value": 8,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 4
+        "perGame": 2.67
       },
       {
-        "rank": 10,
+        "rank": 13,
         "name": "LANGGNER, Luka",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -380,7 +417,7 @@
         "perGame": 7
       },
       {
-        "rank": 11,
+        "rank": 14,
         "name": "STULLER, Louis",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -390,7 +427,7 @@
         "perGame": 7
       },
       {
-        "rank": 12,
+        "rank": 15,
         "name": "Nagele, Elias",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -400,37 +437,17 @@
         "perGame": 3.5
       },
       {
-        "rank": 13,
-        "name": "SCHWINGER, Luca",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 7,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3.5
-      },
-      {
-        "rank": 14,
-        "name": "Pirolt, Tobias",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 6,
-        "games": 1,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 15,
-        "name": "VADNJAL, Lukas",
+        "rank": 16,
+        "name": "MISCHKREU, Jan",
         "club": "KAC Handball",
         "team": "KAC Handball",
-        "value": 5,
-        "games": 2,
+        "value": 4,
+        "games": 3,
         "attempts": null,
-        "perGame": 2.5
+        "perGame": 1.33
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "SALBRECHTER, Matthias",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -440,7 +457,7 @@
         "perGame": 3
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "HAFNER, Kilian Levi",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -448,16 +465,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 1.5
-      },
-      {
-        "rank": 18,
-        "name": "KOGLER, Valentin",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
       },
       {
         "rank": 19,
@@ -481,9 +488,9 @@
       },
       {
         "rank": 21,
-        "name": "MISCHKREU, Jan",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
+        "name": "KOGLER, Valentin",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
         "value": 2,
         "games": 2,
         "attempts": null,
@@ -511,36 +518,6 @@
       },
       {
         "rank": 24,
-        "name": "BRANDL, Konstantin",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 25,
-        "name": "DWORAK, Simon",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 26,
-        "name": "KRAPESCH, Benjamin",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 27,
         "name": "PRIMIK, Elias",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -548,28 +525,58 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 25,
+        "name": "BRANDL, Konstantin",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 26,
+        "name": "DWORAK, Simon",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 27,
+        "name": "KRAPESCH, Benjamin",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
       }
     ],
     "7m": [
       {
         "rank": 1,
+        "name": "RABL, Simon",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 7,
+        "games": null,
+        "attempts": 12,
+        "perGame": 2.33
+      },
+      {
+        "rank": 2,
         "name": "VERDERBER, Lorenz",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
         "value": 4,
         "games": null,
         "attempts": 5,
-        "perGame": 2
-      },
-      {
-        "rank": 2,
-        "name": "RABL, Simon",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 3,
-        "games": null,
-        "attempts": 7,
-        "perGame": 1.5
+        "perGame": 1.33
       },
       {
         "rank": 3,
@@ -583,38 +590,68 @@
       },
       {
         "rank": 4,
+        "name": "KLIMENT, Leonard",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 5,
         "name": "MISCHKREU, Jan",
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
-        "rank": 5,
+        "rank": 6,
+        "name": "SCHROTT, Jamie",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 7,
         "name": "BRANDL, Konstantin",
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
-        "rank": 6,
+        "rank": 8,
         "name": "SCHWINGER, Luca",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
         "value": 1,
         "games": null,
-        "attempts": 3,
-        "perGame": 0.5
+        "attempts": 4,
+        "perGame": 0.33
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
+        "name": "SCHROTT, Jamie",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
         "name": "HAFNER, Kilian Levi",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -624,27 +661,7 @@
         "perGame": 1
       },
       {
-        "rank": 2,
-        "name": "SCHROTT, Jamie",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
         "rank": 3,
-        "name": "SCHWINGER, Luca",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 4,
         "name": "STULLER, Louis",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -654,7 +671,27 @@
         "perGame": 1
       },
       {
+        "rank": 4,
+        "name": "GLANTSCHNIG, Paul",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
         "rank": 5,
+        "name": "SCHWINGER, Luca",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 6,
         "name": "Kapidzic, Elyas",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -664,7 +701,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 6,
+        "rank": 7,
+        "name": "KOGLER, Valentin",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 8,
         "name": "PRIMIK, Elias",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -674,24 +721,24 @@
         "perGame": 0.5
       },
       {
-        "rank": 7,
+        "rank": 9,
         "name": "VADNJAL, Lukas",
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
-        "rank": 8,
+        "rank": 10,
         "name": "VERDERBER, Lorenz",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       }
     ],
     "gelb": [
@@ -701,9 +748,9 @@
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 2,
@@ -711,9 +758,19 @@
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
+      },
+      {
+        "rank": 3,
+        "name": "VERDERBER, Lorenz",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
       }
     ],
     "rot": []
@@ -721,32 +778,32 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 3,
+      "games": 4,
       "scheduled": 12,
-      "goals": 198,
-      "sevenMAttempts": 27,
-      "sevenMGoals": 12,
-      "twoMin": 11,
-      "yellow": 2,
+      "goals": 258,
+      "sevenMAttempts": 35,
+      "sevenMGoals": 18,
+      "twoMin": 15,
+      "yellow": 3,
       "red": 0,
       "spectators": null,
-      "homeWins": 1,
+      "homeWins": 2,
       "awayWins": 2,
       "draws": 0
     },
     "teams": [
       {
         "name": "KAC Handball",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 83,
-        "sevenMAttempts": 4,
-        "sevenMGoals": 2,
-        "twoMin": 3,
+        "goals": 116,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 4,
+        "twoMin": 6,
         "yellow": 1,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 2,
         "draws": 0
       },
@@ -767,13 +824,13 @@
       },
       {
         "name": "SCA St. Veit",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 64,
-        "sevenMAttempts": 16,
-        "sevenMGoals": 8,
-        "twoMin": 3,
-        "yellow": 1,
+        "goals": 91,
+        "sevenMAttempts": 22,
+        "sevenMGoals": 12,
+        "twoMin": 4,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
         "homeWins": 0,

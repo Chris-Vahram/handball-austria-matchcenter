@@ -6,6 +6,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95554&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95555&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95558&championship=KHV+26%2F27&group=218662",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95564&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95565&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95566&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95568&championship=KHV+26%2F27&group=218662",
@@ -19,7 +20,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=KHV+26%2F27&group=218662"
     ],
-    "importedAt": "2026-12-12T16:56:29.080Z"
+    "importedAt": "2026-12-16T13:30:49.223Z"
   },
   "standings": [
     {
@@ -49,25 +50,25 @@
     {
       "rank": 3,
       "team": "KAC Handball",
-      "played": 4,
-      "won": 1,
+      "played": 5,
+      "won": 2,
       "drawn": 0,
       "lost": 3,
-      "goalsFor": 65,
-      "goalsAgainst": 124,
-      "goalDiff": -59,
-      "points": 2
+      "goalsFor": 97,
+      "goalsAgainst": 150,
+      "goalDiff": -53,
+      "points": 4
     },
     {
       "rank": 4,
       "team": "UHC Villach",
-      "played": 5,
+      "played": 6,
       "won": 0,
       "drawn": 0,
-      "lost": 5,
-      "goalsFor": 121,
-      "goalsAgainst": 168,
-      "goalDiff": -47,
+      "lost": 6,
+      "goalsFor": 147,
+      "goalsAgainst": 200,
+      "goalDiff": -53,
       "points": 0
     }
   ],
@@ -288,11 +289,17 @@
       "venueId": "18487",
       "home": "KAC Handball",
       "away": "UHC Villach",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 32,
+        "away": 26
+      },
+      "halftime": {
+        "home": 13,
+        "away": 10
+      },
+      "reportId": "95564",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -522,6 +529,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "Moser, Alisa",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 53,
+        "games": 6,
+        "attempts": null,
+        "perGame": 8.83
+      },
+      {
+        "rank": 2,
         "name": "RAUNIG, Marlene",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -531,17 +548,17 @@
         "perGame": 9.4
       },
       {
-        "rank": 2,
-        "name": "Moser, Alisa",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
-        "value": 43,
+        "rank": 3,
+        "name": "BITTMANN, Emily",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 38,
         "games": 5,
         "attempts": null,
-        "perGame": 8.6
+        "perGame": 7.6
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Schneider, Lillith",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -551,7 +568,7 @@
         "perGame": 7
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "WOLTE, Jolie",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -561,7 +578,27 @@
         "perGame": 7
       },
       {
-        "rank": 5,
+        "rank": 6,
+        "name": "Huber, Laura",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 35,
+        "games": 6,
+        "attempts": null,
+        "perGame": 5.83
+      },
+      {
+        "rank": 7,
+        "name": "MOOSBRUGGER, Nathalie",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 30,
+        "games": 4,
+        "attempts": null,
+        "perGame": 7.5
+      },
+      {
+        "rank": 8,
         "name": "NISIC, Teodora",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -571,7 +608,7 @@
         "perGame": 7.5
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "JÄGER, Hannah",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -581,7 +618,7 @@
         "perGame": 6
       },
       {
-        "rank": 7,
+        "rank": 10,
         "name": "KOMBACHER, Anna",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -591,17 +628,7 @@
         "perGame": 7.25
       },
       {
-        "rank": 8,
-        "name": "Huber, Laura",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
-        "value": 28,
-        "games": 5,
-        "attempts": null,
-        "perGame": 5.6
-      },
-      {
-        "rank": 9,
+        "rank": 11,
         "name": "Unterweger, Milena",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -611,7 +638,7 @@
         "perGame": 6.75
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "STUBINGER, Mathilda",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -621,34 +648,14 @@
         "perGame": 6.5
       },
       {
-        "rank": 11,
-        "name": "BITTMANN, Emily",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 25,
-        "games": 4,
-        "attempts": null,
-        "perGame": 6.25
-      },
-      {
-        "rank": 12,
-        "name": "MOOSBRUGGER, Nathalie",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 24,
-        "games": 3,
-        "attempts": null,
-        "perGame": 8
-      },
-      {
         "rank": 13,
         "name": "Puschnig, Joelina",
         "club": "UHC Villach",
         "team": "UHC Villach",
-        "value": 18,
-        "games": 5,
+        "value": 25,
+        "games": 6,
         "attempts": null,
-        "perGame": 3.6
+        "perGame": 4.17
       },
       {
         "rank": 14,
@@ -656,12 +663,22 @@
         "club": "UHC Villach",
         "team": "UHC Villach",
         "value": 15,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 3
+        "perGame": 2.5
       },
       {
         "rank": 15,
+        "name": "Eicher, Stella",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 15,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 16,
         "name": "Merl, Nina",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -671,17 +688,17 @@
         "perGame": 4.33
       },
       {
-        "rank": 16,
-        "name": "Eicher, Stella",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
-        "value": 13,
+        "rank": 17,
+        "name": "KUNDIGRABER, Valentina",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 12,
         "games": 5,
         "attempts": null,
-        "perGame": 2.6
+        "perGame": 2.4
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Fischer, Hannah",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -691,7 +708,7 @@
         "perGame": 2
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "TRAPITSCH, Carla",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -701,8 +718,8 @@
         "perGame": 1.6
       },
       {
-        "rank": 19,
-        "name": "KUNDIGRABER, Valentina",
+        "rank": 20,
+        "name": "VUKOVIC, Selma",
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 7,
@@ -711,7 +728,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "Schmarl, Anika",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -721,7 +738,7 @@
         "perGame": 5
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "Niederbichler, Lilly Sophie",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -731,7 +748,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "KOPEINIG, Rosina",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -741,17 +758,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 23,
-        "name": "VUKOVIC, Selma",
+        "rank": 24,
+        "name": "MAIERITSCH, Elisabeth",
         "club": "KAC Handball",
         "team": "KAC Handball",
-        "value": 4,
-        "games": 3,
+        "value": 3,
+        "games": 1,
         "attempts": null,
-        "perGame": 1.33
+        "perGame": 3
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "CERNY, Carla",
         "club": "KAC Handball",
         "team": "KAC Handball",
@@ -761,7 +778,7 @@
         "perGame": 1
       },
       {
-        "rank": 25,
+        "rank": 26,
         "name": "Sima-Witasek, Helena",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -771,7 +788,17 @@
         "perGame": 0.75
       },
       {
-        "rank": 26,
+        "rank": 27,
+        "name": "SAFARI, Zeynab",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 28,
         "name": "SOKOLI, Elena",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -781,7 +808,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 27,
+        "rank": 29,
         "name": "Mielke, Luise",
         "club": "UHC Villach",
         "team": "UHC Villach",
@@ -791,17 +818,17 @@
         "perGame": 1
       },
       {
-        "rank": 28,
+        "rank": 30,
         "name": "Gerss, Stephanie",
         "club": "UHC Villach",
         "team": "UHC Villach",
         "value": 2,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.4
+        "perGame": 0.33
       },
       {
-        "rank": 29,
+        "rank": 31,
         "name": "Fugger, Melissa",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -811,7 +838,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 30,
+        "rank": 32,
         "name": "HÖRTING-ALLMER, Sofia",
         "club": "KAC Handball",
         "team": "KAC Handball",
@@ -819,21 +846,21 @@
         "games": 3,
         "attempts": null,
         "perGame": 0.33
-      },
-      {
-        "rank": 31,
-        "name": "SAFARI, Zeynab",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
       }
     ],
     "7m": [
       {
         "rank": 1,
+        "name": "Moser, Alisa",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 10,
+        "games": null,
+        "attempts": 15,
+        "perGame": 1.67
+      },
+      {
+        "rank": 2,
         "name": "RAUNIG, Marlene",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -843,17 +870,17 @@
         "perGame": 1.8
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "Dreschl, Ines",
         "club": "UHC Villach",
         "team": "UHC Villach",
         "value": 8,
         "games": null,
         "attempts": 10,
-        "perGame": 1.6
+        "perGame": 1.33
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "NISIC, Teodora",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -863,7 +890,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "STUBINGER, Mathilda",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -871,16 +898,6 @@
         "games": null,
         "attempts": 7,
         "perGame": 1.25
-      },
-      {
-        "rank": 5,
-        "name": "Moser, Alisa",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
-        "value": 4,
-        "games": null,
-        "attempts": 7,
-        "perGame": 0.8
       },
       {
         "rank": 6,
@@ -909,8 +926,8 @@
         "team": "KAC Handball",
         "value": 2,
         "games": null,
-        "attempts": 3,
-        "perGame": 0.67
+        "attempts": 4,
+        "perGame": 0.5
       },
       {
         "rank": 9,
@@ -920,7 +937,7 @@
         "value": 2,
         "games": null,
         "attempts": 4,
-        "perGame": 0.5
+        "perGame": 0.4
       },
       {
         "rank": 10,
@@ -944,16 +961,6 @@
       },
       {
         "rank": 12,
-        "name": "Huber, Laura",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
-      },
-      {
-        "rank": 13,
         "name": "WOLTE, Jolie",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -961,6 +968,16 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.2
+      },
+      {
+        "rank": 13,
+        "name": "Huber, Laura",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
       },
       {
         "rank": 14,
@@ -979,26 +996,26 @@
         "name": "VUKOVIC, Selma",
         "club": "KAC Handball",
         "team": "KAC Handball",
-        "value": 4,
-        "games": 3,
+        "value": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.33333
+        "perGame": 1.25
       },
       {
         "rank": 2,
-        "name": "Dreschl, Ines",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 3,
         "name": "Huber, Laura",
         "club": "UHC Villach",
         "team": "UHC Villach",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 3,
+        "name": "KUNDIGRABER, Valentina",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
         "value": 3,
         "games": 5,
         "attempts": null,
@@ -1006,17 +1023,17 @@
       },
       {
         "rank": 4,
-        "name": "KUNDIGRABER, Valentina",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 2,
-        "games": 4,
+        "name": "Dreschl, Ines",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 3,
+        "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
       {
         "rank": 5,
-        "name": "SAFARI, Zeynab",
+        "name": "MOOSBRUGGER, Nathalie",
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 2,
@@ -1046,16 +1063,6 @@
       },
       {
         "rank": 8,
-        "name": "Eicher, Stella",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 9,
         "name": "JÄGER, Hannah",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -1065,10 +1072,20 @@
         "perGame": 0.4
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "RAUNIG, Marlene",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 10,
+        "name": "SAFARI, Zeynab",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
         "value": 2,
         "games": 5,
         "attempts": null,
@@ -1096,6 +1113,16 @@
       },
       {
         "rank": 13,
+        "name": "Eicher, Stella",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 14,
         "name": "HÖRTING-ALLMER, Sofia",
         "club": "KAC Handball",
         "team": "KAC Handball",
@@ -1105,7 +1132,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "KOPEINIG, Rosina",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -1115,27 +1142,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 15,
-        "name": "MOOSBRUGGER, Nathalie",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
         "rank": 16,
-        "name": "BITTMANN, Emily",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 17,
         "name": "Fischer, Hannah",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -1145,7 +1152,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "NISIC, Teodora",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -1155,7 +1162,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "STUBINGER, Mathilda",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -1165,17 +1172,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 20,
-        "name": "Puschnig, Joelina",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
+        "rank": 19,
+        "name": "BITTMANN, Emily",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
         "value": 1,
         "games": 5,
         "attempts": null,
         "perGame": 0.2
       },
       {
-        "rank": 21,
+        "rank": 20,
         "name": "TRAPITSCH, Carla",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -1183,6 +1190,16 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.2
+      },
+      {
+        "rank": 21,
+        "name": "Puschnig, Joelina",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       }
     ],
     "gelb": [
@@ -1208,9 +1225,9 @@
       },
       {
         "rank": 3,
-        "name": "Dreschl, Ines",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
+        "name": "KUNDIGRABER, Valentina",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -1218,26 +1235,6 @@
       },
       {
         "rank": 4,
-        "name": "Eicher, Stella",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 5,
-        "name": "Moser, Alisa",
-        "club": "UHC Villach",
-        "team": "UHC Villach",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 6,
         "name": "Schneider, Lillith",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -1245,6 +1242,36 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.2
+      },
+      {
+        "rank": 5,
+        "name": "Dreschl, Ines",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 6,
+        "name": "Eicher, Stella",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 7,
+        "name": "Moser, Alisa",
+        "club": "UHC Villach",
+        "team": "UHC Villach",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       }
     ],
     "rot": [
@@ -1263,16 +1290,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 9,
+      "games": 10,
       "scheduled": 24,
-      "goals": 495,
-      "sevenMAttempts": 62,
-      "sevenMGoals": 44,
-      "twoMin": 37,
-      "yellow": 8,
+      "goals": 553,
+      "sevenMAttempts": 72,
+      "sevenMGoals": 50,
+      "twoMin": 42,
+      "yellow": 9,
       "red": 1,
       "spectators": null,
-      "homeWins": 4,
+      "homeWins": 5,
       "awayWins": 5,
       "draws": 0
     },
@@ -1294,16 +1321,16 @@
       },
       {
         "name": "KAC Handball",
-        "games": 4,
+        "games": 5,
         "scheduled": 12,
-        "goals": 65,
-        "sevenMAttempts": 9,
+        "goals": 97,
+        "sevenMAttempts": 11,
         "sevenMGoals": 5,
-        "twoMin": 13,
-        "yellow": 1,
+        "twoMin": 16,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 1,
         "draws": 0
       },
@@ -1324,12 +1351,12 @@
       },
       {
         "name": "UHC Villach",
-        "games": 5,
+        "games": 6,
         "scheduled": 12,
-        "goals": 121,
-        "sevenMAttempts": 18,
-        "sevenMGoals": 13,
-        "twoMin": 9,
+        "goals": 147,
+        "sevenMAttempts": 26,
+        "sevenMGoals": 19,
+        "twoMin": 11,
         "yellow": 3,
         "red": 0,
         "spectators": null,
