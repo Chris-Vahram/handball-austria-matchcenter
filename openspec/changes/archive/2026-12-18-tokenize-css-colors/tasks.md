@@ -12,4 +12,4 @@
 
 - [x] 3.1 Guard test passes; `npm test`, `npm run lint`, `npm run typecheck`, `npm run build:e2e` + `npm run test:e2e`
 - [x] 3.2 "After" screenshots identical to "before" (pixel diff or side-by-side)
-- [ ] 3.3 Update `DESIGN.md` colour section with the new tokens (done); archive change (lead)
+- [x] 3.3 Update `DESIGN.md` colour section with the new tokens (done); archive change (lead)

@@ -18,7 +18,7 @@ Bewerbe live in the current `index.json` and per-season archive `index.json` fil
 
 ## Risks / Trade-offs
 
-- **[Wrong match]** Two different Bewerbe could normalize equal across seasons (e.g. a league restructured but name kept). → Accept: same Verband, phase and name is what fans mean by "same Bewerb"; mismatch is visible in the target header.
+- **[Wrong match]** Two different Bewerbe could normalize equal across seasons (e.g. a league restructured but name kept). → Accept: same Verband, grouping and name is what fans mean by "same Bewerb"; mismatch is visible in the target header.
 - **[Coverage ~58 %]** Many Bewerbe get no switch. → Accepted by owner; archive directory stays the fallback.
 - **[Sponsor list drifts]** A new sponsor prefix breaks matches for that season. → Add the token to `norm` when noticed (one-line change + test case).
 - **[Index growth]** 10 seasons × ~370 entries = ~4,000 entries in one Map, built once per server instance. Negligible.

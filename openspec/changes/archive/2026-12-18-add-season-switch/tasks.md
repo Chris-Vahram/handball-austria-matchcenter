@@ -13,4 +13,4 @@
 ## 3. Verify
 
 - [x] 3.1 `npm test`, `npm run lint`, `npm run typecheck`, `npm run build:e2e` + `npm run test:e2e`, check 390 px screenshot of open/closed switch
-- [ ] 3.2 Update `openspec/docs` / CLAUDE.md status line; archive change
+- [x] 3.2 Update `openspec/docs` / CLAUDE.md status line; archive change
