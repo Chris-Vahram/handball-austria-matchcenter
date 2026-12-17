@@ -11,6 +11,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95566&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95568&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95571&championship=KHV+26%2F27&group=218662",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95572&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95573&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95574&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=KHV+26%2F27&group=218662",
@@ -20,20 +21,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=KHV+26%2F27&group=218662",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=KHV+26%2F27&group=218662"
     ],
-    "importedAt": "2026-12-16T13:30:49.223Z"
+    "importedAt": "2026-12-17T08:29:57.447Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "SCA St. Veit",
-      "played": 5,
-      "won": 5,
+      "played": 6,
+      "won": 6,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 192,
-      "goalsAgainst": 109,
-      "goalDiff": 83,
-      "points": 10
+      "goalsFor": 215,
+      "goalsAgainst": 131,
+      "goalDiff": 84,
+      "points": 12
     },
     {
       "rank": 2,
@@ -50,13 +51,13 @@
     {
       "rank": 3,
       "team": "KAC Handball",
-      "played": 5,
+      "played": 6,
       "won": 2,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 97,
-      "goalsAgainst": 150,
-      "goalDiff": -53,
+      "lost": 4,
+      "goalsFor": 119,
+      "goalsAgainst": 173,
+      "goalDiff": -54,
       "points": 4
     },
     {
@@ -312,11 +313,17 @@
       "venueId": "18487",
       "home": "KAC Handball",
       "away": "SCA St. Veit",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 22,
+        "away": 23
+      },
+      "halftime": {
+        "home": 11,
+        "away": 11
+      },
+      "reportId": "95572",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -529,6 +536,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "RAUNIG, Marlene",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 58,
+        "games": 6,
+        "attempts": null,
+        "perGame": 9.67
+      },
+      {
+        "rank": 2,
         "name": "Moser, Alisa",
         "club": "UHC Villach",
         "team": "UHC Villach",
@@ -538,18 +555,18 @@
         "perGame": 8.83
       },
       {
-        "rank": 2,
-        "name": "RAUNIG, Marlene",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 47,
-        "games": 5,
-        "attempts": null,
-        "perGame": 9.4
-      },
-      {
         "rank": 3,
         "name": "BITTMANN, Emily",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 47,
+        "games": 6,
+        "attempts": null,
+        "perGame": 7.83
+      },
+      {
+        "rank": 4,
+        "name": "MOOSBRUGGER, Nathalie",
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 38,
@@ -558,7 +575,17 @@
         "perGame": 7.6
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "name": "WOLTE, Jolie",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 38,
+        "games": 6,
+        "attempts": null,
+        "perGame": 6.33
+      },
+      {
+        "rank": 6,
         "name": "Schneider, Lillith",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -568,17 +595,7 @@
         "perGame": 7
       },
       {
-        "rank": 5,
-        "name": "WOLTE, Jolie",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 35,
-        "games": 5,
-        "attempts": null,
-        "perGame": 7
-      },
-      {
-        "rank": 6,
+        "rank": 7,
         "name": "Huber, Laura",
         "club": "UHC Villach",
         "team": "UHC Villach",
@@ -588,17 +605,27 @@
         "perGame": 5.83
       },
       {
-        "rank": 7,
-        "name": "MOOSBRUGGER, Nathalie",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 30,
-        "games": 4,
+        "rank": 8,
+        "name": "KOMBACHER, Anna",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 32,
+        "games": 5,
         "attempts": null,
-        "perGame": 7.5
+        "perGame": 6.4
       },
       {
-        "rank": 8,
+        "rank": 9,
+        "name": "JÄGER, Hannah",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 31,
+        "games": 6,
+        "attempts": null,
+        "perGame": 5.17
+      },
+      {
+        "rank": 10,
         "name": "NISIC, Teodora",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -606,26 +633,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 7.5
-      },
-      {
-        "rank": 9,
-        "name": "JÄGER, Hannah",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 30,
-        "games": 5,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 10,
-        "name": "KOMBACHER, Anna",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 29,
-        "games": 4,
-        "attempts": null,
-        "perGame": 7.25
       },
       {
         "rank": 11,
@@ -679,6 +686,16 @@
       },
       {
         "rank": 16,
+        "name": "KUNDIGRABER, Valentina",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 14,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 17,
         "name": "Merl, Nina",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -688,17 +705,17 @@
         "perGame": 4.33
       },
       {
-        "rank": 17,
-        "name": "KUNDIGRABER, Valentina",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 12,
-        "games": 5,
+        "rank": 18,
+        "name": "TRAPITSCH, Carla",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 10,
+        "games": 6,
         "attempts": null,
-        "perGame": 2.4
+        "perGame": 1.67
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "Fischer, Hannah",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -708,27 +725,27 @@
         "perGame": 2
       },
       {
-        "rank": 19,
-        "name": "TRAPITSCH, Carla",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 8,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.6
-      },
-      {
         "rank": 20,
         "name": "VUKOVIC, Selma",
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 7,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 1.75
+        "perGame": 1.4
       },
       {
         "rank": 21,
+        "name": "SOKOLI, Elena",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 6,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 22,
         "name": "Schmarl, Anika",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -738,7 +755,17 @@
         "perGame": 5
       },
       {
-        "rank": 22,
+        "rank": 23,
+        "name": "MAIERITSCH, Elisabeth",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 24,
         "name": "Niederbichler, Lilly Sophie",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -748,7 +775,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "KOPEINIG, Rosina",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -758,17 +785,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 24,
-        "name": "MAIERITSCH, Elisabeth",
+        "rank": 26,
+        "name": "SAFARI, Zeynab",
         "club": "KAC Handball",
         "team": "KAC Handball",
-        "value": 3,
-        "games": 1,
+        "value": 4,
+        "games": 6,
         "attempts": null,
-        "perGame": 3
+        "perGame": 0.67
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "CERNY, Carla",
         "club": "KAC Handball",
         "team": "KAC Handball",
@@ -778,7 +805,7 @@
         "perGame": 1
       },
       {
-        "rank": 26,
+        "rank": 28,
         "name": "Sima-Witasek, Helena",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -786,26 +813,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.75
-      },
-      {
-        "rank": 27,
-        "name": "SAFARI, Zeynab",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 28,
-        "name": "SOKOLI, Elena",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
       },
       {
         "rank": 29,
@@ -833,9 +840,9 @@
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
         "rank": 32,
@@ -851,6 +858,16 @@
     "7m": [
       {
         "rank": 1,
+        "name": "RAUNIG, Marlene",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 12,
+        "games": null,
+        "attempts": 12,
+        "perGame": 2
+      },
+      {
+        "rank": 2,
         "name": "Moser, Alisa",
         "club": "UHC Villach",
         "team": "UHC Villach",
@@ -858,16 +875,6 @@
         "games": null,
         "attempts": 15,
         "perGame": 1.67
-      },
-      {
-        "rank": 2,
-        "name": "RAUNIG, Marlene",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 9,
-        "games": null,
-        "attempts": 9,
-        "perGame": 1.8
       },
       {
         "rank": 3,
@@ -901,16 +908,6 @@
       },
       {
         "rank": 6,
-        "name": "JÄGER, Hannah",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.4
-      },
-      {
-        "rank": 7,
         "name": "Schneider, Lillith",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -920,18 +917,18 @@
         "perGame": 0.4
       },
       {
-        "rank": 8,
-        "name": "MOOSBRUGGER, Nathalie",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
+        "rank": 7,
+        "name": "JÄGER, Hannah",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
         "value": 2,
         "games": null,
-        "attempts": 4,
-        "perGame": 0.5
+        "attempts": 2,
+        "perGame": 0.33
       },
       {
-        "rank": 9,
-        "name": "BITTMANN, Emily",
+        "rank": 8,
+        "name": "MOOSBRUGGER, Nathalie",
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 2,
@@ -940,17 +937,17 @@
         "perGame": 0.4
       },
       {
-        "rank": 10,
-        "name": "Fugger, Melissa",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 1,
+        "rank": 9,
+        "name": "BITTMANN, Emily",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 2,
         "games": null,
-        "attempts": 1,
-        "perGame": 0.5
+        "attempts": 5,
+        "perGame": 0.33
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "CERNY, Carla",
         "club": "KAC Handball",
         "team": "KAC Handball",
@@ -960,20 +957,30 @@
         "perGame": 0.33
       },
       {
-        "rank": 12,
-        "name": "WOLTE, Jolie",
+        "rank": 11,
+        "name": "Fugger, Melissa",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.2
+        "perGame": 0.33
       },
       {
-        "rank": 13,
+        "rank": 12,
         "name": "Huber, Laura",
         "club": "UHC Villach",
         "team": "UHC Villach",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 13,
+        "name": "WOLTE, Jolie",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -988,6 +995,16 @@
         "games": null,
         "attempts": 2,
         "perGame": 0.25
+      },
+      {
+        "rank": 15,
+        "name": "MAIERITSCH, Elisabeth",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.5
       }
     ],
     "zeitstrafen": [
@@ -997,9 +1014,9 @@
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 5,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 1.25
+        "perGame": 1
       },
       {
         "rank": 2,
@@ -1016,13 +1033,23 @@
         "name": "KUNDIGRABER, Valentina",
         "club": "KAC Handball",
         "team": "KAC Handball",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 4,
+        "name": "MOOSBRUGGER, Nathalie",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
         "value": 3,
         "games": 5,
         "attempts": null,
         "perGame": 0.6
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Dreschl, Ines",
         "club": "UHC Villach",
         "team": "UHC Villach",
@@ -1032,17 +1059,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 5,
-        "name": "MOOSBRUGGER, Nathalie",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 2,
-        "games": 4,
+        "rank": 6,
+        "name": "WOLTE, Jolie",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 3,
+        "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Sima-Witasek, Helena",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -1052,7 +1079,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "KUTTNIG, Luisa",
         "club": "KAC Handball",
         "team": "KAC Handball",
@@ -1062,57 +1089,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 8,
-        "name": "JÄGER, Hannah",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
         "rank": 9,
-        "name": "RAUNIG, Marlene",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 10,
-        "name": "SAFARI, Zeynab",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 11,
-        "name": "SOKOLI, Elena",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 12,
-        "name": "WOLTE, Jolie",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 13,
         "name": "Eicher, Stella",
         "club": "UHC Villach",
         "team": "UHC Villach",
@@ -1122,7 +1099,57 @@
         "perGame": 0.33333
       },
       {
+        "rank": 10,
+        "name": "JÄGER, Hannah",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 11,
+        "name": "RAUNIG, Marlene",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 12,
+        "name": "SAFARI, Zeynab",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 13,
+        "name": "SOKOLI, Elena",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
         "rank": 14,
+        "name": "TRAPITSCH, Carla",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 15,
         "name": "HÖRTING-ALLMER, Sofia",
         "club": "KAC Handball",
         "team": "KAC Handball",
@@ -1132,7 +1159,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "KOPEINIG, Rosina",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -1142,7 +1169,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "Fischer, Hannah",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -1152,7 +1179,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "NISIC, Teodora",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -1162,7 +1189,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "STUBINGER, Mathilda",
         "club": "HB Feldkirchen",
         "team": "HB Feldkirchen",
@@ -1172,24 +1199,14 @@
         "perGame": 0.25
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "BITTMANN, Emily",
         "club": "KAC Handball",
         "team": "KAC Handball",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 20,
-        "name": "TRAPITSCH, Carla",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
         "rank": 21,
@@ -1209,9 +1226,9 @@
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
         "value": 2,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.4
+        "perGame": 0.33333
       },
       {
         "rank": 2,
@@ -1225,16 +1242,6 @@
       },
       {
         "rank": 3,
-        "name": "KUNDIGRABER, Valentina",
-        "club": "KAC Handball",
-        "team": "KAC Handball",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 4,
         "name": "Schneider, Lillith",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -1244,7 +1251,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "Dreschl, Ines",
         "club": "UHC Villach",
         "team": "UHC Villach",
@@ -1254,10 +1261,20 @@
         "perGame": 0.16667
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "Eicher, Stella",
         "club": "UHC Villach",
         "team": "UHC Villach",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 6,
+        "name": "KUNDIGRABER, Valentina",
+        "club": "KAC Handball",
+        "team": "KAC Handball",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -1290,17 +1307,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 10,
+      "games": 11,
       "scheduled": 24,
-      "goals": 553,
-      "sevenMAttempts": 72,
-      "sevenMGoals": 50,
-      "twoMin": 42,
+      "goals": 598,
+      "sevenMAttempts": 79,
+      "sevenMGoals": 54,
+      "twoMin": 46,
       "yellow": 9,
       "red": 1,
       "spectators": null,
       "homeWins": 5,
-      "awayWins": 5,
+      "awayWins": 6,
       "draws": 0
     },
     "teams": [
@@ -1321,12 +1338,12 @@
       },
       {
         "name": "KAC Handball",
-        "games": 5,
+        "games": 6,
         "scheduled": 12,
-        "goals": 97,
-        "sevenMAttempts": 11,
-        "sevenMGoals": 5,
-        "twoMin": 16,
+        "goals": 119,
+        "sevenMAttempts": 15,
+        "sevenMGoals": 6,
+        "twoMin": 18,
         "yellow": 2,
         "red": 0,
         "spectators": null,
@@ -1336,17 +1353,17 @@
       },
       {
         "name": "SCA St. Veit",
-        "games": 5,
+        "games": 6,
         "scheduled": 12,
-        "goals": 192,
-        "sevenMAttempts": 16,
-        "sevenMGoals": 15,
-        "twoMin": 10,
+        "goals": 215,
+        "sevenMAttempts": 19,
+        "sevenMGoals": 18,
+        "twoMin": 12,
         "yellow": 3,
         "red": 0,
         "spectators": null,
         "homeWins": 3,
-        "awayWins": 2,
+        "awayWins": 3,
         "draws": 0
       },
       {
