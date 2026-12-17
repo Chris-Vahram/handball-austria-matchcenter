@@ -35,8 +35,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return x ? { title: `${x.report.home.name} – ${x.report.away.name}` } : {};
 }
 
-const Card = ({ color, edge, label }: { color: string; edge: string; label: string }) => (
-  <svg width="11" height="15" viewBox="0 0 11 15" role="img" aria-label={label}><rect x=".5" y=".5" width="10" height="14" rx="1.5" fill={color} stroke={edge} /></svg>
+const Card = ({ kind, label }: { kind: "yellow" | "red"; label: string }) => (
+  <svg width="11" height="15" viewBox="0 0 11 15" role="img" aria-label={label}><rect x=".5" y=".5" width="10" height="14" rx="1.5" className={`card-${kind}`} /></svg>
 );
 
 function Lineup({ team, side, competition }: { team: ReportTeam; side: string; competition: string }) {
@@ -66,8 +66,8 @@ function Lineup({ team, side, competition }: { team: ReportTeam; side: string; c
               <td className="g">{p.goals || ""}</td>
               <td>{p.sevenMAttempts ? `${p.sevenMGoals}/${p.sevenMAttempts}` : ""}</td>
               <td>{p.twoMin || ""}</td>
-              <td>{p.yellow ? <Card color="#f2c200" edge="#6b5600" label="Gelbe Karte" /> : ""}</td>
-              <td>{p.disqualified ? <Card color="#c8102e" edge="#7a0a1c" label="Rote Karte / Disqualifikation" /> : ""}</td>
+              <td>{p.yellow ? <Card kind="yellow" label="Gelbe Karte" /> : ""}</td>
+              <td>{p.disqualified ? <Card kind="red" label="Rote Karte / Disqualifikation" /> : ""}</td>
             </tr>
           ))}
         </tbody>

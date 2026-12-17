@@ -13,6 +13,12 @@ colors:
   card-yellow: "#f2c200"
   control-line: "#c9ccd1"
   near-white: "#fafafa"
+  outline: "#a3a8af"
+  outline-dash: "#b3b7bd"
+  ink-soft: "#3d4249"
+  on-ink-mute: "#dfe2e6"
+  card-yellow-edge: "#6b5600"
+  card-red-edge: "#7a0a1c"
 typography:
   display:
     fontFamily: "Barlow Condensed, system-ui, sans-serif"
@@ -235,6 +241,8 @@ On phones (390px) every section runs edge to edge, separated by 8px strips of th
 
 A neutral ink-and-grey palette with one national red and a red tint.
 
+Every colour is a custom property in `:root` of `v3/app/globals.css`; rules and TSX use `var(--…)` only (guard test `v3/src/lib/colors.test.ts`; the one literal is `themeColor` in `app/layout.tsx`). CSS names: austrian-red `--red`, red-ink `--red-ink`, red-soft `--red-soft`, ink `--ink`, mute `--mute`, line `--line`, field `--bg`, white `--w`, control-line `--line-strong`, near-white `--hover`, outline `--outline`, outline-dash `--outline-dash`, ink-soft `--ink-soft`, on-ink-mute `--on-ink-mute`, card-yellow `--card-yellow`, card-yellow-edge `--card-yellow-edge`, card-red-edge `--card-red-edge`.
+
 ### Primary
 - **Austrian Red** (austrian-red): the 4px top rule on the header and the print head, the active tab underline, the wordmark's "center", the focus outline, text selection, the browser theme color, the disqualification card marker, and the 8px dot on a remembered team's "Gemerkt als Mein Team" toggle.
 - **Deep Red Ink** (red-ink): red used as text. Own-team names in standings, schedule, report, rankings and the Statistik comparison, the own-team lineup heading, the showcase team's page title, today's day heading, and the "veraltet" warning. It is darker than Austrian Red so text stays legible on white and on the tint.
@@ -248,9 +256,14 @@ A neutral ink-and-grey palette with one national red and a red tint.
 - **White** (white): every working surface. Header, panels, tables, team cards, the suggestion list, the print page. On the dark card it is the text and the outline of "Route planen".
 - **Control Line** (control-line): the 1px border on selects, the search field and the suggestion list; the soft underline under team-name and venue links; the draw chip; the rule above each printed matchday group.
 - **Near-White** (near-white): the hover fill on Bewerbe rows, "more" rows and search hits, and the band behind label-over-value stat grids (report totals, Teamstatistik, Liga gesamt).
+- **Outline** (outline): the ring of the "N" (loss) form chip.
+- **Outline Dash** (outline-dash): the dashed border of the pending status tag on the report.
+- **Soft Ink** (ink-soft): the losing side's score in match rows.
+- **On-Ink Mute** (on-ink-mute): venue and meta text on the dark next-match card.
 
 ### Functional
 - **Card Yellow** (card-yellow): only for the yellow-card marker in report lineups. It represents the referee's card and has no other use.
+- **Card Edges** (card-yellow-edge, card-red-edge): the 1px outline of the yellow and red card markers (the red card's fill is Austrian Red).
 
 ### Named Rules
 **The Red Has a Job Rule.** Red appears only on the top rule, the active tab, the wordmark half, focus and selection (including picked and remembered Mein-Team state), the disqualification card, today's day heading, and the own team. If an element isn't on that list, it isn't red.
