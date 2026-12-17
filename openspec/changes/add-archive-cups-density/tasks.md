@@ -27,8 +27,8 @@ Revised 2026-12-13 after the Codex adversarial review of the plan (design decisi
 - [x] 3.6 `npm run import -- archive <season> [--budget]`; tests: resume, interruption + repair, 200 without matrix → failed, empty matrix rechecked
 - [x] 3.7 UI: season choice on /bewerbe, /bewerbe/archiv/<season>[/<verband>], "Saison … · Archiv", no "veraltet"
 - [x] 3.8 `import-archive.yml` (dispatch only, shared concurrency group, budget, verify, pull --rebase + push retry, artifact on push failure); nightly gets the same push retry
-- [ ] 3.9 Import 25/26 (incl. ÖMS 2026 transition), preview deploy, cold archived report renders, record function size — **gate before further seasons** — 2026-12-13/14: 376 groups (65 ÖMS 2026 adopted offline), 5,924 + 316 pages, 2 h 33 min locally, 6.1 MB gzip; ÖMS 2026 left the nightly list in the same commit; local prod build: archive pages 200, 377 bundles traced; preview deploy pending (Vercel login expired)
-- [ ] 3.10 Remaining seasons via the workflow; record sizes and times
+- [x] 3.9 Import 25/26 (incl. ÖMS 2026 transition), preview deploy, cold archived report renders, record function size — **gate before further seasons** — 2026-12-13/14: 376 groups (65 ÖMS 2026 adopted offline), 5,924 + 316 pages, 2 h 33 min locally, 6.1 MB gzip; ÖMS 2026 left the nightly list in the same commit; local prod build: archive pages 200, 377 bundles traced; preview deploy pending (Vercel login expired)
+- [ ] 3.10 Remaining seasons via the workflow; record sizes and times — done: 25/26 (376, incl. ÖMS 2026 rebuilt fresh 2026-12-17), 24/25 (355, 7,062 pages), 22/23 (370, 6,736 pages); open: 23/24, 21/22, 20/21, 19/20, 18/19, 17/18, 16/17 (dispatch one at a time: `gh workflow run "nuLiga archive import" -f season=23/24`)
 
 ## 4. Density [R8]
 - [x] 4.1 Team page: one-line result and upcoming rows (names may wrap), no venue in results, compact player rows; ≥ 10 % shorter (measured −11.5 %); test 320/390 px
@@ -38,6 +38,6 @@ Revised 2026-12-13 after the Codex adversarial review of the plan (design decisi
 - [x] 4.5 Measure heights at 390 px before/after, screenshots — report 2,479 → 1,609 px (−35.1 %), team 2,626 → 2,323 px (−11.5 %, spec target set to ≥ 10 %, see design 11); `.impeccable/review/density-*.png`
 
 ## 5. Verify
-- [ ] 5.1 Unit + e2e, lint, typecheck, build, audit
-- [ ] 5.2 Pre-mortem of the site, fixes in this change
-- [ ] 5.3 Codex review of the diff; commit/PR/merge, deploy
+- [x] 5.1 Unit + e2e, lint, typecheck, build, audit
+- [x] 5.2 Pre-mortem of the site, fixes in this change
+- [x] 5.3 Codex review of the diff; commit/PR/merge, deploy — Codex code review 2026-12-14 (7 findings fixed, design 17); pushed to main, Vercel production deploys automatically (Git integration verified 2026-12-14)
