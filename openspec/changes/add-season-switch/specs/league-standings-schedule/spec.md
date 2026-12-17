@@ -1,7 +1,7 @@
 ## ADDED Requirements
 
 ### Requirement: Season switch
-Every Bewerb page with a title header SHALL let the user open the same Bewerb in other imported seasons from the season line under the title. A season is offered only when exactly one Bewerb of that season matches by Verband, phase, grouping and source name, ignoring sponsor words, year numbers, case and punctuation. The switch MUST work without JavaScript and MUST NOT add height while closed.
+Every Bewerb page with a title header SHALL let the user open the same Bewerb in other imported seasons from the season line under the title. A season is offered only when exactly one Bewerb of that season matches by Verband, grouping and source name, ignoring sponsor words, year numbers, case and punctuation. The switch MUST work without JavaScript and MUST NOT add height while closed.
 
 #### Scenario: Open last season from the current Bewerb
 - **GIVEN** "Landesliga OÖ" 2026/27 and a Bewerb with the same Verband and name in the 2025/26 archive
