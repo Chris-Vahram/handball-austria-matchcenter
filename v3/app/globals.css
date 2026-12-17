@@ -46,6 +46,16 @@ a { color: inherit; text-underline-offset: 3px; }
 .title .h1 { color: var(--ink); margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 30px; line-height: 1; text-transform: uppercase; }
 .title p { font-size: 14px; color: var(--mute); margin: 6px 0 0; }
 .stale { color: var(--red-ink); font-weight: 600; }
+/* Season switch (add-season-switch): looks like the plain season line; the list floats, so closed/open add no height. */
+.season-switch { position: relative; width: fit-content; font-size: 14px; color: var(--mute); margin: 6px 0 0; }
+.season-switch summary { list-style: none; cursor: pointer; padding: 12px 0; margin: -12px 0; }
+.season-switch summary::-webkit-details-marker { display: none; }
+.season-switch summary svg { color: var(--red); vertical-align: -3px; margin-left: 2px; }
+.season-switch[open] summary svg { transform: rotate(180deg); }
+.season-switch ul { position: absolute; z-index: 10; top: calc(100% + 4px); left: 0; min-width: 200px; margin: 0; padding: 4px 0; list-style: none; background: var(--w); border: 1.5px solid var(--ink); border-radius: 6px; }
+.season-switch a { display: flex; align-items: center; min-height: 44px; padding: 0 14px; color: var(--ink); font-weight: 600; text-decoration: none; }
+.season-switch a:hover { background: var(--bg); }
+.season-switch a[aria-current="true"] { color: var(--red); box-shadow: inset 3px 0 var(--red); }
 .tabs-wrap { background: var(--w); position: sticky; top: 0; z-index: 2; }
 .tabs { display: flex; gap: 18px; padding: 0; margin: 0 auto; max-width: calc(1200px - 2 * var(--gutter)); border-bottom: 1px solid var(--line); }
 @media (max-width: 1247px) { .tabs { margin: 0 var(--gutter); } }

@@ -5,6 +5,7 @@ import {
   datasetSchema, groupFileSchema, indexFileSchema, reportSchema, searchFileSchema, venueMatchesFileSchema, venuesFileSchema,
   type Dataset, type IndexEntry, type SearchFile
 } from "../domain/schema";
+import { seasonKeyOf, seasonSiblings } from "../lib/seasons";
 import { AREAS, ARCHIVE_SEASONS, archiveSeasonOf, championshipOf, seasonKey, type ArchiveSeason, type GroupRef } from "../importer/config";
 
 export const STALE_AFTER_MS = 7 * 24 * 60 * 60 * 1000;
@@ -39,6 +40,17 @@ export const seasonFromKey = (key: string): ArchiveSeason | undefined => ARCHIVE
 export const getEntry = (id: string): IndexEntry | undefined => once("bySlug", () => new Map(
   [...ARCHIVE_SEASONS.flatMap(getArchiveIndex), ...getIndex()].map((e) => [e.slug, e])
 )).get(id);
+/** The same Bewerb in every imported season (add-season-switch), newest first, including itself. */
+export function seasonVersions(id: string): IndexEntry[] {
+  const entry = getEntry(id);
+  if (!entry) return [];
+  const byKey = once("seasonKeys", () => {
+    const map = new Map<string, IndexEntry[]>();
+    for (const e of [...getIndex(), ...ARCHIVE_SEASONS.flatMap(getArchiveIndex)]) map.set(seasonKeyOf(e), [...(map.get(seasonKeyOf(e)) ?? []), e]);
+    return map;
+  });
+  return seasonSiblings(entry, byKey.get(seasonKeyOf(entry)) ?? []);
+}
 export const isCompetitionId = (value: string): value is CompetitionId => getEntry(value) !== undefined;
 
 /** Verband/area of a Bewerb (both ÖMS seasons share "ÖMS"). */

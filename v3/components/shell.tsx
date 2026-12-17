@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { areaOf, getEntry, groupRefOf, isStale, type CompetitionId } from "@/data";
+import { areaOf, getEntry, groupRefOf, isStale, seasonVersions, type CompetitionId } from "@/data";
 import type { IndexEntry } from "@/domain/schema";
 import { archiveSeasonOf, seasonKey, sourceUrls } from "@/importer/config";
 import { formatStand } from "@/lib/format";
-import { Chevron, LEFT } from "./chevron";
+import { Chevron, DOWN, LEFT } from "./chevron";
 import { FollowStar } from "./client/favorites";
 import { SearchBox } from "./client/search-box";
 
@@ -61,6 +61,26 @@ function StandLine({ id, importedAt }: { id: CompetitionId; importedAt: string |
   );
 }
 
+/** Season line; with the same Bewerb in other seasons a native disclosure lists them (add-season-switch), keeping the tab where the target has it. */
+function SeasonLine({ id, importedAt, tab }: { id: CompetitionId; importedAt: string | null; tab: Tab }) {
+  const versions = seasonVersions(id);
+  if (versions.length < 2) return <p><StandLine id={id} importedAt={importedAt} /></p>;
+  const hrefOf = (v: IndexEntry) => {
+    const keep = tab === "spielplan" || (tab === "tabelle" && v.hasTable) || (tab === "statistik" && v.hasStats);
+    return `/${v.slug}${keep ? TABS.find((t) => t.tab === tab)!.path : ""}`;
+  };
+  return (
+    <details className="season-switch">
+      <summary><StandLine id={id} importedAt={importedAt} /><Chevron d={DOWN} size={16} /><span className="sr-only">, andere Saison wählen</span></summary>
+      <ul>
+        {versions.map((v) => (
+          <li key={v.slug}><Link href={hrefOf(v)} aria-current={v.slug === id ? "true" : undefined}>Saison {v.season}</Link></li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
 /** Competition pages (Tabelle, Spielplan, Ranglisten, Statistik): big competition title + tabs. */
 export function Header({ id, importedAt, tab }: { id: CompetitionId; importedAt: string | null; tab: Tab }) {
   const e = getEntry(id)!;
@@ -72,7 +92,7 @@ export function Header({ id, importedAt, tab }: { id: CompetitionId; importedAt:
           <div className="title">
             <p className="verband"><Link href={e.archived ? `/bewerbe/archiv/${seasonKey(archiveSeasonOf(e.championship)!)}/${areaOf(e).slug}` : `/bewerbe/${areaOf(e).slug}`}>{areaOf(e).code}</Link><span aria-hidden="true"> › </span><span className="sr-only">, </span>{e.name}</p>
             <div className="title-row"><h1 className="h1"><BewerbName e={e} /></h1><FollowStar kind="competition" id={id} label={e.name} /></div>
-            <p><StandLine id={id} importedAt={importedAt} /></p>
+            <SeasonLine id={id} importedAt={importedAt} tab={tab} />
           </div>
         </div>
       </header>

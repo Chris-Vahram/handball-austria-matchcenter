@@ -1,5 +1,6 @@
 export const LEFT = "M15 18l-6-6 6-6";
 export const RIGHT = "M9 18l6-6-6-6";
+export const DOWN = "M6 9l6 6 6-6";
 
 export function Chevron({ d, size = 18 }: { d: string; size?: number }) {
   return (
