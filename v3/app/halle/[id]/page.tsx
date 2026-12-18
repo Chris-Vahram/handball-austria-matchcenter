@@ -61,7 +61,7 @@ export default async function VenuePage({ params }: Props) {
             ))}
           </ul>
         </section>
-        <p className="scope">Hallenangaben wie auf nuLiga veröffentlicht. Nur Spiele der zwei Bewerbe dieses Prototyps.</p>
+        <p className="scope">Hallenangaben wie auf nuLiga veröffentlicht. Nur Spiele der aktuellen Saison.</p>
       </main>
       <Footer />
     </>
