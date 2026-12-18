@@ -2,8 +2,8 @@ import { describe, expect, it } from "vitest";
 import { seasonVersions } from "../data";
 import { seasonKeyOf, seasonSiblings } from "./seasons";
 
-const e = (season: string, nuligaName: string, grouping: string | null = null, verband = "oehb") =>
-  ({ season, nuligaName, grouping, verband, slug: `${season}-${nuligaName}` });
+const e = (season: string, nuligaName: string, grouping: string | null = null, verband = "oehb", heading = "Bewerbe") =>
+  ({ season, nuligaName, grouping, verband, heading, slug: `${season}-${nuligaName}` });
 
 describe("season key", () => {
   it("ignores sponsor words, years, case and punctuation", () => {
@@ -17,6 +17,12 @@ describe("season key", () => {
     const sued = seasonKeyOf(e("2026/27", "Liga powered by Finanzfuchsgruppe - Gruppe Süd"));
     expect(sued).toBe(seasonKeyOf(e("2025/26", "Liga - Gruppe Süd")));
     expect(sued).not.toBe(seasonKeyOf(e("2025/26", "Liga - Gruppe Ost")));
+  });
+
+  it("without grouping, the heading keeps generic names of different tournaments apart", () => {
+    const turnier = seasonKeyOf(e("2023/24", "Gruppe A", null, "sthv", "Int. Jugendturnier"));
+    expect(turnier).not.toBe(seasonKeyOf(e("2022/23", "Gruppe A", null, "sthv", "U10 Turniere")));
+    expect(turnier).toBe(seasonKeyOf(e("2024/25", "Gruppe A", null, "sthv", "Int. Jugendturnier 2024")));
   });
 
   it("keeps Verband apart", () => {

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Chevron, LEFT } from "@ui/chevron";
 import { Footer, SubHeader } from "@ui/shell";
+import { VenueLink } from "@ui/schedule";
 import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import type { ReportTeam, TimelineEvent } from "@/domain/schema";
 import { mapsUrl } from "@/lib/dashboard";
@@ -149,7 +150,7 @@ export default async function ReportPage({ params }: Props) {
           </div>
           <p className="facts">
             Spiel Nr. {r.number} · {formatDay(r.date)}{r.time && `, ${r.time}`}
-            {venue ? <> · <Link href={`/halle/${venue.id}`}>{venue.name}</Link> · <a href={mapsUrl(venue.address, venue.name)} target="_blank" rel="noopener noreferrer">Route</a></> : r.venue && ` · ${r.venue}`}
+            {venue ? <> · <VenueLink venue={venue} /> · <a href={mapsUrl(venue.address, venue.name)} target="_blank" rel="noopener noreferrer">Route</a></> : r.venue && ` · ${r.venue}`}
           </p>
           <p className={`status${r.approved ? "" : " pending"}`}>
             {r.approved ? "Spielbericht genehmigt" : "Spielbericht noch nicht genehmigt"}

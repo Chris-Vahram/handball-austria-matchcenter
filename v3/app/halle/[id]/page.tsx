@@ -6,7 +6,7 @@ import { Chevron, RIGHT } from "@ui/chevron";
 import { getDataset, getEntry } from "@/data";
 import { curatedVenueIds, mapsUrl, resinRule, venueWithMatches } from "@/lib/dashboard";
 import { formatDay } from "@/lib/format";
-import { roundLabel, roundParam } from "@/lib/rounds";
+import { isUpcoming, roundLabel, roundParam } from "@/lib/rounds";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -26,7 +26,7 @@ export default async function VenuePage({ params }: Props) {
   if (!entry) notFound();
   const { venue, matches } = entry;
   const resin = resinRule(venue.resin);
-  const upcoming = matches.filter((x) => !x.match.score).sort((a, b) => (a.match.date + (a.match.time ?? "")).localeCompare(b.match.date + (b.match.time ?? "")));
+  const upcoming = matches.filter((x) => isUpcoming(x.match)).sort((a, b) => (a.match.date + (a.match.time ?? "")).localeCompare(b.match.date + (b.match.time ?? "")));
   return (
     <>
       <header className="app-head"><TopBar /></header>
@@ -49,7 +49,7 @@ export default async function VenuePage({ params }: Props) {
           {upcoming.length === 0 && <p className="empty">Keine weiteren Spiele der erfassten Bewerbe in dieser Halle.</p>}
           <ul className="comp-list">
             {upcoming.slice(0, 12).map(({ competitionId, match: m }) => (
-              <li key={`${competitionId}-${m.number}`}>
+              <li key={`${competitionId}-${m.number}-${m.date}-${m.home}`}>
                 <Link href={`/${competitionId}/spielplan?runde=${roundParam(getDataset(competitionId)!.matches, m.round)}`}>
                   <span>
                     <strong>{m.home} – {m.away}</strong>

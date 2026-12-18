@@ -22,6 +22,13 @@ describe("match preview", () => {
     expect(matchPreview(hla, first.number)!.earlier).toEqual([]);
   });
 
+  it("reused number (nuLiga): the preview shows the match without report", () => {
+    const played = hla.matches.find((m) => m.reportId)!;
+    const upcoming = { ...hla.matches.find((m) => !m.reportId)!, number: played.number };
+    const data = { ...hla, matches: [played, upcoming] };
+    expect(matchPreview(data, played.number)!.match).toBe(upcoming);
+  });
+
   it("unknown match number", () => {
     expect(matchPreview(hla, 9999)).toBeNull();
   });

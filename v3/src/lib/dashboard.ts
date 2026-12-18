@@ -59,10 +59,9 @@ export function resinRule(resin: string | null): { rule: string; note: string | 
 export function venueWithMatches(id: string) {
   const venue = getVenues()[id];
   if (!venue) return null;
-  const matches = (getVenueMatches()[id] ?? []).flatMap(({ slug, number }) => {
-    const match = getDataset(slug)?.matches.find((m) => m.number === number);
-    return match ? [{ competitionId: slug, match }] : [];
-  });
+  // Match numbers are not unique within a group, so take every match at this venue of the listed Bewerbe.
+  const slugs = [...new Set((getVenueMatches()[id] ?? []).map((x) => x.slug))];
+  const matches = slugs.flatMap((slug) => (getDataset(slug)?.matches ?? []).filter((m) => m.venueId === id).map((match) => ({ competitionId: slug, match })));
   return { venue, matches };
 }
 

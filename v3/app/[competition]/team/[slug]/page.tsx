@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FollowStar } from "@ui/client/favorites";
-import { FixtureRow, PendingNote } from "@ui/schedule";
+import { FixtureRow, PendingNote, VenueLink } from "@ui/schedule";
 import { Footer, SubHeader } from "@ui/shell";
 import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import { mapsUrl, resinRule, teamKey, venueOf } from "@/lib/dashboard";
@@ -51,7 +51,7 @@ export default async function TeamPage({ params }: Props) {
   // Overdue matches (past, no result) sit with the results as "Ergebnis ausständig".
   const played = matches.filter((m) => m.score || isOverdue(m)).reverse();
   // The next match is the dark card; the list continues after it.
-  const later = matches.filter((m) => isUpcoming(m) && m.number !== next?.number);
+  const later = matches.filter((m) => isUpcoming(m) && m !== next);
   const stats = data.groupStats?.teams.find((t) => t.name === team) ?? null;
   const players = teamPlayers(data, team);
   const per = (n: number) => (stats && stats.games ? (n / stats.games).toFixed(1).replace(".", ",") : "–");
@@ -84,7 +84,7 @@ export default async function TeamPage({ params }: Props) {
             <p className="nc-vs">{next.home === team ? "Heim gegen" : "Auswärts bei"} <strong>{next.home === team ? next.away : next.home}</strong></p>
             {nextVenue && (
               <p className="nc-venue">
-                {nextVenue.id ? <Link href={`/halle/${nextVenue.id}`}>{nextVenue.name}</Link> : nextVenue.name}
+                <VenueLink venue={nextVenue} />
                 {nextVenue.address.length > 0 && <><br />{nextVenue.address.join(", ")}</>}
               </p>
             )}
@@ -103,12 +103,12 @@ export default async function TeamPage({ params }: Props) {
               <h2 className="section-title" id="h-results">Ergebnisse <small>{played.filter((m) => m.score).length} Spiele</small></h2>
               {played.length === 0 && <p className="empty">Noch keine Spiele gespielt.</p>}
               {played.map((m) => {
-                if (!m.score) return <div key={m.number} className="result-row"><span className="chip" aria-hidden="true">–</span><FixtureRow id={x.competition} m={m} data={data} team={team} result /></div>;
+                if (!m.score) return <div key={`${m.number}-${m.date}-${m.home}`} className="result-row"><span className="chip" aria-hidden="true">–</span><FixtureRow id={x.competition} m={m} data={data} team={team} result /></div>;
                 const own = m.home === team ? m.score.home : m.score.away;
                 const other = m.home === team ? m.score.away : m.score.home;
                 const r = result(own, other);
                 return (
-                  <div key={m.number} className="result-row">
+                  <div key={`${m.number}-${m.date}-${m.home}`} className="result-row">
                     <span className={`chip f-${r}`} title={RESULT[r]}><span aria-hidden="true">{r}</span><span className="sr-only">{RESULT[r]}</span></span>
                     <FixtureRow id={x.competition} m={m} data={data} team={team} result />
                   </div>
@@ -119,11 +119,11 @@ export default async function TeamPage({ params }: Props) {
             <section className="panel" aria-labelledby="h-upcoming">
               <h2 className="section-title" id="h-upcoming">Danach <small>{later.length} weitere Spiele</small></h2>
               {later.length === 0 && <p className="empty">Keine weiteren Spiele in dieser Phase.</p>}
-              {later.slice(0, 3).map((m) => <FixtureRow key={m.number} id={x.competition} m={m} data={data} team={team} compact />)}
+              {later.slice(0, 3).map((m) => <FixtureRow key={`${m.number}-${m.date}-${m.home}`} id={x.competition} m={m} data={data} team={team} compact />)}
               {later.length > 3 && (
                 <details className="more-games">
                   <summary>Alle {later.length} Spiele anzeigen</summary>
-                  {later.slice(3).map((m) => <FixtureRow key={m.number} id={x.competition} m={m} data={data} team={team} compact />)}
+                  {later.slice(3).map((m) => <FixtureRow key={`${m.number}-${m.date}-${m.home}`} id={x.competition} m={m} data={data} team={team} compact />)}
                 </details>
               )}
             </section>

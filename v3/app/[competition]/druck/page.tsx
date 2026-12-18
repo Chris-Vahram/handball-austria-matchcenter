@@ -51,7 +51,7 @@ export default async function PrintPage({ params }: Props) {
         {roundsOf(byTime).map((round) => (
           <tbody key={round}>
             {byTime.filter((m) => m.round === round).map((m, i) => (
-              <tr key={m.number}>
+              <tr key={`${m.number}-${m.date}-${m.home}`}>
                 <td>{i === 0 ? round : ""}</td>
                 <td>{formatShortDate(m.date)}</td>
                 <td>{m.time ?? ""}</td>

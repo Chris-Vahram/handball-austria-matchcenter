@@ -1,11 +1,17 @@
 import Link from "next/link";
-import type { Dataset, Match } from "@/domain/schema";
+import { getVenues } from "@/data";
+import type { Dataset, Match, Venue } from "@/domain/schema";
 import { teamKey } from "@/lib/favorites";
 import { isOverdue, roundLabel, roundParam } from "@/lib/rounds";
 import { formatDay, formatShortDate, formatShortDay, formatWeekdayDate, todayInVienna } from "@/lib/format";
 import { roundsOf } from "@/lib/rounds";
 import { Chevron, LEFT, RIGHT } from "./chevron";
 import { AutoSubmitSelect } from "./client/auto-submit";
+
+/** Venue name, linked only when a venue page exists (archive bundles carry venues missing from venues.json). */
+export function VenueLink({ venue, className }: { venue: Pick<Venue, "id" | "name">; className?: string }) {
+  return venue.id && venue.id in getVenues() ? <Link href={`/halle/${venue.id}`} className={className}>{venue.name}</Link> : <>{venue.name}</>;
+}
 
 const byTime = (a: Match, b: Match) => (a.date + (a.time ?? "")).localeCompare(b.date + (b.time ?? "")) || a.number - b.number;
 
@@ -24,7 +30,7 @@ export function RoundMatches({ id, data, round }: { id: string; data: Dataset; r
       {days.map((day) => (
         <div key={day}>
           <h3 className={day === today ? "day today" : "day"}>{day === today ? <><span>Heute</span> · </> : null}{formatDay(day)}</h3>
-          {inRound.filter((m) => m.date === day).map((m) => <MatchRow key={m.number} id={id} m={m} data={data} />)}
+          {inRound.filter((m) => m.date === day).map((m) => <MatchRow key={`${m.number}-${m.date}-${m.home}`} id={id} m={m} data={data} />)}
         </div>
       ))}
       <PendingNote matches={inRound} />
@@ -81,7 +87,7 @@ export function MatchRow({ id, m, data, showDate = false }: { id: string; m: Mat
       {m.score && <span className={`s r2${awayWin ? " win" : ""}`}>{m.score.away}<Pending m={m} /></span>}
       {isOverdue(m) && <span className="s pending">Ergebnis ausständig</span>}
       <span className="meta">
-        Nr. {m.number} · {venue ? <Link href={`/halle/${venue.id}`} className="venue">{venue.name}</Link> : m.venue}
+        Nr. {m.number} · {venue ? <VenueLink venue={venue} className="venue" /> : m.venue}
         {m.note && <> · {m.note}</>}
       </span>
       <Link className="stretch" href={m.reportId ? `/${id}/spiel/${m.reportId}` : `/${id}/vorschau/${m.number}`} aria-label={label}>
@@ -110,7 +116,7 @@ export function FixtureRow({ id, m, data, team, result = false, compact = result
       <time dateTime={`${m.date}${m.time ? `T${m.time}` : ""}`}>{compact ? formatShortDay(m.date) : <>{formatWeekdayDate(m.date)}<br />{m.time ?? "–"}</>}</time>
       <span className="ha" title={atHome ? "Heimspiel" : "Auswärtsspiel"}><span aria-hidden="true">{atHome ? "H" : "A"}</span><span className="sr-only">{atHome ? "Heimspiel gegen" : "Auswärts bei"}</span></span>
       <span className="opp">{opponent}
-        {result ? m.note && <small>{m.note}</small> : <small>{venue ? <Link href={`/halle/${venue.id}`} className="venue">{venue.name}</Link> : m.venue}{m.note && <> · {m.note}</>}</small>}
+        {result ? m.note && <small>{m.note}</small> : <small>{venue ? <VenueLink venue={venue} className="venue" /> : m.venue}{m.note && <> · {m.note}</>}</small>}
       </span>
       {own !== null && <span className="s">{own}:{other}<Pending m={m} /></span>}
       {compact && !result && own === null && !isOverdue(m) && <span className="s kick">{m.time ?? "–"}</span>}

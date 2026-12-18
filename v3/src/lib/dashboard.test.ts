@@ -39,4 +39,9 @@ describe("calendar", () => {
     expect(ics).toContain("LOCATION:Sportzentrum Traun\\, Am Nordsaum 160\\, 4050 Traun");
     expect(ics.startsWith("BEGIN:VCALENDAR\r\n")).toBe(true);
   });
+
+  it("escapes semicolons in TEXT values (RFC 5545)", () => {
+    const ics = teamCalendar(getDataset("hla-challenge-west")!, traun, "Liga; Gruppe A", new Date("2026-11-01T12:00:00Z"));
+    expect(ics).toContain("DESCRIPTION:Liga\\; Gruppe A\\,");
+  });
 });

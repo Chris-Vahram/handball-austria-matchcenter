@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { Footer, SubHeader } from "@ui/shell";
+import { VenueLink } from "@ui/schedule";
 import { curatedIds, getDataset, isCompetitionId } from "@/data";
 import { mapsUrl, resinRule, venueOf } from "@/lib/dashboard";
 import { teamKey } from "@/lib/favorites";
@@ -63,7 +64,7 @@ export default async function PreviewPage({ params }: Props) {
           </p>
           {venue && (
             <p className="pv-venue">
-              {venue.id ? <Link href={`/halle/${venue.id}`}>{venue.name}</Link> : venue.name}
+              <VenueLink venue={venue} />
               {venue.address.length > 0 && <><br />{venue.address.join(", ")} · <a href={mapsUrl(venue.address, venue.name)} target="_blank" rel="noopener noreferrer">Route planen</a></>}
               {resin && <><br />Harz {resin.rule}</>}
             </p>
