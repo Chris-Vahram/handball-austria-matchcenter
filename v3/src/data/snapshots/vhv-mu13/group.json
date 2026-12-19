@@ -2,9 +2,16 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=VHV+26%2F27&group=219752",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=VHV+26%2F27&group=219752"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=VHV+26%2F27&group=219752",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96965&championship=VHV+26%2F27&group=219752",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=VHV+26%2F27&group=219752",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=VHV+26%2F27&group=219752",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=VHV+26%2F27&group=219752",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=VHV+26%2F27&group=219752",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=VHV+26%2F27&group=219752",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=VHV+26%2F27&group=219752"
     ],
-    "importedAt": "2026-12-18T08:21:01.342Z"
+    "importedAt": "2026-12-19T07:58:12.091Z"
   },
   "standings": [],
   "matches": [
@@ -34,11 +41,17 @@
       "venueId": "20588",
       "home": "Bregenz Handball",
       "away": "TS Dornbirn Handball",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 29,
+        "away": 18
+      },
+      "halftime": {
+        "home": 12,
+        "away": 11
+      },
+      "reportId": "96965",
+      "reportApproved": false,
       "note": null,
       "stage": "Halbfinale"
     },
@@ -60,6 +73,434 @@
       "stage": "Halbfinale"
     }
   ],
-  "stats": {},
-  "groupStats": null
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Mathis, Jonas",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 9,
+        "games": 1,
+        "attempts": null,
+        "perGame": 9
+      },
+      {
+        "rank": 2,
+        "name": "Büchele, Maximilian",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 6,
+        "games": 1,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 3,
+        "name": "Aleksic, Petar",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 4,
+        "name": "Bartel, Raphael",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 5,
+        "name": "Gmeiner, Simon",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 6,
+        "name": "Greussing, Luis",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 7,
+        "name": "Marte, Pius",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 8,
+        "name": "Hohls, Moritz",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 9,
+        "name": "Rudakevic, Alexander",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 10,
+        "name": "Auer, Leonard",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 11,
+        "name": "Eichhof, Lasse",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 12,
+        "name": "Gülmez, Güney",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 13,
+        "name": "Günther, Mika",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 14,
+        "name": "Hofer, Albert",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 15,
+        "name": "Huber, Denny",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 16,
+        "name": "Steinhauser, Julius",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 17,
+        "name": "Tyrner, Lionel",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 18,
+        "name": "Weber, Lio",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 19,
+        "name": "Williams, Xantin",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 20,
+        "name": "Wisser, Maximilian",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "Büchele, Maximilian",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
+        "name": "Eichhof, Lasse",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
+        "name": "Greussing, Luis",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Rudakevic, Alexander",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 5,
+        "name": "Weber, Lio",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 6,
+        "name": "Mathis, Jonas",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 1
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "Bartel, Raphael",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
+        "name": "Greussing, Luis",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
+        "name": "Hofer, Albert",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Steinhauser, Julius",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 5,
+        "name": "Weber, Lio",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "Mathis, Jonas",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 2,
+        "name": "Steinhauser, Julius",
+        "club": "TS Dornbirn Handball",
+        "team": "TS Dornbirn Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 3,
+        "name": "Tyrner, Lionel",
+        "club": "Bregenz Handball",
+        "team": "Bregenz Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "rot": []
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 1,
+      "scheduled": 2,
+      "goals": 47,
+      "sevenMAttempts": 7,
+      "sevenMGoals": 6,
+      "twoMin": 5,
+      "yellow": 4,
+      "red": 0,
+      "spectators": null,
+      "homeWins": 1,
+      "awayWins": 0,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "Alpla HC Hard",
+        "games": 0,
+        "scheduled": 1,
+        "goals": 0,
+        "sevenMAttempts": 0,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "Bregenz Handball",
+        "games": 1,
+        "scheduled": 1,
+        "goals": 29,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 4,
+        "twoMin": 4,
+        "yellow": 1,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "HC TECTUM Hohenems",
+        "games": 0,
+        "scheduled": 1,
+        "goals": 0,
+        "sevenMAttempts": 0,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "TS Dornbirn Handball",
+        "games": 1,
+        "scheduled": 1,
+        "goals": 18,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 2,
+        "twoMin": 1,
+        "yellow": 3,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      }
+    ]
+  }
 }

@@ -7,6 +7,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91486&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91487&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91488&championship=N%C3%96HV+26%2F27&group=218681",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91490&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91491&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91492&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91493&championship=N%C3%96HV+26%2F27&group=218681",
@@ -20,20 +21,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218681",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218681"
     ],
-    "importedAt": "2026-12-10T16:55:01.131Z"
+    "importedAt": "2026-12-19T07:58:12.091Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "UHC Tulln 1",
-      "played": 3,
-      "won": 3,
+      "played": 4,
+      "won": 4,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 95,
-      "goalsAgainst": 52,
-      "goalDiff": 43,
-      "points": 6
+      "goalsFor": 121,
+      "goalsAgainst": 68,
+      "goalDiff": 53,
+      "points": 8
     },
     {
       "rank": 2,
@@ -50,13 +51,13 @@
     {
       "rank": 3,
       "team": "Union Tigers Korneuburg",
-      "played": 3,
+      "played": 4,
       "won": 0,
       "drawn": 1,
-      "lost": 2,
-      "goalsFor": 63,
-      "goalsAgainst": 78,
-      "goalDiff": -15,
+      "lost": 3,
+      "goalsFor": 79,
+      "goalsAgainst": 104,
+      "goalDiff": -25,
       "points": 1
     }
   ],
@@ -300,11 +301,17 @@
       "venueId": "18374",
       "home": "UHC Tulln 1",
       "away": "Union Tigers Korneuburg",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 26,
+        "away": 16
+      },
+      "halftime": {
+        "home": 15,
+        "away": 11
+      },
+      "reportId": "91490",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -333,20 +340,20 @@
         "name": "PAYAMI, Kian",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
-        "value": 40,
-        "games": 4,
+        "value": 42,
+        "games": 5,
         "attempts": null,
-        "perGame": 10
+        "perGame": 8.4
       },
       {
         "rank": 2,
         "name": "SCHMID, Simon",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
-        "value": 36,
-        "games": 4,
+        "value": 42,
+        "games": 5,
         "attempts": null,
-        "perGame": 9
+        "perGame": 8.4
       },
       {
         "rank": 3,
@@ -360,6 +367,16 @@
       },
       {
         "rank": 4,
+        "name": "TEMMEL, Noah",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 26,
+        "games": 5,
+        "attempts": null,
+        "perGame": 5.2
+      },
+      {
+        "rank": 5,
         "name": "FLANDORFER-NIEDERMAIR, Vitus",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -369,7 +386,27 @@
         "perGame": 4
       },
       {
-        "rank": 5,
+        "rank": 6,
+        "name": "REINDL, Florian",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 23,
+        "games": 5,
+        "attempts": null,
+        "perGame": 4.6
+      },
+      {
+        "rank": 7,
+        "name": "TOTA, Rigers",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 1",
+        "value": 19,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.8
+      },
+      {
+        "rank": 8,
         "name": "ZEHETNER, Johannes",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -379,17 +416,7 @@
         "perGame": 3.17
       },
       {
-        "rank": 6,
-        "name": "REINDL, Florian",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 17,
-        "games": 3,
-        "attempts": null,
-        "perGame": 5.67
-      },
-      {
-        "rank": 7,
+        "rank": 9,
         "name": "FREUDENSPRUNG, Felix",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -399,27 +426,17 @@
         "perGame": 2.83
       },
       {
-        "rank": 8,
-        "name": "TEMMEL, Noah",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 15,
-        "games": 3,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 9,
-        "name": "TOTA, Rigers",
+        "rank": 10,
+        "name": "KOROLKOV, Oleksandr",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
-        "value": 15,
-        "games": 4,
+        "value": 16,
+        "games": 5,
         "attempts": null,
-        "perGame": 3.75
+        "perGame": 3.2
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "KOCH, Fabian",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -429,7 +446,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "SINGER, Florian",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -439,7 +456,17 @@
         "perGame": 3.5
       },
       {
-        "rank": 12,
+        "rank": 13,
+        "name": "AULENBACH, Fabio",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 1",
+        "value": 14,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 14,
         "name": "BARTA, Salomon",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -449,17 +476,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 13,
-        "name": "AULENBACH, Fabio",
+        "rank": 15,
+        "name": "TOTA, Rigers",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
         "value": 13,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 2.6
+        "perGame": 3.25
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "GRADINGER, Arthur",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -469,37 +496,37 @@
         "perGame": 2.6
       },
       {
-        "rank": 15,
-        "name": "KOROLKOV, Oleksandr",
+        "rank": 17,
+        "name": "DIGLAS, Matteo",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
-        "value": 11,
-        "games": 4,
+        "value": 13,
+        "games": 6,
         "attempts": null,
-        "perGame": 2.75
+        "perGame": 2.17
       },
       {
-        "rank": 16,
-        "name": "TOTA, Rigers",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln 1",
+        "rank": 18,
+        "name": "KONRAD, Matteo",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
         "value": 10,
         "games": 3,
         "attempts": null,
         "perGame": 3.33
       },
       {
-        "rank": 17,
-        "name": "KONRAD, Matteo",
+        "rank": 19,
+        "name": "RERNBÖCK, Anton",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
-        "value": 9,
-        "games": 2,
+        "value": 10,
+        "games": 5,
         "attempts": null,
-        "perGame": 4.5
+        "perGame": 2
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "RADLHERR, Felix",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
@@ -509,67 +536,77 @@
         "perGame": 3
       },
       {
-        "rank": 19,
-        "name": "DIGLAS, Matteo",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln 1",
+        "rank": 21,
+        "name": "TIKALE, Felix",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 9,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 22,
+        "name": "BASTL, Kilian",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
         "value": 9,
         "games": 5,
         "attempts": null,
         "perGame": 1.8
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "FISCHER, Sebastian",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
         "value": 8,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.6
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "FLEISCHMANN, Robert",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
-        "value": 6,
-        "games": 3,
+        "value": 7,
+        "games": 4,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.75
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "GAPSCH, Yannick",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
-        "value": 6,
-        "games": 3,
+        "value": 7,
+        "games": 4,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.75
       },
       {
-        "rank": 23,
+        "rank": 26,
         "name": "EMESE, Elias",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
         "value": 6,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 1.2
+        "perGame": 1
       },
       {
-        "rank": 24,
-        "name": "TIKALE, Felix",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
+        "rank": 27,
+        "name": "FLEISCHMANN, Robert",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 1",
         "value": 5,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 2.5
+        "perGame": 1.67
       },
       {
-        "rank": 25,
+        "rank": 28,
         "name": "BÖCK, Liam",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -579,7 +616,7 @@
         "perGame": 1
       },
       {
-        "rank": 26,
+        "rank": 29,
         "name": "KOROLKOV, Oleksandr",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
@@ -589,28 +626,38 @@
         "perGame": 2
       },
       {
-        "rank": 27,
-        "name": "BASTL, Kilian",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
+        "rank": 30,
+        "name": "BISCHOF, Leopold",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 1",
         "value": 4,
         "games": 3,
         "attempts": null,
         "perGame": 1.33
       },
       {
-        "rank": 28,
-        "name": "RERNBÖCK, Anton",
+        "rank": 31,
+        "name": "KOLLER, Lukas",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
         "value": 4,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.33
+        "perGame": 1
       },
       {
-        "rank": 29,
-        "name": "FLEISCHMANN, Robert",
+        "rank": 32,
+        "name": "LIPSKI, Ben",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 4,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.8
+      },
+      {
+        "rank": 33,
+        "name": "AULENBACH, Fabio",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
         "value": 3,
@@ -619,17 +666,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 30,
-        "name": "KOLLER, Lukas",
+        "rank": 34,
+        "name": "MISTRAFOVIC, Nico",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
         "value": 3,
-        "games": 3,
+        "games": 5,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.6
       },
       {
-        "rank": 31,
+        "rank": 35,
         "name": "KOPPENSTEINER, Philip",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
@@ -639,7 +686,7 @@
         "perGame": 2
       },
       {
-        "rank": 32,
+        "rank": 36,
         "name": "SCHMID, Simon",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
@@ -649,17 +696,27 @@
         "perGame": 2
       },
       {
-        "rank": 33,
-        "name": "MISTRAFOVIC, Nico",
+        "rank": 37,
+        "name": "BUDER, Anton",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 38,
+        "name": "AMON, Moritz",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
         "value": 2,
-        "games": 3,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.67
+        "perGame": 0.4
       },
       {
-        "rank": 34,
+        "rank": 39,
         "name": "RÖSSLER, Lorenz",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -669,7 +726,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 35,
+        "rank": 40,
         "name": "EMESE, Elias",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
@@ -679,7 +736,7 @@
         "perGame": 1
       },
       {
-        "rank": 36,
+        "rank": 41,
         "name": "FISCHER, Sebastian",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
@@ -689,80 +746,30 @@
         "perGame": 1
       },
       {
-        "rank": 37,
+        "rank": 42,
         "name": "GAPSCH, Yannick",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
-        "rank": 38,
+        "rank": 43,
         "name": "REINDL, Stephan",
         "club": "Union Handball Club Tulln",
         "team": "UHC Tulln 1",
         "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 39,
-        "name": "ANDRE, Noah",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 1,
         "games": 2,
         "attempts": null,
         "perGame": 0.5
-      },
-      {
-        "rank": 40,
-        "name": "BISCHOF, Leopold",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln 1",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 41,
-        "name": "KOPPENSTEINER, Philip",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln 1",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 42,
-        "name": "AMON, Moritz",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
-      },
-      {
-        "rank": 43,
-        "name": "HILBERT, Adam",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
       },
       {
         "rank": 44,
-        "name": "HOFER, Fynn",
+        "name": "KOPPENSTEINER, Philip",
         "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln 2",
+        "team": "UHC Tulln 1",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -770,19 +777,19 @@
       },
       {
         "rank": 45,
-        "name": "LIPSKI, Ben",
+        "name": "ANDRE, Noah",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
         "rank": 46,
-        "name": "WEBER, Bernhard",
+        "name": "HOFER, Fynn",
         "club": "Union Handball Club Tulln",
-        "team": "UHC Tulln 1",
+        "team": "UHC Tulln 2",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -790,6 +797,26 @@
       },
       {
         "rank": 47,
+        "name": "HILBERT, Adam",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 48,
+        "name": "WEBER, Bernhard",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 1",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 49,
         "name": "SCHWAB, Paul",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -838,30 +865,10 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
-      },
-      {
-        "rank": 5,
-        "name": "REINDL, Florian",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.33
-      },
-      {
-        "rank": 6,
-        "name": "KOROLKOV, Oleksandr",
-        "club": "Union Handball Club Tulln",
-        "team": "Union Handball Club Tulln",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
         "perGame": 0.25
       },
       {
-        "rank": 7,
+        "rank": 5,
         "name": "SINGER, Florian",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -871,27 +878,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 8,
-        "name": "TOTA, Rigers",
-        "club": "Union Handball Club Tulln",
-        "team": "Union Handball Club Tulln",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.25
-      },
-      {
-        "rank": 9,
-        "name": "EMESE, Elias",
-        "club": "Union Handball Club Tulln",
-        "team": "Union Handball Club Tulln",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
-      },
-      {
-        "rank": 10,
+        "rank": 6,
         "name": "GRADINGER, Arthur",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -901,17 +888,87 @@
         "perGame": 0.2
       },
       {
+        "rank": 7,
+        "name": "KOROLKOV, Oleksandr",
+        "club": "Union Handball Club Tulln",
+        "team": "Union Handball Club Tulln",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 8,
+        "name": "REINDL, Florian",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 9,
+        "name": "RERNBÖCK, Anton",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 10,
+        "name": "SCHMID, Simon",
+        "club": "Union Handball Club Tulln",
+        "team": "Union Handball Club Tulln",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
         "rank": 11,
+        "name": "TOTA, Rigers",
+        "club": "Union Handball Club Tulln",
+        "team": "Union Handball Club Tulln",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.2
+      },
+      {
+        "rank": 12,
+        "name": "AULENBACH, Fabio",
+        "club": "Union Handball Club Tulln",
+        "team": "Union Handball Club Tulln",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 13,
+        "name": "EMESE, Elias",
+        "club": "Union Handball Club Tulln",
+        "team": "Union Handball Club Tulln",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 14,
         "name": "FLEISCHMANN, Robert",
         "club": "Union Handball Club Tulln",
         "team": "Union Handball Club Tulln",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 12,
+        "rank": 15,
         "name": "SCHNEEWEIß, Seraphin",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -921,14 +978,14 @@
         "perGame": 0.17
       },
       {
-        "rank": 13,
+        "rank": 16,
         "name": "TEMMEL, Noah",
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.33
+        "perGame": 0.2
       }
     ],
     "zeitstrafen": [
@@ -936,7 +993,7 @@
         "rank": 1,
         "name": "PAYAMI, Kian",
         "club": "Union Handball Club Tulln",
-        "team": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -944,26 +1001,6 @@
       },
       {
         "rank": 2,
-        "name": "KOROLKOV, Oleksandr",
-        "club": "Union Handball Club Tulln",
-        "team": "Union Handball Club Tulln",
-        "value": 3,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 3,
-        "name": "REINDL, Florian",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 4,
         "name": "BÖCK, Liam",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -973,7 +1010,37 @@
         "perGame": 0.6
       },
       {
+        "rank": 3,
+        "name": "KOROLKOV, Oleksandr",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 4,
+        "name": "AULENBACH, Fabio",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
         "rank": 5,
+        "name": "REINDL, Florian",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 6,
         "name": "SCHNEEWEIß, Seraphin",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -983,60 +1050,50 @@
         "perGame": 0.33333
       },
       {
-        "rank": 6,
-        "name": "RERNBÖCK, Anton",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
         "rank": 7,
-        "name": "TEMMEL, Noah",
-        "club": "Union Sparkasse Korneuburg (Herren)",
-        "team": "Union Tigers Korneuburg",
+        "name": "HOFER, Fynn",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       },
       {
         "rank": 8,
         "name": "FISCHER, Sebastian",
         "club": "Union Handball Club Tulln",
-        "team": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 9,
-        "name": "SCHMID, Simon",
-        "club": "Union Handball Club Tulln",
-        "team": "Union Handball Club Tulln",
+        "name": "LIPSKI, Ben",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 10,
-        "name": "TOTA, Rigers",
+        "name": "PAYAMI, Kian",
         "club": "Union Handball Club Tulln",
-        "team": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 11,
-        "name": "AULENBACH, Fabio",
-        "club": "Union Handball Club Tulln",
-        "team": "Union Handball Club Tulln",
+        "name": "RERNBÖCK, Anton",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -1044,6 +1101,46 @@
       },
       {
         "rank": 12,
+        "name": "SCHMID, Simon",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 13,
+        "name": "TEMMEL, Noah",
+        "club": "Union Sparkasse Korneuburg (Herren)",
+        "team": "Union Tigers Korneuburg",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 14,
+        "name": "TOTA, Rigers",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 15,
+        "name": "AULENBACH, Fabio",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Tulln 2",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 16,
         "name": "BARTA, Salomon",
         "club": "UHC Stockerau",
         "team": "UHC Raiffeisen Stockerau",
@@ -1060,9 +1157,9 @@
         "club": "Union Sparkasse Korneuburg (Herren)",
         "team": "Union Tigers Korneuburg",
         "value": 1,
-        "games": 3,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.2
       },
       {
         "rank": 2,
@@ -1080,17 +1177,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 9,
-      "scheduled": 11,
-      "goals": 405,
-      "sevenMAttempts": 34,
-      "sevenMGoals": 20,
-      "twoMin": 18,
+      "games": 11,
+      "scheduled": 12,
+      "goals": 481,
+      "sevenMAttempts": 38,
+      "sevenMGoals": 23,
+      "twoMin": 22,
       "yellow": 2,
       "red": 0,
-      "spectators": 253,
-      "homeWins": 4,
-      "awayWins": 4,
+      "spectators": 305,
+      "homeWins": 5,
+      "awayWins": 5,
       "draws": 1
     },
     "teams": [
@@ -1111,47 +1208,47 @@
       },
       {
         "name": "UHC Tulln 1",
-        "games": 5,
+        "games": 6,
         "scheduled": 6,
-        "goals": 142,
-        "sevenMAttempts": 9,
-        "sevenMGoals": 3,
-        "twoMin": 5,
+        "goals": 168,
+        "sevenMAttempts": 11,
+        "sevenMGoals": 5,
+        "twoMin": 6,
         "yellow": 0,
         "red": 0,
-        "spectators": 140,
-        "homeWins": 2,
+        "spectators": 152,
+        "homeWins": 3,
         "awayWins": 3,
         "draws": 0
       },
       {
         "name": "UHC Tulln 2",
-        "games": 4,
-        "scheduled": 5,
-        "goals": 46,
+        "games": 5,
+        "scheduled": 6,
+        "goals": 57,
         "sevenMAttempts": 4,
         "sevenMGoals": 3,
-        "twoMin": 3,
+        "twoMin": 5,
         "yellow": 0,
         "red": 0,
-        "spectators": 73,
+        "spectators": 113,
         "homeWins": 0,
         "awayWins": 0,
         "draws": 0
       },
       {
         "name": "Union Tigers Korneuburg",
-        "games": 3,
-        "scheduled": 5,
-        "goals": 63,
-        "sevenMAttempts": 5,
-        "sevenMGoals": 2,
-        "twoMin": 4,
+        "games": 5,
+        "scheduled": 6,
+        "goals": 102,
+        "sevenMAttempts": 7,
+        "sevenMGoals": 3,
+        "twoMin": 5,
         "yellow": 1,
         "red": 0,
-        "spectators": 115,
+        "spectators": 167,
         "homeWins": 0,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 1
       }
     ]
