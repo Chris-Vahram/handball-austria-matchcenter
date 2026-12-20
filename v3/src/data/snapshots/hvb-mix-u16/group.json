@@ -2,33 +2,40 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=HVB+26%2F27&group=219812",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVB+26%2F27&group=219812"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVB+26%2F27&group=219812",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=97083&championship=HVB+26%2F27&group=219812",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=HVB+26%2F27&group=219812",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=HVB+26%2F27&group=219812",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=HVB+26%2F27&group=219812",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=HVB+26%2F27&group=219812",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=HVB+26%2F27&group=219812",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=HVB+26%2F27&group=219812"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "1.PHC Südburgenland",
-      "played": 0,
-      "won": 0,
+      "played": 1,
+      "won": 1,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 35,
+      "goalsAgainst": 33,
+      "goalDiff": 2,
+      "points": 2
     },
     {
       "rank": 2,
       "team": "HCO Südburgenland",
-      "played": 0,
+      "played": 1,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 1,
+      "goalsFor": 33,
+      "goalsAgainst": 35,
+      "goalDiff": -2,
       "points": 0
     }
   ],
@@ -42,15 +49,27 @@
       "venueId": "19528",
       "home": "1.PHC Südburgenland",
       "away": "HCO Südburgenland",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 35,
+        "away": 33
+      },
+      "halftime": {
+        "home": 15,
+        "away": 17
+      },
+      "reportId": "97083",
+      "reportApproved": false,
       "note": null,
       "stage": null
     }
   ],
-  "stats": {},
+  "stats": {
+    "tore": [],
+    "7m": [],
+    "zeitstrafen": [],
+    "gelb": [],
+    "rot": []
+  },
   "groupStats": null
 }

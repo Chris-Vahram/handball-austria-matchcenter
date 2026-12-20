@@ -14,6 +14,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91731&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91732&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91733&championship=N%C3%96HV+26%2F27&group=218680",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91735&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91741&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91745&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91747&championship=N%C3%96HV+26%2F27&group=218680",
@@ -37,6 +38,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91781&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91782&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91783&championship=N%C3%96HV+26%2F27&group=218680",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91787&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91788&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91790&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91792&championship=N%C3%96HV+26%2F27&group=218680",
@@ -50,7 +52,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218680",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218680"
     ],
-    "importedAt": "2026-12-12T16:56:29.080Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -1109,11 +1111,17 @@
       "venueId": "18375",
       "home": "Perchtoldsdorf Devils",
       "away": "Hypo NÖ 1",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 13,
+        "away": 37
+      },
+      "halftime": {
+        "home": 6,
+        "away": 18
+      },
+      "reportId": "91787",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -1126,11 +1134,17 @@
       "venueId": "18406",
       "home": "GKL Krems - Langenlois",
       "away": "UNION St. Pölten",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 20,
+        "away": 21
+      },
+      "halftime": {
+        "home": 10,
+        "away": 9
+      },
+      "reportId": "91735",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -1237,23 +1251,6 @@
       "stage": null
     },
     {
-      "number": 212050,
-      "round": 16,
-      "date": "2027-01-17",
-      "time": "10:15",
-      "venue": "Stadthalle Gänserndorf",
-      "venueId": "18468",
-      "home": "UHC Raiffeisenbank Gänserndorf",
-      "away": "Hypo NÖ 1",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
-      "note": null,
-      "stage": null
-    },
-    {
       "number": 212074,
       "round": 17,
       "date": "2027-01-23",
@@ -1330,6 +1327,23 @@
       "venueId": "18475",
       "home": "SG Stockerau-Hollabrunn",
       "away": "GKL Krems - Langenlois",
+      "status": "scheduled",
+      "score": null,
+      "halftime": null,
+      "reportId": null,
+      "reportApproved": null,
+      "note": null,
+      "stage": null
+    },
+    {
+      "number": 212050,
+      "round": 19,
+      "date": "2027-02-16",
+      "time": "17:00",
+      "venue": "Stadthalle Gänserndorf",
+      "venueId": "18468",
+      "home": "UHC Raiffeisenbank Gänserndorf",
+      "away": "Hypo NÖ 1",
       "status": "scheduled",
       "score": null,
       "halftime": null,
@@ -1449,23 +1463,6 @@
       "venueId": "18450",
       "home": "Hypo NÖ 2",
       "away": "SG Stockerau-Hollabrunn",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
-      "note": null,
-      "stage": null
-    },
-    {
-      "number": 212053,
-      "round": 20,
-      "date": "2027-02-28",
-      "time": "13:00",
-      "venue": "BSFZ Südstadt",
-      "venueId": "18450",
-      "home": "Hypo NÖ 3 (a.K.)",
-      "away": "GKL Krems - Langenlois",
       "status": "scheduled",
       "score": null,
       "halftime": null,
@@ -1908,6 +1905,23 @@
       "venueId": "18371",
       "home": "Roomz JAGS WVB",
       "away": "UNION St. Pölten",
+      "status": "scheduled",
+      "score": null,
+      "halftime": null,
+      "reportId": null,
+      "reportApproved": null,
+      "note": null,
+      "stage": null
+    },
+    {
+      "number": 212053,
+      "round": 31,
+      "date": "2027-05-27",
+      "time": "12:15",
+      "venue": "BSFZ Südstadt",
+      "venueId": "18450",
+      "home": "Hypo NÖ 3 (a.K.)",
+      "away": "GKL Krems - Langenlois",
       "status": "scheduled",
       "score": null,
       "halftime": null,

@@ -16,9 +16,11 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90538&championship=%C3%96MS+2027&group=218565",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90540&championship=%C3%96MS+2027&group=218565",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90542&championship=%C3%96MS+2027&group=218565",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90544&championship=%C3%96MS+2027&group=218565",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90545&championship=%C3%96MS+2027&group=218565",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90546&championship=%C3%96MS+2027&group=218565",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90547&championship=%C3%96MS+2027&group=218565",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90549&championship=%C3%96MS+2027&group=218565",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90552&championship=%C3%96MS+2027&group=218565",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90555&championship=%C3%96MS+2027&group=218565",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90560&championship=%C3%96MS+2027&group=218565",
@@ -33,7 +35,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218565",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218565"
     ],
-    "importedAt": "2026-12-15T21:44:26.813Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -63,13 +65,13 @@
     {
       "rank": 3,
       "team": "MADx WAT Atzgersdorf",
-      "played": 5,
+      "played": 6,
       "won": 4,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 180,
-      "goalsAgainst": 150,
-      "goalDiff": 30,
+      "lost": 2,
+      "goalsFor": 207,
+      "goalsAgainst": 178,
+      "goalDiff": 29,
       "points": 8
     },
     {
@@ -87,26 +89,26 @@
     {
       "rank": 5,
       "team": "ASKÖ HC Urfahr",
-      "played": 7,
-      "won": 2,
+      "played": 8,
+      "won": 3,
       "drawn": 0,
       "lost": 5,
-      "goalsFor": 194,
-      "goalsAgainst": 236,
-      "goalDiff": -42,
-      "points": 4
+      "goalsFor": 222,
+      "goalsAgainst": 263,
+      "goalDiff": -41,
+      "points": 6
     },
     {
       "rank": 6,
       "team": "HIB Handball Graz",
-      "played": 5,
-      "won": 1,
+      "played": 6,
+      "won": 2,
       "drawn": 0,
       "lost": 4,
-      "goalsFor": 131,
-      "goalsAgainst": 149,
-      "goalDiff": -18,
-      "points": 2
+      "goalsFor": 159,
+      "goalsAgainst": 176,
+      "goalDiff": -17,
+      "points": 4
     },
     {
       "rank": 7,
@@ -123,13 +125,13 @@
     {
       "rank": 8,
       "team": "HSG XeNTiS Lipizzanerheimat",
-      "played": 6,
+      "played": 7,
       "won": 1,
       "drawn": 0,
-      "lost": 5,
-      "goalsFor": 181,
-      "goalsAgainst": 223,
-      "goalDiff": -42,
+      "lost": 6,
+      "goalsFor": 208,
+      "goalsAgainst": 251,
+      "goalDiff": -43,
       "points": 2
     }
   ],
@@ -672,11 +674,17 @@
       "venueId": "18373",
       "home": "MADx WAT Atzgersdorf",
       "away": "HIB Handball Graz",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 27,
+        "away": 28
+      },
+      "halftime": {
+        "home": 14,
+        "away": 14
+      },
+      "reportId": "90544",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -689,11 +697,17 @@
       "venueId": "18659",
       "home": "HSG XeNTiS Lipizzanerheimat",
       "away": "ASKÖ HC Urfahr",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 27,
+        "away": 28
+      },
+      "halftime": {
+        "home": 13,
+        "away": 14
+      },
+      "reportId": "90549",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -1232,20 +1246,20 @@
         "name": "Klu, Chanel Audrey",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
-        "value": 61,
-        "games": 7,
+        "value": 72,
+        "games": 8,
         "attempts": null,
-        "perGame": 8.71
+        "perGame": 9
       },
       {
         "rank": 2,
         "name": "Strauch, Elli",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
-        "value": 61,
-        "games": 7,
+        "value": 67,
+        "games": 8,
         "attempts": null,
-        "perGame": 8.71
+        "perGame": 8.38
       },
       {
         "rank": 3,
@@ -1259,36 +1273,46 @@
       },
       {
         "rank": 4,
-        "name": "UVODIC, Loreta",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 48,
-        "games": 5,
-        "attempts": null,
-        "perGame": 9.6
-      },
-      {
-        "rank": 5,
-        "name": "MÜHLBAUER, Isabelle",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 43,
-        "games": 5,
-        "attempts": null,
-        "perGame": 8.6
-      },
-      {
-        "rank": 6,
         "name": "PAGGER, Elena",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 43,
+        "value": 55,
+        "games": 7,
+        "attempts": null,
+        "perGame": 7.86
+      },
+      {
+        "rank": 5,
+        "name": "UVODIC, Loreta",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 50,
         "games": 6,
         "attempts": null,
-        "perGame": 7.17
+        "perGame": 8.33
+      },
+      {
+        "rank": 6,
+        "name": "Kleiß, Klara",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 47,
+        "games": 8,
+        "attempts": null,
+        "perGame": 5.88
       },
       {
         "rank": 7,
+        "name": "MÜHLBAUER, Isabelle",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 44,
+        "games": 6,
+        "attempts": null,
+        "perGame": 7.33
+      },
+      {
+        "rank": 8,
         "name": "IGWEBUIKE, Oluchukwu",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1298,17 +1322,17 @@
         "perGame": 6
       },
       {
-        "rank": 8,
-        "name": "Kleiß, Klara",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 40,
-        "games": 7,
+        "rank": 9,
+        "name": "Schuch, Olivia",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 38,
+        "games": 6,
         "attempts": null,
-        "perGame": 5.71
+        "perGame": 6.33
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "STOJANOVIC, Jana",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1318,7 +1342,7 @@
         "perGame": 5.43
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "KOVSE, Livia",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1328,17 +1352,27 @@
         "perGame": 6
       },
       {
-        "rank": 11,
-        "name": "Schuch, Olivia",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 34,
-        "games": 5,
+        "rank": 12,
+        "name": "Regenye, Annemarie",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 35,
+        "games": 7,
         "attempts": null,
-        "perGame": 6.8
+        "perGame": 5
       },
       {
-        "rank": 12,
+        "rank": 13,
+        "name": "DRAMAC, Martina",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 33,
+        "games": 6,
+        "attempts": null,
+        "perGame": 5.5
+      },
+      {
+        "rank": 14,
         "name": "SIMSEK, Liya",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1348,37 +1382,37 @@
         "perGame": 6.2
       },
       {
-        "rank": 13,
-        "name": "Regenye, Annemarie",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 31,
-        "games": 6,
-        "attempts": null,
-        "perGame": 5.17
-      },
-      {
-        "rank": 14,
-        "name": "DRAMAC, Martina",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 26,
-        "games": 5,
-        "attempts": null,
-        "perGame": 5.2
-      },
-      {
         "rank": 15,
         "name": "HODZIC, Alina",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 26,
-        "games": 6,
+        "value": 29,
+        "games": 7,
         "attempts": null,
-        "perGame": 4.33
+        "perGame": 4.14
       },
       {
         "rank": 16,
+        "name": "Raunig, Antonia",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 28,
+        "games": 3,
+        "attempts": null,
+        "perGame": 9.33
+      },
+      {
+        "rank": 17,
+        "name": "Riemer, Lara",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 28,
+        "games": 7,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 18,
         "name": "FREIBAUER, Frida",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1388,17 +1422,7 @@
         "perGame": 5
       },
       {
-        "rank": 17,
-        "name": "Riemer, Lara",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 25,
-        "games": 6,
-        "attempts": null,
-        "perGame": 4.17
-      },
-      {
-        "rank": 18,
+        "rank": 19,
         "name": "DUCHEK, Annika",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -1408,7 +1432,7 @@
         "perGame": 4.6
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "KRENN, Greta",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1418,7 +1442,17 @@
         "perGame": 4.6
       },
       {
-        "rank": 20,
+        "rank": 21,
+        "name": "Seibald, Elena",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 23,
+        "games": 7,
+        "attempts": null,
+        "perGame": 3.29
+      },
+      {
+        "rank": 22,
         "name": "Koller, Yoana",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -1428,7 +1462,7 @@
         "perGame": 7.33
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "BICO, Ena",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1438,7 +1472,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 22,
+        "rank": 24,
         "name": "JERRAHI, Sirin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1448,7 +1482,7 @@
         "perGame": 5.25
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "MADER, Marlene",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1458,7 +1492,7 @@
         "perGame": 4.2
       },
       {
-        "rank": 24,
+        "rank": 26,
         "name": "ALAZZAWI, Ghena",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1468,7 +1502,7 @@
         "perGame": 3
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "MAIER, Tina",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1478,7 +1512,7 @@
         "perGame": 6.67
       },
       {
-        "rank": 26,
+        "rank": 28,
         "name": "ANDOR, Adelina",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1488,17 +1522,7 @@
         "perGame": 4
       },
       {
-        "rank": 27,
-        "name": "Seibald, Elena",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 20,
-        "games": 6,
-        "attempts": null,
-        "perGame": 3.33
-      },
-      {
-        "rank": 28,
+        "rank": 29,
         "name": "SCHÖNFELDER, Verena",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1508,7 +1532,7 @@
         "perGame": 3.8
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "KRZIZALA, Josefina",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1518,7 +1542,7 @@
         "perGame": 6
       },
       {
-        "rank": 30,
+        "rank": 31,
         "name": "SINANOVIC, Anesa",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1528,17 +1552,17 @@
         "perGame": 4.5
       },
       {
-        "rank": 31,
-        "name": "Raunig, Antonia",
+        "rank": 32,
+        "name": "PLISO, Jana",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 16,
-        "games": 2,
+        "value": 17,
+        "games": 5,
         "attempts": null,
-        "perGame": 8
+        "perGame": 3.4
       },
       {
-        "rank": 32,
+        "rank": 33,
         "name": "PANICI, Maria",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1548,7 +1572,17 @@
         "perGame": 3.2
       },
       {
-        "rank": 33,
+        "rank": 34,
+        "name": "RERICHA, Emilia",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 16,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.67
+      },
+      {
+        "rank": 35,
         "name": "LUKIC, Andjela",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -1558,7 +1592,7 @@
         "perGame": 3.75
       },
       {
-        "rank": 34,
+        "rank": 36,
         "name": "MATHURIN, Sophie",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1568,7 +1602,7 @@
         "perGame": 3.75
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "BOJIC, Anastasija",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1578,7 +1612,7 @@
         "perGame": 3
       },
       {
-        "rank": 36,
+        "rank": 38,
         "name": "PANTIC, Teodora",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1588,7 +1622,27 @@
         "perGame": 2.8
       },
       {
-        "rank": 37,
+        "rank": 39,
+        "name": "Zettl-Schwab, Leonie",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 14,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 40,
+        "name": "Idemudia, Miracle",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 14,
+        "games": 8,
+        "attempts": null,
+        "perGame": 1.75
+      },
+      {
+        "rank": 41,
         "name": "BEISCHROTH, Jasmin",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -1598,17 +1652,7 @@
         "perGame": 3.25
       },
       {
-        "rank": 38,
-        "name": "PLISO, Jana",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 13,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.25
-      },
-      {
-        "rank": 39,
+        "rank": 42,
         "name": "BJELIC, Ajna",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1618,7 +1662,7 @@
         "perGame": 2.6
       },
       {
-        "rank": 40,
+        "rank": 43,
         "name": "DURL, Maya",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1628,17 +1672,7 @@
         "perGame": 2.6
       },
       {
-        "rank": 41,
-        "name": "Zettl-Schwab, Leonie",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 13,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.6
-      },
-      {
-        "rank": 42,
+        "rank": 44,
         "name": "HAGER, Arina",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1648,7 +1682,7 @@
         "perGame": 2.17
       },
       {
-        "rank": 43,
+        "rank": 45,
         "name": "Kurevija, Karla",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -1658,30 +1692,10 @@
         "perGame": 2.4
       },
       {
-        "rank": 44,
-        "name": "Idemudia, Miracle",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 12,
-        "games": 7,
-        "attempts": null,
-        "perGame": 1.71
-      },
-      {
-        "rank": 45,
+        "rank": 46,
         "name": "LALIC, Iva",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
-        "value": 10,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 46,
-        "name": "RERICHA, Emilia",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
         "value": 10,
         "games": 5,
         "attempts": null,
@@ -1699,16 +1713,6 @@
       },
       {
         "rank": 48,
-        "name": "UNGER, Katharina",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 9,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.8
-      },
-      {
-        "rank": 49,
         "name": "WILCZYNSKI, Laura",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1718,7 +1722,27 @@
         "perGame": 1.8
       },
       {
+        "rank": 49,
+        "name": "UNGER, Katharina",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 9,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
         "rank": 50,
+        "name": "Weswaldi, Merliah",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 9,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.29
+      },
+      {
+        "rank": 51,
         "name": "HAHN, Luna",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1728,20 +1752,10 @@
         "perGame": 8
       },
       {
-        "rank": 51,
+        "rank": 52,
         "name": "KUBICEK, Klara",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
-        "value": 8,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.6
-      },
-      {
-        "rank": 52,
-        "name": "Weswaldi, Merliah",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 8,
         "games": 6,
         "attempts": null,
@@ -1749,26 +1763,36 @@
       },
       {
         "rank": 53,
+        "name": "SCHILLER, Victoria",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 8,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 54,
+        "name": "RAINER, Hannah",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 55,
         "name": "MALKIC, Ena",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
         "value": 7,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 1.4
+        "perGame": 1.17
       },
       {
-        "rank": 54,
-        "name": "Neubauer, Carla",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 7,
-        "games": 7,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 55,
+        "rank": 56,
         "name": "SELAMI, Ermira",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1778,7 +1802,17 @@
         "perGame": 1
       },
       {
-        "rank": 56,
+        "rank": 57,
+        "name": "Neubauer, Carla",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 7,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.88
+      },
+      {
+        "rank": 58,
         "name": "PASIC, Nadia",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1788,7 +1822,7 @@
         "perGame": 2
       },
       {
-        "rank": 57,
+        "rank": 59,
         "name": "SCHABUS, Helena",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1798,7 +1832,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 58,
+        "rank": 60,
         "name": "VULOVIC, Sanja",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -1808,7 +1842,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 59,
+        "rank": 61,
         "name": "GODEC, Tatjana",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1818,7 +1852,7 @@
         "perGame": 1.2
       },
       {
-        "rank": 60,
+        "rank": 62,
         "name": "PICHLER, Leni-Sue",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1828,7 +1862,27 @@
         "perGame": 1.2
       },
       {
-        "rank": 61,
+        "rank": 63,
+        "name": "WÄGER, Mia",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 6,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.2
+      },
+      {
+        "rank": 64,
+        "name": "Gruber, Jana",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 6,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 65,
         "name": "TASCHNER, Alexandra",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1838,7 +1892,7 @@
         "perGame": 1
       },
       {
-        "rank": 62,
+        "rank": 66,
         "name": "MEYER zu STARTEN, Franziska",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1848,7 +1902,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 63,
+        "rank": 67,
         "name": "DIMITRIJEVIC, Lara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -1858,7 +1912,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 64,
+        "rank": 68,
         "name": "HOLLEY, Anna",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1868,7 +1922,7 @@
         "perGame": 1
       },
       {
-        "rank": 65,
+        "rank": 69,
         "name": "SAMBOLEC, Magdalena",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1878,27 +1932,27 @@
         "perGame": 1
       },
       {
-        "rank": 66,
-        "name": "SMOLJAN, Vita",
+        "rank": 70,
+        "name": "GJORGIEVSKA, Andra-Magdalena",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 67,
-        "name": "Franzen, Lea Marie",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
         "value": 4,
         "games": 3,
         "attempts": null,
         "perGame": 1.33
       },
       {
-        "rank": 68,
+        "rank": 71,
+        "name": "SMOLJAN, Vita",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 72,
         "name": "SPAJIC, Elena",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -1908,7 +1962,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 69,
+        "rank": 73,
+        "name": "Franzen, Lea Marie",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 74,
         "name": "SEITZ, Lisa",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1918,37 +1982,7 @@
         "perGame": 1
       },
       {
-        "rank": 70,
-        "name": "WÄGER, Mia",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 4,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 71,
-        "name": "ZWANZGER, Hanna",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 4,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 72,
-        "name": "Gruber, Jana",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 4,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.8
-      },
-      {
-        "rank": 73,
+        "rank": 75,
         "name": "HAMBRUSCH, Una",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -1958,27 +1992,37 @@
         "perGame": 0.8
       },
       {
-        "rank": 74,
-        "name": "SCHILLER, Victoria",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
+        "rank": 76,
+        "name": "ZWANZGER, Hanna",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 4,
         "games": 5,
         "attempts": null,
         "perGame": 0.8
       },
       {
-        "rank": 75,
+        "rank": 77,
+        "name": "BARTON, Amy",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 78,
         "name": "Obanor, Faith",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 4,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 0.57
+        "perGame": 0.5
       },
       {
-        "rank": 76,
+        "rank": 79,
         "name": "SUN, Anna",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -1988,7 +2032,7 @@
         "perGame": 3
       },
       {
-        "rank": 77,
+        "rank": 80,
         "name": "URAL, Sara",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1998,7 +2042,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 78,
+        "rank": 81,
+        "name": "ISOFACHE, Maia-Stefania",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 82,
         "name": "TESIC, Sara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -2008,7 +2062,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 79,
+        "rank": 83,
         "name": "Konrad, Luisa",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -2018,7 +2072,7 @@
         "perGame": 2
       },
       {
-        "rank": 80,
+        "rank": 84,
         "name": "LIEBSCHER, Felicitas",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2028,7 +2082,7 @@
         "perGame": 2
       },
       {
-        "rank": 81,
+        "rank": 85,
         "name": "BRANDL, Lisa-Marie",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2038,17 +2092,7 @@
         "perGame": 1
       },
       {
-        "rank": 82,
-        "name": "GJORGIEVSKA, Andra-Magdalena",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 83,
+        "rank": 86,
         "name": "Neukam, Mia Anna",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2058,17 +2102,7 @@
         "perGame": 1
       },
       {
-        "rank": 84,
-        "name": "RAINER, Hannah",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 85,
+        "rank": 87,
         "name": "Bittermann, Sarah",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -2078,17 +2112,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 86,
-        "name": "KLJUCANIN, Sarah",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 87,
+        "rank": 88,
         "name": "MIFTARI, Anila",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2098,7 +2122,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 88,
+        "rank": 89,
         "name": "NEUKIRCHEN, Ida",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2108,7 +2132,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 89,
+        "rank": 90,
         "name": "HAUPT, Timea Sophie",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2118,17 +2142,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 90,
-        "name": "BARTON, Amy",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
+        "rank": 91,
+        "name": "KLJUCANIN, Sarah",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 2,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.4
+        "perGame": 0.5
       },
       {
-        "rank": 91,
+        "rank": 92,
         "name": "BURNAR, Gabriela",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -2138,7 +2162,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 92,
+        "rank": 93,
         "name": "SEITZ, Lena",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -2148,7 +2172,17 @@
         "perGame": 0.4
       },
       {
-        "rank": 93,
+        "rank": 94,
+        "name": "Tikal, Liana",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 95,
         "name": "Enzenhofer, Johanna",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -2158,7 +2192,7 @@
         "perGame": 0.29
       },
       {
-        "rank": 94,
+        "rank": 96,
         "name": "Kassama, Mariama",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2168,7 +2202,7 @@
         "perGame": 0.29
       },
       {
-        "rank": 95,
+        "rank": 97,
         "name": "KLIMENTA, Berina",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -2178,7 +2212,7 @@
         "perGame": 1
       },
       {
-        "rank": 96,
+        "rank": 98,
         "name": "Kalcher, Nina",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2188,7 +2222,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 97,
+        "rank": 99,
         "name": "Roth, Marlene",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -2198,30 +2232,10 @@
         "perGame": 0.5
       },
       {
-        "rank": 98,
+        "rank": 100,
         "name": "EGGER, Adele",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 99,
-        "name": "Freydl, Julia",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 100,
-        "name": "HEITLER, Helena",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 1",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -2234,20 +2248,20 @@
         "name": "PAGGER, Elena",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 21,
+        "value": 26,
         "games": null,
-        "attempts": 27,
-        "perGame": 3.5
+        "attempts": 32,
+        "perGame": 3.71
       },
       {
         "rank": 2,
         "name": "Klu, Chanel Audrey",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
-        "value": 13,
+        "value": 19,
         "games": null,
-        "attempts": 18,
-        "perGame": 1.86
+        "attempts": 24,
+        "perGame": 2.38
       },
       {
         "rank": 3,
@@ -2281,16 +2295,26 @@
       },
       {
         "rank": 6,
+        "name": "Raunig, Antonia",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 9,
+        "games": null,
+        "attempts": 13,
+        "perGame": 3
+      },
+      {
+        "rank": 7,
         "name": "Strauch, Elli",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 7,
         "games": null,
         "attempts": 11,
-        "perGame": 1
+        "perGame": 0.88
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "STUPPÖCK, Rejoice",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2300,7 +2324,7 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "IGWEBUIKE, Oluchukwu",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2310,7 +2334,7 @@
         "perGame": 0.86
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "DUCHEK, Annika",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -2318,16 +2342,6 @@
         "games": null,
         "attempts": 11,
         "perGame": 1.2
-      },
-      {
-        "rank": 10,
-        "name": "Raunig, Antonia",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 5,
-        "games": null,
-        "attempts": 7,
-        "perGame": 2.5
       },
       {
         "rank": 11,
@@ -2367,7 +2381,7 @@
         "value": 4,
         "games": null,
         "attempts": 5,
-        "perGame": 0.8
+        "perGame": 0.67
       },
       {
         "rank": 15,
@@ -2377,7 +2391,7 @@
         "value": 4,
         "games": null,
         "attempts": 6,
-        "perGame": 0.67
+        "perGame": 0.57
       },
       {
         "rank": 16,
@@ -2401,16 +2415,26 @@
       },
       {
         "rank": 18,
+        "name": "Regenye, Annemarie",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 3,
+        "games": null,
+        "attempts": 6,
+        "perGame": 0.43
+      },
+      {
+        "rank": 19,
         "name": "Seibald, Elena",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 3,
         "games": null,
         "attempts": 7,
-        "perGame": 0.5
+        "perGame": 0.43
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "HAHN, Luna",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2420,7 +2444,7 @@
         "perGame": 2
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "SCHÖNFELDER, Verena",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -2428,16 +2452,6 @@
         "games": null,
         "attempts": 2,
         "perGame": 0.4
-      },
-      {
-        "rank": 21,
-        "name": "Franzen, Lea Marie",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 2,
-        "games": null,
-        "attempts": 3,
-        "perGame": 0.67
       },
       {
         "rank": 22,
@@ -2451,6 +2465,16 @@
       },
       {
         "rank": 23,
+        "name": "Franzen, Lea Marie",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.5
+      },
+      {
+        "rank": 24,
         "name": "BOJIC, Anastasija",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2460,7 +2484,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "SIMSEK, Liya",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -2470,23 +2494,13 @@
         "perGame": 0.4
       },
       {
-        "rank": 25,
+        "rank": 26,
         "name": "UVODIC, Loreta",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.4
-      },
-      {
-        "rank": 26,
-        "name": "Regenye, Annemarie",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 2,
-        "games": null,
-        "attempts": 5,
         "perGame": 0.33
       },
       {
@@ -2511,16 +2525,6 @@
       },
       {
         "rank": 29,
-        "name": "DRAMAC, Martina",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
-      },
-      {
-        "rank": 30,
         "name": "KRENN, Greta",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2530,7 +2534,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 31,
+        "rank": 30,
         "name": "WILCZYNSKI, Laura",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2538,6 +2542,16 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.2
+      },
+      {
+        "rank": 31,
+        "name": "DRAMAC, Martina",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
       },
       {
         "rank": 32,
@@ -2551,19 +2565,19 @@
       },
       {
         "rank": 33,
-        "name": "Weswaldi, Merliah",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.17
-      },
-      {
-        "rank": 34,
         "name": "STOJANOVIC, Jana",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.14
+      },
+      {
+        "rank": 34,
+        "name": "Weswaldi, Merliah",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -2607,32 +2621,22 @@
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.2
+        "perGame": 0.17
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
-        "name": "Gaitan, Mariela",
+        "name": "Klu, Chanel Audrey",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
-        "value": 6,
-        "games": 6,
+        "value": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.875
       },
       {
         "rank": 2,
-        "name": "HODZIC, Alina",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 6,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 3,
         "name": "ALAZZAWI, Ghena",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2642,24 +2646,34 @@
         "perGame": 0.85714
       },
       {
+        "rank": 3,
+        "name": "Gaitan, Mariela",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 6,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.85714
+      },
+      {
         "rank": 4,
-        "name": "PAGGER, Elena",
+        "name": "HODZIC, Alina",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 5,
-        "games": 6,
+        "value": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.83333
+        "perGame": 0.85714
       },
       {
         "rank": 5,
-        "name": "MÜHLBAUER, Isabelle",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 4,
-        "games": 5,
+        "name": "PAGGER, Elena",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.8
+        "perGame": 0.85714
       },
       {
         "rank": 6,
@@ -2693,16 +2707,6 @@
       },
       {
         "rank": 9,
-        "name": "Klu, Chanel Audrey",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 5,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.71429
-      },
-      {
-        "rank": 10,
         "name": "STUPPÖCK, Rejoice",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2712,10 +2716,20 @@
         "perGame": 0.71429
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "HAGER, Arina",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 11,
+        "name": "MÜHLBAUER, Isabelle",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 4,
         "games": 6,
         "attempts": null,
@@ -2763,26 +2777,6 @@
       },
       {
         "rank": 16,
-        "name": "SCHILLER, Victoria",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 17,
-        "name": "Neubauer, Carla",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 4,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.57143
-      },
-      {
-        "rank": 18,
         "name": "STOJANOVIC, Jana",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2792,7 +2786,17 @@
         "perGame": 0.57143
       },
       {
-        "rank": 19,
+        "rank": 17,
+        "name": "Neubauer, Carla",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 4,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 18,
         "name": "BICO, Ena",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2802,17 +2806,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 20,
-        "name": "Riemer, Lara",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
+        "rank": 19,
+        "name": "SCHILLER, Victoria",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 3,
         "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 21,
+        "rank": 20,
         "name": "EGGER, Adele",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2822,7 +2826,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 22,
+        "rank": 21,
         "name": "HAUPT, Timea Sophie",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2832,17 +2836,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 23,
-        "name": "Tikal, Liana",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 24,
+        "rank": 22,
         "name": "VULOVIC, Sanja",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -2852,17 +2846,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 25,
-        "name": "GJORGIEVSKA, Andra-Magdalena",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 26,
+        "rank": 23,
         "name": "Kalcher, Nina",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2872,17 +2856,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 27,
-        "name": "RAINER, Hannah",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 2,
+        "rank": 24,
+        "name": "Riemer, Lara",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 3,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.42857
       },
       {
-        "rank": 28,
+        "rank": 25,
         "name": "SELAMI, Ermira",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2892,17 +2876,7 @@
         "perGame": 0.42857
       },
       {
-        "rank": 29,
-        "name": "BARTON, Amy",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 30,
+        "rank": 26,
         "name": "BJELIC, Ajna",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -2912,7 +2886,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 31,
+        "rank": 27,
         "name": "FREIBAUER, Frida",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -2922,17 +2896,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 32,
-        "name": "Gruber, Jana",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 33,
+        "rank": 28,
         "name": "MADER, Marlene",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten Frauen",
@@ -2942,17 +2906,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 34,
-        "name": "Schuch, Olivia",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 35,
+        "rank": 29,
         "name": "TESIC, Sara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -2962,17 +2916,67 @@
         "perGame": 0.4
       },
       {
-        "rank": 36,
-        "name": "Seibald, Elena",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
+        "rank": 30,
+        "name": "Tikal, Liana",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 31,
+        "name": "WÄGER, Mia",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 32,
+        "name": "BARTON, Amy",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 2,
         "games": 6,
         "attempts": null,
         "perGame": 0.33333
       },
       {
-        "rank": 37,
+        "rank": 33,
+        "name": "Gruber, Jana",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 34,
+        "name": "RERICHA, Emilia",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 35,
+        "name": "Schuch, Olivia",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 36,
         "name": "TASCHNER, Alexandra",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2982,17 +2986,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 38,
-        "name": "Franzen, Lea Marie",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
+        "rank": 37,
+        "name": "GJORGIEVSKA, Andra-Magdalena",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
       },
       {
-        "rank": 39,
+        "rank": 38,
         "name": "KRZIZALA, Josefina",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -3002,8 +3006,18 @@
         "perGame": 0.33333
       },
       {
-        "rank": 40,
+        "rank": 39,
         "name": "MAIER, Tina",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 40,
+        "name": "RAINER, Hannah",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 1,
@@ -3023,6 +3037,26 @@
       },
       {
         "rank": 42,
+        "name": "Seibald, Elena",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 43,
+        "name": "Obanor, Faith",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 44,
         "name": "BEISCHROTH, Jasmin",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
@@ -3032,30 +3066,10 @@
         "perGame": 0.25
       },
       {
-        "rank": 43,
-        "name": "LUKIC, Andjela",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 1",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 44,
-        "name": "PLISO, Jana",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
         "rank": 45,
-        "name": "ZWANZGER, Hanna",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
+        "name": "Franzen, Lea Marie",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -3063,13 +3077,13 @@
       },
       {
         "rank": 46,
-        "name": "DRAMAC, Martina",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
+        "name": "LUKIC, Andjela",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 1",
         "value": 1,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.25
       },
       {
         "rank": 47,
@@ -3123,9 +3137,9 @@
       },
       {
         "rank": 52,
-        "name": "RERICHA, Emilia",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
+        "name": "PLISO, Jana",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -3143,19 +3157,19 @@
       },
       {
         "rank": 54,
-        "name": "Regenye, Annemarie",
+        "name": "ZWANZGER, Hanna",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
-        "games": 6,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.16667
+        "perGame": 0.2
       },
       {
         "rank": 55,
-        "name": "Weswaldi, Merliah",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
+        "name": "DRAMAC, Martina",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -3163,6 +3177,16 @@
       },
       {
         "rank": 56,
+        "name": "Pick, Emma",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 57,
         "name": "Enzenhofer, Johanna",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -3172,42 +3196,52 @@
         "perGame": 0.14286
       },
       {
-        "rank": 57,
-        "name": "Idemudia, Miracle",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
+        "rank": 58,
+        "name": "Regenye, Annemarie",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
         "games": 7,
         "attempts": null,
         "perGame": 0.14286
       },
       {
-        "rank": 58,
-        "name": "Obanor, Faith",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
+        "rank": 59,
+        "name": "Weswaldi, Merliah",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 1,
         "games": 7,
         "attempts": null,
         "perGame": 0.14286
+      },
+      {
+        "rank": 60,
+        "name": "Idemudia, Miracle",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
       }
     ],
     "gelb": [
       {
         "rank": 1,
-        "name": "Raunig, Antonia",
-        "club": "HIB Handball Graz",
-        "team": "HIB Handball Graz",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 2,
         "name": "Koller, Yoana",
         "club": "MGA Fivers",
         "team": "MGA Fivers 1",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 2,
+        "name": "Raunig, Antonia",
+        "club": "HIB Handball Graz",
+        "team": "HIB Handball Graz",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -3225,13 +3259,13 @@
       },
       {
         "rank": 4,
-        "name": "Gaitan, Mariela",
+        "name": "Franzen, Lea Marie",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
-        "games": 6,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.16667
+        "perGame": 0.25
       },
       {
         "rank": 5,
@@ -3245,9 +3279,9 @@
       },
       {
         "rank": 6,
-        "name": "Riemer, Lara",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
+        "name": "SCHILLER, Victoria",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
         "value": 1,
         "games": 6,
         "attempts": null,
@@ -3255,7 +3289,7 @@
       },
       {
         "rank": 7,
-        "name": "Klu, Chanel Audrey",
+        "name": "Gaitan, Mariela",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
@@ -3265,6 +3299,16 @@
       },
       {
         "rank": 8,
+        "name": "Riemer, Lara",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 9,
         "name": "STOJANOVIC, Jana",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -3272,6 +3316,16 @@
         "games": 7,
         "attempts": null,
         "perGame": 0.14286
+      },
+      {
+        "rank": 10,
+        "name": "Klu, Chanel Audrey",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
       }
     ],
     "rot": [
@@ -3291,42 +3345,42 @@
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 23,
+      "games": 25,
       "scheduled": 56,
-      "goals": 1369,
-      "sevenMAttempts": 232,
-      "sevenMGoals": 153,
-      "twoMin": 133,
-      "yellow": 12,
+      "goals": 1479,
+      "sevenMAttempts": 250,
+      "sevenMGoals": 169,
+      "twoMin": 143,
+      "yellow": 15,
       "red": 2,
       "spectators": null,
       "homeWins": 13,
-      "awayWins": 10,
+      "awayWins": 12,
       "draws": 0
     },
     "teams": [
       {
         "name": "ASKÖ HC Urfahr",
-        "games": 7,
+        "games": 8,
         "scheduled": 14,
-        "goals": 194,
-        "sevenMAttempts": 33,
-        "sevenMGoals": 22,
-        "twoMin": 21,
-        "yellow": 3,
+        "goals": 222,
+        "sevenMAttempts": 39,
+        "sevenMGoals": 28,
+        "twoMin": 25,
+        "yellow": 5,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {
@@ -3346,27 +3400,27 @@
       },
       {
         "name": "HIB Handball Graz",
-        "games": 5,
+        "games": 6,
         "scheduled": 14,
-        "goals": 131,
-        "sevenMAttempts": 22,
-        "sevenMGoals": 15,
-        "twoMin": 13,
+        "goals": 159,
+        "sevenMAttempts": 28,
+        "sevenMGoals": 19,
+        "twoMin": 15,
         "yellow": 1,
         "red": 1,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       },
       {
         "name": "HSG XeNTiS Lipizzanerheimat",
-        "games": 6,
+        "games": 7,
         "scheduled": 14,
-        "goals": 181,
-        "sevenMAttempts": 48,
-        "sevenMGoals": 32,
-        "twoMin": 22,
+        "goals": 208,
+        "sevenMAttempts": 54,
+        "sevenMGoals": 38,
+        "twoMin": 24,
         "yellow": 1,
         "red": 0,
         "spectators": null,
@@ -3391,13 +3445,13 @@
       },
       {
         "name": "MADx WAT Atzgersdorf",
-        "games": 5,
+        "games": 6,
         "scheduled": 14,
-        "goals": 180,
+        "goals": 207,
         "sevenMAttempts": 19,
         "sevenMGoals": 12,
-        "twoMin": 10,
-        "yellow": 2,
+        "twoMin": 12,
+        "yellow": 3,
         "red": 0,
         "spectators": null,
         "homeWins": 2,

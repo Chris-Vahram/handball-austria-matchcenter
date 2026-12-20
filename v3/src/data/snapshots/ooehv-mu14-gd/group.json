@@ -5,6 +5,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=O%C3%96HV+26%2F27&group=218751",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92985&championship=O%C3%96HV+26%2F27&group=218751",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92986&championship=O%C3%96HV+26%2F27&group=218751",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92987&championship=O%C3%96HV+26%2F27&group=218751",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92989&championship=O%C3%96HV+26%2F27&group=218751",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92991&championship=O%C3%96HV+26%2F27&group=218751",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=O%C3%96HV+26%2F27&group=218751",
@@ -14,7 +15,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=O%C3%96HV+26%2F27&group=218751",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=O%C3%96HV+26%2F27&group=218751"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -32,25 +33,25 @@
     {
       "rank": 2,
       "team": "Sportunion EDELWEISS Linz / SK Traun",
-      "played": 3,
-      "won": 1,
+      "played": 4,
+      "won": 2,
       "drawn": 0,
       "lost": 2,
-      "goalsFor": 79,
-      "goalsAgainst": 94,
-      "goalDiff": -15,
-      "points": 2
+      "goalsFor": 118,
+      "goalsAgainst": 119,
+      "goalDiff": -1,
+      "points": 4
     },
     {
       "rank": 3,
       "team": "ASKÖ HC Urfahr",
-      "played": 2,
+      "played": 3,
       "won": 0,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 45,
-      "goalsAgainst": 92,
-      "goalDiff": -47,
+      "lost": 3,
+      "goalsFor": 70,
+      "goalsAgainst": 131,
+      "goalDiff": -61,
       "points": 0
     }
   ],
@@ -156,11 +157,17 @@
       "venueId": "18369",
       "home": "ASKÖ HC Urfahr",
       "away": "Sportunion EDELWEISS Linz / SK Traun",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 25,
+        "away": 39
+      },
+      "halftime": {
+        "home": 12,
+        "away": 22
+      },
+      "reportId": "92987",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -288,6 +295,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "HAIN, Valentin",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 28,
+        "games": 4,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 2,
         "name": "DUKANOVIC, Nikola",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -297,7 +314,7 @@
         "perGame": 8.67
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "GACIC, Mustafa",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -307,18 +324,18 @@
         "perGame": 8.33
       },
       {
-        "rank": 3,
-        "name": "HAIN, Valentin",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 20,
-        "games": 3,
-        "attempts": null,
-        "perGame": 6.67
-      },
-      {
         "rank": 4,
         "name": "PEJAK, Andre",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 23,
+        "games": 4,
+        "attempts": null,
+        "perGame": 5.75
+      },
+      {
+        "rank": 5,
+        "name": "JOVANOVIC, Lazar",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 19,
@@ -327,7 +344,17 @@
         "perGame": 6.33
       },
       {
-        "rank": 5,
+        "rank": 6,
+        "name": "Ulrich, Michael",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 18,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 7,
         "name": "BACHER, Paul",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -337,7 +364,17 @@
         "perGame": 5.67
       },
       {
-        "rank": 6,
+        "rank": 8,
+        "name": "HOCHSTÖGER, Maximilian",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 16,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 9,
         "name": "Heinz, Jonathan",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -347,7 +384,17 @@
         "perGame": 7
       },
       {
-        "rank": 7,
+        "rank": 10,
+        "name": "Kleiß, Tobias",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 14,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.67
+      },
+      {
+        "rank": 11,
         "name": "Bügl, Maximilian",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -357,27 +404,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 8,
-        "name": "Ulrich, Michael",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 10,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 9,
-        "name": "HOCHSTÖGER, Maximilian",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 10,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3.33
-      },
-      {
-        "rank": 10,
+        "rank": 12,
         "name": "AICHBERGER, Thomas",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -387,17 +414,17 @@
         "perGame": 4.5
       },
       {
-        "rank": 11,
-        "name": "JOVANOVIC, Lazar",
+        "rank": 13,
+        "name": "TOSSEL, Lukas",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 9,
-        "games": 2,
+        "games": 4,
         "attempts": null,
-        "perGame": 4.5
+        "perGame": 2.25
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "Zemann, Matthias",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -407,7 +434,17 @@
         "perGame": 8
       },
       {
-        "rank": 13,
+        "rank": 15,
+        "name": "PENZ, Ivan",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 16,
         "name": "Mandl, Benjamin",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -417,7 +454,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 14,
+        "rank": 17,
         "name": "Moshref, Zain Eldin",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -427,37 +464,37 @@
         "perGame": 2.33
       },
       {
-        "rank": 15,
-        "name": "Kleiß, Tobias",
+        "rank": 18,
+        "name": "Borysenkov, Kyrylo",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 6,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 3
+        "perGame": 2
       },
       {
-        "rank": 16,
-        "name": "PENZ, Ivan",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "rank": 19,
+        "name": "Stockhammer, Stefan",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
         "value": 6,
         "games": 3,
         "attempts": null,
         "perGame": 2
       },
       {
-        "rank": 17,
-        "name": "TOSSEL, Lukas",
+        "rank": 20,
+        "name": "HABINEZA, Donatus Igor",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 6,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.5
       },
       {
-        "rank": 18,
+        "rank": 21,
         "name": "Mandl, Francis",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -467,7 +504,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 19,
+        "rank": 22,
         "name": "Mihalcic, Marko",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
@@ -477,7 +514,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "MANOLEV, Matej",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -487,7 +524,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "STIFTINGER, Lukas",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -497,7 +534,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "OLACE, Abraham Harrison Imadyi",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -507,37 +544,27 @@
         "perGame": 3
       },
       {
-        "rank": 23,
-        "name": "Borysenkov, Kyrylo",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 24,
-        "name": "Stockhammer, Stefan",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 25,
-        "name": "HABINEZA, Donatus Igor",
+        "rank": 26,
+        "name": "PEJAK, Paul",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 3,
-        "games": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 27,
+        "name": "Öller, Nikolaj",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 26,
+        "rank": 28,
         "name": "Danner, Emil",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -547,7 +574,7 @@
         "perGame": 1
       },
       {
-        "rank": 27,
+        "rank": 29,
         "name": "Banhegyi, Alexander",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -557,7 +584,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 28,
+        "rank": 30,
         "name": "Kneidinger, Matthäus",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -567,20 +594,30 @@
         "perGame": 0.5
       },
       {
-        "rank": 29,
-        "name": "PAPOVIC, Luka",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 30,
+        "rank": 31,
         "name": "AICHMAYR, Elias",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 32,
+        "name": "Kasper, Vincent",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 33,
+        "name": "PAPOVIC, Luka",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -600,16 +637,6 @@
       },
       {
         "rank": 2,
-        "name": "HAIN, Valentin",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.67
-      },
-      {
-        "rank": 3,
         "name": "Moshref, Zain Eldin",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -619,6 +646,16 @@
         "perGame": 0.67
       },
       {
+        "rank": 3,
+        "name": "HAIN, Valentin",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
+      },
+      {
         "rank": 4,
         "name": "TOSSEL, Lukas",
         "club": "Sportunion EDELWEISS Linz",
@@ -626,7 +663,7 @@
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.67
+        "perGame": 0.5
       },
       {
         "rank": 5,
@@ -646,7 +683,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
         "rank": 7,
@@ -656,7 +693,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
         "rank": 8,
@@ -666,7 +703,7 @@
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.5
+        "perGame": 0.33
       }
     ],
     "zeitstrafen": [
@@ -682,16 +719,6 @@
       },
       {
         "rank": 2,
-        "name": "HOCHSTÖGER, Alexander",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 3,
         "name": "OLACE, Abraham Harrison Imadyi",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -701,18 +728,18 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "HABINEZA, Donatus Igor",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 2,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.66667
+        "perGame": 0.5
       },
       {
-        "rank": 5,
-        "name": "JOVANOVIC, Lazar",
+        "rank": 4,
+        "name": "HOCHSTÖGER, Alexander",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 1,
@@ -721,27 +748,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 6,
-        "name": "Kasper, Vincent",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 7,
-        "name": "Kleiß, Tobias",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 8,
+        "rank": 5,
         "name": "Mandl, Francis",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -751,7 +758,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 9,
+        "rank": 6,
         "name": "AICHMAYR, Elias",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -761,7 +768,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 10,
+        "rank": 7,
         "name": "DUKANOVIC, Nikola",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
@@ -771,10 +778,40 @@
         "perGame": 0.33333
       },
       {
-        "rank": 11,
+        "rank": 8,
         "name": "GACIC, Mustafa",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG/Neue Heimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 9,
+        "name": "JOVANOVIC, Lazar",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 10,
+        "name": "Kasper, Vincent",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 11,
+        "name": "Kleiß, Tobias",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -787,26 +824,26 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 4,
+      "games": 5,
       "scheduled": 12,
-      "goals": 247,
-      "sevenMAttempts": 15,
+      "goals": 311,
+      "sevenMAttempts": 16,
       "sevenMGoals": 13,
       "twoMin": 13,
       "yellow": 0,
       "red": 0,
       "spectators": null,
       "homeWins": 3,
-      "awayWins": 1,
+      "awayWins": 2,
       "draws": 0
     },
     "teams": [
       {
         "name": "ASKÖ HC Urfahr",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 45,
-        "sevenMAttempts": 6,
+        "goals": 70,
+        "sevenMAttempts": 7,
         "sevenMGoals": 4,
         "twoMin": 2,
         "yellow": 0,
@@ -833,9 +870,9 @@
       },
       {
         "name": "Sportunion EDELWEISS Linz / SK Traun",
-        "games": 3,
+        "games": 4,
         "scheduled": 8,
-        "goals": 79,
+        "goals": 118,
         "sevenMAttempts": 6,
         "sevenMGoals": 6,
         "twoMin": 4,
@@ -843,7 +880,7 @@
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       }
     ]

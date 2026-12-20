@@ -12,6 +12,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95022&championship=WHV+26%2F27&group=218875",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95023&championship=WHV+26%2F27&group=218875",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95025&championship=WHV+26%2F27&group=218875",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95026&championship=WHV+26%2F27&group=218875",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95033&championship=WHV+26%2F27&group=218875",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95034&championship=WHV+26%2F27&group=218875",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95036&championship=WHV+26%2F27&group=218875",
@@ -26,7 +27,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218875",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218875"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -456,11 +457,17 @@
       "venueId": "18372",
       "home": "concircle WEST WIEN /2ak (a.K.)",
       "away": "Handball Wölfe Wien",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 35,
+        "away": 27
+      },
+      "halftime": {
+        "home": 17,
+        "away": 12
+      },
+      "reportId": "95026",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -1504,7 +1511,7 @@
     "group": {
       "name": "Gruppenstatistik",
       "games": 4,
-      "scheduled": 30,
+      "scheduled": 29,
       "goals": 239,
       "sevenMAttempts": 19,
       "sevenMGoals": 14,
@@ -1535,7 +1542,7 @@
       {
         "name": "concircle WEST WIEN /2ak",
         "games": 0,
-        "scheduled": 8,
+        "scheduled": 7,
         "goals": 0,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,
@@ -1550,7 +1557,7 @@
       {
         "name": "Handball Wölfe Wien",
         "games": 1,
-        "scheduled": 10,
+        "scheduled": 9,
         "goals": 8,
         "sevenMAttempts": 1,
         "sevenMGoals": 0,

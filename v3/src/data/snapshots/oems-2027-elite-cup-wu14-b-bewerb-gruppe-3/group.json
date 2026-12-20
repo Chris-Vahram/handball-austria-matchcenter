@@ -17,7 +17,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=219110",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=219110"
     ],
-    "importedAt": "2026-12-15T21:44:26.813Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -34,13 +34,13 @@
     },
     {
       "rank": 2,
-      "team": "UHC AstroKalb Eggenburg",
+      "team": "Union Korneuburg Handball Damen",
       "played": 2,
       "won": 1,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 48,
-      "goalsAgainst": 47,
+      "goalsFor": 45,
+      "goalsAgainst": 44,
       "goalDiff": 1,
       "points": 2
     },
@@ -58,15 +58,15 @@
     },
     {
       "rank": 4,
-      "team": "Union Korneuburg Handball Damen",
-      "played": 1,
-      "won": 0,
+      "team": "UHC AstroKalb Eggenburg",
+      "played": 3,
+      "won": 1,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 20,
-      "goalsAgainst": 27,
+      "lost": 2,
+      "goalsFor": 65,
+      "goalsAgainst": 72,
       "goalDiff": -7,
-      "points": 0
+      "points": 2
     },
     {
       "rank": 5,
@@ -252,9 +252,15 @@
       "venueId": "18471",
       "home": "Union Korneuburg Handball Damen",
       "away": "UHC AstroKalb Eggenburg",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 25,
+        "away": 17
+      },
+      "halftime": {
+        "home": 13,
+        "away": 6
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null,
@@ -509,6 +515,16 @@
       },
       {
         "rank": 5,
+        "name": "JÄGER, Marie",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
+        "value": 17,
+        "games": 2,
+        "attempts": null,
+        "perGame": 8.5
+      },
+      {
+        "rank": 6,
         "name": "PERNITSCH, Klara",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -518,7 +534,7 @@
         "perGame": 4.25
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Sliskovic, Nicole",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -528,7 +544,17 @@
         "perGame": 4.25
       },
       {
-        "rank": 7,
+        "rank": 8,
+        "name": "MACHACEK, Marlene",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 16,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5.33
+      },
+      {
+        "rank": 9,
         "name": "HAAS, Daria",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -538,17 +564,17 @@
         "perGame": 6.5
       },
       {
-        "rank": 8,
-        "name": "MACHACEK, Marlene",
+        "rank": 10,
+        "name": "ZÖHRER, Sarah",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
-        "value": 12,
-        "games": 2,
+        "value": 13,
+        "games": 3,
         "attempts": null,
-        "perGame": 6
+        "perGame": 4.33
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "KUMPITSCH, Emilia",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -558,17 +584,7 @@
         "perGame": 3
       },
       {
-        "rank": 10,
-        "name": "ZÖHRER, Sarah",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
-        "value": 11,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5.5
-      },
-      {
-        "rank": 11,
+        "rank": 12,
         "name": "MARJANOVIC, Lena",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -578,7 +594,7 @@
         "perGame": 5
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "SPECHT, Marie",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -586,16 +602,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 1.8
-      },
-      {
-        "rank": 13,
-        "name": "JÄGER, Marie",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Handball Damen",
-        "value": 8,
-        "games": 1,
-        "attempts": null,
-        "perGame": 8
       },
       {
         "rank": 14,
@@ -633,12 +639,32 @@
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
         "value": 7,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 3.5
+        "perGame": 2.33
       },
       {
         "rank": 18,
+        "name": "KRISER, Emilia",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 19,
+        "name": "FRASEL, Sarah",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 20,
         "name": "BARISIC, Sara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -648,7 +674,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "ELGANAYNY, Sandy",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -658,27 +684,57 @@
         "perGame": 2.5
       },
       {
-        "rank": 20,
-        "name": "FRASEL, Sarah",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
+        "rank": 22,
+        "name": "GLETTHOFER, Anna",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
         "value": 5,
         "games": 2,
         "attempts": null,
         "perGame": 2.5
       },
       {
-        "rank": 21,
+        "rank": 23,
+        "name": "BRAUNSTEINER, Lena",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 24,
         "name": "WINKLER, Valentina",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 25,
+        "name": "Schuh, Franziska",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 26,
+        "name": "KELLER, Lena",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
         "value": 4,
         "games": 2,
         "attempts": null,
         "perGame": 2
       },
       {
-        "rank": 22,
+        "rank": 27,
         "name": "GROIER, Nora",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -688,7 +744,7 @@
         "perGame": 1
       },
       {
-        "rank": 23,
+        "rank": 28,
         "name": "RADMAN, Tamara",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -698,7 +754,7 @@
         "perGame": 1
       },
       {
-        "rank": 24,
+        "rank": 29,
         "name": "CHINI, Victoria",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Handball Damen",
@@ -708,17 +764,7 @@
         "perGame": 3
       },
       {
-        "rank": 25,
-        "name": "KRISER, Emilia",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Handball Damen",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 26,
+        "rank": 30,
         "name": "Wrohlich, Lone",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -728,17 +774,17 @@
         "perGame": 3
       },
       {
-        "rank": 27,
-        "name": "BRAUNSTEINER, Lena",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
+        "rank": 31,
+        "name": "GEPP, Emilia",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
         "value": 3,
         "games": 2,
         "attempts": null,
         "perGame": 1.5
       },
       {
-        "rank": 28,
+        "rank": 32,
         "name": "RUDINGER, Eva-Maria",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -748,7 +794,17 @@
         "perGame": 1.5
       },
       {
-        "rank": 29,
+        "rank": 33,
+        "name": "GREILINGER-STUDENY, Magdalena",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 34,
         "name": "BADESCU, Natalia Adelina",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -758,7 +814,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 30,
+        "rank": 35,
         "name": "BANJSKA, Akida",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -768,7 +824,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 31,
+        "rank": 36,
         "name": "SCHINNERL, Clara",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -778,8 +834,8 @@
         "perGame": 0.75
       },
       {
-        "rank": 32,
-        "name": "GLETTHOFER, Anna",
+        "rank": 37,
+        "name": "REINDL, Lara",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Handball Damen",
         "value": 2,
@@ -788,7 +844,7 @@
         "perGame": 2
       },
       {
-        "rank": 33,
+        "rank": 38,
         "name": "AVDIC, Dilara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -798,17 +854,17 @@
         "perGame": 1
       },
       {
-        "rank": 34,
-        "name": "GREILINGER-STUDENY, Magdalena",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
+        "rank": 39,
+        "name": "ELÖ, Bianka Lola",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
         "value": 2,
         "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 35,
+        "rank": 40,
         "name": "STREITHOFER, Marie",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -818,17 +874,17 @@
         "perGame": 1
       },
       {
-        "rank": 36,
-        "name": "AMON, Mira",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Handball Damen",
-        "value": 1,
-        "games": 1,
+        "rank": 41,
+        "name": "WEINSTABL, Birgit",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 2,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 37,
+        "rank": 42,
         "name": "BARISIC, Antonia",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -838,17 +894,7 @@
         "perGame": 1
       },
       {
-        "rank": 38,
-        "name": "GEPP, Emilia",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Handball Damen",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 39,
+        "rank": 43,
         "name": "Hosa, Emilia",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -858,7 +904,7 @@
         "perGame": 1
       },
       {
-        "rank": 40,
+        "rank": 44,
         "name": "IONUS, Victori",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -868,17 +914,7 @@
         "perGame": 1
       },
       {
-        "rank": 41,
-        "name": "KELLER, Lena",
-        "club": "Union Korneuburg Handball Damen",
-        "team": "Union Korneuburg Handball Damen",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 42,
+        "rank": 45,
         "name": "RINNER, Marlene",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -888,17 +924,7 @@
         "perGame": 1
       },
       {
-        "rank": 43,
-        "name": "WEINSTABL, Birgit",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 44,
+        "rank": 46,
         "name": "WITTMANN, Mathea",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -908,17 +934,17 @@
         "perGame": 1
       },
       {
-        "rank": 45,
-        "name": "ZALAC, Laura",
+        "rank": 47,
+        "name": "AMON, Mira",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Handball Damen",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
-        "rank": 46,
+        "rank": 48,
         "name": "Eckerstorfer, Lisa",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -928,7 +954,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 47,
+        "rank": 49,
         "name": "HANDLOS, Chiara",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -936,6 +962,36 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 50,
+        "name": "HOLLAN, Marie",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 51,
+        "name": "ZALAC, Laura",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 52,
+        "name": "HAIDER, Charlotte",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
       }
     ],
     "7m": [
@@ -951,16 +1007,26 @@
       },
       {
         "rank": 2,
+        "name": "Schuh, Franziska",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 4,
+        "games": null,
+        "attempts": 4,
+        "perGame": 4
+      },
+      {
+        "rank": 3,
         "name": "MACHACEK, Marlene",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
         "value": 3,
         "games": null,
         "attempts": 4,
-        "perGame": 1.5
+        "perGame": 1
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "GAPPMAYR, Lilly",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -970,7 +1036,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "BARISIC, Sara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -980,7 +1046,7 @@
         "perGame": 1
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "MARJANOVIC, Lena",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -990,7 +1056,7 @@
         "perGame": 1
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Sliskovic, Nicole",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -1000,7 +1066,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "WITTMANN, Mathea",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1010,7 +1076,7 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Wrohlich, Lone",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1020,27 +1086,27 @@
         "perGame": 1
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "BRAUNSTEINER, Lena",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "GREILINGER-STUDENY, Magdalena",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "SCHINNERL, Clara",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1050,7 +1116,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "WAKOLBINGER, Luise",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -1060,7 +1126,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "PERNITSCH, Klara",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1103,26 +1169,6 @@
       },
       {
         "rank": 4,
-        "name": "WINKLER, Valentina",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 5,
-        "name": "ZÖHRER, Sarah",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 6,
         "name": "Kvam, Naomi",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1132,7 +1178,7 @@
         "perGame": 1
       },
       {
-        "rank": 7,
+        "rank": 5,
         "name": "Schnelzer, Eva",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1142,7 +1188,7 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 6,
         "name": "Sliskovic, Nicole",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -1150,6 +1196,26 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.75
+      },
+      {
+        "rank": 7,
+        "name": "WINKLER, Valentina",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 8,
+        "name": "ZÖHRER, Sarah",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
       },
       {
         "rank": 9,
@@ -1183,16 +1249,6 @@
       },
       {
         "rank": 12,
-        "name": "BERGER, Ella",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 13,
         "name": "Eckerstorfer, Lisa",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1202,10 +1258,20 @@
         "perGame": 0.5
       },
       {
+        "rank": 13,
+        "name": "GRUNA, Anna",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
         "rank": 14,
-        "name": "GREILINGER-STUDENY, Magdalena",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
+        "name": "HOLLAN, Marie",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -1213,9 +1279,9 @@
       },
       {
         "rank": 15,
-        "name": "MACHACEK, Marlene",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
+        "name": "KELLER, Lena",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -1223,6 +1289,46 @@
       },
       {
         "rank": 16,
+        "name": "KRISER, Emilia",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 17,
+        "name": "BERGER, Ella",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 18,
+        "name": "GREILINGER-STUDENY, Magdalena",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 19,
+        "name": "MACHACEK, Marlene",
+        "club": "UHC Eggenburg",
+        "team": "UHC AstroKalb Eggenburg",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 20,
         "name": "BADESCU, Natalia Adelina",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -1232,7 +1338,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 17,
+        "rank": 21,
         "name": "GAPPMAYR, Lilly",
         "club": "Sportunion EDELWEISS Linz",
         "team": "SG SU EDELWEISS Linz / SK Traun",
@@ -1242,7 +1348,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 18,
+        "rank": 22,
         "name": "PAJICIC, Emma",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1252,7 +1358,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 19,
+        "rank": 23,
         "name": "PERNITSCH, Klara",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1262,7 +1368,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 20,
+        "rank": 24,
         "name": "LAURE, Anna",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1272,7 +1378,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 21,
+        "rank": 25,
         "name": "MLACNIK, Johanna",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1282,7 +1388,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 22,
+        "rank": 26,
         "name": "SCHLÜSSELBERGER, Lena",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1292,7 +1398,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 23,
+        "rank": 27,
         "name": "STRAHWALD, Lena",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1309,9 +1415,9 @@
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
         "rank": 2,
@@ -1319,9 +1425,9 @@
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
         "rank": 3,
@@ -1329,9 +1435,9 @@
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
         "rank": 4,
@@ -1344,21 +1450,32 @@
         "perGame": 0.25
       }
     ],
-    "rot": []
+    "rot": [
+      {
+        "rank": 1,
+        "name": "KOHUT, Emily",
+        "club": "Union Korneuburg Handball Damen",
+        "team": "Union Korneuburg Handball Damen",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 7,
+      "games": 8,
       "scheduled": 20,
-      "goals": 330,
-      "sevenMAttempts": 46,
-      "sevenMGoals": 29,
-      "twoMin": 35,
+      "goals": 372,
+      "sevenMAttempts": 51,
+      "sevenMGoals": 33,
+      "twoMin": 39,
       "yellow": 7,
-      "red": 0,
+      "red": 1,
       "spectators": null,
-      "homeWins": 3,
+      "homeWins": 4,
       "awayWins": 4,
       "draws": 0
     },
@@ -1395,11 +1512,11 @@
       },
       {
         "name": "UHC AstroKalb Eggenburg",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 48,
-        "sevenMAttempts": 9,
-        "sevenMGoals": 6,
+        "goals": 65,
+        "sevenMAttempts": 14,
+        "sevenMGoals": 10,
         "twoMin": 9,
         "yellow": 3,
         "red": 0,
@@ -1425,16 +1542,16 @@
       },
       {
         "name": "Union Korneuburg Handball Damen",
-        "games": 1,
+        "games": 2,
         "scheduled": 8,
-        "goals": 20,
+        "goals": 45,
         "sevenMAttempts": 0,
         "sevenMGoals": 0,
-        "twoMin": 0,
+        "twoMin": 4,
         "yellow": 0,
-        "red": 0,
+        "red": 1,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 0,
         "draws": 0
       }

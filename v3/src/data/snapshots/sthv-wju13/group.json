@@ -9,6 +9,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93688&championship=StHV+26%2F27&group=218794",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93689&championship=StHV+26%2F27&group=218794",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93693&championship=StHV+26%2F27&group=218794",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93694&championship=StHV+26%2F27&group=218794",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93700&championship=StHV+26%2F27&group=218794",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93703&championship=StHV+26%2F27&group=218794",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93707&championship=StHV+26%2F27&group=218794",
@@ -19,7 +20,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=StHV+26%2F27&group=218794",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=StHV+26%2F27&group=218794"
     ],
-    "importedAt": "2026-12-12T16:56:29.080Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -61,25 +62,25 @@
     {
       "rank": 4,
       "team": "Handball Sportunion Leoben",
-      "played": 2,
-      "won": 1,
+      "played": 3,
+      "won": 2,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 37,
-      "goalsAgainst": 54,
-      "goalDiff": -17,
-      "points": 2
+      "goalsFor": 67,
+      "goalsAgainst": 75,
+      "goalDiff": -8,
+      "points": 4
     },
     {
       "rank": 5,
       "team": "HSG XeNTiS Lipizzanerheimat",
-      "played": 2,
+      "played": 3,
       "won": 0,
       "drawn": 1,
-      "lost": 1,
-      "goalsFor": 64,
-      "goalsAgainst": 67,
-      "goalDiff": -3,
+      "lost": 2,
+      "goalsFor": 85,
+      "goalsAgainst": 97,
+      "goalDiff": -12,
       "points": 1
     },
     {
@@ -312,11 +313,17 @@
       "venueId": "18662",
       "home": "Handball Sportunion Leoben",
       "away": "HSG XeNTiS Lipizzanerheimat",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 30,
+        "away": 21
+      },
+      "halftime": {
+        "home": 15,
+        "away": 9
+      },
+      "reportId": "93694",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -665,6 +672,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "Frisch, Emma",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 31,
+        "games": 3,
+        "attempts": null,
+        "perGame": 10.33
+      },
+      {
+        "rank": 2,
         "name": "ALBLER, Alena",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -674,7 +691,7 @@
         "perGame": 8
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "Herbst, Clara",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -684,7 +701,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "PERNITSCH, Emma",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -694,7 +711,7 @@
         "perGame": 7
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "RAMA, Inva",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -704,7 +721,7 @@
         "perGame": 7
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "Gradwohl, Elisabeth",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -714,7 +731,7 @@
         "perGame": 5.25
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Kupresak, Milla",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -724,7 +741,27 @@
         "perGame": 5.25
       },
       {
-        "rank": 7,
+        "rank": 8,
+        "name": "Wagner, Sophia",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 20,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6.67
+      },
+      {
+        "rank": 9,
+        "name": "Ulz, Emilia",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 18,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 10,
         "name": "Thomasser, Marit",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -734,17 +771,7 @@
         "perGame": 5.33
       },
       {
-        "rank": 8,
-        "name": "Wagner, Sophia",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 15,
-        "games": 2,
-        "attempts": null,
-        "perGame": 7.5
-      },
-      {
-        "rank": 9,
+        "rank": 11,
         "name": "JELLER, Anna Rosa",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -754,7 +781,7 @@
         "perGame": 4.67
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "MITSCHE, Leni",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -764,7 +791,17 @@
         "perGame": 4.67
       },
       {
-        "rank": 11,
+        "rank": 13,
+        "name": "Popescu, Ariana Nectaria",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 14,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.67
+      },
+      {
+        "rank": 14,
         "name": "SCHLÜSSELBERGER, Lena",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -774,27 +811,17 @@
         "perGame": 4.67
       },
       {
-        "rank": 12,
-        "name": "Frisch, Emma",
+        "rank": 15,
+        "name": "Steinköln, Sarah",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
-        "value": 13,
-        "games": 2,
+        "value": 14,
+        "games": 3,
         "attempts": null,
-        "perGame": 6.5
+        "perGame": 4.67
       },
       {
-        "rank": 13,
-        "name": "Ulz, Emilia",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 13,
-        "games": 2,
-        "attempts": null,
-        "perGame": 6.5
-      },
-      {
-        "rank": 14,
+        "rank": 16,
         "name": "Derler, Sophia",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -804,7 +831,7 @@
         "perGame": 3.25
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "Weber, Emma",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -814,17 +841,7 @@
         "perGame": 3
       },
       {
-        "rank": 16,
-        "name": "Steinköln, Sarah",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 11,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5.5
-      },
-      {
-        "rank": 17,
+        "rank": 18,
         "name": "Schablas, Lisa",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -834,7 +851,17 @@
         "perGame": 3.67
       },
       {
-        "rank": 18,
+        "rank": 19,
+        "name": "Tabakovic, Alina",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 20,
         "name": "Krasniqi, Mihrije",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -844,7 +871,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "Weitzer, Marie Daniela",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -854,7 +881,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 20,
+        "rank": 22,
         "name": "Wulz, Lara Emina",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -864,17 +891,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 21,
-        "name": "Popescu, Ariana Nectaria",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 10,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 22,
+        "rank": 23,
         "name": "Makedone, Mila",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -882,16 +899,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 2.5
-      },
-      {
-        "rank": 23,
-        "name": "Tabakovic, Alina",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 9,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4.5
       },
       {
         "rank": 24,
@@ -905,6 +912,16 @@
       },
       {
         "rank": 25,
+        "name": "Kollegger, Linda",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 26,
         "name": "EWEKA, Dora A.",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -912,16 +929,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 2.67
-      },
-      {
-        "rank": 26,
-        "name": "Kollegger, Linda",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 7,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3.5
       },
       {
         "rank": 27,
@@ -989,19 +996,19 @@
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 6,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 3
+        "perGame": 2
       },
       {
         "rank": 34,
-        "name": "Schober, Marie",
+        "name": "Heritsch, Hannah",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
         "value": 5,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 2.5
+        "perGame": 1.67
       },
       {
         "rank": 35,
@@ -1015,13 +1022,13 @@
       },
       {
         "rank": 36,
-        "name": "Heritsch, Hannah",
+        "name": "Schober, Marie",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 4,
-        "games": 2,
+        "value": 5,
+        "games": 3,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.67
       },
       {
         "rank": 37,
@@ -1035,6 +1042,16 @@
       },
       {
         "rank": 38,
+        "name": "Neubacher, Hannah",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 39,
         "name": "FISCHBACHER, Katharina",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1044,7 +1061,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 39,
+        "rank": 40,
+        "name": "Frisch, Johanna",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 41,
         "name": "Groß, Laura",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1054,7 +1081,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 40,
+        "rank": 42,
         "name": "STURM, Ivy",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1064,7 +1091,7 @@
         "perGame": 1
       },
       {
-        "rank": 41,
+        "rank": 43,
         "name": "Neuhold, Johanna",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -1074,7 +1101,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 42,
+        "rank": 44,
         "name": "Plank, Valentina",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -1084,7 +1111,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 43,
+        "rank": 45,
         "name": "Wiederer, Maria",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -1094,7 +1121,17 @@
         "perGame": 2
       },
       {
-        "rank": 44,
+        "rank": 46,
+        "name": "Dreier, Laura Sophie",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 47,
         "name": "Pichler, Rubi",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
@@ -1104,7 +1141,7 @@
         "perGame": 1
       },
       {
-        "rank": 45,
+        "rank": 48,
         "name": "SINZ, Martha",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1114,7 +1151,7 @@
         "perGame": 1
       },
       {
-        "rank": 46,
+        "rank": 49,
         "name": "HAFIZOVIC, Azra",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1124,7 +1161,17 @@
         "perGame": 0.67
       },
       {
-        "rank": 47,
+        "rank": 50,
+        "name": "Kortschak, Victoria",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 51,
         "name": "Loder, Sophie",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1134,7 +1181,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 48,
+        "rank": 52,
         "name": "Waris, Mashal",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -1144,7 +1191,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 49,
+        "rank": 53,
         "name": "Absenger, Mia Sylvie",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1154,17 +1201,7 @@
         "perGame": 1
       },
       {
-        "rank": 50,
-        "name": "Franz, Luise",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 51,
+        "rank": 54,
         "name": "MODERER, Lenora",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1174,38 +1211,8 @@
         "perGame": 1
       },
       {
-        "rank": 52,
-        "name": "Neubacher, Hannah",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 53,
-        "name": "Frisch, Johanna",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 54,
-        "name": "Hohl, Ailina Isabella",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
         "rank": 55,
-        "name": "Kortschak, Victoria",
+        "name": "Franz, Luise",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 1,
@@ -1215,7 +1222,7 @@
       },
       {
         "rank": 56,
-        "name": "Prenner, Felina",
+        "name": "Oberer, Romy",
         "club": "Handball Sportunion Leoben",
         "team": "Handball Sportunion Leoben",
         "value": 1,
@@ -1225,6 +1232,26 @@
       },
       {
         "rank": 57,
+        "name": "Schaffer, Isabella Friederike",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 58,
+        "name": "Hohl, Ailina Isabella",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 59,
         "name": "KAGER-ROLLETT, Magdalena",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1234,7 +1261,17 @@
         "perGame": 0.33
       },
       {
-        "rank": 58,
+        "rank": 60,
+        "name": "Prenner, Felina",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 61,
         "name": "Albo, Elisabeth",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -1247,6 +1284,16 @@
     "7m": [
       {
         "rank": 1,
+        "name": "Frisch, Emma",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 10,
+        "games": null,
+        "attempts": 10,
+        "perGame": 3.33
+      },
+      {
+        "rank": 2,
         "name": "PERNITSCH, Emma",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1256,7 +1303,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "MITSCHE, Leni",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1266,7 +1313,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "name": "Wagner, Sophia",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 5,
+        "games": null,
+        "attempts": 6,
+        "perGame": 1.67
+      },
+      {
+        "rank": 5,
         "name": "Herbst, Clara",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1276,7 +1333,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 4,
+        "rank": 6,
         "name": "Wulz, Lara Emina",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -1286,7 +1343,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 5,
+        "rank": 7,
         "name": "ALBLER, Alena",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1296,17 +1353,7 @@
         "perGame": 1
       },
       {
-        "rank": 6,
-        "name": "Frisch, Emma",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 1
-      },
-      {
-        "rank": 7,
+        "rank": 8,
         "name": "Kupresak, Milla",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1314,16 +1361,6 @@
         "games": null,
         "attempts": 2,
         "perGame": 0.5
-      },
-      {
-        "rank": 8,
-        "name": "Wagner, Sophia",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 2,
-        "games": null,
-        "attempts": 3,
-        "perGame": 1
       },
       {
         "rank": 9,
@@ -1347,6 +1384,16 @@
       },
       {
         "rank": 11,
+        "name": "Kortschak, Victoria",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 12,
         "name": "RAMA, Inva",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1356,7 +1403,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "Schablas, Lisa",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -1364,16 +1411,6 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.33
-      },
-      {
-        "rank": 13,
-        "name": "Ulz, Emilia",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.5
       },
       {
         "rank": 14,
@@ -1384,21 +1421,41 @@
         "games": null,
         "attempts": 2,
         "perGame": 0.25
+      },
+      {
+        "rank": 15,
+        "name": "Ulz, Emilia",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.33
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
+        "name": "Tabakovic, Alina",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33333
+      },
+      {
+        "rank": 2,
         "name": "Kollegger, Linda",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 2,
-        "games": 2,
+        "value": 3,
+        "games": 3,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "KUMPITSCH, Emilia",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1408,37 +1465,7 @@
         "perGame": 1
       },
       {
-        "rank": 3,
-        "name": "Steinköln, Sarah",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
         "rank": 4,
-        "name": "Tabakovic, Alina",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 5,
-        "name": "Wagner, Sophia",
-        "club": "HSG XeNTiS Lipizzanerheimat",
-        "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 6,
         "name": "SUSKI, Cataleya",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1448,7 +1475,17 @@
         "perGame": 1
       },
       {
-        "rank": 7,
+        "rank": 5,
+        "name": "Frisch, Johanna",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 6,
         "name": "RAMA, Inva",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1458,14 +1495,24 @@
         "perGame": 0.66667
       },
       {
+        "rank": 7,
+        "name": "Steinköln, Sarah",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
         "rank": 8,
-        "name": "Hohl, Ailina Isabella",
+        "name": "Wagner, Sophia",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
-        "games": 2,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.66667
       },
       {
         "rank": 9,
@@ -1479,6 +1526,16 @@
       },
       {
         "rank": 10,
+        "name": "Schaffer, Isabella Friederike",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 11,
         "name": "GROIER, Nora",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1488,7 +1545,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 11,
+        "rank": 12,
+        "name": "Hohl, Ailina Isabella",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 13,
         "name": "MITSCHE, Leni",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1498,7 +1565,27 @@
         "perGame": 0.33333
       },
       {
-        "rank": 12,
+        "rank": 14,
+        "name": "Popescu, Ariana Nectaria",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 15,
+        "name": "Poppe, Caroline",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 16,
         "name": "Schablas, Lisa",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -1508,7 +1595,27 @@
         "perGame": 0.33333
       },
       {
-        "rank": 13,
+        "rank": 17,
+        "name": "Trippolt, Anna",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 18,
+        "name": "Ulz, Emilia",
+        "club": "HSG XeNTiS Lipizzanerheimat",
+        "team": "HSG XeNTiS Lipizzanerheimat",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 19,
         "name": "Gradwohl, Elisabeth",
         "club": "TV Gleisdorf",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1518,7 +1625,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 14,
+        "rank": 20,
         "name": "Weitzer, Marie Daniela",
         "club": "ATV Trofaiach",
         "team": "BT Füchse",
@@ -1534,23 +1641,13 @@
         "name": "Kollegger, Linda",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
-        "value": 1,
-        "games": 2,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.66667
       },
       {
         "rank": 2,
-        "name": "Steinköln, Sarah",
-        "club": "Handball Sportunion Leoben",
-        "team": "Handball Sportunion Leoben",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 3,
         "name": "EWEKA, Dora A.",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1560,10 +1657,20 @@
         "perGame": 0.33333
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "GROIER, Nora",
         "club": "UHC Graz",
         "team": "UHC Graz",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 4,
+        "name": "Steinköln, Sarah",
+        "club": "Handball Sportunion Leoben",
+        "team": "Handball Sportunion Leoben",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -1605,29 +1712,29 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 9,
+      "games": 10,
       "scheduled": 30,
-      "goals": 465,
-      "sevenMAttempts": 54,
-      "sevenMGoals": 40,
-      "twoMin": 21,
-      "yellow": 8,
+      "goals": 516,
+      "sevenMAttempts": 68,
+      "sevenMGoals": 52,
+      "twoMin": 31,
+      "yellow": 9,
       "red": 0,
       "spectators": null,
-      "homeWins": 5,
+      "homeWins": 6,
       "awayWins": 3,
       "draws": 1
     },
     "teams": [
       {
         "name": "HSG XeNTiS Lipizzanerheimat",
-        "games": 2,
+        "games": 3,
         "scheduled": 10,
-        "goals": 64,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 3,
-        "twoMin": 7,
-        "yellow": 1,
+        "goals": 85,
+        "sevenMAttempts": 13,
+        "sevenMGoals": 6,
+        "twoMin": 13,
+        "yellow": 2,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
@@ -1651,16 +1758,16 @@
       },
       {
         "name": "Handball Sportunion Leoben",
-        "games": 2,
+        "games": 3,
         "scheduled": 10,
-        "goals": 37,
-        "sevenMAttempts": 3,
-        "sevenMGoals": 2,
-        "twoMin": 2,
+        "goals": 67,
+        "sevenMAttempts": 12,
+        "sevenMGoals": 11,
+        "twoMin": 6,
         "yellow": 1,
         "red": 0,
         "spectators": null,
-        "homeWins": 1,
+        "homeWins": 2,
         "awayWins": 0,
         "draws": 0
       },

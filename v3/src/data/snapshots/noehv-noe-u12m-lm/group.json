@@ -21,6 +21,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91837&championship=N%C3%96HV+26%2F27&group=218676",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91838&championship=N%C3%96HV+26%2F27&group=218676",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91839&championship=N%C3%96HV+26%2F27&group=218676",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91842&championship=N%C3%96HV+26%2F27&group=218676",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91845&championship=N%C3%96HV+26%2F27&group=218676",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91846&championship=N%C3%96HV+26%2F27&group=218676",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91850&championship=N%C3%96HV+26%2F27&group=218676",
@@ -33,7 +34,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218676",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218676"
     ],
-    "importedAt": "2026-12-12T16:56:29.080Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -51,14 +52,14 @@
     {
       "rank": 2,
       "team": "UHC Seyfried-Jecho Hollabrunn",
-      "played": 6,
-      "won": 4,
+      "played": 7,
+      "won": 5,
       "drawn": 0,
       "lost": 2,
-      "goalsFor": 172,
-      "goalsAgainst": 188,
-      "goalDiff": -16,
-      "points": 8
+      "goalsFor": 198,
+      "goalsAgainst": 210,
+      "goalDiff": -12,
+      "points": 10
     },
     {
       "rank": 3,
@@ -111,13 +112,13 @@
     {
       "rank": 7,
       "team": "SG Eggenburg / Horn",
-      "played": 5,
+      "played": 6,
       "won": 1,
       "drawn": 0,
-      "lost": 4,
-      "goalsFor": 144,
-      "goalsAgainst": 182,
-      "goalDiff": -38,
+      "lost": 5,
+      "goalsFor": 166,
+      "goalsAgainst": 208,
+      "goalDiff": -42,
       "points": 2
     },
     {
@@ -672,11 +673,17 @@
       "venueId": "18469",
       "home": "UHC Seyfried-Jecho Hollabrunn",
       "away": "SG Eggenburg / Horn",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 26,
+        "away": 22
+      },
+      "halftime": {
+        "home": 11,
+        "away": 13
+      },
+      "reportId": "91842",
+      "reportApproved": true,
       "note": null,
       "stage": null
     },
@@ -1242,6 +1249,26 @@
       },
       {
         "rank": 4,
+        "name": "LEITNER, Arthur",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 51,
+        "games": 6,
+        "attempts": null,
+        "perGame": 8.5
+      },
+      {
+        "rank": 5,
+        "name": "SILBERBAUER, Tim",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 51,
+        "games": 7,
+        "attempts": null,
+        "perGame": 7.29
+      },
+      {
+        "rank": 6,
         "name": "PORKOLAB, Barnabas",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1251,7 +1278,7 @@
         "perGame": 8.17
       },
       {
-        "rank": 5,
+        "rank": 7,
         "name": "KOTIK, Fabian",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1259,26 +1286,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 9.2
-      },
-      {
-        "rank": 6,
-        "name": "LEITNER, Arthur",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 44,
-        "games": 5,
-        "attempts": null,
-        "perGame": 8.8
-      },
-      {
-        "rank": 7,
-        "name": "SILBERBAUER, Tim",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 43,
-        "games": 6,
-        "attempts": null,
-        "perGame": 7.17
       },
       {
         "rank": 8,
@@ -1302,6 +1309,16 @@
       },
       {
         "rank": 10,
+        "name": "APPELTAUER, Johannes",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 38,
+        "games": 5,
+        "attempts": null,
+        "perGame": 7.6
+      },
+      {
+        "rank": 11,
         "name": "HANDLOS, Fabian",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1311,7 +1328,7 @@
         "perGame": 6.33
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Donninger, Matthäus",
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
@@ -1321,7 +1338,7 @@
         "perGame": 7.2
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "GABRIEL, Konrad",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -1331,7 +1348,7 @@
         "perGame": 4.38
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "LESSIAK, Ferdinand",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -1341,7 +1358,7 @@
         "perGame": 4
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "BANDUR, Peter",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1351,7 +1368,7 @@
         "perGame": 5.17
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "LAMMER, Conrad",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1361,17 +1378,17 @@
         "perGame": 5.17
       },
       {
-        "rank": 16,
-        "name": "APPELTAUER, Johannes",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 30,
-        "games": 4,
+        "rank": 17,
+        "name": "ROCKENBAUER, Jan",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 29,
+        "games": 7,
         "attempts": null,
-        "perGame": 7.5
+        "perGame": 4.14
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "HUSANOVIC, Adnan",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1381,7 +1398,7 @@
         "perGame": 4.67
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "RINGSEIS, Felix",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -1391,7 +1408,7 @@
         "perGame": 6.75
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "LOEGLER, Clemens",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1401,20 +1418,10 @@
         "perGame": 4.5
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "RHOMBERG-SARRIA, Theo",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
-        "value": 23,
-        "games": 6,
-        "attempts": null,
-        "perGame": 3.83
-      },
-      {
-        "rank": 21,
-        "name": "ROCKENBAUER, Jan",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 23,
         "games": 6,
         "attempts": null,
@@ -1435,13 +1442,23 @@
         "name": "FORRAI, Benjamin",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 21,
-        "games": 6,
+        "value": 22,
+        "games": 7,
         "attempts": null,
-        "perGame": 3.5
+        "perGame": 3.14
       },
       {
         "rank": 24,
+        "name": "FREITAG, Benedikt",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 20,
+        "games": 5,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 25,
         "name": "DIETL, Matthias",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -1451,7 +1468,7 @@
         "perGame": 4.75
       },
       {
-        "rank": 25,
+        "rank": 26,
         "name": "NEFISCHER, Lukas",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1459,16 +1476,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 4.75
-      },
-      {
-        "rank": 26,
-        "name": "FREITAG, Benedikt",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 17,
-        "games": 4,
-        "attempts": null,
-        "perGame": 4.25
       },
       {
         "rank": 27,
@@ -1492,6 +1499,16 @@
       },
       {
         "rank": 29,
+        "name": "SUSIC, Matheo",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 16,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.2
+      },
+      {
+        "rank": 30,
         "name": "PHILIPP, Luis",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -1501,7 +1518,17 @@
         "perGame": 2
       },
       {
-        "rank": 30,
+        "rank": 31,
+        "name": "MACHER, Matheo",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 14,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 32,
         "name": "MEYER ZU STARTEN, Henrik",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1511,7 +1538,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 31,
+        "rank": 33,
         "name": "SOLAR, Liam",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1521,17 +1548,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 32,
-        "name": "PLANER, Marc",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 13,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.25
-      },
-      {
-        "rank": 33,
+        "rank": 34,
         "name": "URBANEK, Sebastian",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -1541,7 +1558,7 @@
         "perGame": 3.25
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "HOPFE, Ole Marten",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -1551,7 +1568,7 @@
         "perGame": 2.6
       },
       {
-        "rank": 35,
+        "rank": 36,
         "name": "KLEEDORFER, Leo",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1561,7 +1578,17 @@
         "perGame": 2.6
       },
       {
-        "rank": 36,
+        "rank": 37,
+        "name": "PLANER, Marc",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 13,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.6
+      },
+      {
+        "rank": 38,
         "name": "KÖGL, Jonas",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1571,7 +1598,7 @@
         "perGame": 2.17
       },
       {
-        "rank": 37,
+        "rank": 39,
         "name": "MAYR, Paul",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -1581,27 +1608,17 @@
         "perGame": 3
       },
       {
-        "rank": 38,
-        "name": "SUSIC, Matheo",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 12,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 39,
-        "name": "MACHER, Matheo",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 12,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.4
-      },
-      {
         "rank": 40,
+        "name": "LIEBHART, Marcel",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 11,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.83
+      },
+      {
+        "rank": 41,
         "name": "BIGLER, Louis",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -1611,7 +1628,7 @@
         "perGame": 1.57
       },
       {
-        "rank": 41,
+        "rank": 42,
         "name": "SINGER, Florian",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1621,7 +1638,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 42,
+        "rank": 43,
         "name": "AHADI, Abolfazl",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1631,7 +1648,7 @@
         "perGame": 2
       },
       {
-        "rank": 43,
+        "rank": 44,
         "name": "HAFERL, Ben",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1641,7 +1658,7 @@
         "perGame": 2
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "STERRER-SCHNEYDER, Noah",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -1651,7 +1668,17 @@
         "perGame": 1.67
       },
       {
-        "rank": 45,
+        "rank": 46,
+        "name": "ZIMMERMANN, Nino",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 10,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 47,
         "name": "ENGELMAYER, Simon",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -1661,7 +1688,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 46,
+        "rank": 48,
         "name": "AUBKE, Jonas",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1671,7 +1698,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 47,
+        "rank": 49,
         "name": "GEIGER, Erich",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1681,17 +1708,17 @@
         "perGame": 2.25
       },
       {
-        "rank": 48,
-        "name": "LIEBHART, Marcel",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
+        "rank": 50,
+        "name": "SEYFRIED, Bennet",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 9,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.8
+        "perGame": 2.25
       },
       {
-        "rank": 49,
+        "rank": 51,
         "name": "SIMIKIC, Milijan",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1701,7 +1728,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 50,
+        "rank": 52,
         "name": "WAGESREITER, Henry",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1711,27 +1738,27 @@
         "perGame": 1.8
       },
       {
-        "rank": 51,
-        "name": "ZIMMERMANN, Nino",
+        "rank": 53,
+        "name": "ARNBERGER, Benedikt",
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 9,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 1.8
+        "perGame": 1.5
       },
       {
-        "rank": 52,
-        "name": "SEYFRIED, Bennet",
+        "rank": 54,
+        "name": "HOCHGERNER, Stephan",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 8,
-        "games": 3,
+        "value": 9,
+        "games": 7,
         "attempts": null,
-        "perGame": 2.67
+        "perGame": 1.29
       },
       {
-        "rank": 53,
+        "rank": 55,
         "name": "KOLLARZ, Felix",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1741,7 +1768,7 @@
         "perGame": 2
       },
       {
-        "rank": 54,
+        "rank": 56,
         "name": "VÖLKL, Leopold",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1751,17 +1778,7 @@
         "perGame": 2
       },
       {
-        "rank": 55,
-        "name": "ARNBERGER, Benedikt",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 8,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.6
-      },
-      {
-        "rank": 56,
+        "rank": 57,
         "name": "FRANTA, Jacob",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -1771,20 +1788,10 @@
         "perGame": 1.6
       },
       {
-        "rank": 57,
+        "rank": 58,
         "name": "GRUBER, Levi",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 8,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 58,
-        "name": "HOCHGERNER, Stephan",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 8,
         "games": 6,
         "attempts": null,
@@ -1842,6 +1849,16 @@
       },
       {
         "rank": 64,
+        "name": "NEUBAUER, Leo",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 6,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 65,
         "name": "KASSER, Klemens",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -1851,17 +1868,17 @@
         "perGame": 1.25
       },
       {
-        "rank": 65,
+        "rank": 66,
         "name": "SCHÖFMANN, Lorenz",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 5,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.83
       },
       {
-        "rank": 66,
+        "rank": 67,
         "name": "BAUER, Daniel",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1871,7 +1888,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 67,
+        "rank": 68,
         "name": "DANZER, Julius",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1881,7 +1898,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 68,
+        "rank": 69,
         "name": "KINNER, Moritz",
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
@@ -1891,7 +1908,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 69,
+        "rank": 70,
         "name": "BITZAN-KRONIK, Ferdinand",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -1901,7 +1918,7 @@
         "perGame": 1
       },
       {
-        "rank": 70,
+        "rank": 71,
         "name": "SIEBER, Paul",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -1909,16 +1926,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 1
-      },
-      {
-        "rank": 71,
-        "name": "NEUBAUER, Leo",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 4,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.8
       },
       {
         "rank": 72,
@@ -1946,12 +1953,22 @@
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 3,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
         "rank": 75,
+        "name": "NEMETH, Moritz",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 3,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.6
+      },
+      {
+        "rank": 76,
         "name": "KOPRIVA, Paul",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -1961,7 +1978,7 @@
         "perGame": 1
       },
       {
-        "rank": 76,
+        "rank": 77,
         "name": "FERTL, Severin",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -1971,7 +1988,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 77,
+        "rank": 78,
         "name": "VON JENEY DE BOROSJENÖ, Tilo",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1981,20 +1998,10 @@
         "perGame": 0.67
       },
       {
-        "rank": 78,
+        "rank": 79,
         "name": "BOYER, Tobias",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 79,
-        "name": "NEMETH, Moritz",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
         "value": 2,
         "games": 4,
         "attempts": null,
@@ -2184,32 +2191,32 @@
       },
       {
         "rank": 5,
-        "name": "APPELTAUER, Johannes",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 6,
+        "name": "LEITNER, Arthur",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 10,
         "games": null,
-        "attempts": 8,
-        "perGame": 1.5
+        "attempts": 13,
+        "perGame": 1.67
       },
       {
         "rank": 6,
+        "name": "APPELTAUER, Johannes",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 9,
+        "games": null,
+        "attempts": 12,
+        "perGame": 1.8
+      },
+      {
+        "rank": 7,
         "name": "Donninger, Matthäus",
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 6,
         "games": null,
         "attempts": 8,
-        "perGame": 1.2
-      },
-      {
-        "rank": 7,
-        "name": "LEITNER, Arthur",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 6,
-        "games": null,
-        "attempts": 9,
         "perGame": 1.2
       },
       {
@@ -2220,7 +2227,7 @@
         "value": 5,
         "games": null,
         "attempts": 6,
-        "perGame": 0.83
+        "perGame": 0.71
       },
       {
         "rank": 9,
@@ -2304,16 +2311,26 @@
       },
       {
         "rank": 17,
+        "name": "FREITAG, Benedikt",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 0.4
+      },
+      {
+        "rank": 18,
         "name": "SILBERBAUER, Tim",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.33
+        "perGame": 0.29
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "HOLLENSTEINER, Moritz",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -2323,7 +2340,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "LESSIAK, Ferdinand",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -2333,7 +2350,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "BOYER, Tobias",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
@@ -2343,7 +2360,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "KOLLARZ, Felix",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2353,7 +2370,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "NEFISCHER, Lukas",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2363,7 +2380,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "SINGER, Florian",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2373,7 +2390,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "URBANEK, Sebastian",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -2383,7 +2400,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 25,
+        "rank": 26,
         "name": "HAFERL, Ben",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2393,27 +2410,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 26,
-        "name": "LIEBHART, Marcel",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
-      },
-      {
         "rank": 27,
-        "name": "ZIMMERMANN, Nino",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.2
-      },
-      {
-        "rank": 28,
         "name": "BERNTHALER, Max",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2423,10 +2420,20 @@
         "perGame": 0.17
       },
       {
-        "rank": 29,
+        "rank": 28,
         "name": "KÖGL, Jonas",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 29,
+        "name": "LIEBHART, Marcel",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -2454,6 +2461,16 @@
       },
       {
         "rank": 32,
+        "name": "ZIMMERMANN, Nino",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 33,
         "name": "GABRIEL, Konrad",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -2463,20 +2480,10 @@
         "perGame": 0.13
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "SEYFRIED, Bennet",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.33
-      },
-      {
-        "rank": 34,
-        "name": "FREITAG, Benedikt",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
         "value": 1,
         "games": null,
         "attempts": 2,
@@ -2506,19 +2513,19 @@
       },
       {
         "rank": 2,
-        "name": "PLANER, Marc",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 5,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.25
-      },
-      {
-        "rank": 3,
         "name": "KOTIK, Fabian",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
+        "value": 6,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.2
+      },
+      {
+        "rank": 3,
+        "name": "PLANER, Marc",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 6,
         "games": 5,
         "attempts": null,
@@ -2536,26 +2543,6 @@
       },
       {
         "rank": 5,
-        "name": "LEITNER, Arthur",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 4,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.8
-      },
-      {
-        "rank": 6,
-        "name": "MACHER, Matheo",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 4,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.8
-      },
-      {
-        "rank": 7,
         "name": "LESSIAK, Ferdinand",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -2565,7 +2552,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 8,
+        "rank": 6,
         "name": "AUBKE, Jonas",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2575,7 +2562,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 9,
+        "rank": 7,
         "name": "RINGSEIS, Felix",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -2585,7 +2572,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 10,
+        "rank": 8,
         "name": "VÖLKL, Leopold",
         "club": "UHC Stockerau",
         "team": "UHC Stockerau",
@@ -2593,6 +2580,26 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.75
+      },
+      {
+        "rank": 9,
+        "name": "LEITNER, Arthur",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 10,
+        "name": "MACHER, Matheo",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
       },
       {
         "rank": 11,
@@ -2746,16 +2753,6 @@
       },
       {
         "rank": 26,
-        "name": "HOCHGERNER, Stephan",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 27,
         "name": "RHOMBERG-SARRIA, Theo",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -2765,7 +2762,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 28,
+        "rank": 27,
         "name": "SOLAR, Liam",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -2775,7 +2772,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 29,
+        "rank": 28,
         "name": "STEPANEK, Luis",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2785,7 +2782,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 30,
+        "rank": 29,
         "name": "JESCHKO, Tim",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2795,7 +2792,37 @@
         "perGame": 0.33333
       },
       {
+        "rank": 30,
+        "name": "FORRAI, Benjamin",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
         "rank": 31,
+        "name": "HOCHGERNER, Stephan",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 32,
+        "name": "SILBERBAUER, Tim",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 33,
         "name": "GABRIEL, Konrad",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -2805,7 +2832,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 32,
+        "rank": 34,
         "name": "BOYER, Tobias",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
@@ -2815,7 +2842,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 33,
+        "rank": 35,
         "name": "FORST, Elijah",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois",
@@ -2825,8 +2852,8 @@
         "perGame": 0.25
       },
       {
-        "rank": 34,
-        "name": "FREITAG, Benedikt",
+        "rank": 36,
+        "name": "JORDAN, Samuel",
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 1,
@@ -2835,7 +2862,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "KOLLARZ, Felix",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2845,7 +2872,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 36,
+        "rank": 38,
         "name": "KÜHNEL-NEUMANN, Felix",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -2855,7 +2882,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 37,
+        "rank": 39,
+        "name": "SEYFRIED, Bennet",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 40,
         "name": "TILSNER, Nicolas",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -2865,7 +2902,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 38,
+        "rank": 41,
         "name": "WEITLANER, Emilian",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -2875,7 +2912,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 39,
+        "rank": 42,
+        "name": "FREITAG, Benedikt",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 43,
         "name": "GRATZL, Benjamin",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -2885,7 +2932,17 @@
         "perGame": 0.2
       },
       {
-        "rank": 40,
+        "rank": 44,
+        "name": "HERZOG, Samuel Markus",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 45,
         "name": "HOPFE, Ole Marten",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -2895,7 +2952,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 41,
+        "rank": 46,
         "name": "MIEDEL, Ben",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2905,37 +2962,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 42,
-        "name": "NEUBAUER, Leo",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 43,
-        "name": "SCHÖFMANN, Lorenz",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 44,
-        "name": "FORRAI, Benjamin",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Seyfried-Jecho Hollabrunn",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 45,
+        "rank": 47,
         "name": "HAUSLADEN, Martin",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2945,7 +2972,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 46,
+        "rank": 48,
         "name": "HUSANOVIC, Adnan",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -2955,7 +2982,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 47,
+        "rank": 49,
         "name": "LAMMER, Conrad",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS Vöslau",
@@ -2965,28 +2992,8 @@
         "perGame": 0.16667
       },
       {
-        "rank": 48,
-        "name": "PORKOLAB, Barnabas",
-        "club": "JAGS Vöslau",
-        "team": "roomz JAGS Vöslau",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 49,
-        "name": "PRAHL, Paul",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
         "rank": 50,
-        "name": "ROCKENBAUER, Jan",
+        "name": "NEUBAUER, Leo",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 1,
@@ -2996,7 +3003,27 @@
       },
       {
         "rank": 51,
-        "name": "SILBERBAUER, Tim",
+        "name": "PORKOLAB, Barnabas",
+        "club": "JAGS Vöslau",
+        "team": "roomz JAGS Vöslau",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 52,
+        "name": "PRAHL, Paul",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 53,
+        "name": "SCHÖFMANN, Lorenz",
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 1,
@@ -3005,7 +3032,17 @@
         "perGame": 0.16667
       },
       {
-        "rank": 52,
+        "rank": 54,
+        "name": "ROCKENBAUER, Jan",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Seyfried-Jecho Hollabrunn",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 55,
         "name": "WANEK, Simeon",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -3015,7 +3052,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 53,
+        "rank": 56,
         "name": "HIPPACHER, Herwin",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U12",
@@ -3062,9 +3099,9 @@
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 5,
@@ -3072,9 +3109,9 @@
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
         "rank": 6,
@@ -3082,9 +3119,9 @@
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 1,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.16667
+        "perGame": 0.14286
       },
       {
         "rank": 7,
@@ -3124,9 +3161,9 @@
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
         "rank": 3,
@@ -3134,9 +3171,9 @@
         "club": "UHC Hollabrunn",
         "team": "UHC Seyfried-Jecho Hollabrunn",
         "value": 1,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.16667
+        "perGame": 0.14286
       },
       {
         "rank": 4,
@@ -3153,16 +3190,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 23,
+      "games": 24,
       "scheduled": 56,
-      "goals": 1366,
-      "sevenMAttempts": 172,
-      "sevenMGoals": 118,
-      "twoMin": 115,
-      "yellow": 10,
+      "goals": 1414,
+      "sevenMAttempts": 181,
+      "sevenMGoals": 126,
+      "twoMin": 122,
+      "yellow": 11,
       "red": 4,
-      "spectators": 702,
-      "homeWins": 13,
+      "spectators": 747,
+      "homeWins": 14,
       "awayWins": 10,
       "draws": 0
     },
@@ -3229,15 +3266,15 @@
       },
       {
         "name": "SG Eggenburg / Horn",
-        "games": 5,
+        "games": 6,
         "scheduled": 14,
-        "goals": 144,
-        "sevenMAttempts": 23,
-        "sevenMGoals": 15,
-        "twoMin": 8,
-        "yellow": 2,
+        "goals": 166,
+        "sevenMAttempts": 28,
+        "sevenMGoals": 19,
+        "twoMin": 11,
+        "yellow": 3,
         "red": 1,
-        "spectators": 105,
+        "spectators": 150,
         "homeWins": 1,
         "awayWins": 0,
         "draws": 0
@@ -3259,16 +3296,16 @@
       },
       {
         "name": "UHC Seyfried-Jecho Hollabrunn",
-        "games": 6,
+        "games": 7,
         "scheduled": 14,
-        "goals": 172,
-        "sevenMAttempts": 22,
-        "sevenMGoals": 15,
-        "twoMin": 17,
+        "goals": 198,
+        "sevenMAttempts": 26,
+        "sevenMGoals": 19,
+        "twoMin": 21,
         "yellow": 1,
         "red": 1,
-        "spectators": 251,
-        "homeWins": 2,
+        "spectators": 296,
+        "homeWins": 3,
         "awayWins": 2,
         "draws": 0
       },

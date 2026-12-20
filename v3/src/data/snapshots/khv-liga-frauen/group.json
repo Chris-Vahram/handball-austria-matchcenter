@@ -2,33 +2,40 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=KHV+26%2F27&group=218664",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=KHV+26%2F27&group=218664"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=KHV+26%2F27&group=218664",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95599&championship=KHV+26%2F27&group=218664",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=KHV+26%2F27&group=218664",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=KHV+26%2F27&group=218664",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=KHV+26%2F27&group=218664",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=KHV+26%2F27&group=218664",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=KHV+26%2F27&group=218664",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=KHV+26%2F27&group=218664"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "ASKÖ SVVW Klagenfurt",
-      "played": 0,
-      "won": 0,
+      "played": 1,
+      "won": 1,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 27,
+      "goalsAgainst": 22,
+      "goalDiff": 5,
+      "points": 2
     },
     {
       "rank": 2,
       "team": "HB Feldkirchen",
-      "played": 0,
+      "played": 1,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 1,
+      "goalsFor": 22,
+      "goalsAgainst": 27,
+      "goalDiff": -5,
       "points": 0
     }
   ],
@@ -42,11 +49,17 @@
       "venueId": "18946",
       "home": "ASKÖ SVVW Klagenfurt",
       "away": "HB Feldkirchen",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 27,
+        "away": 22
+      },
+      "halftime": {
+        "home": 11,
+        "away": 13
+      },
+      "reportId": "95599",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -68,6 +81,335 @@
       "stage": null
     }
   ],
-  "stats": {},
-  "groupStats": null
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Preiss, Theresa",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 11,
+        "games": 1,
+        "attempts": null,
+        "perGame": 11
+      },
+      {
+        "rank": 2,
+        "name": "STICH, Angelika",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 7,
+        "games": 1,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 3,
+        "name": "LAMBACHER, Katharina",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 4,
+        "name": "LATTACHER, Zoe - Valentina",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 5,
+        "name": "Leithold, Yara",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 6,
+        "name": "RUß, Chiara",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 7,
+        "name": "KAVALAR, Anna-Maria",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 8,
+        "name": "KOCH, Hannah",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 9,
+        "name": "Haslauer, Ilvi",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 10,
+        "name": "Heiglauer, Theresa",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 11,
+        "name": "SENITZA, Luisa Marina",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 12,
+        "name": "Treffner, Marina",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 13,
+        "name": "KÖLDORFER, Vera",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "7m": [
+      {
+        "rank": 1,
+        "name": "STICH, Angelika",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 3,
+        "games": null,
+        "attempts": 3,
+        "perGame": 3
+      },
+      {
+        "rank": 2,
+        "name": "Preiss, Theresa",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 3,
+        "games": null,
+        "attempts": 6,
+        "perGame": 3
+      },
+      {
+        "rank": 3,
+        "name": "LATTACHER, Zoe - Valentina",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      }
+    ],
+    "zeitstrafen": [
+      {
+        "rank": 1,
+        "name": "Haslauer, Ilvi",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 2,
+        "name": "LAMBACHER, Katharina",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 3,
+        "name": "REITER, Ursula",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 4,
+        "name": "Koch, Tania",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 5,
+        "name": "LATTACHER, Zoe - Valentina",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 6,
+        "name": "Preiss, Theresa",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 7,
+        "name": "RUß, Chiara",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 8,
+        "name": "STICH, Angelika",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 9,
+        "name": "Striednig, Elena",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "Koch, Tania",
+        "club": "HB Feldkirchen",
+        "team": "HB Feldkirchen",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "rot": [
+      {
+        "rank": 1,
+        "name": "JAUSOVEC MARKO, Doroteja",
+        "club": "ASKÖ SVVW Klagenfurt",
+        "team": "ASKÖ SVVW Klagenfurt",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ]
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 1,
+      "scheduled": 2,
+      "goals": 49,
+      "sevenMAttempts": 11,
+      "sevenMGoals": 7,
+      "twoMin": 12,
+      "yellow": 1,
+      "red": 1,
+      "spectators": null,
+      "homeWins": 1,
+      "awayWins": 0,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "ASKÖ SVVW Klagenfurt",
+        "games": 1,
+        "scheduled": 2,
+        "goals": 27,
+        "sevenMAttempts": 8,
+        "sevenMGoals": 4,
+        "twoMin": 7,
+        "yellow": 0,
+        "red": 1,
+        "spectators": null,
+        "homeWins": 1,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "HB Feldkirchen",
+        "games": 1,
+        "scheduled": 2,
+        "goals": 22,
+        "sevenMAttempts": 3,
+        "sevenMGoals": 3,
+        "twoMin": 5,
+        "yellow": 1,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      }
+    ]
+  }
 }

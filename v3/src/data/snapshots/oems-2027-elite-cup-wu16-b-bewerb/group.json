@@ -10,6 +10,8 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92802&championship=%C3%96MS+2027&group=218564",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92807&championship=%C3%96MS+2027&group=218564",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92808&championship=%C3%96MS+2027&group=218564",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92809&championship=%C3%96MS+2027&group=218564",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92811&championship=%C3%96MS+2027&group=218564",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96MS+2027&group=218564",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=%C3%96MS+2027&group=218564",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=%C3%96MS+2027&group=218564",
@@ -17,43 +19,43 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218564",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218564"
     ],
-    "importedAt": "2026-12-15T21:44:26.813Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "GKL Krems - Langenlois",
-      "played": 3,
-      "won": 3,
+      "played": 4,
+      "won": 4,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 119,
-      "goalsAgainst": 68,
-      "goalDiff": 51,
-      "points": 6
+      "goalsFor": 159,
+      "goalsAgainst": 83,
+      "goalDiff": 76,
+      "points": 8
     },
     {
       "rank": 2,
       "team": "MGA Fivers 2",
-      "played": 3,
-      "won": 2,
+      "played": 4,
+      "won": 3,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 91,
-      "goalsAgainst": 103,
-      "goalDiff": -12,
-      "points": 4
+      "goalsFor": 131,
+      "goalsAgainst": 134,
+      "goalDiff": -3,
+      "points": 6
     },
     {
       "rank": 3,
       "team": "Perchtoldsdorf Devils",
-      "played": 2,
+      "played": 3,
       "won": 1,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 64,
-      "goalsAgainst": 64,
-      "goalDiff": 0,
+      "lost": 2,
+      "goalsFor": 95,
+      "goalsAgainst": 104,
+      "goalDiff": -9,
       "points": 2
     },
     {
@@ -71,13 +73,13 @@
     {
       "rank": 5,
       "team": "Post SV",
-      "played": 3,
+      "played": 4,
       "won": 0,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 79,
-      "goalsAgainst": 109,
-      "goalDiff": -30,
+      "lost": 4,
+      "goalsFor": 94,
+      "goalsAgainst": 149,
+      "goalDiff": -55,
       "points": 0
     }
   ],
@@ -252,11 +254,17 @@
       "venueId": "18406",
       "home": "GKL Krems - Langenlois",
       "away": "Post SV",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 40,
+        "away": 15
+      },
+      "halftime": {
+        "home": 17,
+        "away": 4
+      },
+      "reportId": "92811",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -269,11 +277,17 @@
       "venueId": "18375",
       "home": "Perchtoldsdorf Devils",
       "away": "MGA Fivers 2",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 31,
+        "away": 40
+      },
+      "halftime": {
+        "home": 17,
+        "away": 17
+      },
+      "reportId": "92809",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -472,10 +486,10 @@
         "name": "KASTENHUBER, Marlene",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
-        "value": 29,
-        "games": 3,
+        "value": 30,
+        "games": 4,
         "attempts": null,
-        "perGame": 9.67
+        "perGame": 7.5
       },
       {
         "rank": 2,
@@ -489,46 +503,86 @@
       },
       {
         "rank": 3,
-        "name": "Hollerer, Hannah",
-        "club": "Post SV Wien",
-        "team": "Post SV",
-        "value": 23,
-        "games": 3,
-        "attempts": null,
-        "perGame": 7.67
-      },
-      {
-        "rank": 4,
         "name": "FISCHER, Anja",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
-        "value": 20,
-        "games": 3,
+        "value": 29,
+        "games": 4,
         "attempts": null,
-        "perGame": 6.67
+        "perGame": 7.25
+      },
+      {
+        "rank": 4,
+        "name": "DIMI, Marie Beatrice",
+        "club": "USV Langenlois",
+        "team": "GKL Krems - Langenlois",
+        "value": 28,
+        "games": 4,
+        "attempts": null,
+        "perGame": 7
       },
       {
         "rank": 5,
         "name": "SCHUBERTH, Anabelle",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
-        "value": 20,
-        "games": 3,
+        "value": 27,
+        "games": 4,
         "attempts": null,
-        "perGame": 6.67
+        "perGame": 6.75
       },
       {
         "rank": 6,
-        "name": "DIMI, Marie Beatrice",
-        "club": "USV Langenlois",
-        "team": "GKL Krems - Langenlois",
+        "name": "Hollerer, Hannah",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 26,
+        "games": 4,
+        "attempts": null,
+        "perGame": 6.5
+      },
+      {
+        "rank": 7,
+        "name": "STOCKINGER, Nina",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
         "value": 19,
         "games": 3,
         "attempts": null,
         "perGame": 6.33
       },
       {
-        "rank": 7,
+        "rank": 8,
+        "name": "PFARL, Viola",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 18,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 9,
+        "name": "LUKIC, Andjela",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 17,
+        "games": 2,
+        "attempts": null,
+        "perGame": 8.5
+      },
+      {
+        "rank": 10,
+        "name": "HOKE, Veronika",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 16,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5.33
+      },
+      {
+        "rank": 11,
         "name": "KOROLJEVIC, Lana",
         "club": "Post SV Wien",
         "team": "Post SV",
@@ -538,37 +592,47 @@
         "perGame": 5
       },
       {
-        "rank": 8,
-        "name": "STOCKINGER, Nina",
+        "rank": 12,
+        "name": "BONELLI, Lucia",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
+        "value": 14,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.67
+      },
+      {
+        "rank": 13,
+        "name": "Struß, Ella",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 14,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 14,
+        "name": "HAMBRUSCH, Una",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
         "value": 13,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 6.5
+        "perGame": 4.33
       },
       {
-        "rank": 9,
-        "name": "HOKE, Veronika",
+        "rank": 15,
+        "name": "MARTIN, Marie",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 12,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 6
+        "perGame": 4
       },
       {
-        "rank": 10,
-        "name": "PFARL, Viola",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 12,
-        "games": 2,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 11,
+        "rank": 16,
         "name": "Öller, Magdalena",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -578,27 +642,27 @@
         "perGame": 4
       },
       {
-        "rank": 12,
-        "name": "LUKIC, Andjela",
+        "rank": 17,
+        "name": "BEISCHROTH, Jasmin",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
-        "value": 10,
-        "games": 1,
-        "attempts": null,
-        "perGame": 10
-      },
-      {
-        "rank": 13,
-        "name": "HAMBRUSCH, Una",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 10,
+        "value": 11,
         "games": 2,
         "attempts": null,
-        "perGame": 5
+        "perGame": 5.5
       },
       {
-        "rank": 14,
+        "rank": 18,
+        "name": "TESIC, Sara",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 11,
+        "games": 2,
+        "attempts": null,
+        "perGame": 5.5
+      },
+      {
+        "rank": 19,
         "name": "Wrohlich, Lone",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -608,7 +672,7 @@
         "perGame": 5
       },
       {
-        "rank": 15,
+        "rank": 20,
         "name": "Eis, Flora",
         "club": "Post SV Wien",
         "team": "Post SV",
@@ -618,27 +682,57 @@
         "perGame": 3.33
       },
       {
-        "rank": 16,
+        "rank": 21,
+        "name": "LALIC, Iva",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 22,
+        "name": "SPAJIC, Elena",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 23,
+        "name": "Brehm, Caroline",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 9,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 24,
+        "name": "FEJER, Eszter",
+        "club": "USV Langenlois",
+        "team": "GKL Krems - Langenlois",
+        "value": 9,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 25,
         "name": "HEITLER, Helena",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
         "value": 9,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 3
+        "perGame": 2.25
       },
       {
-        "rank": 17,
-        "name": "Struß, Ella",
-        "club": "Post SV Wien",
-        "team": "Post SV",
-        "value": 9,
-        "games": 3,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 18,
+        "rank": 26,
         "name": "HAAS, Daria",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -648,37 +742,7 @@
         "perGame": 8
       },
       {
-        "rank": 19,
-        "name": "BONELLI, Lucia",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 8,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 20,
-        "name": "SPAJIC, Elena",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 8,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 21,
-        "name": "Brehm, Caroline",
-        "club": "Post SV Wien",
-        "team": "Post SV",
-        "value": 8,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.67
-      },
-      {
-        "rank": 22,
+        "rank": 27,
         "name": "Scheuchenstuhl, Laura",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -688,17 +752,37 @@
         "perGame": 2.67
       },
       {
-        "rank": 23,
-        "name": "FEJER, Eszter",
+        "rank": 28,
+        "name": "HACKL, Lilly",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
-        "value": 7,
-        "games": 3,
+        "value": 8,
+        "games": 4,
         "attempts": null,
-        "perGame": 2.33
+        "perGame": 2
       },
       {
-        "rank": 24,
+        "rank": 29,
+        "name": "Schaupp, Marie-Louise",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 30,
+        "name": "VULOVIC, Sanja",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 7,
+        "games": 1,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 31,
         "name": "Földvári, Lili",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -708,7 +792,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 25,
+        "rank": 32,
+        "name": "MUTENTHALER, Jasmin",
+        "club": "USV Langenlois",
+        "team": "GKL Krems - Langenlois",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 33,
         "name": "RINNER, Marlene",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -718,7 +812,7 @@
         "perGame": 6
       },
       {
-        "rank": 26,
+        "rank": 34,
         "name": "Zopf, Stefanie",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -728,7 +822,7 @@
         "perGame": 6
       },
       {
-        "rank": 27,
+        "rank": 35,
         "name": "DOBNIG, Jona",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -738,37 +832,7 @@
         "perGame": 3
       },
       {
-        "rank": 28,
-        "name": "LALIC, Iva",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 6,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 29,
-        "name": "MARTIN, Marie",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 6,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 30,
-        "name": "MUTENTHALER, Jasmin",
-        "club": "USV Langenlois",
-        "team": "GKL Krems - Langenlois",
-        "value": 6,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 31,
+        "rank": 36,
         "name": "Trogrlic, Lana",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -778,47 +842,27 @@
         "perGame": 3
       },
       {
-        "rank": 32,
-        "name": "Schaupp, Marie-Louise",
-        "club": "Post SV Wien",
-        "team": "Post SV",
-        "value": 6,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 33,
-        "name": "BEISCHROTH, Jasmin",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 5,
-        "games": 1,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 34,
+        "rank": 37,
         "name": "BAUMGARTNER, Nina",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
+        "value": 6,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 38,
+        "name": "ZEHETNER, Lia",
+        "club": "USV Langenlois",
+        "team": "GKL Krems - Langenlois",
         "value": 5,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.67
+        "perGame": 1.25
       },
       {
-        "rank": 35,
-        "name": "TESIC, Sara",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 36,
+        "rank": 39,
         "name": "STACHELBERGER, Nora",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -828,17 +872,17 @@
         "perGame": 2
       },
       {
-        "rank": 37,
-        "name": "HACKL, Lilly",
-        "club": "USV Langenlois",
-        "team": "GKL Krems - Langenlois",
+        "rank": 40,
+        "name": "PERGER, Juna",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
         "value": 4,
         "games": 3,
         "attempts": null,
         "perGame": 1.33
       },
       {
-        "rank": 38,
+        "rank": 41,
         "name": "Steinmetz, Lina",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -848,17 +892,37 @@
         "perGame": 1.33
       },
       {
-        "rank": 39,
+        "rank": 42,
+        "name": "BAUER, Fanni",
+        "club": "USV Langenlois",
+        "team": "GKL Krems - Langenlois",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 43,
+        "name": "TOTH, Mavie",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 44,
         "name": "DIMITRIJEVIC, Lara",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
         "value": 3,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.5
       },
       {
-        "rank": 40,
+        "rank": 45,
         "name": "KLIMENTA, Berina",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -868,27 +932,27 @@
         "perGame": 1.5
       },
       {
-        "rank": 41,
-        "name": "PERGER, Juna",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
+        "rank": 46,
+        "name": "Skoczen, Kornelia",
+        "club": "Post SV Wien",
+        "team": "Post SV",
         "value": 3,
         "games": 2,
         "attempts": null,
         "perGame": 1.5
       },
       {
-        "rank": 42,
-        "name": "BAUER, Fanni",
-        "club": "USV Langenlois",
-        "team": "GKL Krems - Langenlois",
+        "rank": 47,
+        "name": "HUBINGER, Lena",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
         "value": 3,
         "games": 3,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 43,
+        "rank": 48,
         "name": "KLEBER, Elina",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
@@ -898,27 +962,27 @@
         "perGame": 1
       },
       {
-        "rank": 44,
-        "name": "TOTH, Mavie",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
+        "rank": 49,
+        "name": "Kassama, Mariama",
+        "club": "Post SV Wien",
+        "team": "Post SV",
         "value": 3,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
-        "rank": 45,
-        "name": "ZEHETNER, Lia",
+        "rank": 50,
+        "name": "ZMECK, Emilia",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
         "value": 3,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
-        "rank": 46,
+        "rank": 51,
         "name": "Piskernik, Marie",
         "club": "Post SV Wien",
         "team": "Post SV",
@@ -928,7 +992,7 @@
         "perGame": 2
       },
       {
-        "rank": 47,
+        "rank": 52,
         "name": "Roth, Marlene",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -938,7 +1002,17 @@
         "perGame": 2
       },
       {
-        "rank": 48,
+        "rank": 53,
+        "name": "Saurer, Rebecca",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 54,
         "name": "VULOVIC, Sanja",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -948,17 +1022,7 @@
         "perGame": 2
       },
       {
-        "rank": 49,
-        "name": "HUBINGER, Lena",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 50,
+        "rank": 55,
         "name": "Gashi, Arvanita",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -968,17 +1032,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 51,
-        "name": "Gell, Theresa",
-        "club": "Post SV Wien",
-        "team": "Post SV",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 52,
+        "rank": 56,
         "name": "HORAKOVA, Agata",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -988,27 +1042,47 @@
         "perGame": 0.67
       },
       {
-        "rank": 53,
-        "name": "Kassama, Mariama",
-        "club": "Post SV Wien",
-        "team": "Post SV",
+        "rank": 57,
+        "name": "KOPPEL, Charlotte",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
         "value": 2,
         "games": 3,
         "attempts": null,
         "perGame": 0.67
       },
       {
-        "rank": 54,
+        "rank": 58,
+        "name": "Bagaric, Antea",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 59,
+        "name": "Gell, Theresa",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 60,
         "name": "Korpitsch, Antonia",
         "club": "Post SV Wien",
         "team": "Post SV",
         "value": 2,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.67
+        "perGame": 0.5
       },
       {
-        "rank": 55,
+        "rank": 61,
         "name": "BESTE, Emma",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -1018,7 +1092,7 @@
         "perGame": 1
       },
       {
-        "rank": 56,
+        "rank": 62,
         "name": "Hadzic, Saida",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -1028,7 +1102,7 @@
         "perGame": 1
       },
       {
-        "rank": 57,
+        "rank": 63,
         "name": "Somlyai, Dorka",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -1038,7 +1112,7 @@
         "perGame": 1
       },
       {
-        "rank": 58,
+        "rank": 64,
         "name": "Sütö, Vivien",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -1048,7 +1122,7 @@
         "perGame": 1
       },
       {
-        "rank": 59,
+        "rank": 65,
         "name": "ELGANAYNY, Sandy",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1058,27 +1132,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 60,
-        "name": "KOPPEL, Charlotte",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 61,
-        "name": "Bagaric, Antea",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
-      },
-      {
-        "rank": 62,
+        "rank": 66,
         "name": "Balazs, Patricia",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -1101,66 +1155,86 @@
       },
       {
         "rank": 2,
-        "name": "KASTENHUBER, Marlene",
+        "name": "BEISCHROTH, Jasmin",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 4,
+        "games": null,
+        "attempts": 4,
+        "perGame": 2
+      },
+      {
+        "rank": 3,
+        "name": "SCHUBERTH, Anabelle",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
         "value": 4,
         "games": null,
-        "attempts": 5,
-        "perGame": 1.33
-      },
-      {
-        "rank": 3,
-        "name": "Hollerer, Hannah",
-        "club": "Post SV Wien",
-        "team": "Post SV",
-        "value": 4,
-        "games": null,
-        "attempts": 9,
-        "perGame": 1.33
+        "attempts": 4,
+        "perGame": 1
       },
       {
         "rank": 4,
         "name": "STOCKINGER, Nina",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
-        "value": 3,
+        "value": 4,
         "games": null,
-        "attempts": 3,
-        "perGame": 1.5
+        "attempts": 5,
+        "perGame": 1.33
       },
       {
         "rank": 5,
-        "name": "SCHUBERTH, Anabelle",
+        "name": "KASTENHUBER, Marlene",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
-        "value": 3,
+        "value": 4,
         "games": null,
-        "attempts": 3,
+        "attempts": 6,
         "perGame": 1
       },
       {
         "rank": 6,
+        "name": "Hollerer, Hannah",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 4,
+        "games": null,
+        "attempts": 11,
+        "perGame": 1
+      },
+      {
+        "rank": 7,
+        "name": "KOPPEL, Charlotte",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.67
+      },
+      {
+        "rank": 8,
+        "name": "FISCHER, Anja",
+        "club": "USV Langenlois",
+        "team": "GKL Krems - Langenlois",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
+      },
+      {
+        "rank": 9,
         "name": "PFARL, Viola",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
-        "rank": 7,
-        "name": "BEISCHROTH, Jasmin",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 1
-      },
-      {
-        "rank": 8,
+        "rank": 10,
         "name": "Hadzic, Saida",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -1170,8 +1244,8 @@
         "perGame": 1
       },
       {
-        "rank": 9,
-        "name": "LUKIC, Andjela",
+        "rank": 11,
+        "name": "VULOVIC, Sanja",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
         "value": 1,
@@ -1180,30 +1254,10 @@
         "perGame": 1
       },
       {
-        "rank": 10,
-        "name": "HAMBRUSCH, Una",
+        "rank": 12,
+        "name": "LUKIC, Andjela",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.5
-      },
-      {
-        "rank": 11,
-        "name": "KOPPEL, Charlotte",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.5
-      },
-      {
-        "rank": 12,
-        "name": "MARTIN, Marie",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -1211,9 +1265,9 @@
       },
       {
         "rank": 13,
-        "name": "Brehm, Caroline",
-        "club": "Post SV Wien",
-        "team": "Post SV",
+        "name": "HAMBRUSCH, Una",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -1221,9 +1275,9 @@
       },
       {
         "rank": 14,
-        "name": "FISCHER, Anja",
-        "club": "USV Langenlois",
-        "team": "GKL Krems - Langenlois",
+        "name": "MARTIN, Marie",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
         "value": 1,
         "games": null,
         "attempts": 1,
@@ -1231,26 +1285,6 @@
       },
       {
         "rank": 15,
-        "name": "HEITLER, Helena",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.33
-      },
-      {
-        "rank": 16,
-        "name": "Korpitsch, Antonia",
-        "club": "Post SV Wien",
-        "team": "Post SV",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.33
-      },
-      {
-        "rank": 17,
         "name": "Öller, Magdalena",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -1258,21 +1292,41 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.33
+      },
+      {
+        "rank": 16,
+        "name": "Brehm, Caroline",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.25
+      },
+      {
+        "rank": 17,
+        "name": "HEITLER, Helena",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.25
+      },
+      {
+        "rank": 18,
+        "name": "Korpitsch, Antonia",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.25
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
-        "name": "TESIC, Sara",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 2,
         "name": "Földvári, Lili",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -1280,6 +1334,16 @@
         "games": 3,
         "attempts": null,
         "perGame": 1.66667
+      },
+      {
+        "rank": 2,
+        "name": "TESIC, Sara",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 3,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1.5
       },
       {
         "rank": 3,
@@ -1303,16 +1367,6 @@
       },
       {
         "rank": 5,
-        "name": "PFARL, Viola",
-        "club": "UHLZ Perchtoldsdorf",
-        "team": "Perchtoldsdorf Devils",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 6,
         "name": "RINNER, Marlene",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1322,10 +1376,20 @@
         "perGame": 1
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "Somlyai, Dorka",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 7,
+        "name": "VULOVIC, Sanja",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -1336,10 +1400,10 @@
         "name": "Hollerer, Hannah",
         "club": "Post SV Wien",
         "team": "Post SV",
-        "value": 2,
-        "games": 3,
+        "value": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.66667
+        "perGame": 0.75
       },
       {
         "rank": 9,
@@ -1353,6 +1417,16 @@
       },
       {
         "rank": 10,
+        "name": "PFARL, Viola",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 11,
         "name": "Scheuchenstuhl, Laura",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -1362,7 +1436,37 @@
         "perGame": 0.66667
       },
       {
-        "rank": 11,
+        "rank": 12,
+        "name": "Gell, Theresa",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 13,
+        "name": "Kassama, Mariama",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 14,
+        "name": "ZEHETNER, Lia",
+        "club": "USV Langenlois",
+        "team": "GKL Krems - Langenlois",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 15,
         "name": "DOBNIG, Jona",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -1372,17 +1476,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 12,
-        "name": "HAMBRUSCH, Una",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers 2",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 13,
+        "rank": 16,
         "name": "STACHELBERGER, Nora",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LIBZ AG Ladies",
@@ -1392,7 +1486,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 14,
+        "rank": 17,
         "name": "Wrohlich, Lone",
         "club": "MGA Fivers",
         "team": "MGA Fivers 2",
@@ -1402,17 +1496,27 @@
         "perGame": 0.5
       },
       {
-        "rank": 15,
-        "name": "Gell, Theresa",
-        "club": "Post SV Wien",
-        "team": "Post SV",
+        "rank": 18,
+        "name": "BONELLI, Lucia",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
       },
       {
-        "rank": 16,
+        "rank": 19,
+        "name": "HAMBRUSCH, Una",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers 2",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 20,
         "name": "HEILIG, Lena-Sophie",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
@@ -1422,27 +1526,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 17,
-        "name": "Kassama, Mariama",
-        "club": "Post SV Wien",
-        "team": "Post SV",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 18,
-        "name": "KASTENHUBER, Marlene",
-        "club": "USV Langenlois",
-        "team": "GKL Krems - Langenlois",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 19,
+        "rank": 21,
         "name": "KLEBER, Elina",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
@@ -1452,24 +1536,34 @@
         "perGame": 0.33333
       },
       {
-        "rank": 20,
-        "name": "Struß, Ella",
-        "club": "Post SV Wien",
-        "team": "Post SV",
+        "rank": 22,
+        "name": "STOCKINGER, Nina",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
       },
       {
-        "rank": 21,
-        "name": "ZEHETNER, Lia",
+        "rank": 23,
+        "name": "KASTENHUBER, Marlene",
         "club": "USV Langenlois",
         "team": "GKL Krems - Langenlois",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
+      },
+      {
+        "rank": 24,
+        "name": "Struß, Ella",
+        "club": "Post SV Wien",
+        "team": "Post SV",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "gelb": [
@@ -1479,9 +1573,9 @@
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
         "rank": 2,
@@ -1489,9 +1583,9 @@
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       }
     ],
     "rot": [
@@ -1501,41 +1595,41 @@
         "club": "Post SV Wien",
         "team": "Post SV",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 7,
+      "games": 9,
       "scheduled": 20,
-      "goals": 437,
-      "sevenMAttempts": 47,
-      "sevenMGoals": 37,
-      "twoMin": 33,
+      "goals": 563,
+      "sevenMAttempts": 61,
+      "sevenMGoals": 45,
+      "twoMin": 41,
       "yellow": 3,
       "red": 1,
       "spectators": null,
-      "homeWins": 4,
-      "awayWins": 3,
+      "homeWins": 5,
+      "awayWins": 4,
       "draws": 0
     },
     "teams": [
       {
         "name": "GKL Krems - Langenlois",
-        "games": 3,
+        "games": 4,
         "scheduled": 8,
-        "goals": 119,
-        "sevenMAttempts": 10,
-        "sevenMGoals": 8,
-        "twoMin": 4,
+        "goals": 159,
+        "sevenMAttempts": 13,
+        "sevenMGoals": 10,
+        "twoMin": 5,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 2,
+        "homeWins": 3,
         "awayWins": 1,
         "draws": 0
       },
@@ -1556,27 +1650,27 @@
       },
       {
         "name": "MGA Fivers 2",
-        "games": 3,
+        "games": 4,
         "scheduled": 8,
-        "goals": 91,
-        "sevenMAttempts": 5,
-        "sevenMGoals": 4,
-        "twoMin": 5,
+        "goals": 131,
+        "sevenMAttempts": 9,
+        "sevenMGoals": 8,
+        "twoMin": 7,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {
         "name": "Perchtoldsdorf Devils",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 64,
-        "sevenMAttempts": 9,
-        "sevenMGoals": 7,
-        "twoMin": 3,
+        "goals": 95,
+        "sevenMAttempts": 12,
+        "sevenMGoals": 9,
+        "twoMin": 5,
         "yellow": 2,
         "red": 0,
         "spectators": null,
@@ -1586,12 +1680,12 @@
       },
       {
         "name": "Post SV",
-        "games": 3,
+        "games": 4,
         "scheduled": 8,
-        "goals": 79,
-        "sevenMAttempts": 11,
+        "goals": 94,
+        "sevenMAttempts": 15,
         "sevenMGoals": 6,
-        "twoMin": 8,
+        "twoMin": 11,
         "yellow": 0,
         "red": 1,
         "spectators": null,

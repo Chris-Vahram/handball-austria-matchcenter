@@ -6,6 +6,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92833&championship=%C3%96MS+2027&group=218563",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92834&championship=%C3%96MS+2027&group=218563",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92838&championship=%C3%96MS+2027&group=218563",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92839&championship=%C3%96MS+2027&group=218563",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92843&championship=%C3%96MS+2027&group=218563",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92844&championship=%C3%96MS+2027&group=218563",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92848&championship=%C3%96MS+2027&group=218563",
@@ -16,20 +17,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218563",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218563"
     ],
-    "importedAt": "2026-12-10T16:55:01.131Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "UHC Gartenstadt Tulln",
-      "played": 3,
-      "won": 3,
+      "played": 4,
+      "won": 4,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 97,
-      "goalsAgainst": 59,
-      "goalDiff": 38,
-      "points": 6
+      "goalsFor": 134,
+      "goalsAgainst": 83,
+      "goalDiff": 51,
+      "points": 8
     },
     {
       "rank": 2,
@@ -46,13 +47,13 @@
     {
       "rank": 3,
       "team": "roomz JAGS WVB",
-      "played": 3,
+      "played": 4,
       "won": 1,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 84,
-      "goalsAgainst": 96,
-      "goalDiff": -12,
+      "lost": 3,
+      "goalsFor": 108,
+      "goalsAgainst": 133,
+      "goalDiff": -25,
       "points": 2
     },
     {
@@ -216,11 +217,17 @@
       "venueId": "18466",
       "home": "roomz JAGS WVB",
       "away": "UHC Gartenstadt Tulln",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 24,
+        "away": 37
+      },
+      "halftime": {
+        "home": 10,
+        "away": 18
+      },
+      "reportId": "92839",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -399,6 +406,16 @@
     "tore": [
       {
         "rank": 1,
+        "name": "ACHTSNIT, Lisa",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 39,
+        "games": 4,
+        "attempts": null,
+        "perGame": 9.75
+      },
+      {
+        "rank": 2,
         "name": "Neukam, Mia Anna",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -406,16 +423,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 11.33
-      },
-      {
-        "rank": 2,
-        "name": "ACHTSNIT, Lisa",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 30,
-        "games": 3,
-        "attempts": null,
-        "perGame": 10
       },
       {
         "rank": 3,
@@ -429,36 +436,46 @@
       },
       {
         "rank": 4,
-        "name": "BANDUR, Annika",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 23,
-        "games": 3,
-        "attempts": null,
-        "perGame": 7.67
-      },
-      {
-        "rank": 5,
         "name": "KOLAR, Sophia",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
-        "value": 18,
-        "games": 3,
+        "value": 28,
+        "games": 4,
         "attempts": null,
-        "perGame": 6
+        "perGame": 7
+      },
+      {
+        "rank": 5,
+        "name": "BANDUR, Annika",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 27,
+        "games": 4,
+        "attempts": null,
+        "perGame": 6.75
       },
       {
         "rank": 6,
-        "name": "PRENDINGER, Emilia",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 16,
-        "games": 3,
+        "name": "GANASSIN, Ilaria",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 18,
+        "games": 4,
         "attempts": null,
-        "perGame": 5.33
+        "perGame": 4.5
       },
       {
         "rank": 7,
+        "name": "PRENDINGER, Emilia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 17,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4.25
+      },
+      {
+        "rank": 8,
         "name": "Pelzeder, Flora-Sophie",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -468,7 +485,7 @@
         "perGame": 4.67
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Korac, Miljana",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -478,17 +495,17 @@
         "perGame": 13
       },
       {
-        "rank": 9,
-        "name": "GANASSIN, Ilaria",
+        "rank": 10,
+        "name": "AIGNER, Laura",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
-        "value": 12,
-        "games": 3,
+        "value": 13,
+        "games": 4,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3.25
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Kalcher, Nina",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -498,7 +515,17 @@
         "perGame": 4
       },
       {
-        "rank": 11,
+        "rank": 12,
+        "name": "GÜTTERSBERGER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 12,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 13,
         "name": "Hadzic, Saida",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -508,7 +535,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "Trogrlic, Lana",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -518,7 +545,7 @@
         "perGame": 10
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "LANGENBACHER, Emili",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -528,37 +555,57 @@
         "perGame": 3.33
       },
       {
-        "rank": 14,
-        "name": "GÜTTERSBERGER, Marie",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 8,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.67
-      },
-      {
-        "rank": 15,
+        "rank": 16,
         "name": "ZIMMERER, Lina",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
-        "value": 8,
-        "games": 3,
+        "value": 10,
+        "games": 4,
         "attempts": null,
-        "perGame": 2.67
-      },
-      {
-        "rank": 16,
-        "name": "AIGNER, Laura",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
+        "perGame": 2.5
       },
       {
         "rank": 17,
+        "name": "WITT, Ava",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 9,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 18,
+        "name": "CUBERT, Karin",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 19,
+        "name": "FRANK, Klara",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 20,
+        "name": "PENAVA, Marina",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 8,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 21,
         "name": "ZELENKA, Nele",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -568,27 +615,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 18,
-        "name": "CUBERT, Karin",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 6,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 19,
-        "name": "PENAVA, Marina",
+        "rank": 22,
+        "name": "BARIC, Antea",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
-        "value": 6,
-        "games": 3,
+        "value": 7,
+        "games": 4,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.75
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "Szür, Szonja Anna",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -598,7 +635,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "TEUFER, Clara",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -608,17 +645,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 22,
-        "name": "FRANK, Klara",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 23,
+        "rank": 25,
         "name": "Pop, Damaris Alessya",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -628,34 +655,14 @@
         "perGame": 1.67
       },
       {
-        "rank": 24,
-        "name": "WITT, Ava",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 25,
-        "name": "BARIC, Antea",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
         "rank": 26,
         "name": "KAMMERER, Marie",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
         "value": 4,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.33
+        "perGame": 1
       },
       {
         "rank": 27,
@@ -769,27 +776,27 @@
       },
       {
         "rank": 38,
-        "name": "SIEBERLECHNER, Theresa",
+        "name": "SCHILCHER, Johanna",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
         "rank": 39,
-        "name": "AULENBACH, Amelie",
+        "name": "VOJINOVIC, Anastasija",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
-        "value": 1,
-        "games": 2,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.67
       },
       {
         "rank": 40,
-        "name": "KNEZEVIC, Lidija",
+        "name": "AULENBACH, Amelie",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
         "value": 1,
@@ -809,9 +816,9 @@
       },
       {
         "rank": 42,
-        "name": "VOJINOVIC, Anastasija",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
+        "name": "SIEBERLECHNER, Theresa",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -839,6 +846,16 @@
       },
       {
         "rank": 45,
+        "name": "KNEZEVIC, Lidija",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 46,
         "name": "OFNER, Jana",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -848,7 +865,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 46,
+        "rank": 47,
         "name": "STERRER-SCHNEYDER, Johanna",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -856,28 +873,38 @@
         "games": 3,
         "attempts": null,
         "perGame": 0.33
+      },
+      {
+        "rank": 48,
+        "name": "WALLABERGER, Emily",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "7m": [
       {
         "rank": 1,
-        "name": "ACHTSNIT, Lisa",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 9,
+        "name": "KOLAR, Sophia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 12,
         "games": null,
-        "attempts": 11,
+        "attempts": 15,
         "perGame": 3
       },
       {
         "rank": 2,
-        "name": "KOLAR, Sophia",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 9,
+        "name": "ACHTSNIT, Lisa",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 10,
         "games": null,
-        "attempts": 11,
-        "perGame": 3
+        "attempts": 13,
+        "perGame": 2.5
       },
       {
         "rank": 3,
@@ -911,6 +938,16 @@
       },
       {
         "rank": 6,
+        "name": "WITT, Ava",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.67
+      },
+      {
+        "rank": 7,
         "name": "ZELENKA, Nele",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -920,7 +957,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Korac, Miljana",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -930,7 +967,7 @@
         "perGame": 2
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "HORAKOVA, Agata",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -940,34 +977,24 @@
         "perGame": 1
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "FRANK, Klara",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "KAMMERER, Marie",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.33
-      },
-      {
-        "rank": 11,
-        "name": "BARIC, Antea",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
         "rank": 12,
@@ -981,23 +1008,33 @@
       },
       {
         "rank": 13,
+        "name": "BARIC, Antea",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.25
+      },
+      {
+        "rank": 14,
         "name": "PRENDINGER, Emilia",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.33
+        "perGame": 0.25
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "PENAVA, Marina",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.33
+        "perGame": 0.25
       }
     ],
     "zeitstrafen": [
@@ -1043,26 +1080,6 @@
       },
       {
         "rank": 5,
-        "name": "ACHTSNIT, Lisa",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 6,
-        "name": "GANASSIN, Ilaria",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 7,
         "name": "GRABAR, Emma-Sophie",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -1072,7 +1089,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 8,
+        "rank": 6,
         "name": "HARRER, Annika",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -1082,7 +1099,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 9,
+        "rank": 7,
         "name": "HOFMEISTER, Johanna",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -1092,7 +1109,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 10,
+        "rank": 8,
         "name": "Jandl, Lisa",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -1102,17 +1119,7 @@
         "perGame": 0.66667
       },
       {
-        "rank": 11,
-        "name": "KAMMERER, Marie",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 12,
+        "rank": 9,
         "name": "Zarfl, Lana",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -1122,7 +1129,57 @@
         "perGame": 0.66667
       },
       {
+        "rank": 10,
+        "name": "ACHTSNIT, Lisa",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 11,
+        "name": "AIGNER, Laura",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 12,
+        "name": "BARIC, Antea",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
         "rank": 13,
+        "name": "GANASSIN, Ilaria",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 14,
+        "name": "KAMMERER, Marie",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 15,
         "name": "HARRER, Emma",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -1132,7 +1189,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "Alanov, Maria",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -1142,37 +1199,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 15,
-        "name": "BANDUR, Annika",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 16,
-        "name": "BARIC, Antea",
-        "club": "Union Handball Club Tulln",
-        "team": "UHC Gartenstadt Tulln",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
         "rank": 17,
-        "name": "CUBERT, Karin",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 18,
         "name": "Guldan, Anja",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -1182,7 +1209,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "Kalcher, Nina",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -1192,7 +1219,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "Neukam, Mia Anna",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -1202,7 +1229,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 21,
+        "rank": 20,
         "name": "Pelzeder, Flora-Sophie",
         "club": "HC LINZ AG",
         "team": "HSC WELS / HC LINZ AG Ladies",
@@ -1212,8 +1239,8 @@
         "perGame": 0.33333
       },
       {
-        "rank": 22,
-        "name": "PRENDINGER, Emilia",
+        "rank": 21,
+        "name": "SCHILCHER, Johanna",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
         "value": 1,
@@ -1222,7 +1249,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 23,
+        "rank": 22,
         "name": "STERRER-SCHNEYDER, Johanna",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
@@ -1232,7 +1259,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 24,
+        "rank": 23,
         "name": "Tabakovic, Alina",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -1242,17 +1269,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 25,
-        "name": "WALLABERGER, Emily",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 26,
+        "rank": 24,
         "name": "ZELENKA, Nele",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -1262,14 +1279,64 @@
         "perGame": 0.33333
       },
       {
+        "rank": 25,
+        "name": "BANDUR, Annika",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 26,
+        "name": "CUBERT, Karin",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
         "rank": 27,
+        "name": "PENAVA, Marina",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 28,
+        "name": "PRENDINGER, Emilia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 29,
+        "name": "WALLABERGER, Emily",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 30,
         "name": "ZIMMERER, Lina",
         "club": "Union Handball Club Tulln",
         "team": "UHC Gartenstadt Tulln",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       }
     ],
     "gelb": [
@@ -1285,16 +1352,6 @@
       },
       {
         "rank": 2,
-        "name": "CUBERT, Karin",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 3,
         "name": "GRABAR, Emma-Sophie",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -1304,7 +1361,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "Kalcher, Nina",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG Xentis Lipizzanerheimat",
@@ -1314,8 +1371,8 @@
         "perGame": 0.33333
       },
       {
-        "rank": 5,
-        "name": "KOLAR, Sophia",
+        "rank": 4,
+        "name": "ZELENKA, Nele",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
         "value": 1,
@@ -1324,14 +1381,34 @@
         "perGame": 0.33333
       },
       {
+        "rank": 5,
+        "name": "ACHTSNIT, Lisa",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
         "rank": 6,
-        "name": "ZELENKA, Nele",
+        "name": "CUBERT, Karin",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
+      },
+      {
+        "rank": 7,
+        "name": "KOLAR, Sophia",
+        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
+        "team": "roomz JAGS WVB",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "rot": []
@@ -1339,17 +1416,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 6,
+      "games": 7,
       "scheduled": 18,
-      "goals": 346,
-      "sevenMAttempts": 60,
-      "sevenMGoals": 44,
-      "twoMin": 43,
-      "yellow": 7,
+      "goals": 407,
+      "sevenMAttempts": 68,
+      "sevenMGoals": 50,
+      "twoMin": 48,
+      "yellow": 8,
       "red": 0,
       "spectators": null,
       "homeWins": 4,
-      "awayWins": 2,
+      "awayWins": 3,
       "draws": 0
     },
     "teams": [
@@ -1385,12 +1462,12 @@
       },
       {
         "name": "roomz JAGS WVB",
-        "games": 3,
+        "games": 4,
         "scheduled": 9,
-        "goals": 84,
-        "sevenMAttempts": 17,
-        "sevenMGoals": 13,
-        "twoMin": 7,
+        "goals": 108,
+        "sevenMAttempts": 21,
+        "sevenMGoals": 16,
+        "twoMin": 8,
         "yellow": 3,
         "red": 0,
         "spectators": null,
@@ -1400,17 +1477,17 @@
       },
       {
         "name": "UHC Gartenstadt Tulln",
-        "games": 3,
+        "games": 4,
         "scheduled": 9,
-        "goals": 97,
-        "sevenMAttempts": 18,
-        "sevenMGoals": 12,
-        "twoMin": 8,
-        "yellow": 0,
+        "goals": 134,
+        "sevenMAttempts": 22,
+        "sevenMGoals": 15,
+        "twoMin": 12,
+        "yellow": 1,
         "red": 0,
         "spectators": null,
         "homeWins": 2,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       }
     ]

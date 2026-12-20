@@ -2,26 +2,33 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=HVB+26%2F27&group=219770",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVB+26%2F27&group=219770"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVB+26%2F27&group=219770",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=97021&championship=HVB+26%2F27&group=219770",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=HVB+26%2F27&group=219770",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=HVB+26%2F27&group=219770",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=HVB+26%2F27&group=219770",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=HVB+26%2F27&group=219770",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=HVB+26%2F27&group=219770",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=HVB+26%2F27&group=219770"
     ],
-    "importedAt": "2026-12-19T07:58:12.091Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
       "rank": 1,
-      "team": "HC Südburgenland",
-      "played": 0,
-      "won": 0,
+      "team": "Union Eisenstadt",
+      "played": 1,
+      "won": 1,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 19,
+      "goalsAgainst": 7,
+      "goalDiff": 12,
+      "points": 2
     },
     {
       "rank": 2,
-      "team": "Union Eisenstadt",
+      "team": "HC Südburgenland",
       "played": 0,
       "won": 0,
       "drawn": 0,
@@ -34,13 +41,13 @@
     {
       "rank": 3,
       "team": "HC Südburgenland",
-      "played": 0,
+      "played": 1,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 1,
+      "goalsFor": 7,
+      "goalsAgainst": 19,
+      "goalDiff": -12,
       "points": 0
     }
   ],
@@ -54,15 +61,181 @@
       "venueId": "19528",
       "home": "HC Südburgenland",
       "away": "Union Eisenstadt",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 7,
+        "away": 19
+      },
+      "halftime": {
+        "home": 7,
+        "away": 12
+      },
+      "reportId": "97021",
+      "reportApproved": false,
       "note": null,
       "stage": null
     }
   ],
-  "stats": {},
-  "groupStats": null
+  "stats": {
+    "tore": [
+      {
+        "rank": 1,
+        "name": "Dankic, Valentin",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 9,
+        "games": 1,
+        "attempts": null,
+        "perGame": 9
+      },
+      {
+        "rank": 2,
+        "name": "Peter, Viktoria Iulia",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 3,
+        "name": "Balogh, Leon",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 4,
+        "name": "Gottweis, Paula",
+        "club": "1.Pinkafelder Handballclub Südburgenland",
+        "team": "HC Südburgenland",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 5,
+        "name": "Hartinger, Constantin",
+        "club": "1.Pinkafelder Handballclub Südburgenland",
+        "team": "HC Südburgenland",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 6,
+        "name": "Posch, Melinda",
+        "club": "1.Pinkafelder Handballclub Südburgenland",
+        "team": "HC Südburgenland",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 7,
+        "name": "Fekete, Balazs",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 8,
+        "name": "Kremnitzer, Jakob",
+        "club": "1.Pinkafelder Handballclub Südburgenland",
+        "team": "HC Südburgenland",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 9,
+        "name": "Markic', Lilith",
+        "club": "Union Eisenstadt",
+        "team": "Union Eisenstadt",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      }
+    ],
+    "7m": [],
+    "zeitstrafen": [],
+    "gelb": [],
+    "rot": []
+  },
+  "groupStats": {
+    "group": {
+      "name": "Gruppenstatistik",
+      "games": 1,
+      "scheduled": 1,
+      "goals": 26,
+      "sevenMAttempts": 2,
+      "sevenMGoals": 0,
+      "twoMin": 0,
+      "yellow": 0,
+      "red": 0,
+      "spectators": null,
+      "homeWins": 0,
+      "awayWins": 1,
+      "draws": 0
+    },
+    "teams": [
+      {
+        "name": "HC Südburgenland",
+        "games": 1,
+        "scheduled": 1,
+        "goals": 7,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "HC Südburgenland",
+        "games": 0,
+        "scheduled": 0,
+        "goals": 0,
+        "sevenMAttempts": 0,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 0,
+        "draws": 0
+      },
+      {
+        "name": "Union Eisenstadt",
+        "games": 1,
+        "scheduled": 1,
+        "goals": 19,
+        "sevenMAttempts": 0,
+        "sevenMGoals": 0,
+        "twoMin": 0,
+        "yellow": 0,
+        "red": 0,
+        "spectators": null,
+        "homeWins": 0,
+        "awayWins": 1,
+        "draws": 0
+      }
+    ]
+  }
 }

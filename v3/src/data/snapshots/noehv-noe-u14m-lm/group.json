@@ -3,6 +3,7 @@
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=N%C3%96HV+26%2F27&group=218667",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=N%C3%96HV+26%2F27&group=218667",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92048&championship=N%C3%96HV+26%2F27&group=218667",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92050&championship=N%C3%96HV+26%2F27&group=218667",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92054&championship=N%C3%96HV+26%2F27&group=218667",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92057&championship=N%C3%96HV+26%2F27&group=218667",
@@ -25,7 +26,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218667",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218667"
     ],
-    "importedAt": "2026-12-19T07:58:12.091Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -42,6 +43,18 @@
     },
     {
       "rank": 2,
+      "team": "UHC Hollabrunn",
+      "played": 6,
+      "won": 4,
+      "drawn": 0,
+      "lost": 2,
+      "goalsFor": 201,
+      "goalsAgainst": 164,
+      "goalDiff": 37,
+      "points": 8
+    },
+    {
+      "rank": 3,
       "team": "Handball Mödling",
       "played": 3,
       "won": 3,
@@ -50,18 +63,6 @@
       "goalsFor": 111,
       "goalsAgainst": 61,
       "goalDiff": 50,
-      "points": 6
-    },
-    {
-      "rank": 3,
-      "team": "UHC Hollabrunn",
-      "played": 5,
-      "won": 3,
-      "drawn": 0,
-      "lost": 2,
-      "goalsFor": 147,
-      "goalsAgainst": 139,
-      "goalDiff": 8,
       "points": 6
     },
     {
@@ -103,13 +104,13 @@
     {
       "rank": 7,
       "team": "SG REMO Eggenburg / Horn",
-      "played": 3,
+      "played": 4,
       "won": 0,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 47,
-      "goalsAgainst": 122,
-      "goalDiff": -75,
+      "lost": 4,
+      "goalsFor": 72,
+      "goalsAgainst": 176,
+      "goalDiff": -104,
       "points": 0
     }
   ],
@@ -468,11 +469,17 @@
       "venueId": "18469",
       "home": "UHC Hollabrunn",
       "away": "SG REMO Eggenburg / Horn",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 54,
+        "away": 25
+      },
+      "halftime": {
+        "home": 29,
+        "away": 13
+      },
+      "reportId": "92048",
+      "reportApproved": true,
       "note": null,
       "stage": null
     },
@@ -909,6 +916,26 @@
       },
       {
         "rank": 3,
+        "name": "ZORN, Benedikt",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 46,
+        "games": 6,
+        "attempts": null,
+        "perGame": 7.67
+      },
+      {
+        "rank": 4,
+        "name": "ZINSBERGER, Paul",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 40,
+        "games": 6,
+        "attempts": null,
+        "perGame": 6.67
+      },
+      {
+        "rank": 5,
         "name": "WIDHALM, Julian",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -918,7 +945,7 @@
         "perGame": 6.8
       },
       {
-        "rank": 4,
+        "rank": 6,
         "name": "GRÖSCHL, Tobias",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -928,7 +955,7 @@
         "perGame": 4.57
       },
       {
-        "rank": 5,
+        "rank": 7,
         "name": "WEISER, Konrad",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -938,17 +965,7 @@
         "perGame": 7.75
       },
       {
-        "rank": 6,
-        "name": "ZINSBERGER, Paul",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 30,
-        "games": 5,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 7,
+        "rank": 8,
         "name": "WAGESREITER, Leon",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -958,7 +975,7 @@
         "perGame": 7.25
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "PELC, Xavier",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -968,20 +985,10 @@
         "perGame": 4.14
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "HARY, Jakob",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 26,
-        "games": 5,
-        "attempts": null,
-        "perGame": 5.2
-      },
-      {
-        "rank": 10,
-        "name": "ZORN, Benedikt",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
         "value": 26,
         "games": 5,
         "attempts": null,
@@ -1009,6 +1016,26 @@
       },
       {
         "rank": 13,
+        "name": "FORSTHUBER, Philip",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 23,
+        "games": 2,
+        "attempts": null,
+        "perGame": 11.5
+      },
+      {
+        "rank": 14,
+        "name": "GRUBMÜLLER, Leo",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 23,
+        "games": 6,
+        "attempts": null,
+        "perGame": 3.83
+      },
+      {
+        "rank": 15,
         "name": "KRATOCHWILL, Vincent",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1018,7 +1045,7 @@
         "perGame": 10
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "KLUG, Leonard",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -1028,7 +1055,7 @@
         "perGame": 4
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "DORNIEDEN, Philipp",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1038,7 +1065,7 @@
         "perGame": 6.33
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "WILFING, Noah",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1048,17 +1075,7 @@
         "perGame": 6
       },
       {
-        "rank": 17,
-        "name": "GRUBMÜLLER, Leo",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 18,
-        "games": 5,
-        "attempts": null,
-        "perGame": 3.6
-      },
-      {
-        "rank": 18,
+        "rank": 19,
         "name": "ORTNER, Nico",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1068,7 +1085,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "DIGLAS, Nico",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -1078,7 +1095,7 @@
         "perGame": 2.43
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "SCHMOLENGRUBER, Jonas",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1088,7 +1105,7 @@
         "perGame": 7.5
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "BRUCKNER, Stefan",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1098,7 +1115,17 @@
         "perGame": 4.67
       },
       {
-        "rank": 22,
+        "rank": 23,
+        "name": "FÜRST, Oskar",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 14,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 24,
         "name": "KALLÖKKEN, Paul",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1108,7 +1135,7 @@
         "perGame": 4
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "KARALL, Benjamin",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1118,7 +1145,7 @@
         "perGame": 4
       },
       {
-        "rank": 24,
+        "rank": 26,
         "name": "MARKO, Oliver",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1128,7 +1155,7 @@
         "perGame": 2.4
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "HERGHELEGIU, Leon",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1138,7 +1165,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 26,
+        "rank": 28,
         "name": "GRIMM, Jonathan",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -1148,7 +1175,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 27,
+        "rank": 29,
         "name": "SCHLEGEL, Moritz",
         "club": "UHC Eggenburg",
         "team": "SG REMO Eggenburg / Horn",
@@ -1158,7 +1185,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 28,
+        "rank": 30,
         "name": "SCHUCH-SCHOLDA, Gustav",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1168,7 +1195,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 29,
+        "rank": 31,
         "name": "TINHOF, Maximilian",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1178,7 +1205,17 @@
         "perGame": 3.67
       },
       {
-        "rank": 30,
+        "rank": 32,
+        "name": "APPELTAUER, Matthias",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 11,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.75
+      },
+      {
+        "rank": 33,
         "name": "WEISER, Lorenz",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1188,7 +1225,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 31,
+        "rank": 34,
         "name": "IBI, Ingo",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1198,7 +1235,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 32,
+        "rank": 35,
         "name": "ZWICKL, Nico",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1208,7 +1245,7 @@
         "perGame": 2
       },
       {
-        "rank": 33,
+        "rank": 36,
         "name": "KULNIGG, Dario",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1218,7 +1255,7 @@
         "perGame": 9
       },
       {
-        "rank": 34,
+        "rank": 37,
         "name": "RÜDEGGER, Emil",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1228,7 +1265,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 35,
+        "rank": 38,
         "name": "GRIEßLER, Vincenz Julius",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1238,27 +1275,17 @@
         "perGame": 2.25
       },
       {
-        "rank": 36,
-        "name": "FÜRST, Oskar",
+        "rank": 39,
+        "name": "Fischer-Rücker, Joachim",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
-        "value": 8,
-        "games": 5,
+        "value": 9,
+        "games": 6,
         "attempts": null,
-        "perGame": 1.6
+        "perGame": 1.5
       },
       {
-        "rank": 37,
-        "name": "FORSTHUBER, Philip",
-        "club": "UHC Eggenburg",
-        "team": "SG REMO Eggenburg / Horn",
-        "value": 7,
-        "games": 1,
-        "attempts": null,
-        "perGame": 7
-      },
-      {
-        "rank": 38,
+        "rank": 40,
         "name": "REUMÜLLER, Florian",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1268,17 +1295,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 39,
-        "name": "APPELTAUER, Matthias",
-        "club": "UHC Eggenburg",
-        "team": "SG REMO Eggenburg / Horn",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
-      },
-      {
-        "rank": 40,
+        "rank": 41,
         "name": "FISCHER, Jonas",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1288,7 +1305,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 41,
+        "rank": 42,
         "name": "STASTNY, Noah",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1298,7 +1315,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 42,
+        "rank": 43,
+        "name": "KAMPL, Vitus",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 7,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.75
+      },
+      {
+        "rank": 44,
         "name": "EMESE, Fabian",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -1308,7 +1335,7 @@
         "perGame": 1
       },
       {
-        "rank": 43,
+        "rank": 45,
         "name": "BARDI, Peter",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1318,7 +1345,7 @@
         "perGame": 2
       },
       {
-        "rank": 44,
+        "rank": 46,
         "name": "HOCHMUTH, Theo",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1328,7 +1355,7 @@
         "perGame": 2
       },
       {
-        "rank": 45,
+        "rank": 47,
         "name": "VASIC, Vukasin",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1338,7 +1365,17 @@
         "perGame": 2
       },
       {
-        "rank": 46,
+        "rank": 48,
+        "name": "HEBENSTREIT, Anton",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 6,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 49,
         "name": "CELAND, David",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1348,7 +1385,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 47,
+        "rank": 50,
         "name": "SÜSSENBACHER, Maximilian",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1358,7 +1395,17 @@
         "perGame": 1.67
       },
       {
-        "rank": 48,
+        "rank": 51,
+        "name": "HAUER, Nico",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 52,
         "name": "UJLAKY, Theo",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1368,8 +1415,8 @@
         "perGame": 1.25
       },
       {
-        "rank": 49,
-        "name": "Fischer-Rücker, Joachim",
+        "rank": 53,
+        "name": "ZINSBERGER, Tobias",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
         "value": 5,
@@ -1378,7 +1425,17 @@
         "perGame": 1
       },
       {
-        "rank": 50,
+        "rank": 54,
+        "name": "WEISMAYER, Nico",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 5,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.83
+      },
+      {
+        "rank": 55,
         "name": "KASPER, Julius",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1388,17 +1445,7 @@
         "perGame": 4
       },
       {
-        "rank": 51,
-        "name": "HAUER, Nico",
-        "club": "UHC Eggenburg",
-        "team": "SG REMO Eggenburg / Horn",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 52,
+        "rank": 56,
         "name": "MANN, Alexander",
         "club": "UHC Eggenburg",
         "team": "SG REMO Eggenburg / Horn",
@@ -1408,7 +1455,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 53,
+        "rank": 57,
         "name": "HALILOVIC, Kenan",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1418,7 +1465,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 54,
+        "rank": 58,
         "name": "MAYR, Benedikt",
         "club": "UHC Eggenburg",
         "team": "SG REMO Eggenburg / Horn",
@@ -1428,17 +1475,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 55,
-        "name": "WUSTINGER, Nico",
-        "club": "UHC Eggenburg",
-        "team": "SG REMO Eggenburg / Horn",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 56,
+        "rank": 59,
         "name": "CENANOVIC, Tarik",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1448,27 +1485,7 @@
         "perGame": 1
       },
       {
-        "rank": 57,
-        "name": "HEBENSTREIT, Anton",
-        "club": "UHC Eggenburg",
-        "team": "SG REMO Eggenburg / Horn",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 58,
-        "name": "KAMPL, Vitus",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 59,
+        "rank": 60,
         "name": "KIERLINGER, Noel",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1478,7 +1495,17 @@
         "perGame": 1
       },
       {
-        "rank": 60,
+        "rank": 61,
+        "name": "WUSTINGER, Nico",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 62,
         "name": "POUZAR, Lorenz",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -1488,7 +1515,17 @@
         "perGame": 0.75
       },
       {
-        "rank": 61,
+        "rank": 63,
+        "name": "SCHUCH, Mathias",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 64,
         "name": "WEBER, Leo",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1498,27 +1535,17 @@
         "perGame": 0.75
       },
       {
-        "rank": 62,
-        "name": "ZINSBERGER, Tobias",
+        "rank": 65,
+        "name": "HASLINGER, Theodor",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
         "value": 3,
-        "games": 4,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.75
+        "perGame": 0.5
       },
       {
-        "rank": 63,
-        "name": "WEISMAYER, Nico",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 64,
+        "rank": 66,
         "name": "HEILMEIER, Alexander",
         "club": "UHC Eggenburg",
         "team": "SG REMO Eggenburg / Horn",
@@ -1528,7 +1555,7 @@
         "perGame": 2
       },
       {
-        "rank": 65,
+        "rank": 67,
         "name": "HOHENECKER, Peter",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -1538,7 +1565,7 @@
         "perGame": 1
       },
       {
-        "rank": 66,
+        "rank": 68,
         "name": "ZIEGLER, Christoph",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1548,7 +1575,7 @@
         "perGame": 1
       },
       {
-        "rank": 67,
+        "rank": 69,
         "name": "BOJIC, Lazar",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1558,7 +1585,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 68,
+        "rank": 70,
         "name": "ROSICKY, David",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1568,34 +1595,14 @@
         "perGame": 0.67
       },
       {
-        "rank": 69,
-        "name": "SCHUCH, Mathias",
-        "club": "UHC Eggenburg",
-        "team": "SG REMO Eggenburg / Horn",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 70,
-        "name": "HASLINGER, Theodor",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
         "rank": 71,
         "name": "PIMBERGER, Jan",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
         "value": 2,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.4
+        "perGame": 0.33
       },
       {
         "rank": 72,
@@ -1639,16 +1646,6 @@
       },
       {
         "rank": 76,
-        "name": "DORFSTETTER, Julian",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 77,
         "name": "SCHINDELE, Robin",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1656,6 +1653,16 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 77,
+        "name": "DORFSTETTER, Julian",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       },
       {
         "rank": 78,
@@ -1751,6 +1758,16 @@
       },
       {
         "rank": 9,
+        "name": "APPELTAUER, Matthias",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 3,
+        "games": null,
+        "attempts": 8,
+        "perGame": 0.75
+      },
+      {
+        "rank": 10,
         "name": "KRATOCHWILL, Vincent",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1760,7 +1777,17 @@
         "perGame": 1
       },
       {
-        "rank": 10,
+        "rank": 11,
+        "name": "ZORN, Benedikt",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 12,
         "name": "WEISER, Konrad",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1770,17 +1797,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 11,
-        "name": "APPELTAUER, Matthias",
-        "club": "UHC Eggenburg",
-        "team": "SG REMO Eggenburg / Horn",
-        "value": 2,
-        "games": null,
-        "attempts": 4,
-        "perGame": 0.67
-      },
-      {
-        "rank": 12,
+        "rank": 13,
         "name": "MACHER, Matheo",
         "club": "UHC Eggenburg",
         "team": "SG REMO Eggenburg / Horn",
@@ -1790,7 +1807,7 @@
         "perGame": 1
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "RÜDEGGER, Emil",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -1800,7 +1817,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "CENANOVIC, Tarik",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1810,7 +1827,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "TINHOF, Maximilian",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1820,7 +1837,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "VASIC, Vukasin",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -1830,7 +1847,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "POUZAR, Lorenz",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -1840,7 +1857,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "SCHINDELE, Robin",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1850,7 +1867,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "ORTNER, Nico",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1860,7 +1877,27 @@
         "perGame": 0.2
       },
       {
-        "rank": 20,
+        "rank": 21,
+        "name": "WEISMAYER, Nico",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.17
+      },
+      {
+        "rank": 22,
+        "name": "FORSTHUBER, Philip",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
+      },
+      {
+        "rank": 23,
         "name": "HARY, Jakob",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -1963,26 +2000,6 @@
       },
       {
         "rank": 10,
-        "name": "ZINSBERGER, Paul",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 11,
-        "name": "ZORN, Benedikt",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 12,
         "name": "GRÖSCHL, Tobias",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -1990,6 +2007,26 @@
         "games": 7,
         "attempts": null,
         "perGame": 0.57143
+      },
+      {
+        "rank": 11,
+        "name": "ZINSBERGER, Paul",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 3,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 12,
+        "name": "ZORN, Benedikt",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 3,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.5
       },
       {
         "rank": 13,
@@ -2053,16 +2090,6 @@
       },
       {
         "rank": 19,
-        "name": "FÜRST, Oskar",
-        "club": "UHC Hollabrunn",
-        "team": "UHC Hollabrunn",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 20,
         "name": "MARKO, Oliver",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2072,7 +2099,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 21,
+        "rank": 20,
         "name": "ORTNER, Nico",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -2082,7 +2109,27 @@
         "perGame": 0.4
       },
       {
+        "rank": 21,
+        "name": "FÜRST, Oskar",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
         "rank": 22,
+        "name": "PIMBERGER, Jan",
+        "club": "UHC Hollabrunn",
+        "team": "UHC Hollabrunn",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 23,
         "name": "HOCHMUTH, Theo",
         "club": "Union Handball Wienerwald",
         "team": "HB WW U14",
@@ -2092,7 +2139,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "KALLÖKKEN, Paul",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
@@ -2102,20 +2149,10 @@
         "perGame": 0.33333
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "KARALL, Benjamin",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 25,
-        "name": "SCHUCH, Mathias",
-        "club": "UHC Eggenburg",
-        "team": "SG REMO Eggenburg / Horn",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -2143,6 +2180,16 @@
       },
       {
         "rank": 28,
+        "name": "HAUER, Nico",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 29,
         "name": "POUZAR, Lorenz",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -2152,7 +2199,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 29,
+        "rank": 30,
+        "name": "SCHUCH, Mathias",
+        "club": "UHC Eggenburg",
+        "team": "SG REMO Eggenburg / Horn",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 31,
         "name": "WAGESREITER, Leon",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2162,7 +2219,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 30,
+        "rank": 32,
         "name": "ZÖCHLING, Timo",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -2172,7 +2229,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 31,
+        "rank": 33,
         "name": "KLUG, Leonard",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -2182,7 +2239,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 32,
+        "rank": 34,
         "name": "KOHLGRUBER, Daniel",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -2192,7 +2249,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 33,
+        "rank": 35,
         "name": "PARRAG, Gabor",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2202,27 +2259,27 @@
         "perGame": 0.2
       },
       {
-        "rank": 34,
-        "name": "PIMBERGER, Jan",
+        "rank": 36,
+        "name": "GRUBMÜLLER, Leo",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "WEISMAYER, Nico",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
-        "rank": 36,
+        "rank": 38,
         "name": "EMESE, Fabian",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -2232,7 +2289,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 37,
+        "rank": 39,
         "name": "GROSSBERGER, Leon",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball 2",
@@ -2259,16 +2316,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 15,
+      "games": 16,
       "scheduled": 42,
-      "goals": 867,
-      "sevenMAttempts": 78,
-      "sevenMGoals": 57,
-      "twoMin": 60,
+      "goals": 946,
+      "sevenMAttempts": 87,
+      "sevenMGoals": 62,
+      "twoMin": 63,
       "yellow": 1,
       "red": 0,
-      "spectators": 347,
-      "homeWins": 9,
+      "spectators": 382,
+      "homeWins": 10,
       "awayWins": 6,
       "draws": 0
     },
@@ -2320,15 +2377,15 @@
       },
       {
         "name": "SG REMO Eggenburg / Horn",
-        "games": 3,
+        "games": 4,
         "scheduled": 12,
-        "goals": 47,
-        "sevenMAttempts": 6,
-        "sevenMGoals": 3,
-        "twoMin": 3,
+        "goals": 72,
+        "sevenMAttempts": 12,
+        "sevenMGoals": 5,
+        "twoMin": 4,
         "yellow": 0,
         "red": 0,
-        "spectators": 71,
+        "spectators": 106,
         "homeWins": 0,
         "awayWins": 0,
         "draws": 0
@@ -2350,16 +2407,16 @@
       },
       {
         "name": "UHC Hollabrunn",
-        "games": 5,
+        "games": 6,
         "scheduled": 12,
-        "goals": 147,
-        "sevenMAttempts": 11,
-        "sevenMGoals": 6,
-        "twoMin": 11,
+        "goals": 201,
+        "sevenMAttempts": 14,
+        "sevenMGoals": 9,
+        "twoMin": 13,
         "yellow": 0,
         "red": 0,
-        "spectators": 55,
-        "homeWins": 2,
+        "spectators": 90,
+        "homeWins": 3,
         "awayWins": 1,
         "draws": 0
       },

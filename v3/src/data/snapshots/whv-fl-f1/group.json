@@ -11,6 +11,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94505&championship=WHV+26%2F27&group=219370",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94507&championship=WHV+26%2F27&group=219370",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94511&championship=WHV+26%2F27&group=219370",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94515&championship=WHV+26%2F27&group=219370",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94516&championship=WHV+26%2F27&group=219370",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94520&championship=WHV+26%2F27&group=219370",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94521&championship=WHV+26%2F27&group=219370",
@@ -26,7 +27,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=219370",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=219370"
     ],
-    "importedAt": "2026-12-13T16:02:50.094Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -55,6 +56,18 @@
     },
     {
       "rank": 3,
+      "team": "SG WAT Fünfhaus-Brigittenau Handball",
+      "played": 5,
+      "won": 4,
+      "drawn": 1,
+      "lost": 0,
+      "goalsFor": 163,
+      "goalsAgainst": 100,
+      "goalDiff": 63,
+      "points": 9
+    },
+    {
+      "rank": 4,
       "team": "SG DHC WAT Fünfhaus",
       "played": 6,
       "won": 4,
@@ -64,18 +77,6 @@
       "goalsAgainst": 153,
       "goalDiff": 70,
       "points": 8
-    },
-    {
-      "rank": 4,
-      "team": "SG WAT Fünfhaus-Brigittenau Handball",
-      "played": 4,
-      "won": 3,
-      "drawn": 1,
-      "lost": 0,
-      "goalsFor": 118,
-      "goalsAgainst": 89,
-      "goalDiff": 29,
-      "points": 7
     },
     {
       "rank": 5,
@@ -116,13 +117,13 @@
     {
       "rank": 8,
       "team": "DHC Fünfhaus/Youngsters",
-      "played": 6,
+      "played": 7,
       "won": 0,
       "drawn": 0,
-      "lost": 6,
-      "goalsFor": 103,
-      "goalsAgainst": 229,
-      "goalDiff": -126,
+      "lost": 7,
+      "goalsFor": 114,
+      "goalsAgainst": 274,
+      "goalDiff": -160,
       "points": 0
     }
   ],
@@ -504,11 +505,17 @@
       "venueId": "18372",
       "home": "DHC Fünfhaus/Youngsters",
       "away": "SG WAT Fünfhaus-Brigittenau Handball",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 11,
+        "away": 45
+      },
+      "halftime": {
+        "home": 6,
+        "away": 23
+      },
+      "reportId": "94515",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -1084,13 +1091,23 @@
         "name": "Obradovic, Viktoria",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
-        "value": 27,
-        "games": 8,
+        "value": 29,
+        "games": 9,
         "attempts": null,
-        "perGame": 3.38
+        "perGame": 3.22
       },
       {
         "rank": 4,
+        "name": "Pollak, Valerie",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 24,
+        "games": 7,
+        "attempts": null,
+        "perGame": 3.43
+      },
+      {
+        "rank": 5,
         "name": "Gsellmann, Emese",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -1100,7 +1117,7 @@
         "perGame": 4.4
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "MAXINEANU, Andra",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1110,7 +1127,7 @@
         "perGame": 4.4
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "MORTINGER, Denise",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -1120,7 +1137,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Csenge Kata, Janecsko",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -1130,7 +1147,7 @@
         "perGame": 3
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "RESCH, Lea Sophie",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1140,17 +1157,17 @@
         "perGame": 6.67
       },
       {
-        "rank": 9,
-        "name": "Pollak, Valerie",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 20,
-        "games": 6,
+        "rank": 10,
+        "name": "DONCHEVA, Madlena",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
+        "value": 19,
+        "games": 3,
         "attempts": null,
-        "perGame": 3.33
+        "perGame": 6.33
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Flemmer, Lola",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1160,7 +1177,17 @@
         "perGame": 4.75
       },
       {
-        "rank": 11,
+        "rank": 12,
+        "name": "KRAL, Laura Csilla",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
+        "value": 18,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 13,
         "name": "Heizer, Andrea",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -1170,7 +1197,7 @@
         "perGame": 4.5
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "CEGAR, Anastasia",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1180,7 +1207,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "Sandor, Ilona",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -1190,7 +1217,7 @@
         "perGame": 3.4
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "VONDRAK, Chanel",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1200,7 +1227,17 @@
         "perGame": 4
       },
       {
-        "rank": 15,
+        "rank": 17,
+        "name": "SCHUBERT, Nina",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
+        "value": 16,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.2
+      },
+      {
+        "rank": 18,
         "name": "BRUCKNER, Johanna",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1210,7 +1247,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 16,
+        "rank": 19,
         "name": "SCHWAB, Anna",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1220,7 +1257,7 @@
         "perGame": 5
       },
       {
-        "rank": 17,
+        "rank": 20,
         "name": "Böhler, Isabella",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -1230,7 +1267,7 @@
         "perGame": 3.75
       },
       {
-        "rank": 18,
+        "rank": 21,
         "name": "HINTEREGGER, Lina",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1240,7 +1277,7 @@
         "perGame": 2.14
       },
       {
-        "rank": 19,
+        "rank": 22,
         "name": "Brocic, Stella",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1250,7 +1287,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "Dämelow, Jule",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -1260,7 +1297,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "MEHINOVIC, Medina",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -1270,7 +1307,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 22,
+        "rank": 25,
         "name": "DOPLER, Nathalie",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1280,7 +1317,7 @@
         "perGame": 2.8
       },
       {
-        "rank": 23,
+        "rank": 26,
         "name": "Fischer Flores, Selena",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1290,7 +1327,7 @@
         "perGame": 3.25
       },
       {
-        "rank": 24,
+        "rank": 27,
         "name": "Offermann, Hannah Pernilla",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1300,7 +1337,7 @@
         "perGame": 2.4
       },
       {
-        "rank": 25,
+        "rank": 28,
         "name": "Muchitsch, Eva",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1310,7 +1347,7 @@
         "perGame": 2
       },
       {
-        "rank": 26,
+        "rank": 29,
         "name": "Schmelzer, Monika",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -1320,7 +1357,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 27,
+        "rank": 30,
         "name": "LEHDORFER, Emma",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -1330,7 +1367,7 @@
         "perGame": 1.83
       },
       {
-        "rank": 28,
+        "rank": 31,
         "name": "Volny, Sonja",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1340,7 +1377,17 @@
         "perGame": 1.83
       },
       {
-        "rank": 29,
+        "rank": 32,
+        "name": "KLING, Britta",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 11,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.57
+      },
+      {
+        "rank": 33,
         "name": "Graf, Katharina",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1350,7 +1397,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 30,
+        "rank": 34,
         "name": "Ujhelyi, Fanni",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1360,7 +1407,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 31,
+        "rank": 35,
         "name": "ZIESCHE, Patricia",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1370,7 +1417,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 32,
+        "rank": 36,
         "name": "Kurevija, Karla",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1380,7 +1427,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 33,
+        "rank": 37,
+        "name": "SCHMIDT, Heidrun",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
+        "value": 10,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 38,
         "name": "Baus, Janine",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1390,7 +1447,7 @@
         "perGame": 2
       },
       {
-        "rank": 34,
+        "rank": 39,
         "name": "SEPER, Michelle",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1400,7 +1457,7 @@
         "perGame": 1.43
       },
       {
-        "rank": 35,
+        "rank": 40,
         "name": "SHAGHAYEGH, TAJBAKHSH",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -1410,7 +1467,7 @@
         "perGame": 3
       },
       {
-        "rank": 36,
+        "rank": 41,
         "name": "ZIVANOVIC, Jana",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1420,17 +1477,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 37,
-        "name": "KLING, Britta",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 9,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 38,
+        "rank": 42,
         "name": "Molnar, Andrea",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -1440,7 +1487,7 @@
         "perGame": 1.29
       },
       {
-        "rank": 39,
+        "rank": 43,
         "name": "GRIESSLER, Emilia",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1450,27 +1497,7 @@
         "perGame": 8
       },
       {
-        "rank": 40,
-        "name": "DONCHEVA, Madlena",
-        "club": "WAT Fünfhaus Handball",
-        "team": "SG WAT Fünfhaus-Brigittenau Handball",
-        "value": 8,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 41,
-        "name": "KRAL, Laura Csilla",
-        "club": "WAT Fünfhaus Handball",
-        "team": "SG WAT Fünfhaus-Brigittenau Handball",
-        "value": 8,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 42,
+        "rank": 44,
         "name": "KASCHNIG, Konstanze",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1480,8 +1507,8 @@
         "perGame": 2.67
       },
       {
-        "rank": 43,
-        "name": "SCHUBERT, Nina",
+        "rank": 45,
+        "name": "Calandra, Erika",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
         "value": 8,
@@ -1490,7 +1517,7 @@
         "perGame": 2
       },
       {
-        "rank": 44,
+        "rank": 46,
         "name": "STREICHER, Emily",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1500,7 +1527,7 @@
         "perGame": 2
       },
       {
-        "rank": 45,
+        "rank": 47,
         "name": "Matzinger, Julia",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1510,7 +1537,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 46,
+        "rank": 48,
         "name": "Toth, Lani",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1520,7 +1547,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 47,
+        "rank": 49,
         "name": "WAGNER, Hannah",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -1530,7 +1557,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 48,
+        "rank": 50,
         "name": "Borojevic, Maria",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1540,7 +1567,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 49,
+        "rank": 51,
+        "name": "Buzuk, Emilia",
+        "club": "DHC WAT Fünfhaus",
+        "team": "DHC Fünfhaus/Youngsters",
+        "value": 8,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 52,
         "name": "Heß, Lara",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -1550,7 +1587,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 50,
+        "rank": 53,
         "name": "Heuer, Emma",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1560,17 +1597,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 51,
-        "name": "SCHMIDT, Heidrun",
-        "club": "WAT Fünfhaus Handball",
-        "team": "SG WAT Fünfhaus-Brigittenau Handball",
-        "value": 7,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.33
-      },
-      {
-        "rank": 52,
+        "rank": 54,
         "name": "ENGLISCH, Katharina",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1580,7 +1607,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 53,
+        "rank": 55,
         "name": "KRIEGER, Fiona",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1590,7 +1617,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 54,
+        "rank": 56,
         "name": "SAMEK, Martina Maria",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -1600,7 +1627,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 55,
+        "rank": 57,
         "name": "Mike, Brigitta",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -1610,7 +1637,7 @@
         "perGame": 1
       },
       {
-        "rank": 56,
+        "rank": 58,
         "name": "Gorican, Linda",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -1620,17 +1647,17 @@
         "perGame": 3
       },
       {
-        "rank": 57,
-        "name": "Buzuk, Emilia",
-        "club": "DHC WAT Fünfhaus",
-        "team": "DHC Fünfhaus/Youngsters",
+        "rank": 59,
+        "name": "Sommer, Anastasia",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
         "value": 6,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 1.2
+        "perGame": 1.5
       },
       {
-        "rank": 58,
+        "rank": 60,
         "name": "RAMPSL, Dana",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1640,7 +1667,17 @@
         "perGame": 1
       },
       {
-        "rank": 59,
+        "rank": 61,
+        "name": "Lang, Isabella",
+        "club": "DHC WAT Fünfhaus",
+        "team": "SG DHC WAT Fünfhaus",
+        "value": 6,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 62,
         "name": "BERKMANN, Olivia",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1650,7 +1687,7 @@
         "perGame": 5
       },
       {
-        "rank": 60,
+        "rank": 63,
         "name": "PUSSERT, Lina",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1660,7 +1697,7 @@
         "perGame": 5
       },
       {
-        "rank": 61,
+        "rank": 64,
         "name": "WIELANDER, Alexandra",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1670,7 +1707,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 62,
+        "rank": 65,
         "name": "Abduriakhimova, Nailia",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -1680,7 +1717,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 63,
+        "rank": 66,
         "name": "LOIDOLT, Doris",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1690,7 +1727,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 64,
+        "rank": 67,
         "name": "Tamas, Emoke",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -1700,7 +1737,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 65,
+        "rank": 68,
         "name": "BREITSEHER, Bernadette",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1710,7 +1747,7 @@
         "perGame": 1
       },
       {
-        "rank": 66,
+        "rank": 69,
         "name": "REDER, Ina",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1720,7 +1757,7 @@
         "perGame": 1
       },
       {
-        "rank": 67,
+        "rank": 70,
         "name": "LUIDOLD, Barbara",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1730,27 +1767,17 @@
         "perGame": 0.83
       },
       {
-        "rank": 68,
+        "rank": 71,
         "name": "Racek, Leonie",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
         "value": 5,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.83
+        "perGame": 0.71
       },
       {
-        "rank": 69,
-        "name": "Lang, Isabella",
-        "club": "DHC WAT Fünfhaus",
-        "team": "SG DHC WAT Fünfhaus",
-        "value": 5,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.63
-      },
-      {
-        "rank": 70,
+        "rank": 72,
         "name": "LOCHSCHMIDT, Ines",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1760,7 +1787,7 @@
         "perGame": 4
       },
       {
-        "rank": 71,
+        "rank": 73,
         "name": "Fitzka, Amanda",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1770,7 +1797,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 72,
+        "rank": 74,
         "name": "LUCACI, Jazmin",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1780,7 +1807,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 73,
+        "rank": 75,
         "name": "NEMETH, Nikolett",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1790,17 +1817,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 74,
-        "name": "Sommer, Anastasia",
-        "club": "WAT Fünfhaus Handball",
-        "team": "SG WAT Fünfhaus-Brigittenau Handball",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 75,
+        "rank": 76,
         "name": "Bohle, Lena",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1810,7 +1827,7 @@
         "perGame": 1
       },
       {
-        "rank": 76,
+        "rank": 77,
         "name": "JAKSCH, Nina",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1820,7 +1837,7 @@
         "perGame": 1
       },
       {
-        "rank": 77,
+        "rank": 78,
         "name": "KRAFT, Vanessa",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1830,7 +1847,17 @@
         "perGame": 1
       },
       {
-        "rank": 78,
+        "rank": 79,
+        "name": "Zimmermann, Selina",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 80,
         "name": "LUSER-ALGÜL, Leyla",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1840,7 +1867,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 79,
+        "rank": 81,
         "name": "SCHRETZMAYR, Carola",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1850,7 +1877,7 @@
         "perGame": 0.57
       },
       {
-        "rank": 80,
+        "rank": 82,
         "name": "ECKER, Elina",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1860,7 +1887,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 81,
+        "rank": 83,
         "name": "KUCHEL, Sina",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1870,7 +1897,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 82,
+        "rank": 84,
         "name": "KOJIC, Maja",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1880,7 +1907,7 @@
         "perGame": 1
       },
       {
-        "rank": 83,
+        "rank": 85,
         "name": "PÖSCHL, Lisa",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -1890,7 +1917,7 @@
         "perGame": 1
       },
       {
-        "rank": 84,
+        "rank": 86,
         "name": "Rohde, Carlotta",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1900,7 +1927,7 @@
         "perGame": 1
       },
       {
-        "rank": 85,
+        "rank": 87,
         "name": "ADAM, Flora",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1910,7 +1937,17 @@
         "perGame": 0.75
       },
       {
-        "rank": 86,
+        "rank": 88,
+        "name": "Hinteregger, Krisztina",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 89,
         "name": "JANIK, Nayla",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1920,7 +1957,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 87,
+        "rank": 90,
         "name": "BINDBERGER, Lena",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1930,7 +1967,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 88,
+        "rank": 91,
         "name": "Árkiné Vlasits, Edit",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -1940,7 +1977,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 89,
+        "rank": 92,
         "name": "Konrad, Luisa",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -1950,7 +1987,7 @@
         "perGame": 1
       },
       {
-        "rank": 90,
+        "rank": 93,
         "name": "Rogalla, Jana",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -1960,7 +1997,7 @@
         "perGame": 1
       },
       {
-        "rank": 91,
+        "rank": 94,
         "name": "RUSS, Jennifer",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1970,7 +2007,7 @@
         "perGame": 1
       },
       {
-        "rank": 92,
+        "rank": 95,
         "name": "Scharf, Maria",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -1980,7 +2017,7 @@
         "perGame": 1
       },
       {
-        "rank": 93,
+        "rank": 96,
         "name": "DRAMAC, Mateja",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -1990,7 +2027,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 94,
+        "rank": 97,
         "name": "GAMER, Leonie",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -2000,27 +2037,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 95,
-        "name": "Hinteregger, Krisztina",
-        "club": "WAT Fünfhaus Handball",
-        "team": "SG WAT Fünfhaus-Brigittenau Handball",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 96,
-        "name": "Zimmermann, Selina",
-        "club": "WAT Fünfhaus Handball",
-        "team": "SG WAT Fünfhaus-Brigittenau Handball",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 97,
+        "rank": 98,
         "name": "BANKS, Julia",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2030,7 +2047,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 98,
+        "rank": 99,
         "name": "DAWOD, Sara",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2040,24 +2057,14 @@
         "perGame": 0.5
       },
       {
-        "rank": 99,
+        "rank": 100,
         "name": "Dimaunahan, Jade",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
         "value": 2,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 100,
-        "name": "MISCHAK, Birgit Franziska",
-        "club": "WAT Fünfhaus Handball",
-        "team": "SG WAT Fünfhaus-Brigittenau Handball",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
+        "perGame": 0.4
       }
     ],
     "7m": [
@@ -2086,10 +2093,10 @@
         "name": "Pollak, Valerie",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
-        "value": 7,
+        "value": 9,
         "games": null,
-        "attempts": 10,
-        "perGame": 1.17
+        "attempts": 12,
+        "perGame": 1.29
       },
       {
         "rank": 4,
@@ -2128,8 +2135,8 @@
         "team": "SG DHC WAT Fünfhaus",
         "value": 4,
         "games": null,
-        "attempts": 6,
-        "perGame": 0.67
+        "attempts": 7,
+        "perGame": 0.57
       },
       {
         "rank": 8,
@@ -2293,16 +2300,6 @@
       },
       {
         "rank": 24,
-        "name": "Hinteregger, Krisztina",
-        "club": "WAT Fünfhaus Handball",
-        "team": "SG WAT Fünfhaus-Brigittenau Handball",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.33
-      },
-      {
-        "rank": 25,
         "name": "LUCACI, Jazmin",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -2312,7 +2309,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 26,
+        "rank": 25,
         "name": "ADAM, Flora",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -2322,8 +2319,8 @@
         "perGame": 0.25
       },
       {
-        "rank": 27,
-        "name": "SCHUBERT, Nina",
+        "rank": 26,
+        "name": "Hinteregger, Krisztina",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
         "value": 1,
@@ -2332,7 +2329,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 28,
+        "rank": 27,
         "name": "STREICHER, Emily",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2342,7 +2339,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 29,
+        "rank": 28,
         "name": "BREITSEHER, Bernadette",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2352,7 +2349,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 30,
+        "rank": 29,
         "name": "KRIEGER, Fiona",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -2362,7 +2359,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 31,
+        "rank": 30,
         "name": "Matzinger, Julia",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -2372,7 +2369,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 32,
+        "rank": 31,
         "name": "BRUCKNER, Johanna",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2382,7 +2379,7 @@
         "perGame": 0.17
       },
       {
-        "rank": 33,
+        "rank": 32,
         "name": "Mike, Brigitta",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -2390,6 +2387,16 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.14
+      },
+      {
+        "rank": 33,
+        "name": "SCHUBERT, Nina",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.2
       }
     ],
     "zeitstrafen": [
@@ -2415,16 +2422,6 @@
       },
       {
         "rank": 3,
-        "name": "Obradovic, Viktoria",
-        "club": "DHC WAT Fünfhaus",
-        "team": "DHC Fünfhaus/Youngsters",
-        "value": 6,
-        "games": 8,
-        "attempts": null,
-        "perGame": 0.75
-      },
-      {
-        "rank": 4,
         "name": "Böhler, Isabella",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -2434,7 +2431,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "Tamas, Emoke",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -2442,6 +2439,16 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.75
+      },
+      {
+        "rank": 5,
+        "name": "Obradovic, Viktoria",
+        "club": "DHC WAT Fünfhaus",
+        "team": "DHC Fünfhaus/Youngsters",
+        "value": 6,
+        "games": 9,
+        "attempts": null,
+        "perGame": 0.66667
       },
       {
         "rank": 6,
@@ -2455,6 +2462,16 @@
       },
       {
         "rank": 7,
+        "name": "KLING, Britta",
+        "club": "DHC WAT Fünfhaus",
+        "team": "DHC Fünfhaus/Youngsters",
+        "value": 4,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.57143
+      },
+      {
+        "rank": 8,
         "name": "Kurevija, Karla",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -2464,7 +2481,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 8,
+        "rank": 9,
+        "name": "KÖHLER, Lilli",
+        "club": "DHC WAT Fünfhaus",
+        "team": "DHC Fünfhaus/Youngsters",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 10,
         "name": "Gorican, Linda",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -2474,7 +2501,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "MAISLINGER, Julia",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -2484,7 +2511,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "Scharf, Maria",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
@@ -2494,7 +2521,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 11,
+        "rank": 13,
+        "name": "Racek, Leonie",
+        "club": "DHC WAT Fünfhaus",
+        "team": "DHC Fünfhaus/Youngsters",
+        "value": 3,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.42857
+      },
+      {
+        "rank": 14,
         "name": "SAMEK, Martina Maria",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -2504,7 +2541,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 12,
+        "rank": 15,
         "name": "BINDBERGER, Lena",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -2514,17 +2551,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 13,
-        "name": "KLING, Britta",
-        "club": "DHC WAT Fünfhaus",
-        "team": "DHC Fünfhaus/Youngsters",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 14,
+        "rank": 16,
         "name": "MORTINGER, Denise",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -2534,28 +2561,8 @@
         "perGame": 0.33333
       },
       {
-        "rank": 15,
-        "name": "Muchitsch, Eva",
-        "club": "DHC WAT Fünfhaus",
-        "team": "DHC Fünfhaus/Youngsters",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 16,
-        "name": "Pollak, Valerie",
-        "club": "DHC WAT Fünfhaus",
-        "team": "DHC Fünfhaus/Youngsters",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
         "rank": 17,
-        "name": "Racek, Leonie",
+        "name": "Muchitsch, Eva",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
         "value": 2,
@@ -2575,16 +2582,6 @@
       },
       {
         "rank": 19,
-        "name": "Hinteregger, Krisztina",
-        "club": "WAT Fünfhaus Handball",
-        "team": "SG WAT Fünfhaus-Brigittenau Handball",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 20,
         "name": "KOJIC, Maja",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -2594,7 +2591,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 21,
+        "rank": 20,
         "name": "Kovecses, Lili",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -2604,17 +2601,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 22,
-        "name": "KÖHLER, Lilli",
-        "club": "DHC WAT Fünfhaus",
-        "team": "DHC Fünfhaus/Youngsters",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 23,
+        "rank": 21,
         "name": "PÖSCHL, Lisa",
         "club": "WAT Atzgersdorf",
         "team": "SG MADx WAT Atzgersdorf (LV)",
@@ -2624,7 +2611,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 24,
+        "rank": 22,
         "name": "SCHWAB, Anna",
         "club": "WAT Fünfhaus Handball",
         "team": "SG WAT Fünfhaus-Brigittenau Handball",
@@ -2634,7 +2621,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 25,
+        "rank": 23,
         "name": "SHAGHAYEGH, TAJBAKHSH",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -2644,7 +2631,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 26,
+        "rank": 24,
         "name": "Ujhelyi, Fanni",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -2654,7 +2641,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 27,
+        "rank": 25,
         "name": "Csenge Kata, Janecsko",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -2664,7 +2651,17 @@
         "perGame": 0.28571
       },
       {
-        "rank": 28,
+        "rank": 26,
+        "name": "Pollak, Valerie",
+        "club": "DHC WAT Fünfhaus",
+        "team": "DHC Fünfhaus/Youngsters",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 27,
         "name": "SEPER, Michelle",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -2674,7 +2671,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 29,
+        "rank": 28,
         "name": "ADAM, Flora",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -2684,7 +2681,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 30,
+        "rank": 29,
         "name": "Bohle, Lena",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -2694,10 +2691,20 @@
         "perGame": 0.25
       },
       {
-        "rank": 31,
+        "rank": 30,
         "name": "Flemmer, Lola",
         "club": "DHC WAT Fünfhaus",
         "team": "SG DHC WAT Fünfhaus",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 31,
+        "name": "Hinteregger, Krisztina",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -2715,9 +2722,9 @@
       },
       {
         "rank": 33,
-        "name": "STREICHER, Emily",
-        "club": "Handball Wölfe Wien",
-        "team": "Handball Wölfe Wien",
+        "name": "SCHMIDT, Heidrun",
+        "club": "WAT Fünfhaus Handball",
+        "team": "SG WAT Fünfhaus-Brigittenau Handball",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -2725,13 +2732,13 @@
       },
       {
         "rank": 34,
-        "name": "Buzuk, Emilia",
-        "club": "DHC WAT Fünfhaus",
-        "team": "DHC Fünfhaus/Youngsters",
+        "name": "STREICHER, Emily",
+        "club": "Handball Wölfe Wien",
+        "team": "Handball Wölfe Wien",
         "value": 1,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.25
       },
       {
         "rank": 35,
@@ -2845,6 +2852,16 @@
       },
       {
         "rank": 46,
+        "name": "Buzuk, Emilia",
+        "club": "DHC WAT Fünfhaus",
+        "team": "DHC Fünfhaus/Youngsters",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 47,
         "name": "Heß, Lara",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/WW",
@@ -2854,7 +2871,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 47,
+        "rank": 48,
         "name": "LEHDORFER, Emma",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -2864,7 +2881,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 48,
+        "rank": 49,
         "name": "RAMPSL, Dana",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -2874,7 +2891,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 49,
+        "rank": 50,
         "name": "Mike, Brigitta",
         "club": "Red Velvet Handballclub Burgenland",
         "team": "Red Velvet Handballclub",
@@ -2884,7 +2901,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 50,
+        "rank": 51,
         "name": "SCHRETZMAYR, Carola",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -2894,14 +2911,14 @@
         "perGame": 0.14286
       },
       {
-        "rank": 51,
+        "rank": 52,
         "name": "Lang, Isabella",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
         "value": 1,
-        "games": 8,
+        "games": 9,
         "attempts": null,
-        "perGame": 0.125
+        "perGame": 0.11111
       }
     ],
     "gelb": [
@@ -2927,16 +2944,6 @@
       },
       {
         "rank": 3,
-        "name": "Pollak, Valerie",
-        "club": "DHC WAT Fünfhaus",
-        "team": "DHC Fünfhaus/Youngsters",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 4,
         "name": "Schmelzer, Monika",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
@@ -2946,7 +2953,27 @@
         "perGame": 0.33333
       },
       {
+        "rank": 4,
+        "name": "Pollak, Valerie",
+        "club": "DHC WAT Fünfhaus",
+        "team": "DHC Fünfhaus/Youngsters",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
         "rank": 5,
+        "name": "Racek, Leonie",
+        "club": "DHC WAT Fünfhaus",
+        "team": "DHC Fünfhaus/Youngsters",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 6,
         "name": "Bohle, Lena",
         "club": "MGA Fivers",
         "team": "MGA Fivers (LV)",
@@ -2954,16 +2981,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.25
-      },
-      {
-        "rank": 6,
-        "name": "Buzuk, Emilia",
-        "club": "DHC WAT Fünfhaus",
-        "team": "DHC Fünfhaus/Youngsters",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
       },
       {
         "rank": 7,
@@ -2997,7 +3014,7 @@
       },
       {
         "rank": 10,
-        "name": "LEHDORFER, Emma",
+        "name": "Buzuk, Emilia",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
         "value": 1,
@@ -3007,7 +3024,7 @@
       },
       {
         "rank": 11,
-        "name": "Racek, Leonie",
+        "name": "LEHDORFER, Emma",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
         "value": 1,
@@ -3021,9 +3038,9 @@
         "club": "DHC WAT Fünfhaus",
         "team": "DHC Fünfhaus/Youngsters",
         "value": 1,
-        "games": 8,
+        "games": 9,
         "attempts": null,
-        "perGame": 0.125
+        "perGame": 0.11111
       }
     ],
     "rot": []
@@ -3031,17 +3048,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 16,
+      "games": 17,
       "scheduled": 56,
-      "goals": 898,
-      "sevenMAttempts": 104,
-      "sevenMGoals": 79,
-      "twoMin": 75,
-      "yellow": 15,
+      "goals": 954,
+      "sevenMAttempts": 108,
+      "sevenMGoals": 81,
+      "twoMin": 80,
+      "yellow": 16,
       "red": 0,
       "spectators": null,
       "homeWins": 8,
-      "awayWins": 8,
+      "awayWins": 9,
       "draws": 0
     },
     "teams": [
@@ -3062,13 +3079,13 @@
       },
       {
         "name": "DHC Fünfhaus/Youngsters",
-        "games": 6,
+        "games": 7,
         "scheduled": 14,
-        "goals": 103,
-        "sevenMAttempts": 14,
-        "sevenMGoals": 11,
-        "twoMin": 15,
-        "yellow": 6,
+        "goals": 114,
+        "sevenMAttempts": 17,
+        "sevenMGoals": 13,
+        "twoMin": 19,
+        "yellow": 7,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
@@ -3152,17 +3169,17 @@
       },
       {
         "name": "SG WAT Fünfhaus-Brigittenau Handball",
-        "games": 2,
+        "games": 3,
         "scheduled": 14,
-        "goals": 70,
-        "sevenMAttempts": 6,
+        "goals": 115,
+        "sevenMAttempts": 7,
         "sevenMGoals": 6,
-        "twoMin": 2,
+        "twoMin": 3,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       }
     ]

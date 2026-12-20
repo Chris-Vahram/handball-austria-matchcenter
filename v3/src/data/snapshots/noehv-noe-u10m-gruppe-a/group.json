@@ -14,6 +14,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91475&championship=N%C3%96HV+26%2F27&group=218687",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91476&championship=N%C3%96HV+26%2F27&group=218687",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91477&championship=N%C3%96HV+26%2F27&group=218687",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91478&championship=N%C3%96HV+26%2F27&group=218687",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91479&championship=N%C3%96HV+26%2F27&group=218687",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91480&championship=N%C3%96HV+26%2F27&group=218687",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91481&championship=N%C3%96HV+26%2F27&group=218687",
@@ -27,20 +28,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=218687",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=218687"
     ],
-    "importedAt": "2026-12-14T17:30:45.607Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "Brixton Fire Krems Langenlois 1",
-      "played": 5,
-      "won": 5,
+      "played": 6,
+      "won": 6,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 191,
-      "goalsAgainst": 72,
-      "goalDiff": 119,
-      "points": 10
+      "goalsFor": 240,
+      "goalsAgainst": 80,
+      "goalDiff": 160,
+      "points": 12
     },
     {
       "rank": 2,
@@ -69,13 +70,13 @@
     {
       "rank": 4,
       "team": "SG Eggenburg / Horn",
-      "played": 5,
+      "played": 6,
       "won": 1,
       "drawn": 0,
-      "lost": 4,
-      "goalsFor": 81,
-      "goalsAgainst": 126,
-      "goalDiff": -45,
+      "lost": 5,
+      "goalsFor": 89,
+      "goalsAgainst": 175,
+      "goalDiff": -86,
       "points": 2
     }
   ],
@@ -497,11 +498,17 @@
       "venueId": "18470",
       "home": "SG Eggenburg / Horn",
       "away": "Brixton Fire Krems Langenlois 1",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 8,
+        "away": 49
+      },
+      "halftime": {
+        "home": 6,
+        "away": 30
+      },
+      "reportId": "91478",
+      "reportApproved": true,
       "note": null,
       "stage": null
     },
@@ -527,43 +534,43 @@
     "tore": [
       {
         "rank": 1,
-        "name": "JORDAN, Samuel",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 52,
-        "games": 6,
-        "attempts": null,
-        "perGame": 8.67
-      },
-      {
-        "rank": 2,
         "name": "BERGER, Fritz",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 1",
-        "value": 51,
-        "games": 7,
+        "value": 60,
+        "games": 8,
         "attempts": null,
-        "perGame": 7.29
+        "perGame": 7.5
       },
       {
-        "rank": 3,
+        "rank": 2,
         "name": "GRUBER, Ulrich",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
-        "value": 50,
+        "value": 58,
+        "games": 8,
+        "attempts": null,
+        "perGame": 7.25
+      },
+      {
+        "rank": 3,
+        "name": "JORDAN, Samuel",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 56,
         "games": 7,
         "attempts": null,
-        "perGame": 7.14
+        "perGame": 8
       },
       {
         "rank": 4,
         "name": "MALAT, Leopold",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
-        "value": 47,
-        "games": 6,
+        "value": 56,
+        "games": 7,
         "attempts": null,
-        "perGame": 7.83
+        "perGame": 8
       },
       {
         "rank": 5,
@@ -587,6 +594,16 @@
       },
       {
         "rank": 7,
+        "name": "WAITZ, Matthias",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 35,
+        "games": 6,
+        "attempts": null,
+        "perGame": 5.83
+      },
+      {
+        "rank": 8,
         "name": "VOLLMANN, Elijah",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -596,7 +613,7 @@
         "perGame": 4.86
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "WAGNER, Jonathan",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -606,7 +623,7 @@
         "perGame": 4.13
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "KRÖLL, Jannik",
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
@@ -614,16 +631,6 @@
         "games": 4,
         "attempts": null,
         "perGame": 7.25
-      },
-      {
-        "rank": 10,
-        "name": "WAITZ, Matthias",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 29,
-        "games": 5,
-        "attempts": null,
-        "perGame": 5.8
       },
       {
         "rank": 11,
@@ -637,6 +644,16 @@
       },
       {
         "rank": 12,
+        "name": "FREY, Jonas",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 27,
+        "games": 7,
+        "attempts": null,
+        "perGame": 3.86
+      },
+      {
+        "rank": 13,
         "name": "KASZÀS, Peter",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -644,16 +661,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 4.8
-      },
-      {
-        "rank": 13,
-        "name": "FREY, Jonas",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 24,
-        "games": 6,
-        "attempts": null,
-        "perGame": 4
       },
       {
         "rank": 14,
@@ -677,6 +684,26 @@
       },
       {
         "rank": 16,
+        "name": "GRUBER, Alwin",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 20,
+        "games": 6,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 17,
+        "name": "HUMPELSTÄTTER, Luca",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 19,
+        "games": 7,
+        "attempts": null,
+        "perGame": 2.71
+      },
+      {
+        "rank": 18,
         "name": "WEBER, Luis",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -686,7 +713,7 @@
         "perGame": 2.83
       },
       {
-        "rank": 17,
+        "rank": 19,
         "name": "COX, Joshua",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -696,7 +723,7 @@
         "perGame": 2.13
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "NEUBAUER, Noah",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -706,7 +733,7 @@
         "perGame": 2.13
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "FAUKAL, Felix",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -716,34 +743,14 @@
         "perGame": 3.2
       },
       {
-        "rank": 20,
-        "name": "GRUBER, Alwin",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 16,
-        "games": 5,
-        "attempts": null,
-        "perGame": 3.2
-      },
-      {
-        "rank": 21,
-        "name": "HUMPELSTÄTTER, Luca",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 16,
-        "games": 6,
-        "attempts": null,
-        "perGame": 2.67
-      },
-      {
         "rank": 22,
         "name": "WIMMER, Lorenz",
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
-        "value": 15,
-        "games": 6,
+        "value": 16,
+        "games": 7,
         "attempts": null,
-        "perGame": 2.5
+        "perGame": 2.29
       },
       {
         "rank": 23,
@@ -787,6 +794,26 @@
       },
       {
         "rank": 27,
+        "name": "FUGGER, Benjamin",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 13,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.17
+      },
+      {
+        "rank": 28,
+        "name": "WAGNER, Emilian",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 12,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.71
+      },
+      {
+        "rank": 29,
         "name": "BOYER, Emil",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -796,28 +823,18 @@
         "perGame": 1.57
       },
       {
-        "rank": 28,
-        "name": "FUGGER, Benjamin",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 10,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 29,
+        "rank": 30,
         "name": "RANFTL, Theodor",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
-        "value": 10,
-        "games": 6,
+        "value": 11,
+        "games": 7,
         "attempts": null,
-        "perGame": 1.67
+        "perGame": 1.57
       },
       {
-        "rank": 30,
-        "name": "WAGNER, Emilian",
+        "rank": 31,
+        "name": "EITZINGER, Maximilian",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
         "value": 10,
@@ -826,7 +843,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 31,
+        "rank": 32,
         "name": "MALAT, Leopold",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -836,7 +853,7 @@
         "perGame": 9
       },
       {
-        "rank": 32,
+        "rank": 33,
         "name": "WAITZ, Matthias",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -844,16 +861,6 @@
         "games": 1,
         "attempts": null,
         "perGame": 9
-      },
-      {
-        "rank": 33,
-        "name": "EITZINGER, Maximilian",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 9,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.8
       },
       {
         "rank": 34,
@@ -877,16 +884,6 @@
       },
       {
         "rank": 36,
-        "name": "ANDRE, Anton",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 7,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.4
-      },
-      {
-        "rank": 37,
         "name": "TRETZMÜLLER, Elias",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -894,6 +891,16 @@
         "games": 5,
         "attempts": null,
         "perGame": 1.4
+      },
+      {
+        "rank": 37,
+        "name": "ANDRE, Anton",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 7,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.17
       },
       {
         "rank": 38,
@@ -921,9 +928,9 @@
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 6,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 1.2
+        "perGame": 1
       },
       {
         "rank": 41,
@@ -967,6 +974,16 @@
       },
       {
         "rank": 45,
+        "name": "KERNSTOCK, Sebastian",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 46,
         "name": "FAUKAL, Maximilian",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -976,7 +993,7 @@
         "perGame": 1
       },
       {
-        "rank": 46,
+        "rank": 47,
         "name": "PAMPERL, Walter",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -986,7 +1003,7 @@
         "perGame": 0.83
       },
       {
-        "rank": 47,
+        "rank": 48,
         "name": "FISCHER, Lorenz",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -996,7 +1013,7 @@
         "perGame": 0.71
       },
       {
-        "rank": 48,
+        "rank": 49,
         "name": "LANG, Mika",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1004,16 +1021,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 1.33
-      },
-      {
-        "rank": 49,
-        "name": "KERNSTOCK, Sebastian",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
       },
       {
         "rank": 50,
@@ -1077,7 +1084,7 @@
       },
       {
         "rank": 56,
-        "name": "ASCHAUER, David",
+        "name": "KNAIM, Johannes",
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 2,
@@ -1087,16 +1094,26 @@
       },
       {
         "rank": 57,
+        "name": "ASCHAUER, David",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.29
+      },
+      {
+        "rank": 58,
         "name": "FREITAG, Patrick",
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 2,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.33
+        "perGame": 0.29
       },
       {
-        "rank": 58,
+        "rank": 59,
         "name": "GRITSCHENBERGER, Viktor",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1106,7 +1123,7 @@
         "perGame": 0.29
       },
       {
-        "rank": 59,
+        "rank": 60,
         "name": "SCHWANZER, Martin",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1116,7 +1133,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 60,
+        "rank": 61,
         "name": "STEINMAIR, Theodor",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1126,7 +1143,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 61,
+        "rank": 62,
         "name": "STROHMEIER, Emil-Koloman",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1136,20 +1153,10 @@
         "perGame": 0.5
       },
       {
-        "rank": 62,
+        "rank": 63,
         "name": "WEILÄNDER, Maximilian",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 63,
-        "name": "YUSUF, Ben Fredj",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -1167,16 +1174,6 @@
       },
       {
         "rank": 65,
-        "name": "KNAIM, Johannes",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 66,
         "name": "KULIS, Luka",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1186,10 +1183,20 @@
         "perGame": 0.2
       },
       {
-        "rank": 67,
+        "rank": 66,
         "name": "MIKLOS, Ferencz-Bence",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 67,
+        "name": "YUSUF, Ben Fredj",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -1224,11 +1231,21 @@
         "team": "SG Eggenburg / Horn",
         "value": 3,
         "games": null,
-        "attempts": 9,
-        "perGame": 0.5
+        "attempts": 10,
+        "perGame": 0.43
       },
       {
         "rank": 4,
+        "name": "MALAT, Leopold",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 2,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.29
+      },
+      {
+        "rank": 5,
         "name": "BOYER, Emil",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1238,7 +1255,7 @@
         "perGame": 0.29
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "FREY, Jonas",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1246,16 +1263,6 @@
         "games": null,
         "attempts": 1,
         "perGame": 1
-      },
-      {
-        "rank": 6,
-        "name": "KERNSTOCK, Sebastian",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.33
       },
       {
         "rank": 7,
@@ -1269,6 +1276,16 @@
       },
       {
         "rank": 8,
+        "name": "KERNSTOCK, Sebastian",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.25
+      },
+      {
+        "rank": 9,
         "name": "GRUBER, Alwin",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1278,7 +1295,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "KASZÀS, Peter",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1288,7 +1305,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "STEINMAIR, Theodor",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1296,16 +1313,6 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.2
-      },
-      {
-        "rank": 11,
-        "name": "MALAT, Leopold",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.17
       },
       {
         "rank": 12,
@@ -1329,26 +1336,6 @@
       },
       {
         "rank": 14,
-        "name": "WAGNER, Emilian",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.17
-      },
-      {
-        "rank": 15,
-        "name": "GRUBER, Ulrich",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.14
-      },
-      {
-        "rank": 16,
         "name": "NASTL, Gabriel",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1358,7 +1345,37 @@
         "perGame": 0.14
       },
       {
+        "rank": 15,
+        "name": "RANFTL, Theodor",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.14
+      },
+      {
+        "rank": 16,
+        "name": "WAGNER, Emilian",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.14
+      },
+      {
         "rank": 17,
+        "name": "GRUBER, Ulrich",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.13
+      },
+      {
+        "rank": 18,
         "name": "WAGNER, Jonathan",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1368,7 +1385,7 @@
         "perGame": 0.13
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "ANDREJS, Lukas",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1378,7 +1395,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "LANG, Mika",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1388,7 +1405,7 @@
         "perGame": 0.17
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "PAMPERL, Walter",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1398,7 +1415,7 @@
         "perGame": 0.17
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "STEININGER, Sebastian",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1408,7 +1425,7 @@
         "perGame": 0.17
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "VOLLMANN, Elijah",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1418,7 +1435,7 @@
         "perGame": 0.14
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "MICK, Benjamin",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1428,14 +1445,14 @@
         "perGame": 0.13
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "HUMPELSTÄTTER, Luca",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.17
+        "perGame": 0.14
       }
     ],
     "zeitstrafen": [
@@ -1455,9 +1472,9 @@
         "club": "UHC Eggenburg",
         "team": "SG Eggenburg / Horn",
         "value": 4,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.66667
+        "perGame": 0.57143
       },
       {
         "rank": 3,
@@ -1481,26 +1498,6 @@
       },
       {
         "rank": 5,
-        "name": "ANDRE, Anton",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 6,
-        "name": "EITZINGER, Maximilian",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 2,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.4
-      },
-      {
-        "rank": 7,
         "name": "KULIS, Luka",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1508,6 +1505,26 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.4
+      },
+      {
+        "rank": 6,
+        "name": "ANDRE, Anton",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 7,
+        "name": "EITZINGER, Maximilian",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
       },
       {
         "rank": 8,
@@ -1531,16 +1548,6 @@
       },
       {
         "rank": 10,
-        "name": "GRUBER, Alwin",
-        "club": "Förthof UHK Krems",
-        "team": "Brixton Fire Krems Langenlois 2",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 11,
         "name": "MIKLOS, Ferencz-Bence",
         "club": "Sportunion DIE FALKEN St. Pölten",
         "team": "Sportunion DIE FALKEN St. Pölten",
@@ -1550,7 +1557,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "TRETZMÜLLER, Elias",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1560,18 +1567,8 @@
         "perGame": 0.2
       },
       {
-        "rank": 13,
-        "name": "FREITAG, Patrick",
-        "club": "UHC Eggenburg",
-        "team": "SG Eggenburg / Horn",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 14,
-        "name": "RANFTL, Theodor",
+        "rank": 12,
+        "name": "GRUBER, Alwin",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
         "value": 1,
@@ -1580,7 +1577,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 15,
+        "rank": 13,
         "name": "SOMMER, Emilian",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1590,7 +1587,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 16,
+        "rank": 14,
         "name": "BOYER, Emil",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1600,7 +1597,17 @@
         "perGame": 0.14286
       },
       {
-        "rank": 17,
+        "rank": 15,
+        "name": "FREITAG, Patrick",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 16,
         "name": "NASTL, Gabriel",
         "club": "Förthof UHK Krems",
         "team": "Brixton Fire Krems Langenlois 2",
@@ -1610,7 +1617,27 @@
         "perGame": 0.14286
       },
       {
+        "rank": 17,
+        "name": "RANFTL, Theodor",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 2",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
         "rank": 18,
+        "name": "WIMMER, Lorenz",
+        "club": "UHC Eggenburg",
+        "team": "SG Eggenburg / Horn",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 19,
         "name": "MICK, Benjamin",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1620,7 +1647,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "NEUBAUER, Noah",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1630,7 +1657,7 @@
         "perGame": 0.125
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "WAGNER, Jonathan",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -1640,39 +1667,50 @@
         "perGame": 0.125
       }
     ],
-    "gelb": [],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "BERGER, Fritz",
+        "club": "Förthof UHK Krems",
+        "team": "Brixton Fire Krems Langenlois 1",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
+      }
+    ],
     "rot": []
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 17,
+      "games": 18,
       "scheduled": 20,
-      "goals": 889,
-      "sevenMAttempts": 63,
-      "sevenMGoals": 33,
-      "twoMin": 29,
-      "yellow": 1,
+      "goals": 946,
+      "sevenMAttempts": 66,
+      "sevenMGoals": 35,
+      "twoMin": 30,
+      "yellow": 3,
       "red": 0,
-      "spectators": 280,
+      "spectators": 330,
       "homeWins": 10,
-      "awayWins": 6,
+      "awayWins": 7,
       "draws": 1
     },
     "teams": [
       {
         "name": "Brixton Fire Krems Langenlois 1",
-        "games": 7,
+        "games": 8,
         "scheduled": 8,
-        "goals": 281,
-        "sevenMAttempts": 7,
-        "sevenMGoals": 4,
+        "goals": 330,
+        "sevenMAttempts": 9,
+        "sevenMGoals": 6,
         "twoMin": 4,
-        "yellow": 0,
+        "yellow": 1,
         "red": 0,
-        "spectators": 110,
+        "spectators": 160,
         "homeWins": 4,
-        "awayWins": 3,
+        "awayWins": 4,
         "draws": 0
       },
       {
@@ -1692,15 +1730,15 @@
       },
       {
         "name": "SG Eggenburg / Horn",
-        "games": 6,
+        "games": 7,
         "scheduled": 8,
-        "goals": 118,
-        "sevenMAttempts": 16,
+        "goals": 126,
+        "sevenMAttempts": 17,
         "sevenMGoals": 7,
-        "twoMin": 9,
-        "yellow": 0,
+        "twoMin": 10,
+        "yellow": 1,
         "red": 0,
-        "spectators": 35,
+        "spectators": 85,
         "homeWins": 0,
         "awayWins": 0,
         "draws": 0

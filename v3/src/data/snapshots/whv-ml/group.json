@@ -14,6 +14,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93787&championship=WHV+26%2F27&group=218872",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93788&championship=WHV+26%2F27&group=218872",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93791&championship=WHV+26%2F27&group=218872",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93792&championship=WHV+26%2F27&group=218872",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93795&championship=WHV+26%2F27&group=218872",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93798&championship=WHV+26%2F27&group=218872",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93799&championship=WHV+26%2F27&group=218872",
@@ -27,7 +28,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218872",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218872"
     ],
-    "importedAt": "2026-12-15T21:44:26.813Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
@@ -44,6 +45,18 @@
     },
     {
       "rank": 2,
+      "team": "Post SV Wien",
+      "played": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1,
+      "goalsFor": 180,
+      "goalsAgainst": 167,
+      "goalDiff": 13,
+      "points": 9
+    },
+    {
+      "rank": 3,
       "team": "HC FIVERS WAT Margareten (LV)",
       "played": 5,
       "won": 3,
@@ -52,18 +65,6 @@
       "goalsFor": 148,
       "goalsAgainst": 119,
       "goalDiff": 29,
-      "points": 7
-    },
-    {
-      "rank": 3,
-      "team": "Post SV Wien",
-      "played": 5,
-      "won": 3,
-      "drawn": 1,
-      "lost": 1,
-      "goalsFor": 144,
-      "goalsAgainst": 141,
-      "goalDiff": 3,
       "points": 7
     },
     {
@@ -117,13 +118,13 @@
     {
       "rank": 8,
       "team": "WAT Brigittenau",
-      "played": 4,
+      "played": 5,
       "won": 0,
       "drawn": 0,
-      "lost": 4,
-      "goalsFor": 93,
-      "goalsAgainst": 158,
-      "goalDiff": -65,
+      "lost": 5,
+      "goalsFor": 119,
+      "goalsAgainst": 194,
+      "goalDiff": -75,
       "points": 0
     }
   ],
@@ -528,11 +529,17 @@
       "venueId": "18372",
       "home": "WAT Brigittenau",
       "away": "Post SV Wien",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 26,
+        "away": 36
+      },
+      "halftime": {
+        "home": 9,
+        "away": 16
+      },
+      "reportId": "93792",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -1139,20 +1146,20 @@
         "name": "KIEM, Alexander",
         "club": "WAT Brigittenau",
         "team": "WAT Brigittenau",
-        "value": 36,
-        "games": 4,
+        "value": 46,
+        "games": 5,
         "attempts": null,
-        "perGame": 9
+        "perGame": 9.2
       },
       {
         "rank": 2,
         "name": "Braun, Leon",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
-        "value": 35,
-        "games": 5,
+        "value": 43,
+        "games": 6,
         "attempts": null,
-        "perGame": 7
+        "perGame": 7.17
       },
       {
         "rank": 3,
@@ -1296,6 +1303,16 @@
       },
       {
         "rank": 17,
+        "name": "ORESCHNIK, Bernhard",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 17,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.4
+      },
+      {
+        "rank": 18,
         "name": "MAJER, Matthias",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -1305,7 +1322,7 @@
         "perGame": 3.2
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "SCHIFFLEITNER, Benjamin",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -1315,7 +1332,17 @@
         "perGame": 4.67
       },
       {
-        "rank": 19,
+        "rank": 20,
+        "name": "BRIEL, Jan",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 14,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 21,
         "name": "FUCHS, Nikolaus",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -1325,7 +1352,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 20,
+        "rank": 22,
         "name": "DOBMEIER, Martin",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1335,7 +1362,7 @@
         "perGame": 2.8
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "Nickel, Carsten",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -1345,7 +1372,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 22,
+        "rank": 24,
         "name": "AMANN, Linus",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1355,17 +1382,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 23,
-        "name": "ORESCHNIK, Bernhard",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 13,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.25
-      },
-      {
-        "rank": 24,
+        "rank": 25,
         "name": "LEITNER, Johannes",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1375,7 +1392,7 @@
         "perGame": 2.6
       },
       {
-        "rank": 25,
+        "rank": 26,
         "name": "Rudahl, Tim",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1385,7 +1402,7 @@
         "perGame": 4
       },
       {
-        "rank": 26,
+        "rank": 27,
         "name": "ARZMÜLLER, Marcus",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1395,7 +1412,7 @@
         "perGame": 3
       },
       {
-        "rank": 27,
+        "rank": 28,
         "name": "DURAKOVIC, Jasmin",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1405,7 +1422,17 @@
         "perGame": 3
       },
       {
-        "rank": 28,
+        "rank": 29,
+        "name": "Schmidberger, Moritz",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 12,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.4
+      },
+      {
+        "rank": 30,
         "name": "AUTHERITH, Maximilian",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1415,7 +1442,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 29,
+        "rank": 31,
         "name": "NOSS, Christoph",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1425,7 +1452,17 @@
         "perGame": 3.67
       },
       {
-        "rank": 30,
+        "rank": 32,
+        "name": "HOLZNER, Lukas",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 11,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.75
+      },
+      {
+        "rank": 33,
         "name": "Kadic, Armin",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -1435,7 +1472,7 @@
         "perGame": 2.75
       },
       {
-        "rank": 31,
+        "rank": 34,
         "name": "MOSSGÖLLER, Moritz",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1445,7 +1482,7 @@
         "perGame": 5
       },
       {
-        "rank": 32,
+        "rank": 35,
         "name": "SCHWANZER, Jakob",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1455,7 +1492,7 @@
         "perGame": 5
       },
       {
-        "rank": 33,
+        "rank": 36,
         "name": "NAGL, Valentin",
         "club": "WAT Brigittenau",
         "team": "WAT Brigittenau",
@@ -1465,7 +1502,7 @@
         "perGame": 3.33
       },
       {
-        "rank": 34,
+        "rank": 37,
         "name": "SCHLEGEL, Paul",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1475,17 +1512,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 35,
-        "name": "Schmidberger, Moritz",
+        "rank": 38,
+        "name": "HIELLE, Jakob",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
         "value": 10,
-        "games": 4,
+        "games": 6,
         "attempts": null,
-        "perGame": 2.5
+        "perGame": 1.67
       },
       {
-        "rank": 36,
+        "rank": 39,
         "name": "EL GUEYED, Ramez",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -1495,7 +1532,7 @@
         "perGame": 3
       },
       {
-        "rank": 37,
+        "rank": 40,
         "name": "HARRER, Otto",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1505,7 +1542,7 @@
         "perGame": 3
       },
       {
-        "rank": 38,
+        "rank": 41,
         "name": "BONIC, Dominic",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1515,7 +1552,17 @@
         "perGame": 2.25
       },
       {
-        "rank": 39,
+        "rank": 42,
+        "name": "Pirrung, Maximilian",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 9,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.25
+      },
+      {
+        "rank": 43,
         "name": "MAYERHOFER, Benedikt Elias",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1525,17 +1572,7 @@
         "perGame": 1.8
       },
       {
-        "rank": 40,
-        "name": "BRIEL, Jan",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
-        "value": 8,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.67
-      },
-      {
-        "rank": 41,
+        "rank": 44,
         "name": "GALVAN, Daniel",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1545,17 +1582,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 42,
-        "name": "HOLZNER, Lukas",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
-        "value": 8,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.67
-      },
-      {
-        "rank": 43,
+        "rank": 45,
         "name": "WALLNER, Maximilian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1565,7 +1592,7 @@
         "perGame": 2.67
       },
       {
-        "rank": 44,
+        "rank": 46,
         "name": "MÜNCH, Philipp",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1575,7 +1602,7 @@
         "perGame": 2
       },
       {
-        "rank": 45,
+        "rank": 47,
         "name": "von Hummel, Leon",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1585,7 +1612,7 @@
         "perGame": 2
       },
       {
-        "rank": 46,
+        "rank": 48,
         "name": "WAIBEL, Nikolai",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1595,7 +1622,7 @@
         "perGame": 2
       },
       {
-        "rank": 47,
+        "rank": 49,
         "name": "WEILER, Pol",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1605,7 +1632,7 @@
         "perGame": 2
       },
       {
-        "rank": 48,
+        "rank": 50,
         "name": "RUZEK, Thomas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1615,7 +1642,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 49,
+        "rank": 51,
         "name": "TEUFEL, Theo",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1625,7 +1652,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 50,
+        "rank": 52,
         "name": "GRABMAIER, Ruben",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -1635,7 +1662,7 @@
         "perGame": 7
       },
       {
-        "rank": 51,
+        "rank": 53,
         "name": "Heilmann, Brian",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -1645,7 +1672,7 @@
         "perGame": 7
       },
       {
-        "rank": 52,
+        "rank": 54,
         "name": "MAGYAR, Niklas",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -1655,7 +1682,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 53,
+        "rank": 55,
         "name": "WITZ, Felix",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -1665,7 +1692,17 @@
         "perGame": 3.5
       },
       {
-        "rank": 54,
+        "rank": 56,
+        "name": "Duckert, Bjarne",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 7,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2.33
+      },
+      {
+        "rank": 57,
         "name": "PFEFFERKORN, Liam",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1675,7 +1712,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 55,
+        "rank": 58,
+        "name": "MAURONER, Daniel",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 7,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.75
+      },
+      {
+        "rank": 59,
         "name": "Westphal, Aron",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -1685,7 +1732,17 @@
         "perGame": 1.75
       },
       {
-        "rank": 56,
+        "rank": 60,
+        "name": "Schuster, Daniel",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 7,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.4
+      },
+      {
+        "rank": 61,
         "name": "LANGE, Torben",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1695,8 +1752,8 @@
         "perGame": 3
       },
       {
-        "rank": 57,
-        "name": "MAURONER, Daniel",
+        "rank": 62,
+        "name": "ABOUD, Muhammad",
         "club": "WAT Brigittenau",
         "team": "WAT Brigittenau",
         "value": 6,
@@ -1705,7 +1762,17 @@
         "perGame": 2
       },
       {
-        "rank": 58,
+        "rank": 63,
+        "name": "DURNWALDER, Elias",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 64,
         "name": "PONZELAR, Jonas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1715,7 +1782,7 @@
         "perGame": 2
       },
       {
-        "rank": 59,
+        "rank": 65,
         "name": "Tamas, Oliver",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1725,7 +1792,7 @@
         "perGame": 2
       },
       {
-        "rank": 60,
+        "rank": 66,
         "name": "ARZEL, Loic",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1735,7 +1802,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 61,
+        "rank": 67,
         "name": "Constanza, Samuel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1745,7 +1812,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 62,
+        "rank": 68,
         "name": "PRATSCHNER, Georg",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -1755,17 +1822,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 63,
-        "name": "HIELLE, Jakob",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 6,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.2
-      },
-      {
-        "rank": 64,
+        "rank": 69,
         "name": "Hauck, Sven",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1775,17 +1832,7 @@
         "perGame": 5
       },
       {
-        "rank": 65,
-        "name": "ABOUD, Muhammad",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
-        "value": 5,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 66,
+        "rank": 70,
         "name": "DOBIAS, Fabian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -1795,7 +1842,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 67,
+        "rank": 71,
         "name": "GARABETIAN, Dominique",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1805,7 +1852,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 68,
+        "rank": 72,
         "name": "MALIUTIN, Andrei",
         "club": "WAT Brigittenau",
         "team": "WAT Brigittenau",
@@ -1815,17 +1862,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 69,
-        "name": "Bruil, Per",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
+        "rank": 73,
+        "name": "AHMAD, Osman",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
         "value": 5,
         "games": 3,
         "attempts": null,
         "perGame": 1.67
       },
       {
-        "rank": 70,
+        "rank": 74,
         "name": "INDERMÜHLE, Tobias",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1835,17 +1882,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 71,
-        "name": "Pirrung, Maximilian",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 72,
+        "rank": 75,
         "name": "TRZIL, Alexander",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -1855,7 +1892,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 73,
+        "rank": 76,
         "name": "VRLJICAK, Leon",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -1865,7 +1902,17 @@
         "perGame": 1.67
       },
       {
-        "rank": 74,
+        "rank": 77,
+        "name": "Bruil, Per",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 78,
         "name": "MITTERRUTZNER, Christian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1875,7 +1922,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 75,
+        "rank": 79,
         "name": "MORITZ, Philipp",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1885,7 +1932,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 76,
+        "rank": 80,
         "name": "SCHMID, Daniel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1895,7 +1942,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 77,
+        "rank": 81,
         "name": "Abramsohn, Tal",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -1905,7 +1952,7 @@
         "perGame": 4
       },
       {
-        "rank": 78,
+        "rank": 82,
         "name": "FRISING, Tom",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1915,7 +1962,7 @@
         "perGame": 4
       },
       {
-        "rank": 79,
+        "rank": 83,
         "name": "KOCSI, Felix",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -1925,7 +1972,7 @@
         "perGame": 4
       },
       {
-        "rank": 80,
+        "rank": 84,
         "name": "KUHLBRODT, Peer Luis",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -1935,7 +1982,17 @@
         "perGame": 2
       },
       {
-        "rank": 81,
+        "rank": 85,
+        "name": "Duric, Darko",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 86,
         "name": "FUCHS, Erik",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1945,7 +2002,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 82,
+        "rank": 87,
         "name": "RADEL, Constantin",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1955,7 +2012,17 @@
         "perGame": 1.33
       },
       {
-        "rank": 83,
+        "rank": 88,
+        "name": "RAUSCHER, Simeon",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 89,
         "name": "SCHNEEBERGER, Raphael",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1965,7 +2032,7 @@
         "perGame": 1.33
       },
       {
-        "rank": 84,
+        "rank": 90,
         "name": "Cramer, Felix",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -1975,7 +2042,7 @@
         "perGame": 1
       },
       {
-        "rank": 85,
+        "rank": 91,
         "name": "KASTNER, Michael",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -1985,7 +2052,7 @@
         "perGame": 1
       },
       {
-        "rank": 86,
+        "rank": 92,
         "name": "RADIVOJEVIC, Martin",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -1995,7 +2062,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 87,
+        "rank": 93,
         "name": "KOVAC, Nicolas",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -2005,7 +2072,7 @@
         "perGame": 3
       },
       {
-        "rank": 88,
+        "rank": 94,
         "name": "SCHATZER, Lukas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -2015,7 +2082,7 @@
         "perGame": 3
       },
       {
-        "rank": 89,
+        "rank": 95,
         "name": "SCHILLER, Arthur",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2025,7 +2092,7 @@
         "perGame": 3
       },
       {
-        "rank": 90,
+        "rank": 96,
         "name": "THUN, Vittorio",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -2035,7 +2102,7 @@
         "perGame": 3
       },
       {
-        "rank": 91,
+        "rank": 97,
         "name": "URBAN, Cedrik",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -2045,7 +2112,7 @@
         "perGame": 3
       },
       {
-        "rank": 92,
+        "rank": 98,
         "name": "ALSOBAI, Ahmad",
         "club": "WAT Brigittenau",
         "team": "WAT Brigittenau",
@@ -2055,27 +2122,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 93,
-        "name": "Duckert, Bjarne",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 94,
-        "name": "DURNWALDER, Elias",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 95,
+        "rank": 99,
         "name": "MIKL, Max",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -2085,48 +2132,8 @@
         "perGame": 1.5
       },
       {
-        "rank": 96,
-        "name": "RAUSCHER, Simeon",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 97,
-        "name": "BARTEK, Tobias",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf (LV)",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 98,
-        "name": "CAPELLE, Christophe",
-        "club": "Post SV Wien",
-        "team": "Post SV Express",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 99,
-        "name": "FRAUENBERG, Felix",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten (LV)",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
         "rank": 100,
-        "name": "HÖSSL, Fabian",
+        "name": "BARTEK, Tobias",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
         "value": 3,
@@ -2158,6 +2165,16 @@
       },
       {
         "rank": 3,
+        "name": "Braun, Leon",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 7,
+        "games": null,
+        "attempts": 7,
+        "perGame": 1.17
+      },
+      {
+        "rank": 4,
         "name": "AUER, Alexander",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -2165,16 +2182,6 @@
         "games": null,
         "attempts": 10,
         "perGame": 1.75
-      },
-      {
-        "rank": 4,
-        "name": "Braun, Leon",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 6,
-        "games": null,
-        "attempts": 6,
-        "perGame": 1.2
       },
       {
         "rank": 5,
@@ -2188,6 +2195,16 @@
       },
       {
         "rank": 6,
+        "name": "BRIEL, Jan",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 5,
+        "games": null,
+        "attempts": 6,
+        "perGame": 1.25
+      },
+      {
+        "rank": 7,
         "name": "ECHSLER, Nils",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2197,7 +2214,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Constanza, Samuel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -2207,7 +2224,7 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "MOSSGÖLLER, Moritz",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -2217,7 +2234,7 @@
         "perGame": 2
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "MAROUSCHEK, Niklas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -2227,7 +2244,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Rudahl, Tim",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -2237,7 +2254,7 @@
         "perGame": 1
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "KÜPPER, Alexander",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -2247,17 +2264,27 @@
         "perGame": 0.75
       },
       {
-        "rank": 12,
+        "rank": 13,
+        "name": "KIEM, Alexander",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 3,
+        "games": null,
+        "attempts": 4,
+        "perGame": 0.6
+      },
+      {
+        "rank": 14,
         "name": "Schmidberger, Moritz",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
         "value": 3,
         "games": null,
         "attempts": 4,
-        "perGame": 0.75
+        "perGame": 0.6
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "EL GUEYED, Amir",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2267,7 +2294,7 @@
         "perGame": 2
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "GRABMAIER, Ruben",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2277,7 +2304,7 @@
         "perGame": 2
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "BARTEK, Tobias",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -2287,17 +2314,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 16,
-        "name": "KIEM, Alexander",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.5
-      },
-      {
-        "rank": 17,
+        "rank": 18,
         "name": "FRISING, Tom",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -2307,7 +2324,7 @@
         "perGame": 1
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "Nickel, Carsten",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2317,7 +2334,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "WITZ, Felix",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2325,16 +2342,6 @@
         "games": null,
         "attempts": 1,
         "perGame": 0.5
-      },
-      {
-        "rank": 20,
-        "name": "BRIEL, Jan",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.33
       },
       {
         "rank": 21,
@@ -2378,7 +2385,7 @@
       },
       {
         "rank": 25,
-        "name": "SCHNEEBERGER, Raphael",
+        "name": "Duckert, Bjarne",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
         "value": 1,
@@ -2388,6 +2395,16 @@
       },
       {
         "rank": 26,
+        "name": "SCHNEEBERGER, Raphael",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.33
+      },
+      {
+        "rank": 27,
         "name": "SCHMID, Daniel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -2397,7 +2414,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 27,
+        "rank": 28,
         "name": "LEITNER, Johannes",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -2407,7 +2424,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "Goncalves, Paulo",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2430,16 +2447,6 @@
       },
       {
         "rank": 2,
-        "name": "KIEM, Alexander",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
-        "value": 7,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.75
-      },
-      {
-        "rank": 3,
         "name": "Koide, Kohei",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -2447,6 +2454,16 @@
         "games": 2,
         "attempts": null,
         "perGame": 1.5
+      },
+      {
+        "rank": 3,
+        "name": "KIEM, Alexander",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 7,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.4
       },
       {
         "rank": 4,
@@ -2470,16 +2487,6 @@
       },
       {
         "rank": 6,
-        "name": "Duric, Darko",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 7,
         "name": "MOSSGÖLLER, Moritz",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -2489,7 +2496,7 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "NICOLUSSI, Johannes",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -2499,7 +2506,7 @@
         "perGame": 1
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "SARNOVSKY, Samuel Alex",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2509,7 +2516,7 @@
         "perGame": 1
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "ACHLEITNER, Clemens",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2519,7 +2526,7 @@
         "perGame": 1
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "EL GUEYED, Amir",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2529,27 +2536,17 @@
         "perGame": 1
       },
       {
-        "rank": 12,
-        "name": "Braun, Leon",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 4,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.8
-      },
-      {
-        "rank": 13,
+        "rank": 11,
         "name": "HIELLE, Jakob",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
-        "value": 4,
-        "games": 5,
+        "value": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.8
+        "perGame": 0.83333
       },
       {
-        "rank": 14,
+        "rank": 12,
         "name": "RUZEK, Thomas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -2559,7 +2556,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 15,
+        "rank": 13,
         "name": "KASTNER, Michael",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -2569,7 +2566,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 16,
+        "rank": 14,
         "name": "MORITZ, Philipp",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -2579,7 +2576,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 17,
+        "rank": 15,
         "name": "Westphal, Aron",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2587,6 +2584,26 @@
         "games": 4,
         "attempts": null,
         "perGame": 0.75
+      },
+      {
+        "rank": 16,
+        "name": "Braun, Leon",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 17,
+        "name": "Duric, Darko",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
       },
       {
         "rank": 18,
@@ -2680,6 +2697,16 @@
       },
       {
         "rank": 27,
+        "name": "BRIEL, Jan",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 28,
         "name": "ECHSLER, Nils",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2689,8 +2716,8 @@
         "perGame": 0.5
       },
       {
-        "rank": 28,
-        "name": "SATTLECKER, Thomas",
+        "rank": 29,
+        "name": "HOLZNER, Lukas",
         "club": "WAT Brigittenau",
         "team": "WAT Brigittenau",
         "value": 2,
@@ -2699,7 +2726,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 29,
+        "rank": 30,
+        "name": "MAURONER, Daniel",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 31,
         "name": "SCHLEGEL, Paul",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -2709,7 +2746,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 30,
+        "rank": 32,
         "name": "SCHMID, Daniel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -2719,7 +2756,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 31,
+        "rank": 33,
         "name": "SZADECZKY, Anatol",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -2729,7 +2766,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 32,
+        "rank": 34,
         "name": "von Hummel, Leon",
         "club": "Post SV Wien",
         "team": "Post SV Wien",
@@ -2739,32 +2776,12 @@
         "perGame": 0.5
       },
       {
-        "rank": 33,
+        "rank": 35,
         "name": "WEILER, Pol",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
         "value": 2,
         "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 34,
-        "name": "ABOUD, Muhammad",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 35,
-        "name": "Duckert, Bjarne",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 1,
-        "games": 2,
         "attempts": null,
         "perGame": 0.5
       },
@@ -2810,16 +2827,6 @@
       },
       {
         "rank": 40,
-        "name": "RAUSCHER, Simeon",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 41,
         "name": "RUFINATSCHA, Axel",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (LV)",
@@ -2829,7 +2836,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 42,
+        "rank": 41,
         "name": "WITZ, Felix",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2839,7 +2846,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 43,
+        "rank": 42,
         "name": "FELIZETER, Jan",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -2849,7 +2856,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 44,
+        "rank": 43,
         "name": "MAYERHOFER, Benedikt Elias",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -2859,18 +2866,28 @@
         "perGame": 0.4
       },
       {
-        "rank": 45,
-        "name": "BRIEL, Jan",
+        "rank": 44,
+        "name": "SATTLECKER, Thomas",
         "club": "WAT Brigittenau",
         "team": "WAT Brigittenau",
-        "value": 1,
-        "games": 3,
+        "value": 2,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.4
+      },
+      {
+        "rank": 45,
+        "name": "Schmidberger, Moritz",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
       },
       {
         "rank": 46,
-        "name": "Bruil, Per",
+        "name": "ABOUD, Muhammad",
         "club": "WAT Brigittenau",
         "team": "WAT Brigittenau",
         "value": 1,
@@ -2880,6 +2897,16 @@
       },
       {
         "rank": 47,
+        "name": "Duckert, Bjarne",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 48,
         "name": "FLATSCHART, Alexander",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -2889,20 +2916,10 @@
         "perGame": 0.33333
       },
       {
-        "rank": 48,
+        "rank": 49,
         "name": "HÖSSL, Fabian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 49,
-        "name": "MAURONER, Daniel",
-        "club": "WAT Brigittenau",
-        "team": "WAT Brigittenau",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -2920,6 +2937,16 @@
       },
       {
         "rank": 51,
+        "name": "RAUSCHER, Simeon",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 52,
         "name": "SCHMID, Stephan",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -2929,7 +2956,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 52,
+        "rank": 53,
         "name": "WALLNER, Maximilian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -2939,7 +2966,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 53,
+        "rank": 54,
         "name": "BONIC, Dominic",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
@@ -2949,7 +2976,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 54,
+        "rank": 55,
+        "name": "Bruil, Per",
+        "club": "WAT Brigittenau",
+        "team": "WAT Brigittenau",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 56,
         "name": "Constanza, Samuel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN (LV)",
@@ -2959,7 +2996,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 55,
+        "rank": 57,
         "name": "FUCHS, Felix",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf (LV)",
@@ -2969,7 +3006,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 56,
+        "rank": 58,
         "name": "Kadic, Armin",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2979,7 +3016,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 57,
+        "rank": 59,
         "name": "KENNOUDI, Elias",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (LV)",
@@ -2989,30 +3026,10 @@
         "perGame": 0.25
       },
       {
-        "rank": 58,
-        "name": "Schmidberger, Moritz",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 59,
+        "rank": 60,
         "name": "SCHOBERT, Moritz",
         "club": "#1Team Handballsportverein",
         "team": "#1Team",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 60,
-        "name": "Schuster, Daniel",
-        "club": "Post SV Wien",
-        "team": "Post SV Wien",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -3100,6 +3117,16 @@
       },
       {
         "rank": 69,
+        "name": "Schuster, Daniel",
+        "club": "Post SV Wien",
+        "team": "Post SV Wien",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
+      },
+      {
+        "rank": 70,
         "name": "TEUFEL, Theo",
         "club": "Post SV Wien",
         "team": "Post SV Express",
@@ -3197,17 +3224,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 17,
+      "games": 18,
       "scheduled": 56,
-      "goals": 1016,
-      "sevenMAttempts": 119,
-      "sevenMGoals": 90,
-      "twoMin": 124,
+      "goals": 1078,
+      "sevenMAttempts": 129,
+      "sevenMGoals": 97,
+      "twoMin": 130,
       "yellow": 8,
       "red": 4,
       "spectators": null,
       "homeWins": 11,
-      "awayWins": 5,
+      "awayWins": 6,
       "draws": 1
     },
     "teams": [
@@ -3288,27 +3315,27 @@
       },
       {
         "name": "Post SV Wien",
-        "games": 4,
+        "games": 5,
         "scheduled": 14,
-        "goals": 114,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 10,
-        "twoMin": 17,
+        "goals": 150,
+        "sevenMAttempts": 15,
+        "sevenMGoals": 12,
+        "twoMin": 19,
         "yellow": 1,
         "red": 1,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 1
       },
       {
         "name": "WAT Brigittenau",
-        "games": 4,
+        "games": 5,
         "scheduled": 14,
-        "goals": 93,
-        "sevenMAttempts": 6,
-        "sevenMGoals": 3,
-        "twoMin": 17,
+        "goals": 119,
+        "sevenMAttempts": 13,
+        "sevenMGoals": 8,
+        "twoMin": 21,
         "yellow": 1,
         "red": 0,
         "spectators": null,

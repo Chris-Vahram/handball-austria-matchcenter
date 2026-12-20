@@ -2,45 +2,54 @@
   "source": {
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=HVB+26%2F27&group=219791",
-      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVB+26%2F27&group=219791"
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVB+26%2F27&group=219791",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=97061&championship=HVB+26%2F27&group=219791",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=97062&championship=HVB+26%2F27&group=219791",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=97063&championship=HVB+26%2F27&group=219791",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=HVB+26%2F27&group=219791",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=HVB+26%2F27&group=219791",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=HVB+26%2F27&group=219791",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerYellowCards&championship=HVB+26%2F27&group=219791",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=HVB+26%2F27&group=219791",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=HVB+26%2F27&group=219791"
     ],
-    "importedAt": "2026-12-11T18:15:12.319Z"
+    "importedAt": "2026-12-20T08:15:18.123Z"
   },
   "standings": [
     {
       "rank": 1,
-      "team": "HC Südburgenland III",
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
+      "team": "Red Velvet Handballclub Burgenland II",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 13,
+      "goalsAgainst": 9,
+      "goalDiff": 4,
+      "points": 3
     },
     {
       "rank": 2,
-      "team": "Red Velvet Handballclub Burgenland II",
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
+      "team": "HC Südburgenland II",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
       "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0
+      "goalsFor": 7,
+      "goalsAgainst": 5,
+      "goalDiff": 2,
+      "points": 3
     },
     {
       "rank": 3,
-      "team": "HC Südburgenland II",
-      "played": 0,
+      "team": "HC Südburgenland III",
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "lost": 2,
+      "goalsFor": 6,
+      "goalsAgainst": 12,
+      "goalDiff": -6,
       "points": 0
     }
   ],
@@ -54,11 +63,17 @@
       "venueId": "19528",
       "home": "HC Südburgenland II",
       "away": "HC Südburgenland III",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "halftime": {
+        "home": 1,
+        "away": 1
+      },
+      "reportId": "97062",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -71,11 +86,17 @@
       "venueId": "19528",
       "home": "HC Südburgenland II",
       "away": "Red Velvet Handballclub Burgenland II",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 4,
+        "away": 4
+      },
+      "halftime": {
+        "home": 0,
+        "away": 4
+      },
+      "reportId": "97061",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -88,15 +109,27 @@
       "venueId": "19528",
       "home": "HC Südburgenland III",
       "away": "Red Velvet Handballclub Burgenland II",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 5,
+        "away": 9
+      },
+      "halftime": {
+        "home": 2,
+        "away": 4
+      },
+      "reportId": "97063",
+      "reportApproved": false,
       "note": null,
       "stage": null
     }
   ],
-  "stats": {},
+  "stats": {
+    "tore": [],
+    "7m": [],
+    "zeitstrafen": [],
+    "gelb": [],
+    "rot": []
+  },
   "groupStats": null
 }
