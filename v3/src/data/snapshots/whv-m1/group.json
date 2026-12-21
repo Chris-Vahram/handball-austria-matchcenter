@@ -11,6 +11,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94290&championship=WHV+26%2F27&group=218873",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94291&championship=WHV+26%2F27&group=218873",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94296&championship=WHV+26%2F27&group=218873",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94297&championship=WHV+26%2F27&group=218873",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94298&championship=WHV+26%2F27&group=218873",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94300&championship=WHV+26%2F27&group=218873",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=94301&championship=WHV+26%2F27&group=218873",
@@ -31,20 +32,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218873",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218873"
     ],
-    "importedAt": "2026-12-20T08:15:18.123Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "WAT Fünfhaus Handball (M1)",
-      "played": 7,
-      "won": 6,
+      "played": 8,
+      "won": 7,
       "drawn": 1,
       "lost": 0,
-      "goalsFor": 215,
-      "goalsAgainst": 185,
-      "goalDiff": 30,
-      "points": 13
+      "goalsFor": 250,
+      "goalsAgainst": 211,
+      "goalDiff": 39,
+      "points": 15
     },
     {
       "rank": 2,
@@ -97,13 +98,13 @@
     {
       "rank": 6,
       "team": "WAT Liesing",
-      "played": 7,
+      "played": 8,
       "won": 0,
       "drawn": 0,
-      "lost": 7,
-      "goalsFor": 177,
-      "goalsAgainst": 230,
-      "goalDiff": -53,
+      "lost": 8,
+      "goalsFor": 203,
+      "goalsAgainst": 265,
+      "goalDiff": -62,
       "points": 0
     }
   ],
@@ -600,11 +601,17 @@
       "venueId": "18372",
       "home": "WAT Fünfhaus Handball (M1)",
       "away": "WAT Liesing",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 35,
+        "away": 26
+      },
+      "halftime": {
+        "home": 18,
+        "away": 12
+      },
+      "reportId": "94297",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -1007,13 +1014,23 @@
         "name": "DEPAULY, Patrick",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
-        "value": 53,
-        "games": 6,
+        "value": 56,
+        "games": 7,
         "attempts": null,
-        "perGame": 8.83
+        "perGame": 8
       },
       {
         "rank": 2,
+        "name": "RUZEK, Thomas",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 48,
+        "games": 7,
+        "attempts": null,
+        "perGame": 6.86
+      },
+      {
+        "rank": 3,
         "name": "Rudolph, Henri",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1021,16 +1038,6 @@
         "games": 7,
         "attempts": null,
         "perGame": 6.71
-      },
-      {
-        "rank": 3,
-        "name": "RUZEK, Thomas",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
-        "value": 42,
-        "games": 6,
-        "attempts": null,
-        "perGame": 7
       },
       {
         "rank": 4,
@@ -1104,6 +1111,26 @@
       },
       {
         "rank": 11,
+        "name": "BIRBACH, Andreas",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 24,
+        "games": 7,
+        "attempts": null,
+        "perGame": 3.43
+      },
+      {
+        "rank": 12,
+        "name": "PIETSCH, Theodor",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 23,
+        "games": 7,
+        "attempts": null,
+        "perGame": 3.29
+      },
+      {
+        "rank": 13,
         "name": "Simbiane, Dominik",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1113,27 +1140,17 @@
         "perGame": 3.29
       },
       {
-        "rank": 12,
-        "name": "PIETSCH, Theodor",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
-        "value": 22,
-        "games": 6,
-        "attempts": null,
-        "perGame": 3.67
-      },
-      {
-        "rank": 13,
+        "rank": 14,
         "name": "ZGANEC, Dorian",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
-        "value": 22,
-        "games": 6,
+        "value": 23,
+        "games": 7,
         "attempts": null,
-        "perGame": 3.67
+        "perGame": 3.29
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "Tamas, Oliver",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1143,7 +1160,7 @@
         "perGame": 3.14
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "FOCK, Philipp",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1153,17 +1170,17 @@
         "perGame": 5.25
       },
       {
-        "rank": 16,
-        "name": "BIRBACH, Andreas",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
+        "rank": 17,
+        "name": "WIMAZAL, Ben",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
         "value": 21,
-        "games": 6,
+        "games": 8,
         "attempts": null,
-        "perGame": 3.5
+        "perGame": 2.63
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "MONEV, Ivan",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
@@ -1173,17 +1190,17 @@
         "perGame": 5
       },
       {
-        "rank": 18,
-        "name": "WIMAZAL, Ben",
+        "rank": 19,
+        "name": "Nickel, Carsten",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
         "value": 19,
-        "games": 7,
+        "games": 4,
         "attempts": null,
-        "perGame": 2.71
+        "perGame": 4.75
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "EHRENREICH, Philipp",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1193,7 +1210,7 @@
         "perGame": 5.67
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "Rudahl, Tim",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1203,7 +1220,7 @@
         "perGame": 5.33
       },
       {
-        "rank": 21,
+        "rank": 22,
         "name": "KOBLICHA-RATHAUSKY, Thiemo",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1213,7 +1230,7 @@
         "perGame": 4
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "Brunnhofer, Benjamin",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1223,7 +1240,7 @@
         "perGame": 5
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "DOBMEIER, Martin",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1233,7 +1250,7 @@
         "perGame": 5
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "WAIBEL, Nikolai",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1243,7 +1260,7 @@
         "perGame": 5
       },
       {
-        "rank": 25,
+        "rank": 26,
         "name": "FRIEDEL, Luca",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
@@ -1253,7 +1270,7 @@
         "perGame": 3.75
       },
       {
-        "rank": 26,
+        "rank": 27,
         "name": "PIETSCH, Max",
         "club": "WAT Liesing",
         "team": "WAT Liesing",
@@ -1263,7 +1280,7 @@
         "perGame": 3
       },
       {
-        "rank": 27,
+        "rank": 28,
         "name": "WILDNER, Tobias",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1273,7 +1290,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 28,
+        "rank": 29,
         "name": "MÜNCH, Philipp",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1283,7 +1300,17 @@
         "perGame": 7
       },
       {
-        "rank": 29,
+        "rank": 30,
+        "name": "SCHILLER, Arthur",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
+        "value": 14,
+        "games": 4,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 31,
         "name": "Hielle, Matthias",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1293,7 +1320,17 @@
         "perGame": 2.33
       },
       {
-        "rank": 30,
+        "rank": 32,
+        "name": "GOLDNAGEL, Bernhard",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 14,
+        "games": 8,
+        "attempts": null,
+        "perGame": 1.75
+      },
+      {
+        "rank": 33,
         "name": "Abramsohn, Tal",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1303,7 +1340,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 31,
+        "rank": 34,
         "name": "Fenzl, Luka",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1313,17 +1350,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 32,
-        "name": "Nickel, Carsten",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball (M1)",
-        "value": 13,
-        "games": 3,
-        "attempts": null,
-        "perGame": 4.33
-      },
-      {
-        "rank": 33,
+        "rank": 35,
         "name": "FRAUENBERG, Felix",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1333,17 +1360,7 @@
         "perGame": 2.6
       },
       {
-        "rank": 34,
-        "name": "GOLDNAGEL, Bernhard",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
-        "value": 13,
-        "games": 7,
-        "attempts": null,
-        "perGame": 1.86
-      },
-      {
-        "rank": 35,
+        "rank": 36,
         "name": "KÜPPER, Alexander",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1353,7 +1370,7 @@
         "perGame": 12
       },
       {
-        "rank": 36,
+        "rank": 37,
         "name": "GUGERELL, Lukas",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1363,7 +1380,7 @@
         "perGame": 3
       },
       {
-        "rank": 37,
+        "rank": 38,
         "name": "Rux, Konrad",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1373,7 +1390,17 @@
         "perGame": 1.71
       },
       {
-        "rank": 38,
+        "rank": 39,
+        "name": "DURAKOVIC, Jasmin",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 11,
+        "games": 1,
+        "attempts": null,
+        "perGame": 11
+      },
+      {
+        "rank": 40,
         "name": "Jooß, Christoph",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1383,7 +1410,17 @@
         "perGame": 2.75
       },
       {
-        "rank": 39,
+        "rank": 41,
+        "name": "ZEIML, Christoph",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
+        "value": 11,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.2
+      },
+      {
+        "rank": 42,
         "name": "HEINTZ, Cedric",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1393,7 +1430,7 @@
         "perGame": 1.83
       },
       {
-        "rank": 40,
+        "rank": 43,
         "name": "Zeitouni, Adam",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1403,7 +1440,7 @@
         "perGame": 1.83
       },
       {
-        "rank": 41,
+        "rank": 44,
         "name": "MOSSGÖLLER, Matthias",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1413,7 +1450,7 @@
         "perGame": 10
       },
       {
-        "rank": 42,
+        "rank": 45,
         "name": "RUFINATSCHA, Axel",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1423,7 +1460,7 @@
         "perGame": 10
       },
       {
-        "rank": 43,
+        "rank": 46,
         "name": "MICHALSKI, Dominik",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1433,7 +1470,7 @@
         "perGame": 1.67
       },
       {
-        "rank": 44,
+        "rank": 47,
         "name": "SCHUBERTH, Johannes",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1443,7 +1480,27 @@
         "perGame": 1.67
       },
       {
-        "rank": 45,
+        "rank": 48,
+        "name": "KOWARIK, Matthias",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
+        "value": 10,
+        "games": 8,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 49,
+        "name": "GEYER, Dominik",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 9,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4.5
+      },
+      {
+        "rank": 50,
         "name": "ARTNER, Kevin",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1453,7 +1510,7 @@
         "perGame": 3
       },
       {
-        "rank": 46,
+        "rank": 51,
         "name": "HOFLEHNER, Paul",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1463,7 +1520,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 47,
+        "rank": 52,
         "name": "KUMLIN, Jan",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1473,17 +1530,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 48,
-        "name": "KOWARIK, Matthias",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball (M1)",
-        "value": 9,
-        "games": 7,
-        "attempts": null,
-        "perGame": 1.29
-      },
-      {
-        "rank": 49,
+        "rank": 53,
         "name": "SCHATZER, Lukas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1493,7 +1540,7 @@
         "perGame": 8
       },
       {
-        "rank": 50,
+        "rank": 54,
         "name": "SCHLEGEL, Paul",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1503,17 +1550,7 @@
         "perGame": 4
       },
       {
-        "rank": 51,
-        "name": "SCHILLER, Arthur",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball (M1)",
-        "value": 8,
-        "games": 3,
-        "attempts": null,
-        "perGame": 2.67
-      },
-      {
-        "rank": 52,
+        "rank": 55,
         "name": "KASTNER, Michael",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1523,7 +1560,7 @@
         "perGame": 2
       },
       {
-        "rank": 53,
+        "rank": 56,
         "name": "HOFLEHNER, Dominik",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1533,7 +1570,7 @@
         "perGame": 1.14
       },
       {
-        "rank": 54,
+        "rank": 57,
         "name": "KOLB, Linus",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1543,7 +1580,7 @@
         "perGame": 7
       },
       {
-        "rank": 55,
+        "rank": 58,
         "name": "PONZELAR, Jonas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1553,7 +1590,7 @@
         "perGame": 7
       },
       {
-        "rank": 56,
+        "rank": 59,
         "name": "KEUSCH, Lukas",
         "club": "WAT Liesing",
         "team": "WAT Liesing",
@@ -1563,7 +1600,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 57,
+        "rank": 60,
         "name": "Kienberger, Ludwig",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1573,7 +1610,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 58,
+        "rank": 61,
         "name": "Koide, Kohei",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1583,7 +1620,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 59,
+        "rank": 62,
         "name": "WEILER, Pol",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1593,7 +1630,7 @@
         "perGame": 3.5
       },
       {
-        "rank": 60,
+        "rank": 63,
         "name": "Grosch, Elias",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1603,7 +1640,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 61,
+        "rank": 64,
         "name": "MASTERA, Michael",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1613,7 +1650,7 @@
         "perGame": 1.75
       },
       {
-        "rank": 62,
+        "rank": 65,
         "name": "Boldizsar, Lorenz",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1623,7 +1660,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 63,
+        "rank": 66,
         "name": "DANLER, Fabian",
         "club": "WAT Liesing",
         "team": "WAT Liesing",
@@ -1633,17 +1670,7 @@
         "perGame": 1.4
       },
       {
-        "rank": 64,
-        "name": "GEYER, Dominik",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
-        "value": 6,
-        "games": 1,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 65,
+        "rank": 67,
         "name": "HERNACH, Lauris",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1653,7 +1680,7 @@
         "perGame": 3
       },
       {
-        "rank": 66,
+        "rank": 68,
         "name": "STELMACHOWSKI, Dariusz",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
@@ -1663,7 +1690,7 @@
         "perGame": 1.2
       },
       {
-        "rank": 67,
+        "rank": 69,
         "name": "Mayrhofer-Reinhartshuber, Julian",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1673,7 +1700,17 @@
         "perGame": 1
       },
       {
-        "rank": 68,
+        "rank": 70,
+        "name": "KOFLER, Thomas",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
+        "value": 6,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.86
+      },
+      {
+        "rank": 71,
         "name": "Hauck, Sven",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1683,7 +1720,7 @@
         "perGame": 5
       },
       {
-        "rank": 69,
+        "rank": 72,
         "name": "DIEHL, Jakob",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1693,7 +1730,17 @@
         "perGame": 1.25
       },
       {
-        "rank": 70,
+        "rank": 73,
+        "name": "Lienemann, Samuel",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 74,
         "name": "MAYERHOFER, Benedikt Elias",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1703,17 +1750,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 71,
-        "name": "ZEIML, Christoph",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball (M1)",
-        "value": 5,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.25
-      },
-      {
-        "rank": 72,
+        "rank": 75,
         "name": "LOCHER, Rainer",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1723,7 +1760,7 @@
         "perGame": 1
       },
       {
-        "rank": 73,
+        "rank": 76,
         "name": "URBAN, Cedrik",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1733,7 +1770,7 @@
         "perGame": 0.83
       },
       {
-        "rank": 74,
+        "rank": 77,
         "name": "STEIGER, Mario",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1743,7 +1780,7 @@
         "perGame": 0.71
       },
       {
-        "rank": 75,
+        "rank": 78,
         "name": "AHMAD, Osman",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1753,7 +1790,7 @@
         "perGame": 4
       },
       {
-        "rank": 76,
+        "rank": 79,
         "name": "FLATSCHART, Alexander",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1763,7 +1800,7 @@
         "perGame": 4
       },
       {
-        "rank": 77,
+        "rank": 80,
         "name": "LANGE, Torben",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1773,7 +1810,7 @@
         "perGame": 4
       },
       {
-        "rank": 78,
+        "rank": 81,
         "name": "SCHOBERT, Moritz",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1783,7 +1820,27 @@
         "perGame": 4
       },
       {
-        "rank": 79,
+        "rank": 82,
+        "name": "RADIVOJEVIC, Martin",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 83,
+        "name": "BAYER, Benjamin",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
+        "value": 4,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.33
+      },
+      {
+        "rank": 84,
         "name": "Oberhauser, Elia",
         "club": "WAT Liesing",
         "team": "WAT Liesing",
@@ -1793,7 +1850,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 80,
+        "rank": 85,
         "name": "PANETTA, Luca",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1803,17 +1860,7 @@
         "perGame": 0.8
       },
       {
-        "rank": 81,
-        "name": "KOFLER, Thomas",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball (M1)",
-        "value": 4,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 82,
+        "rank": 86,
         "name": "Milosavljevic, Lazar",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1823,7 +1870,7 @@
         "perGame": 0.57
       },
       {
-        "rank": 83,
+        "rank": 87,
         "name": "Balazs-Zetea, Ferenc-György",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1833,7 +1880,7 @@
         "perGame": 3
       },
       {
-        "rank": 84,
+        "rank": 88,
         "name": "FELIZETER, Udo",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1843,7 +1890,7 @@
         "perGame": 3
       },
       {
-        "rank": 85,
+        "rank": 89,
         "name": "GALVAN, Daniel",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1853,7 +1900,7 @@
         "perGame": 3
       },
       {
-        "rank": 86,
+        "rank": 90,
         "name": "PFEFFERKORN, Liam",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1863,17 +1910,17 @@
         "perGame": 3
       },
       {
-        "rank": 87,
-        "name": "RADIVOJEVIC, Martin",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
+        "rank": 91,
+        "name": "RECKING, Tim",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
         "value": 3,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.5
       },
       {
-        "rank": 88,
+        "rank": 92,
         "name": "Hausmann, Nicolas",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1883,17 +1930,7 @@
         "perGame": 1
       },
       {
-        "rank": 89,
-        "name": "Lienemann, Samuel",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball (M1)",
-        "value": 3,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 90,
+        "rank": 93,
         "name": "DIETZ, Steffen",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -1903,7 +1940,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 91,
+        "rank": 94,
         "name": "Fasoli, Luca",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1913,7 +1950,7 @@
         "perGame": 0.6
       },
       {
-        "rank": 92,
+        "rank": 95,
         "name": "KOLROSER, Harald",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -1923,7 +1960,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 93,
+        "rank": 96,
         "name": "Cramer, Felix",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -1933,7 +1970,7 @@
         "perGame": 2
       },
       {
-        "rank": 94,
+        "rank": 97,
         "name": "CZETENYI, Attila",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -1943,7 +1980,7 @@
         "perGame": 2
       },
       {
-        "rank": 95,
+        "rank": 98,
         "name": "KENNOUDI, Elias",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
@@ -1953,7 +1990,7 @@
         "perGame": 2
       },
       {
-        "rank": 96,
+        "rank": 99,
         "name": "TROPPER, Thomas",
         "club": "WAT Liesing",
         "team": "WAT Liesing",
@@ -1963,7 +2000,7 @@
         "perGame": 2
       },
       {
-        "rank": 97,
+        "rank": 100,
         "name": "ECHSLER, Nils",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
@@ -1971,36 +2008,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 1
-      },
-      {
-        "rank": 98,
-        "name": "MELLER, Elias",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 99,
-        "name": "HOCHHAUSER, David",
-        "club": "#1Team Handballsportverein",
-        "team": "#1Team (M1)",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 100,
-        "name": "SAATHOFF, Eiko",
-        "club": "Post SV Wien",
-        "team": "Post SV Turbo",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
       }
     ],
     "7m": [
@@ -2011,8 +2018,8 @@
         "team": "WAT Fünfhaus Handball (M1)",
         "value": 19,
         "games": null,
-        "attempts": 25,
-        "perGame": 3.17
+        "attempts": 26,
+        "perGame": 2.71
       },
       {
         "rank": 2,
@@ -2052,7 +2059,7 @@
         "value": 6,
         "games": null,
         "attempts": 8,
-        "perGame": 1
+        "perGame": 0.86
       },
       {
         "rank": 6,
@@ -2062,7 +2069,7 @@
         "value": 5,
         "games": null,
         "attempts": 5,
-        "perGame": 0.83
+        "perGame": 0.71
       },
       {
         "rank": 7,
@@ -2112,7 +2119,7 @@
         "value": 3,
         "games": null,
         "attempts": 3,
-        "perGame": 0.5
+        "perGame": 0.43
       },
       {
         "rank": 12,
@@ -2222,7 +2229,7 @@
         "value": 2,
         "games": null,
         "attempts": 3,
-        "perGame": 0.33
+        "perGame": 0.29
       },
       {
         "rank": 23,
@@ -2266,7 +2273,7 @@
       },
       {
         "rank": 27,
-        "name": "MELLER, Elias",
+        "name": "GEYER, Dominik",
         "club": "WAT Liesing",
         "team": "WAT Liesing",
         "value": 1,
@@ -2276,6 +2283,16 @@
       },
       {
         "rank": 28,
+        "name": "MELLER, Elias",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 29,
         "name": "WEILER, Pol",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -2285,7 +2302,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "DOBMEIER, Martin",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -2295,7 +2312,17 @@
         "perGame": 0.33
       },
       {
-        "rank": 30,
+        "rank": 31,
+        "name": "SCHILLER, Arthur",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.25
+      },
+      {
+        "rank": 32,
         "name": "Boldizsar, Lorenz",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -2305,17 +2332,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 31,
-        "name": "GOLDNAGEL, Bernhard",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
-        "value": 1,
-        "games": null,
-        "attempts": 1,
-        "perGame": 0.14
-      },
-      {
-        "rank": 32,
+        "rank": 33,
         "name": "Milosavljevic, Lazar",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -2325,7 +2342,7 @@
         "perGame": 0.14
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "OBHLIDAL, Thomas",
         "club": "WAT Liesing",
         "team": "WAT Liesing",
@@ -2335,7 +2352,17 @@
         "perGame": 0.14
       },
       {
-        "rank": 34,
+        "rank": 35,
+        "name": "GOLDNAGEL, Bernhard",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.13
+      },
+      {
+        "rank": 36,
         "name": "LOCHER, Rainer",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -2345,7 +2372,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "KUMLIN, Jan",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -2428,9 +2455,9 @@
       },
       {
         "rank": 8,
-        "name": "GALVAN, Daniel",
-        "club": "HC FIVERS WAT Margareten",
-        "team": "HC FIVERS WAT Margareten (M1)",
+        "name": "DURAKOVIC, Jasmin",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -2438,9 +2465,9 @@
       },
       {
         "rank": 9,
-        "name": "GEYER, Dominik",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
+        "name": "GALVAN, Daniel",
+        "club": "HC FIVERS WAT Margareten",
+        "team": "HC FIVERS WAT Margareten (M1)",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -2528,16 +2555,6 @@
       },
       {
         "rank": 18,
-        "name": "GOLDNAGEL, Bernhard",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
-        "value": 4,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.57143
-      },
-      {
-        "rank": 19,
         "name": "Rudolph, Henri",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -2545,6 +2562,16 @@
         "games": 7,
         "attempts": null,
         "perGame": 0.57143
+      },
+      {
+        "rank": 19,
+        "name": "GOLDNAGEL, Bernhard",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 4,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.5
       },
       {
         "rank": 20,
@@ -2558,16 +2585,6 @@
       },
       {
         "rank": 21,
-        "name": "ZEIML, Christoph",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball (M1)",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 22,
         "name": "Abramsohn, Tal",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -2577,10 +2594,20 @@
         "perGame": 0.5
       },
       {
-        "rank": 23,
+        "rank": 22,
         "name": "CAPELLE, Christophe",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 23,
+        "name": "GEYER, Dominik",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -2628,13 +2655,13 @@
       },
       {
         "rank": 28,
-        "name": "BIRBACH, Andreas",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
+        "name": "ZEIML, Christoph",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
         "value": 2,
-        "games": 6,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.4
       },
       {
         "rank": 29,
@@ -2648,16 +2675,6 @@
       },
       {
         "rank": 30,
-        "name": "PIETSCH, Theodor",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 31,
         "name": "EHRENREICH, Philipp",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -2667,7 +2684,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 32,
+        "rank": 31,
         "name": "Rudahl, Tim",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -2677,7 +2694,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 33,
+        "rank": 32,
         "name": "WAIBEL, Nikolai",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -2685,6 +2702,16 @@
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
+      },
+      {
+        "rank": 33,
+        "name": "BIRBACH, Andreas",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
       },
       {
         "rank": 34,
@@ -2698,6 +2725,16 @@
       },
       {
         "rank": 35,
+        "name": "PIETSCH, Theodor",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
+        "rank": 36,
         "name": "Rux, Konrad",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -2707,7 +2744,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 36,
+        "rank": 37,
         "name": "STEIGER, Mario",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -2717,7 +2754,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 37,
+        "rank": 38,
         "name": "DIEHL, Jakob",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -2727,7 +2764,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 38,
+        "rank": 39,
         "name": "FRIEDEL, Luca",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
@@ -2737,7 +2774,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 39,
+        "rank": 40,
         "name": "GUGERELL, Lukas",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -2747,7 +2784,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 40,
+        "rank": 41,
         "name": "Jooß, Christoph",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -2757,7 +2794,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 41,
+        "rank": 42,
         "name": "MAYERHOFER, Benedikt Elias",
         "club": "Post SV Wien",
         "team": "Post SV Turbo",
@@ -2767,7 +2804,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 42,
+        "rank": 43,
         "name": "MONEV, Ivan",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
@@ -2777,7 +2814,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 43,
+        "rank": 44,
         "name": "BOHATA, Florian",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
@@ -2787,7 +2824,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "DANLER, Fabian",
         "club": "WAT Liesing",
         "team": "WAT Liesing",
@@ -2797,7 +2834,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 45,
+        "rank": 46,
         "name": "RICHTER, Maximilian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -2805,16 +2842,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.2
-      },
-      {
-        "rank": 46,
-        "name": "DEPAULY, Patrick",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball (M1)",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
       },
       {
         "rank": 47,
@@ -2838,16 +2865,6 @@
       },
       {
         "rank": 49,
-        "name": "KOFLER, Thomas",
-        "club": "WAT Fünfhaus Handball",
-        "team": "WAT Fünfhaus Handball (M1)",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 50,
         "name": "KOLROSER, Harald",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -2857,17 +2874,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 51,
-        "name": "RUZEK, Thomas",
-        "club": "WAT Liesing",
-        "team": "WAT Liesing",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 52,
+        "rank": 50,
         "name": "SCHMID, Stephan",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -2877,7 +2884,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 53,
+        "rank": 51,
         "name": "URBAN, Cedrik",
         "club": "#1Team Handballsportverein",
         "team": "#1Team (M1)",
@@ -2887,7 +2894,17 @@
         "perGame": 0.16667
       },
       {
-        "rank": 54,
+        "rank": 52,
+        "name": "DEPAULY, Patrick",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 53,
         "name": "HENRICHSMEIER, Sven",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -2897,8 +2914,8 @@
         "perGame": 0.14286
       },
       {
-        "rank": 55,
-        "name": "KOWARIK, Matthias",
+        "rank": 54,
+        "name": "KOFLER, Thomas",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
         "value": 1,
@@ -2907,7 +2924,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 56,
+        "rank": 55,
         "name": "Milosavljevic, Lazar",
         "club": "Post SV Wien",
         "team": "Post SV Juniors",
@@ -2917,7 +2934,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 57,
+        "rank": 56,
         "name": "Müller, Marek",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten (M1)",
@@ -2927,8 +2944,18 @@
         "perGame": 0.14286
       },
       {
-        "rank": 58,
+        "rank": 57,
         "name": "OBHLIDAL, Thomas",
+        "club": "WAT Liesing",
+        "team": "WAT Liesing",
+        "value": 1,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.14286
+      },
+      {
+        "rank": 58,
+        "name": "RUZEK, Thomas",
         "club": "WAT Liesing",
         "team": "WAT Liesing",
         "value": 1,
@@ -2948,13 +2975,23 @@
       },
       {
         "rank": 60,
+        "name": "KOWARIK, Matthias",
+        "club": "WAT Fünfhaus Handball",
+        "team": "WAT Fünfhaus Handball (M1)",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
+      },
+      {
+        "rank": 61,
         "name": "WIMAZAL, Ben",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
         "value": 1,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 0.14286
+        "perGame": 0.125
       }
     ],
     "gelb": [
@@ -2994,9 +3031,9 @@
         "club": "WAT Liesing",
         "team": "WAT Liesing",
         "value": 2,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.28571
       },
       {
         "rank": 5,
@@ -3014,9 +3051,9 @@
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball (M1)",
         "value": 1,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 0.16667
+        "perGame": 0.14286
       },
       {
         "rank": 7,
@@ -3065,16 +3102,16 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 21,
+      "games": 22,
       "scheduled": 45,
-      "goals": 1176,
-      "sevenMAttempts": 164,
-      "sevenMGoals": 118,
-      "twoMin": 106,
+      "goals": 1237,
+      "sevenMAttempts": 169,
+      "sevenMGoals": 120,
+      "twoMin": 107,
       "yellow": 13,
       "red": 2,
       "spectators": null,
-      "homeWins": 11,
+      "homeWins": 12,
       "awayWins": 9,
       "draws": 1
     },
@@ -3141,27 +3178,27 @@
       },
       {
         "name": "WAT Fünfhaus Handball (M1)",
-        "games": 7,
+        "games": 8,
         "scheduled": 15,
-        "goals": 215,
-        "sevenMAttempts": 42,
-        "sevenMGoals": 31,
+        "goals": 250,
+        "sevenMAttempts": 46,
+        "sevenMGoals": 32,
         "twoMin": 11,
         "yellow": 1,
         "red": 0,
         "spectators": null,
-        "homeWins": 3,
+        "homeWins": 4,
         "awayWins": 3,
         "draws": 1
       },
       {
         "name": "WAT Liesing",
-        "games": 7,
+        "games": 8,
         "scheduled": 15,
-        "goals": 177,
-        "sevenMAttempts": 20,
-        "sevenMGoals": 17,
-        "twoMin": 16,
+        "goals": 203,
+        "sevenMAttempts": 21,
+        "sevenMGoals": 18,
+        "twoMin": 17,
         "yellow": 3,
         "red": 1,
         "spectators": null,

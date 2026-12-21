@@ -4,6 +4,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=O%C3%96HV+26%2F27&group=218732",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=O%C3%96HV+26%2F27&group=218732",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92996&championship=O%C3%96HV+26%2F27&group=218732",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92997&championship=O%C3%96HV+26%2F27&group=218732",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93000&championship=O%C3%96HV+26%2F27&group=218732",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=93001&championship=O%C3%96HV+26%2F27&group=218732",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=O%C3%96HV+26%2F27&group=218732",
@@ -13,31 +14,31 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=O%C3%96HV+26%2F27&group=218732",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=O%C3%96HV+26%2F27&group=218732"
     ],
-    "importedAt": "2026-12-14T17:30:45.607Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HSC Wels / HC Linz AG Ladies",
-      "played": 2,
-      "won": 2,
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 57,
-      "goalsAgainst": 37,
-      "goalDiff": 20,
-      "points": 4
+      "goalsFor": 88,
+      "goalsAgainst": 58,
+      "goalDiff": 30,
+      "points": 6
     },
     {
       "rank": 2,
       "team": "Sportunion EDELWEISS Linz / SK Traun",
-      "played": 1,
+      "played": 2,
       "won": 1,
       "drawn": 0,
-      "lost": 0,
-      "goalsFor": 27,
-      "goalsAgainst": 17,
-      "goalDiff": 10,
+      "lost": 1,
+      "goalsFor": 48,
+      "goalsAgainst": 48,
+      "goalDiff": 0,
       "points": 2
     },
     {
@@ -132,11 +133,17 @@
       "venueId": "18391",
       "home": "Sportunion EDELWEISS Linz / SK Traun",
       "away": "HSC Wels / HC Linz AG Ladies",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 21,
+        "away": 31
+      },
+      "halftime": {
+        "home": 11,
+        "away": 13
+      },
+      "reportId": "92997",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -230,6 +237,46 @@
     "tore": [
       {
         "rank": 1,
+        "name": "GAPPMAYR, Lilly",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 18,
+        "games": 2,
+        "attempts": null,
+        "perGame": 9
+      },
+      {
+        "rank": 2,
+        "name": "Pelzeder, Flora-Sophie",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 18,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6
+      },
+      {
+        "rank": 3,
+        "name": "WAKOLBINGER, Luise",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 16,
+        "games": 2,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 4,
+        "name": "Habring, Hannah",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 15,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 5,
         "name": "Schierz, Judith",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -239,7 +286,17 @@
         "perGame": 5
       },
       {
-        "rank": 2,
+        "rank": 6,
+        "name": "Hadzic, Saida",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 14,
+        "games": 3,
+        "attempts": null,
+        "perGame": 4.67
+      },
+      {
+        "rank": 7,
         "name": "Idemudia, Miracle",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -249,27 +306,17 @@
         "perGame": 4.67
       },
       {
-        "rank": 3,
-        "name": "GAPPMAYR, Lilly",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 13,
-        "games": 1,
-        "attempts": null,
-        "perGame": 13
-      },
-      {
-        "rank": 4,
-        "name": "Pelzeder, Flora-Sophie",
+        "rank": 8,
+        "name": "HORAKOVA, Agata",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
-        "value": 12,
+        "value": 13,
         "games": 2,
         "attempts": null,
-        "perGame": 6
+        "perGame": 6.5
       },
       {
-        "rank": 5,
+        "rank": 9,
         "name": "Kleiß, Klara",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -279,37 +326,7 @@
         "perGame": 4
       },
       {
-        "rank": 6,
-        "name": "Habring, Hannah",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
-        "value": 11,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5.5
-      },
-      {
-        "rank": 7,
-        "name": "Hadzic, Saida",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
-        "value": 9,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4.5
-      },
-      {
-        "rank": 8,
-        "name": "HORAKOVA, Agata",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
-        "value": 8,
-        "games": 1,
-        "attempts": null,
-        "perGame": 8
-      },
-      {
-        "rank": 9,
+        "rank": 10,
         "name": "Trogrlic, Lana",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -319,27 +336,27 @@
         "perGame": 8
       },
       {
-        "rank": 10,
-        "name": "WAKOLBINGER, Luise",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 6,
-        "games": 1,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
         "rank": 11,
         "name": "RADMAN, Tamara",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 5,
-        "games": 1,
+        "value": 8,
+        "games": 2,
         "attempts": null,
-        "perGame": 5
+        "perGame": 4
       },
       {
         "rank": 12,
+        "name": "Reinwein, Melanie",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 13,
         "name": "Klein, Hanna",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -349,17 +366,37 @@
         "perGame": 1.67
       },
       {
-        "rank": 13,
-        "name": "Reinwein, Melanie",
+        "rank": 14,
+        "name": "Mair, Valentina",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 15,
+        "name": "HARRER, Annika",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 3,
+        "games": 1,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 16,
+        "name": "Sliskovic, Nicole",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 3,
         "games": 2,
         "attempts": null,
         "perGame": 1.5
       },
       {
-        "rank": 14,
+        "rank": 17,
         "name": "Simader, Lucy",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -369,7 +406,7 @@
         "perGame": 1
       },
       {
-        "rank": 15,
+        "rank": 18,
         "name": "Ulrich, Katharina",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -379,17 +416,7 @@
         "perGame": 1
       },
       {
-        "rank": 16,
-        "name": "BANJSKA, Akida",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 17,
+        "rank": 19,
         "name": "DRABAUER, Ylvi",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -399,7 +426,27 @@
         "perGame": 2
       },
       {
-        "rank": 18,
+        "rank": 20,
+        "name": "BANJSKA, Akida",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 21,
+        "name": "Rajic, Marta",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 22,
         "name": "Alanov, Maria",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -409,17 +456,7 @@
         "perGame": 1
       },
       {
-        "rank": 19,
-        "name": "BADESCU, Natalia Adelina",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 20,
+        "rank": 23,
         "name": "Handanagic, Alina",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -429,8 +466,8 @@
         "perGame": 1
       },
       {
-        "rank": 21,
-        "name": "Mair, Valentina",
+        "rank": 24,
+        "name": "Korac, Miljana",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
         "value": 1,
@@ -439,17 +476,17 @@
         "perGame": 1
       },
       {
-        "rank": 22,
-        "name": "Rajic, Marta",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
+        "rank": 25,
+        "name": "BADESCU, Natalia Adelina",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
-        "rank": 23,
+        "rank": 26,
         "name": "Mitter-Retzl, Anja",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -459,7 +496,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 24,
+        "rank": 27,
         "name": "Neubauer, Rosa",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -492,23 +529,43 @@
       },
       {
         "rank": 3,
-        "name": "Hadzic, Saida",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
+        "name": "GAPPMAYR, Lilly",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 2,
+        "games": null,
+        "attempts": 4,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Sliskovic, Nicole",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 1,
         "games": null,
         "attempts": 1,
         "perGame": 0.5
       },
       {
-        "rank": 4,
-        "name": "GAPPMAYR, Lilly",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "rank": 5,
+        "name": "Hadzic, Saida",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 6,
+        "name": "Pelzeder, Flora-Sophie",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 1
+        "perGame": 0.33
       }
     ],
     "zeitstrafen": [
@@ -518,22 +575,12 @@
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 2,
-        "name": "RADMAN, Tamara",
-        "club": "Sportunion EDELWEISS Linz",
-        "team": "Sportunion EDELWEISS Linz / SK Traun",
-        "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 3,
+        "rank": 2,
         "name": "Trogrlic, Lana",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -543,7 +590,7 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "Öller, Johanna",
         "club": "HC LINZ AG",
         "team": "HSC Wels / HC Linz AG Ladies",
@@ -551,6 +598,16 @@
         "games": 1,
         "attempts": null,
         "perGame": 1
+      },
+      {
+        "rank": 4,
+        "name": "Hadzic, Saida",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
       },
       {
         "rank": 5,
@@ -564,9 +621,9 @@
       },
       {
         "rank": 6,
-        "name": "Hadzic, Saida",
-        "club": "HC LINZ AG",
-        "team": "HSC Wels / HC Linz AG Ladies",
+        "name": "BANJSKA, Akida",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -574,6 +631,26 @@
       },
       {
         "rank": 7,
+        "name": "GAPPMAYR, Lilly",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 8,
+        "name": "RADMAN, Tamara",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 9,
         "name": "Idemudia, Miracle",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -583,7 +660,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 8,
+        "rank": 10,
         "name": "Kleiß, Klara",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -593,7 +670,17 @@
         "perGame": 0.33333
       },
       {
-        "rank": 9,
+        "rank": 11,
+        "name": "Reinwein, Melanie",
+        "club": "HC LINZ AG",
+        "team": "HSC Wels / HC Linz AG Ladies",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 12,
         "name": "Simader, Lucy",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -610,9 +697,19 @@
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz / SK Traun",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
+      },
+      {
+        "rank": 2,
+        "name": "RADMAN, Tamara",
+        "club": "Sportunion EDELWEISS Linz",
+        "team": "Sportunion EDELWEISS Linz / SK Traun",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
       }
     ],
     "rot": []
@@ -620,17 +717,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 3,
+      "games": 4,
       "scheduled": 9,
-      "goals": 138,
-      "sevenMAttempts": 18,
-      "sevenMGoals": 12,
-      "twoMin": 11,
-      "yellow": 1,
+      "goals": 190,
+      "sevenMAttempts": 22,
+      "sevenMGoals": 15,
+      "twoMin": 15,
+      "yellow": 3,
       "red": 0,
       "spectators": null,
       "homeWins": 1,
-      "awayWins": 2,
+      "awayWins": 3,
       "draws": 0
     },
     "teams": [
@@ -651,28 +748,28 @@
       },
       {
         "name": "HSC Wels / HC Linz AG Ladies",
-        "games": 2,
+        "games": 3,
         "scheduled": 6,
-        "goals": 57,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 4,
-        "twoMin": 3,
+        "goals": 88,
+        "sevenMAttempts": 9,
+        "sevenMGoals": 5,
+        "twoMin": 5,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {
         "name": "Sportunion EDELWEISS Linz / SK Traun",
-        "games": 1,
+        "games": 2,
         "scheduled": 6,
-        "goals": 27,
-        "sevenMAttempts": 2,
-        "sevenMGoals": 1,
-        "twoMin": 3,
-        "yellow": 1,
+        "goals": 48,
+        "sevenMAttempts": 5,
+        "sevenMGoals": 3,
+        "twoMin": 5,
+        "yellow": 3,
         "red": 0,
         "spectators": null,
         "homeWins": 0,

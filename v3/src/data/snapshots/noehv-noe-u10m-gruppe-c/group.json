@@ -10,6 +10,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91501&championship=N%C3%96HV+26%2F27&group=219010",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91502&championship=N%C3%96HV+26%2F27&group=219010",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91503&championship=N%C3%96HV+26%2F27&group=219010",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91504&championship=N%C3%96HV+26%2F27&group=219010",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91505&championship=N%C3%96HV+26%2F27&group=219010",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91506&championship=N%C3%96HV+26%2F27&group=219010",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=91507&championship=N%C3%96HV+26%2F27&group=219010",
@@ -21,47 +22,35 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=N%C3%96HV+26%2F27&group=219010",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=N%C3%96HV+26%2F27&group=219010"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "Handball Mödling",
-      "played": 5,
-      "won": 5,
+      "played": 6,
+      "won": 6,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 208,
-      "goalsAgainst": 83,
-      "goalDiff": 125,
-      "points": 10
+      "goalsFor": 241,
+      "goalsAgainst": 95,
+      "goalDiff": 146,
+      "points": 12
     },
     {
       "rank": 2,
       "team": "UHC Raiffeisenbank Gänserndorf",
-      "played": 5,
+      "played": 6,
       "won": 4,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 149,
-      "goalsAgainst": 89,
-      "goalDiff": 60,
+      "lost": 2,
+      "goalsFor": 161,
+      "goalsAgainst": 122,
+      "goalDiff": 39,
       "points": 8
     },
     {
       "rank": 3,
-      "team": "roomz JAGS BAC Vöslau",
-      "played": 6,
-      "won": 1,
-      "drawn": 0,
-      "lost": 5,
-      "goalsFor": 90,
-      "goalsAgainst": 172,
-      "goalDiff": -82,
-      "points": 2
-    },
-    {
-      "rank": 4,
       "team": "Perchtoldsdorf Devils",
       "played": 6,
       "won": 1,
@@ -70,6 +59,18 @@
       "goalsFor": 87,
       "goalsAgainst": 190,
       "goalDiff": -103,
+      "points": 2
+    },
+    {
+      "rank": 4,
+      "team": "roomz JAGS BAC Vöslau",
+      "played": 6,
+      "won": 1,
+      "drawn": 0,
+      "lost": 5,
+      "goalsFor": 90,
+      "goalsAgainst": 172,
+      "goalDiff": -82,
       "points": 2
     }
   ],
@@ -336,11 +337,17 @@
       "venueId": "20748",
       "home": "Handball Mödling",
       "away": "UHC Raiffeisenbank Gänserndorf",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 33,
+        "away": 12
+      },
+      "halftime": {
+        "home": 17,
+        "away": 9
+      },
+      "reportId": "91504",
+      "reportApproved": false,
       "note": null,
       "stage": null
     }
@@ -352,23 +359,33 @@
         "name": "GRATZL, Benjamin",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
-        "value": 83,
-        "games": 5,
+        "value": 98,
+        "games": 6,
         "attempts": null,
-        "perGame": 16.6
+        "perGame": 16.33
       },
       {
         "rank": 2,
         "name": "NAGEL, Leonard",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
-        "value": 54,
-        "games": 5,
+        "value": 61,
+        "games": 6,
         "attempts": null,
-        "perGame": 10.8
+        "perGame": 10.17
       },
       {
         "rank": 3,
+        "name": "HARY, Jonas",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 46,
+        "games": 6,
+        "attempts": null,
+        "perGame": 7.67
+      },
+      {
+        "rank": 4,
         "name": "REINECKE, Nick",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -376,16 +393,6 @@
         "games": 6,
         "attempts": null,
         "perGame": 6.83
-      },
-      {
-        "rank": 4,
-        "name": "HARY, Jonas",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 40,
-        "games": 5,
-        "attempts": null,
-        "perGame": 8
       },
       {
         "rank": 5,
@@ -422,20 +429,20 @@
         "name": "LEHNER, Felix",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 22,
-        "games": 5,
+        "value": 23,
+        "games": 6,
         "attempts": null,
-        "perGame": 4.4
+        "perGame": 3.83
       },
       {
         "rank": 9,
         "name": "MELZER, Noel",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 21,
-        "games": 4,
+        "value": 22,
+        "games": 5,
         "attempts": null,
-        "perGame": 5.25
+        "perGame": 4.4
       },
       {
         "rank": 10,
@@ -449,16 +456,36 @@
       },
       {
         "rank": 11,
+        "name": "PLOY, Oscar",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 19,
+        "games": 2,
+        "attempts": null,
+        "perGame": 9.5
+      },
+      {
+        "rank": 12,
         "name": "LAABER, Florian",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
         "value": 16,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3.2
       },
       {
-        "rank": 12,
+        "rank": 13,
+        "name": "KRATOCHWILL, Thomas",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 15,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 14,
         "name": "SETZNAGEL, Thomas",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS BAC Vöslau",
@@ -468,17 +495,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 13,
-        "name": "KRATOCHWILL, Thomas",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 14,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.8
-      },
-      {
-        "rank": 14,
+        "rank": 15,
         "name": "LUDWIG, Colin Niklas",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -488,7 +505,7 @@
         "perGame": 2.8
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "SOWADE, Frederik",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS BAC Vöslau",
@@ -498,24 +515,14 @@
         "perGame": 2.33
       },
       {
-        "rank": 16,
-        "name": "PLOY, Oscar",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 11,
-        "games": 1,
-        "attempts": null,
-        "perGame": 11
-      },
-      {
         "rank": 17,
         "name": "BLAHA, Nikolaj",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 11,
-        "games": 5,
+        "value": 13,
+        "games": 6,
         "attempts": null,
-        "perGame": 2.2
+        "perGame": 2.17
       },
       {
         "rank": 18,
@@ -579,6 +586,16 @@
       },
       {
         "rank": 24,
+        "name": "RENNER, Tobias",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 25,
         "name": "DAINESE, Enzo",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -586,16 +603,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 1
-      },
-      {
-        "rank": 25,
-        "name": "RENNER, Tobias",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
       },
       {
         "rank": 26,
@@ -613,9 +620,9 @@
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
         "value": 3,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
         "rank": 28,
@@ -623,9 +630,9 @@
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
         "value": 3,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
         "rank": 29,
@@ -633,12 +640,22 @@
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
         "value": 3,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.6
+        "perGame": 0.5
       },
       {
         "rank": 30,
+        "name": "HERRIGER, Linus",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
+        "value": 3,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 31,
         "name": "JERNEJ, Paul",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS BAC Vöslau",
@@ -648,17 +665,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 31,
-        "name": "HERRIGER, Linus",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
+        "rank": 32,
+        "name": "RIEDLER, Dominik",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
         "value": 2,
         "games": 5,
         "attempts": null,
         "perGame": 0.4
       },
       {
-        "rank": 32,
+        "rank": 33,
         "name": "TABERY, Herbert",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -668,7 +685,17 @@
         "perGame": 0.33
       },
       {
-        "rank": 33,
+        "rank": 34,
+        "name": "BLAHA, Alexej",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 35,
         "name": "KINDLER, Vincent",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
@@ -678,7 +705,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 34,
+        "rank": 36,
         "name": "PINTER, Theodor",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -688,7 +715,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 35,
+        "rank": 37,
         "name": "SAUERMANN, Konstantin",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -698,7 +725,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 36,
+        "rank": 38,
         "name": "FEDRA, Lorenz",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -708,7 +735,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 37,
+        "rank": 39,
         "name": "KEREKES, Theo",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS BAC Vöslau",
@@ -718,17 +745,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 38,
-        "name": "RIEDLER, Dominik",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 39,
+        "rank": 40,
         "name": "LICHTENSTRASSER, Leo",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
@@ -741,6 +758,16 @@
     "7m": [
       {
         "rank": 1,
+        "name": "HARY, Jonas",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 3,
+        "games": null,
+        "attempts": 4,
+        "perGame": 0.5
+      },
+      {
+        "rank": 2,
         "name": "PONWEISER, Felix",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS BAC Vöslau",
@@ -750,16 +777,6 @@
         "perGame": 0.5
       },
       {
-        "rank": 2,
-        "name": "HARY, Jonas",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.4
-      },
-      {
         "rank": 3,
         "name": "NAGEL, Leonard",
         "club": "Handballclub Mödling",
@@ -767,7 +784,7 @@
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.4
+        "perGame": 0.33
       },
       {
         "rank": 4,
@@ -807,7 +824,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.2
+        "perGame": 0.17
       },
       {
         "rank": 8,
@@ -817,7 +834,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.2
+        "perGame": 0.17
       },
       {
         "rank": 9,
@@ -857,7 +874,7 @@
         "value": 1,
         "games": null,
         "attempts": 3,
-        "perGame": 0.2
+        "perGame": 0.17
       },
       {
         "rank": 13,
@@ -903,9 +920,9 @@
       },
       {
         "rank": 3,
-        "name": "MELZER, Noel",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
+        "name": "RENNER, Tobias",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
         "value": 2,
         "games": 4,
         "attempts": null,
@@ -923,6 +940,16 @@
       },
       {
         "rank": 5,
+        "name": "MELZER, Noel",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 6,
         "name": "SOWADE, Frederik",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS BAC Vöslau",
@@ -932,20 +959,10 @@
         "perGame": 0.33333
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "SAUERMANN, Konstantin",
         "club": "UHLZ Perchtoldsdorf",
         "team": "Perchtoldsdorf Devils",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 7,
-        "name": "WURZL, Paul",
-        "club": "Handballclub Mödling",
-        "team": "Handball Mödling",
         "value": 1,
         "games": 3,
         "attempts": null,
@@ -983,13 +1000,13 @@
       },
       {
         "rank": 11,
-        "name": "BLAHA, Nikolaj",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
+        "name": "WURZL, Paul",
+        "club": "Handballclub Mödling",
+        "team": "Handball Mödling",
         "value": 1,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.25
       },
       {
         "rank": 12,
@@ -1013,33 +1030,33 @@
       },
       {
         "rank": 14,
+        "name": "BLAHA, Nikolaj",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 15,
         "name": "FEITSCH, Marian",
         "club": "UHC Gänserndorf",
         "team": "UHC Raiffeisenbank Gänserndorf",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "GRATZL, Benjamin",
         "club": "Handballclub Mödling",
         "team": "Handball Mödling",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 16,
-        "name": "LEHNER, Felix",
-        "club": "UHC Gänserndorf",
-        "team": "UHC Raiffeisenbank Gänserndorf",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       },
       {
         "rank": 17,
@@ -1053,6 +1070,16 @@
       },
       {
         "rank": 18,
+        "name": "LEHNER, Felix",
+        "club": "UHC Gänserndorf",
+        "team": "UHC Raiffeisenbank Gänserndorf",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 19,
         "name": "PONWEISER, Felix",
         "club": "JAGS Vöslau",
         "team": "roomz JAGS BAC Vöslau",
@@ -1079,32 +1106,32 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 11,
+      "games": 12,
       "scheduled": 12,
-      "goals": 534,
-      "sevenMAttempts": 36,
-      "sevenMGoals": 19,
-      "twoMin": 24,
+      "goals": 579,
+      "sevenMAttempts": 38,
+      "sevenMGoals": 20,
+      "twoMin": 26,
       "yellow": 1,
       "red": 0,
-      "spectators": 310,
-      "homeWins": 4,
+      "spectators": 340,
+      "homeWins": 5,
       "awayWins": 7,
       "draws": 0
     },
     "teams": [
       {
         "name": "Handball Mödling",
-        "games": 5,
+        "games": 6,
         "scheduled": 6,
-        "goals": 208,
+        "goals": 241,
         "sevenMAttempts": 7,
         "sevenMGoals": 4,
-        "twoMin": 3,
+        "twoMin": 5,
         "yellow": 0,
         "red": 0,
-        "spectators": 120,
-        "homeWins": 2,
+        "spectators": 150,
+        "homeWins": 3,
         "awayWins": 3,
         "draws": 0
       },
@@ -1140,15 +1167,15 @@
       },
       {
         "name": "UHC Raiffeisenbank Gänserndorf",
-        "games": 5,
+        "games": 6,
         "scheduled": 6,
-        "goals": 149,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 5,
+        "goals": 161,
+        "sevenMAttempts": 10,
+        "sevenMGoals": 6,
         "twoMin": 7,
         "yellow": 0,
         "red": 0,
-        "spectators": 170,
+        "spectators": 200,
         "homeWins": 2,
         "awayWins": 2,
         "draws": 0

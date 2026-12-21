@@ -3,6 +3,7 @@
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=O%C3%96HV+26%2F27&group=218765",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=O%C3%96HV+26%2F27&group=218765",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92622&championship=O%C3%96HV+26%2F27&group=218765",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92623&championship=O%C3%96HV+26%2F27&group=218765",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92627&championship=O%C3%96HV+26%2F27&group=218765",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92629&championship=O%C3%96HV+26%2F27&group=218765",
@@ -17,20 +18,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=O%C3%96HV+26%2F27&group=218765",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=O%C3%96HV+26%2F27&group=218765"
     ],
-    "importedAt": "2026-12-08T23:17:53.077Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "HC LINZ AG Ladies",
-      "played": 4,
-      "won": 4,
+      "played": 5,
+      "won": 5,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 150,
-      "goalsAgainst": 93,
-      "goalDiff": 57,
-      "points": 8
+      "goalsFor": 182,
+      "goalsAgainst": 121,
+      "goalDiff": 61,
+      "points": 10
     },
     {
       "rank": 2,
@@ -59,13 +60,13 @@
     {
       "rank": 4,
       "team": "HC LINZ AG II",
-      "played": 4,
+      "played": 5,
       "won": 0,
       "drawn": 0,
-      "lost": 4,
-      "goalsFor": 71,
-      "goalsAgainst": 126,
-      "goalDiff": -55,
+      "lost": 5,
+      "goalsFor": 99,
+      "goalsAgainst": 158,
+      "goalDiff": -59,
       "points": 0
     }
   ],
@@ -240,11 +241,17 @@
       "venueId": "18376",
       "home": "HC LINZ AG II",
       "away": "HC LINZ AG Ladies",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 28,
+        "away": 32
+      },
+      "halftime": {
+        "home": 9,
+        "away": 15
+      },
+      "reportId": "92622",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -426,10 +433,10 @@
         "name": "GVERO, Jovana",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG II",
-        "value": 33,
-        "games": 3,
+        "value": 38,
+        "games": 4,
         "attempts": null,
-        "perGame": 11
+        "perGame": 9.5
       },
       {
         "rank": 2,
@@ -443,7 +450,7 @@
       },
       {
         "rank": 3,
-        "name": "STACHELBERGER, Emma",
+        "name": "Odri, Mia",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
         "value": 32,
@@ -453,26 +460,36 @@
       },
       {
         "rank": 4,
-        "name": "Odri, Mia",
+        "name": "STACHELBERGER, Emma",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
-        "value": 30,
-        "games": 3,
+        "value": 32,
+        "games": 5,
         "attempts": null,
-        "perGame": 10
+        "perGame": 6.4
       },
       {
         "rank": 5,
         "name": "Dautovic, Amina",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
-        "value": 26,
-        "games": 4,
+        "value": 27,
+        "games": 5,
         "attempts": null,
-        "perGame": 6.5
+        "perGame": 5.4
       },
       {
         "rank": 6,
+        "name": "Schneider, Marie",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG Ladies",
+        "value": 27,
+        "games": 5,
+        "attempts": null,
+        "perGame": 5.4
+      },
+      {
+        "rank": 7,
         "name": "Ritter, Olivia",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -482,7 +499,7 @@
         "perGame": 6.67
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Klein, Hanna",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -492,7 +509,7 @@
         "perGame": 6.33
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Merz, Eva",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -502,7 +519,17 @@
         "perGame": 6.33
       },
       {
-        "rank": 9,
+        "rank": 10,
+        "name": "BAGI, Ines",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG Ladies",
+        "value": 18,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.6
+      },
+      {
+        "rank": 11,
         "name": "GERZIC, Hana",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz",
@@ -512,7 +539,17 @@
         "perGame": 5.67
       },
       {
-        "rank": 10,
+        "rank": 12,
+        "name": "Dedic, Ejna-Emina",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG Ladies",
+        "value": 17,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.4
+      },
+      {
+        "rank": 13,
         "name": "KADUSIC, Melina",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz",
@@ -522,17 +559,17 @@
         "perGame": 5.33
       },
       {
-        "rank": 11,
-        "name": "Schneider, Marie",
+        "rank": 14,
+        "name": "Buzori, Jessica",
         "club": "HC LINZ AG",
-        "team": "HC LINZ AG Ladies",
+        "team": "HC LINZ AG II",
         "value": 16,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3.2
       },
       {
-        "rank": 12,
+        "rank": 15,
         "name": "VUJANOVIC, Andrijana",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz",
@@ -542,17 +579,7 @@
         "perGame": 5
       },
       {
-        "rank": 13,
-        "name": "Dedic, Ejna-Emina",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG Ladies",
-        "value": 15,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.75
-      },
-      {
-        "rank": 14,
+        "rank": 16,
         "name": "GVERO, Jovana",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG II",
@@ -562,17 +589,7 @@
         "perGame": 4.67
       },
       {
-        "rank": 15,
-        "name": "Buzori, Jessica",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG II",
-        "value": 14,
-        "games": 4,
-        "attempts": null,
-        "perGame": 3.5
-      },
-      {
-        "rank": 16,
+        "rank": 17,
         "name": "JOVANOVIC, Jelena",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz",
@@ -582,7 +599,7 @@
         "perGame": 3.67
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Moshref, Laila",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -592,8 +609,8 @@
         "perGame": 5
       },
       {
-        "rank": 18,
-        "name": "BAGI, Ines",
+        "rank": 19,
+        "name": "STEINKELLNER, Anna",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
         "value": 9,
@@ -602,7 +619,37 @@
         "perGame": 2.25
       },
       {
-        "rank": 19,
+        "rank": 20,
+        "name": "CACIC, Paula",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG II",
+        "value": 8,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.6
+      },
+      {
+        "rank": 21,
+        "name": "GARIC, Karolina",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG II",
+        "value": 7,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.4
+      },
+      {
+        "rank": 22,
+        "name": "Kranjec, Anna",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG II",
+        "value": 7,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1.4
+      },
+      {
+        "rank": 23,
         "name": "Oberndorfinger, Madeleine",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -612,28 +659,8 @@
         "perGame": 2
       },
       {
-        "rank": 20,
-        "name": "CACIC, Paula",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG II",
-        "value": 6,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 21,
-        "name": "STEINKELLNER, Anna",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG Ladies",
-        "value": 5,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.67
-      },
-      {
-        "rank": 22,
-        "name": "Kranjec, Anna",
+        "rank": 24,
+        "name": "BITTNER, Amelie",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG II",
         "value": 5,
@@ -642,17 +669,47 @@
         "perGame": 1.25
       },
       {
-        "rank": 23,
-        "name": "Markovska, Nika",
+        "rank": 25,
+        "name": "Mrdan, Jana",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG II",
-        "value": 3,
-        "games": 3,
+        "value": 5,
+        "games": 5,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 24,
+        "rank": 26,
+        "name": "GRAßBERGER, Carolina",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG II",
+        "value": 4,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 27,
+        "name": "Markovska, Nika",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG II",
+        "value": 4,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 28,
+        "name": "Pasagic, Mia",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG II",
+        "value": 4,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.8
+      },
+      {
+        "rank": 29,
         "name": "NEDIC, Gloria",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz",
@@ -662,7 +719,7 @@
         "perGame": 1
       },
       {
-        "rank": 25,
+        "rank": 30,
         "name": "Debnar, Rose",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG II",
@@ -672,17 +729,7 @@
         "perGame": 1
       },
       {
-        "rank": 26,
-        "name": "BITTNER, Amelie",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG II",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
-      },
-      {
-        "rank": 27,
+        "rank": 31,
         "name": "Demireva, Mina",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -692,47 +739,27 @@
         "perGame": 0.67
       },
       {
-        "rank": 28,
-        "name": "GARIC, Karolina",
+        "rank": 32,
+        "name": "ROSCHOW, Johanna",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG II",
         "value": 2,
-        "games": 4,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.67
       },
       {
-        "rank": 29,
+        "rank": 33,
         "name": "Handanagic, Alma",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG II",
         "value": 2,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.4
       },
       {
-        "rank": 30,
-        "name": "Mrdan, Jana",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG II",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 31,
-        "name": "Pasagic, Mia",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG II",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 32,
+        "rank": 34,
         "name": "ROSCHOW, Johanna",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG II",
@@ -742,7 +769,7 @@
         "perGame": 1
       },
       {
-        "rank": 33,
+        "rank": 35,
         "name": "Oberndorfinger, Melissa",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -752,7 +779,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 34,
+        "rank": 36,
         "name": "RUMENOVSKA, Emili",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz",
@@ -781,7 +808,7 @@
         "value": 4,
         "games": null,
         "attempts": 6,
-        "perGame": 1.33
+        "perGame": 1
       },
       {
         "rank": 3,
@@ -791,7 +818,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 4,
@@ -801,7 +828,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 5,
@@ -811,7 +838,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.25
+        "perGame": 0.2
       },
       {
         "rank": 6,
@@ -831,9 +858,9 @@
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
         "value": 4,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.8
       },
       {
         "rank": 2,
@@ -857,26 +884,6 @@
       },
       {
         "rank": 4,
-        "name": "Buzori, Jessica",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG II",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 5,
-        "name": "Schneider, Marie",
-        "club": "HC LINZ AG",
-        "team": "HC LINZ AG Ladies",
-        "value": 2,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 6,
         "name": "Moshref, Laila",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -886,17 +893,27 @@
         "perGame": 0.5
       },
       {
-        "rank": 7,
-        "name": "GVERO, Jovana",
+        "rank": 5,
+        "name": "Buzori, Jessica",
         "club": "HC LINZ AG",
-        "team": "HC LINZ AG Ladies",
-        "value": 1,
-        "games": 3,
+        "team": "HC LINZ AG II",
+        "value": 2,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.4
       },
       {
-        "rank": 8,
+        "rank": 6,
+        "name": "Schneider, Marie",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG Ladies",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 7,
         "name": "JOVANOVIC, Jelena",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz",
@@ -906,7 +923,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "KADUSIC, Melina",
         "club": "Sportunion EDELWEISS Linz",
         "team": "Sportunion EDELWEISS Linz",
@@ -916,7 +933,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "Ritter, Olivia",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
@@ -926,14 +943,24 @@
         "perGame": 0.33333
       },
       {
-        "rank": 11,
-        "name": "Dautovic, Amina",
+        "rank": 10,
+        "name": "GVERO, Jovana",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
         "value": 1,
         "games": 4,
         "attempts": null,
         "perGame": 0.25
+      },
+      {
+        "rank": 11,
+        "name": "Dautovic, Amina",
+        "club": "HC LINZ AG",
+        "team": "HC LINZ AG Ladies",
+        "value": 1,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.2
       }
     ],
     "gelb": [],
@@ -944,18 +971,18 @@
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
         "value": 1,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 0.25
+        "perGame": 0.2
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 7,
+      "games": 8,
       "scheduled": 18,
-      "goals": 393,
+      "goals": 453,
       "sevenMAttempts": 22,
       "sevenMGoals": 13,
       "twoMin": 18,
@@ -963,7 +990,7 @@
       "red": 1,
       "spectators": null,
       "homeWins": 5,
-      "awayWins": 2,
+      "awayWins": 3,
       "draws": 0
     },
     "teams": [
@@ -984,9 +1011,9 @@
       },
       {
         "name": "HC LINZ AG II",
-        "games": 4,
+        "games": 5,
         "scheduled": 9,
-        "goals": 71,
+        "goals": 99,
         "sevenMAttempts": 6,
         "sevenMGoals": 4,
         "twoMin": 3,
@@ -999,9 +1026,9 @@
       },
       {
         "name": "HC LINZ AG Ladies",
-        "games": 4,
+        "games": 5,
         "scheduled": 9,
-        "goals": 150,
+        "goals": 182,
         "sevenMAttempts": 4,
         "sevenMGoals": 3,
         "twoMin": 7,
@@ -1009,7 +1036,7 @@
         "red": 1,
         "spectators": null,
         "homeWins": 3,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {

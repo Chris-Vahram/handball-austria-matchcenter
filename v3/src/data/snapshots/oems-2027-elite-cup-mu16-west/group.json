@@ -14,7 +14,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218574",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218574"
     ],
-    "importedAt": "2026-12-10T00:56:35.044Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [
     {
@@ -31,6 +31,18 @@
     },
     {
       "rank": 2,
+      "team": "SMC Innsbruck Handball Tirol",
+      "played": 4,
+      "won": 2,
+      "drawn": 0,
+      "lost": 2,
+      "goalsFor": 112,
+      "goalsAgainst": 123,
+      "goalDiff": -11,
+      "points": 4
+    },
+    {
+      "rank": 3,
       "team": "Bregenz Handball",
       "played": 2,
       "won": 1,
@@ -42,34 +54,22 @@
       "points": 2
     },
     {
-      "rank": 3,
-      "team": "SMC Innsbruck Handball Tirol",
-      "played": 3,
-      "won": 1,
-      "drawn": 0,
-      "lost": 2,
-      "goalsFor": 83,
-      "goalsAgainst": 102,
-      "goalDiff": -19,
-      "points": 2
-    },
-    {
       "rank": 4,
       "team": "Sparkasse Schwaz Handball Tirol",
-      "played": 1,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 24,
-      "goalsAgainst": 34,
-      "goalDiff": -10,
+      "lost": 2,
+      "goalsFor": 45,
+      "goalsAgainst": 63,
+      "goalDiff": -18,
       "points": 0
     }
   ],
   "matches": [
     {
       "number": 4,
-      "round": 1,
+      "round": 2,
       "date": "2026-09-20",
       "time": "14:30",
       "venue": "Sporthalle Hötting-West",
@@ -92,7 +92,7 @@
     },
     {
       "number": 12,
-      "round": 2,
+      "round": 6,
       "date": "2026-10-04",
       "time": "14:15",
       "venue": "Sporthalle Hötting-West",
@@ -115,7 +115,7 @@
     },
     {
       "number": 8,
-      "round": 3,
+      "round": 4,
       "date": "2026-10-11",
       "time": "16:30",
       "venue": "Sporthalle Hötting-West",
@@ -138,7 +138,7 @@
     },
     {
       "number": 11,
-      "round": 4,
+      "round": 6,
       "date": "2026-10-24",
       "time": "16:15",
       "venue": "Handball-Arena Bregenz",
@@ -161,16 +161,22 @@
     },
     {
       "number": 6,
-      "round": 5,
+      "round": 3,
       "date": "2026-12-20",
       "time": "12:00",
       "venue": "Sporthalle Schwaz Ost",
       "venueId": "18613",
       "home": "Sparkasse Schwaz Handball Tirol",
       "away": "SMC Innsbruck Handball Tirol",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
+      "status": "played",
+      "score": {
+        "home": 21,
+        "away": 29
+      },
+      "halftime": {
+        "home": 12,
+        "away": 14
+      },
       "reportId": null,
       "reportApproved": null,
       "note": null,
@@ -178,7 +184,7 @@
     },
     {
       "number": 5,
-      "round": 6,
+      "round": 3,
       "date": "2027-01-17",
       "time": "16:00",
       "venue": "Sporthalle am See Hard",
@@ -195,7 +201,7 @@
     },
     {
       "number": 2,
-      "round": 7,
+      "round": 1,
       "date": "2027-01-31",
       "time": "15:30",
       "venue": "Handball-Arena Bregenz",
@@ -211,8 +217,25 @@
       "stage": null
     },
     {
+      "number": 10,
+      "round": 5,
+      "date": "2027-02-06",
+      "time": "16:00",
+      "venue": "Sporthalle am See Hard",
+      "venueId": "18507",
+      "home": "ALPLA HC Hard",
+      "away": "SMC Innsbruck Handball Tirol",
+      "status": "scheduled",
+      "score": null,
+      "halftime": null,
+      "reportId": null,
+      "reportApproved": null,
+      "note": null,
+      "stage": null
+    },
+    {
       "number": 3,
-      "round": 8,
+      "round": 2,
       "date": "2027-02-13",
       "time": "15:30",
       "venue": "Sporthalle Schwaz Ost",
@@ -229,7 +252,7 @@
     },
     {
       "number": 7,
-      "round": 9,
+      "round": 4,
       "date": "2027-03-27",
       "time": "15:30",
       "venue": "Sporthalle Schwaz Ost",
@@ -246,7 +269,7 @@
     },
     {
       "number": 9,
-      "round": 10,
+      "round": 5,
       "date": "2027-04-03",
       "time": "14:00",
       "venue": "Schendlingerhalle",
@@ -263,7 +286,7 @@
     },
     {
       "number": 1,
-      "round": 11,
+      "round": 1,
       "date": "2027-04-10",
       "time": "16:00",
       "venue": "Sporthalle am See Hard",
@@ -286,10 +309,10 @@
         "name": "Oberladstätter, Yannis",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
-        "value": 20,
-        "games": 3,
+        "value": 22,
+        "games": 4,
         "attempts": null,
-        "perGame": 6.67
+        "perGame": 5.5
       },
       {
         "rank": 2,
@@ -303,6 +326,26 @@
       },
       {
         "rank": 3,
+        "name": "Saikkonen, Samuel",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 19,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6.33
+      },
+      {
+        "rank": 4,
+        "name": "DRESEN, Laurenz",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 19,
+        "games": 4,
+        "attempts": null,
+        "perGame": 4.75
+      },
+      {
+        "rank": 5,
         "name": "Hannesson, Jóhann Ülfur",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -312,7 +355,17 @@
         "perGame": 9
       },
       {
-        "rank": 4,
+        "rank": 6,
+        "name": "Müller, Tobias",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 18,
+        "games": 2,
+        "attempts": null,
+        "perGame": 9
+      },
+      {
+        "rank": 7,
         "name": "Gigl, Viktor",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -322,17 +375,17 @@
         "perGame": 7.5
       },
       {
-        "rank": 5,
-        "name": "DRESEN, Laurenz",
+        "rank": 8,
+        "name": "Maier, Henrik",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
         "value": 14,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 4.67
+        "perGame": 3.5
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "Molnar, Henri",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -342,17 +395,17 @@
         "perGame": 6.5
       },
       {
-        "rank": 7,
-        "name": "Saikkonen, Samuel",
+        "rank": 10,
+        "name": "REINSTALLER, Felix",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
         "value": 12,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 6
+        "perGame": 4
       },
       {
-        "rank": 8,
+        "rank": 11,
         "name": "Künz, Lukas",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -362,37 +415,27 @@
         "perGame": 5.5
       },
       {
-        "rank": 9,
-        "name": "REINSTALLER, Felix",
+        "rank": 12,
+        "name": "Steinlechner, Jonas",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
-        "value": 10,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5
-      },
-      {
-        "rank": 10,
-        "name": "Maier, Henrik",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 10,
+        "value": 11,
         "games": 3,
         "attempts": null,
-        "perGame": 3.33
+        "perGame": 3.67
       },
       {
-        "rank": 11,
-        "name": "Müller, Tobias",
+        "rank": 13,
+        "name": "Matanovic, Dominik",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
         "value": 9,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 9
+        "perGame": 4.5
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "Beiter, Albert",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -402,7 +445,7 @@
         "perGame": 4
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "Gerstenbrand, Marius",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -412,7 +455,7 @@
         "perGame": 4
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "Gutensohn, Finn",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -422,7 +465,17 @@
         "perGame": 4
       },
       {
-        "rank": 15,
+        "rank": 17,
+        "name": "Ledermair, Dominic",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 8,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 18,
         "name": "COPONY, Aurelio",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -432,37 +485,27 @@
         "perGame": 3.5
       },
       {
-        "rank": 16,
-        "name": "Matanovic, Dominik",
+        "rank": 19,
+        "name": "Eder, Jonathan",
         "club": "Sparkasse Schwaz Handball Tirol",
         "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 6,
-        "games": 1,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 17,
-        "name": "Steinlechner, Jonas",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 6,
+        "value": 7,
         "games": 2,
         "attempts": null,
-        "perGame": 3
+        "perGame": 3.5
       },
       {
-        "rank": 18,
+        "rank": 20,
         "name": "Nagy-Tajti, Noel",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
         "value": 6,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.5
       },
       {
-        "rank": 19,
+        "rank": 21,
         "name": "Haller, Jake",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -472,17 +515,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 20,
-        "name": "Eder, Jonathan",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 4,
-        "games": 1,
+        "rank": 22,
+        "name": "Lassner, Laurenz",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 5,
+        "games": 3,
         "attempts": null,
-        "perGame": 4
+        "perGame": 1.67
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "Richter, Fynn",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -492,17 +535,7 @@
         "perGame": 2
       },
       {
-        "rank": 22,
-        "name": "Ledermair, Dominic",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 23,
+        "rank": 24,
         "name": "Lazic, Vuk",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -512,7 +545,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 24,
+        "rank": 25,
         "name": "Metelko, Elias",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -522,7 +555,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 25,
+        "rank": 26,
         "name": "Neufer, Felix",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -532,7 +565,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 26,
+        "rank": 27,
         "name": "Stemmer, Maximilian",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -540,16 +573,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 1.5
-      },
-      {
-        "rank": 27,
-        "name": "Kirchmair, Lorenz",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
       },
       {
         "rank": 28,
@@ -573,9 +596,9 @@
       },
       {
         "rank": 30,
-        "name": "Lassner, Laurenz",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
+        "name": "Kirchmair, Lorenz",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
         "value": 2,
         "games": 2,
         "attempts": null,
@@ -593,6 +616,16 @@
       },
       {
         "rank": 32,
+        "name": "Reifer-Kahrer, Julian",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 2,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 33,
         "name": "Aigner, Maximilian",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
@@ -602,7 +635,7 @@
         "perGame": 1
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "Bergt, Leander",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
@@ -612,7 +645,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "Diem, Bruno",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -622,7 +655,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 35,
+        "rank": 36,
         "name": "Holmes, Fredrik",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -632,7 +665,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 36,
+        "rank": 37,
+        "name": "Maier, Daniel",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 38,
         "name": "Raschke, Levi",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -640,16 +683,6 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
-      },
-      {
-        "rank": 37,
-        "name": "Reifer-Kahrer, Julian",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33
       }
     ],
     "7m": [
@@ -665,6 +698,16 @@
       },
       {
         "rank": 2,
+        "name": "Saikkonen, Samuel",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 4,
+        "games": null,
+        "attempts": 6,
+        "perGame": 1.33
+      },
+      {
+        "rank": 3,
         "name": "Gigl, Viktor",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -674,43 +717,33 @@
         "perGame": 1.5
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Oberladstätter, Yannis",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
         "value": 3,
         "games": null,
         "attempts": 3,
-        "perGame": 1
-      },
-      {
-        "rank": 4,
-        "name": "Saikkonen, Samuel",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 3,
-        "games": null,
-        "attempts": 4,
-        "perGame": 1.5
+        "perGame": 0.75
       },
       {
         "rank": 5,
-        "name": "Ledermair, Dominic",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 2,
-        "games": null,
-        "attempts": 3,
-        "perGame": 2
-      },
-      {
-        "rank": 6,
         "name": "Gutensohn, Finn",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
         "value": 2,
         "games": null,
         "attempts": 3,
+        "perGame": 1
+      },
+      {
+        "rank": 6,
+        "name": "Ledermair, Dominic",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 2,
+        "games": null,
+        "attempts": 4,
         "perGame": 1
       },
       {
@@ -721,7 +754,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 8,
@@ -740,8 +773,8 @@
         "team": "SMC Innsbruck Handball Tirol",
         "value": 1,
         "games": null,
-        "attempts": 1,
-        "perGame": 0.5
+        "attempts": 2,
+        "perGame": 0.33
       },
       {
         "rank": 10,
@@ -751,7 +784,7 @@
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.33
+        "perGame": 0.25
       }
     ],
     "zeitstrafen": [
@@ -807,9 +840,9 @@
       },
       {
         "rank": 6,
-        "name": "REINSTALLER, Felix",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
+        "name": "Maier, Daniel",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
         "value": 2,
         "games": 2,
         "attempts": null,
@@ -817,6 +850,16 @@
       },
       {
         "rank": 7,
+        "name": "Müller, Tobias",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 8,
         "name": "Safranko, Matko",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -826,20 +869,10 @@
         "perGame": 1
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Aigner, Maximilian",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 9,
-        "name": "Eder, Jonathan",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -857,27 +890,27 @@
       },
       {
         "rank": 11,
-        "name": "Matanovic, Dominik",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 1,
-        "games": 1,
+        "name": "Maier, Henrik",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.75
       },
       {
         "rank": 12,
-        "name": "Müller, Tobias",
-        "club": "Sparkasse Schwaz Handball Tirol",
-        "team": "Sparkasse Schwaz Handball Tirol",
-        "value": 1,
-        "games": 1,
+        "name": "Lassner, Laurenz",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.66667
       },
       {
         "rank": 13,
-        "name": "Maier, Henrik",
+        "name": "REINSTALLER, Felix",
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
         "value": 2,
@@ -891,9 +924,9 @@
         "club": "HIT (SMC Innsbruck Handball Tirol)",
         "team": "SMC Innsbruck Handball Tirol",
         "value": 2,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.66667
+        "perGame": 0.5
       },
       {
         "rank": 15,
@@ -927,6 +960,16 @@
       },
       {
         "rank": 18,
+        "name": "Eder, Jonathan",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 19,
         "name": "Gutensohn, Finn",
         "club": "Alpla HC Hard",
         "team": "ALPLA HC Hard",
@@ -936,7 +979,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 19,
+        "rank": 20,
+        "name": "Matanovic, Dominik",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 21,
         "name": "Metelko, Elias",
         "club": "Bregenz Handball",
         "team": "Bregenz Handball",
@@ -966,24 +1019,45 @@
         "games": 2,
         "attempts": null,
         "perGame": 0.5
+      },
+      {
+        "rank": 3,
+        "name": "Matanovic, Dominik",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
       }
     ],
-    "rot": []
+    "rot": [
+      {
+        "rank": 1,
+        "name": "Maier, Daniel",
+        "club": "Sparkasse Schwaz Handball Tirol",
+        "team": "Sparkasse Schwaz Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 4,
+      "games": 5,
       "scheduled": 12,
-      "goals": 244,
-      "sevenMAttempts": 33,
-      "sevenMGoals": 25,
-      "twoMin": 32,
-      "yellow": 4,
-      "red": 0,
+      "goals": 294,
+      "sevenMAttempts": 38,
+      "sevenMGoals": 26,
+      "twoMin": 38,
+      "yellow": 5,
+      "red": 1,
       "spectators": null,
       "homeWins": 1,
-      "awayWins": 3,
+      "awayWins": 4,
       "draws": 0
     },
     "teams": [
@@ -1019,29 +1093,29 @@
       },
       {
         "name": "SMC Innsbruck Handball Tirol",
-        "games": 3,
+        "games": 4,
         "scheduled": 6,
-        "goals": 83,
-        "sevenMAttempts": 11,
-        "sevenMGoals": 8,
-        "twoMin": 8,
+        "goals": 112,
+        "sevenMAttempts": 14,
+        "sevenMGoals": 9,
+        "twoMin": 11,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       },
       {
         "name": "Sparkasse Schwaz Handball Tirol",
-        "games": 1,
+        "games": 2,
         "scheduled": 6,
-        "goals": 24,
-        "sevenMAttempts": 5,
+        "goals": 45,
+        "sevenMAttempts": 7,
         "sevenMGoals": 3,
-        "twoMin": 4,
-        "yellow": 0,
-        "red": 0,
+        "twoMin": 7,
+        "yellow": 1,
+        "red": 1,
         "spectators": null,
         "homeWins": 0,
         "awayWins": 0,

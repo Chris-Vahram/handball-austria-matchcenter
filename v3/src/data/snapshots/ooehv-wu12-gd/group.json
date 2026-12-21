@@ -4,6 +4,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=O%C3%96HV+26%2F27&group=218756",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=O%C3%96HV+26%2F27&group=218756",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92961&championship=O%C3%96HV+26%2F27&group=218756",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92962&championship=O%C3%96HV+26%2F27&group=218756",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92963&championship=O%C3%96HV+26%2F27&group=218756",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92968&championship=O%C3%96HV+26%2F27&group=218756",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=92971&championship=O%C3%96HV+26%2F27&group=218756",
@@ -14,7 +15,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=O%C3%96HV+26%2F27&group=218756",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=O%C3%96HV+26%2F27&group=218756"
     ],
-    "importedAt": "2026-12-03T23:10:26.493Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [
     {
@@ -32,25 +33,25 @@
     {
       "rank": 2,
       "team": "ASKÖ HC Urfahr",
-      "played": 2,
-      "won": 1,
+      "played": 3,
+      "won": 2,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 49,
-      "goalsAgainst": 27,
-      "goalDiff": 22,
-      "points": 2
+      "goalsFor": 85,
+      "goalsAgainst": 36,
+      "goalDiff": 49,
+      "points": 4
     },
     {
       "rank": 3,
       "team": "Handball Eferding",
-      "played": 3,
+      "played": 4,
       "won": 0,
       "drawn": 0,
-      "lost": 3,
-      "goalsFor": 19,
-      "goalsAgainst": 106,
-      "goalDiff": -87,
+      "lost": 4,
+      "goalsFor": 28,
+      "goalsAgainst": 142,
+      "goalDiff": -114,
       "points": 0
     }
   ],
@@ -156,11 +157,17 @@
       "venueId": "18369",
       "home": "ASKÖ HC Urfahr",
       "away": "Handball Eferding",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 36,
+        "away": 9
+      },
+      "halftime": {
+        "home": 17,
+        "away": 3
+      },
+      "reportId": "92962",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -298,6 +305,16 @@
       },
       {
         "rank": 2,
+        "name": "Simader, Lucy",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 17,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5.67
+      },
+      {
+        "rank": 3,
         "name": "Dautovic, Amina",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -307,7 +324,7 @@
         "perGame": 4.33
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "SCHNEIDER, Lena",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -315,16 +332,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 4
-      },
-      {
-        "rank": 4,
-        "name": "Simader, Lucy",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 11,
-        "games": 2,
-        "attempts": null,
-        "perGame": 5.5
       },
       {
         "rank": 5,
@@ -338,6 +345,26 @@
       },
       {
         "rank": 6,
+        "name": "Schöggl, Anna",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 11,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.67
+      },
+      {
+        "rank": 7,
+        "name": "Badic, Majla",
+        "club": "Sportunion Wels Handball",
+        "team": "Handball Eferding",
+        "value": 11,
+        "games": 4,
+        "attempts": null,
+        "perGame": 2.75
+      },
+      {
+        "rank": 8,
         "name": "Dedic, Ejna-Emina",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -347,17 +374,27 @@
         "perGame": 5
       },
       {
-        "rank": 7,
-        "name": "Badic, Majla",
-        "club": "Sportunion Wels Handball",
-        "team": "Handball Eferding",
+        "rank": 9,
+        "name": "Klein, Hanna",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
         "value": 10,
         "games": 3,
         "attempts": null,
         "perGame": 3.33
       },
       {
-        "rank": 8,
+        "rank": 10,
+        "name": "Merz, Eva",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 10,
+        "games": 3,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 11,
         "name": "SOMMER, Magdalena",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -367,27 +404,17 @@
         "perGame": 3.33
       },
       {
-        "rank": 9,
-        "name": "Merz, Eva",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 8,
-        "games": 2,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 10,
+        "rank": 12,
         "name": "Mitter-Retzl, Anja",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
-        "value": 8,
-        "games": 2,
+        "value": 9,
+        "games": 3,
         "attempts": null,
-        "perGame": 4
+        "perGame": 3
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "Odri, Mia",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -397,17 +424,27 @@
         "perGame": 4
       },
       {
-        "rank": 12,
-        "name": "Klein, Hanna",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 5,
-        "games": 2,
+        "rank": 14,
+        "name": "Pichler, Sophia",
+        "club": "Sportunion Wels Handball",
+        "team": "Handball Eferding",
+        "value": 7,
+        "games": 4,
         "attempts": null,
-        "perGame": 2.5
+        "perGame": 1.75
       },
       {
-        "rank": 13,
+        "rank": 15,
+        "name": "Ritter, Olivia",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 16,
         "name": "Losbichler, Olivia",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -417,7 +454,47 @@
         "perGame": 2.5
       },
       {
-        "rank": 14,
+        "rank": 17,
+        "name": "Windhager, Hannah",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 18,
+        "name": "Moshref, Laila",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 19,
+        "name": "Ulrich, Katharina",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 20,
+        "name": "Tawadrous, Skylar",
+        "club": "Sportunion Wels Handball",
+        "team": "Handball Eferding",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 21,
         "name": "NECHITA, Lea Michelle",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -427,57 +504,17 @@
         "perGame": 2
       },
       {
-        "rank": 15,
-        "name": "Schöggl, Anna",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 16,
+        "rank": 22,
         "name": "Weberberger, Rosanne",
         "club": "Sportunion Wels Handball",
         "team": "Handball Eferding",
         "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 17,
-        "name": "Moshref, Laila",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 3,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 18,
-        "name": "Tawadrous, Skylar",
-        "club": "Sportunion Wels Handball",
-        "team": "Handball Eferding",
-        "value": 3,
         "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 1.33
       },
       {
-        "rank": 19,
-        "name": "Windhager, Hannah",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 20,
+        "rank": 23,
         "name": "BAGI, Ines",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -487,40 +524,10 @@
         "perGame": 1
       },
       {
-        "rank": 21,
+        "rank": 24,
         "name": "Nikolenko, Iryna",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 22,
-        "name": "Straßmayer, Anja",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 23,
-        "name": "Ulrich, Katharina",
-        "club": "ASKÖ Urfahr",
-        "team": "ASKÖ HC Urfahr",
-        "value": 2,
-        "games": 2,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 24,
-        "name": "Pichler, Sophia",
-        "club": "Sportunion Wels Handball",
-        "team": "Handball Eferding",
         "value": 2,
         "games": 3,
         "attempts": null,
@@ -538,13 +545,13 @@
       },
       {
         "rank": 26,
-        "name": "Neubauer, Rosa",
+        "name": "Straßmayer, Anja",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
-        "value": 1,
-        "games": 1,
+        "value": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.67
       },
       {
         "rank": 27,
@@ -558,7 +565,7 @@
       },
       {
         "rank": 28,
-        "name": "Ritter, Olivia",
+        "name": "Neubauer, Rosa",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
@@ -568,6 +575,26 @@
       },
       {
         "rank": 29,
+        "name": "Oberndorfinger, Melissa",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 30,
+        "name": "Oberndorfinger, Madeleine",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 31,
         "name": "STEINKELLNER, Anna",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -575,6 +602,16 @@
         "games": 3,
         "attempts": null,
         "perGame": 0.33
+      },
+      {
+        "rank": 32,
+        "name": "Hahn-Hahn, Valerie",
+        "club": "Sportunion Wels Handball",
+        "team": "Handball Eferding",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "7m": [
@@ -590,36 +627,46 @@
       },
       {
         "rank": 2,
+        "name": "Oberndorfinger, Madeleine",
+        "club": "ASKÖ Urfahr",
+        "team": "ASKÖ HC Urfahr",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.33
+      },
+      {
+        "rank": 3,
         "name": "Ritter, Olivia",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Simader, Lucy",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Merz, Eva",
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
         "games": null,
         "attempts": 2,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "SOMMER, Magdalena",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -632,36 +679,26 @@
     "zeitstrafen": [
       {
         "rank": 1,
-        "name": "Badic, Majla",
-        "club": "Sportunion Wels Handball",
-        "team": "Handball Eferding",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 2,
         "name": "Hager-Rumersdorfer, Helena",
         "club": "Sportunion Wels Handball",
         "team": "Handball Eferding",
-        "value": 1,
-        "games": 2,
+        "value": 3,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 1
+      },
+      {
+        "rank": 2,
+        "name": "Badic, Majla",
+        "club": "Sportunion Wels Handball",
+        "team": "Handball Eferding",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
       },
       {
         "rank": 3,
-        "name": "Weberberger, Rosanne",
-        "club": "Sportunion Wels Handball",
-        "team": "Handball Eferding",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 4,
         "name": "STEINKELLNER, Anna",
         "club": "HC LINZ AG",
         "team": "HC LINZ AG Ladies",
@@ -671,14 +708,34 @@
         "perGame": 0.33333
       },
       {
-        "rank": 5,
-        "name": "Sütö, Lili",
+        "rank": 4,
+        "name": "Weberberger, Rosanne",
         "club": "Sportunion Wels Handball",
         "team": "Handball Eferding",
         "value": 1,
         "games": 3,
         "attempts": null,
         "perGame": 0.33333
+      },
+      {
+        "rank": 5,
+        "name": "Pichler, Sophia",
+        "club": "Sportunion Wels Handball",
+        "team": "Handball Eferding",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 6,
+        "name": "Sütö, Lili",
+        "club": "Sportunion Wels Handball",
+        "team": "Handball Eferding",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
       }
     ],
     "gelb": [
@@ -688,9 +745,9 @@
         "club": "ASKÖ Urfahr",
         "team": "ASKÖ HC Urfahr",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
         "rank": 2,
@@ -698,9 +755,9 @@
         "club": "Sportunion Wels Handball",
         "team": "Handball Eferding",
         "value": 1,
-        "games": 3,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.33333
+        "perGame": 0.25
       }
     ],
     "rot": []
@@ -708,43 +765,43 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 4,
+      "games": 5,
       "scheduled": 12,
-      "goals": 166,
-      "sevenMAttempts": 11,
-      "sevenMGoals": 5,
-      "twoMin": 6,
+      "goals": 211,
+      "sevenMAttempts": 12,
+      "sevenMGoals": 6,
+      "twoMin": 10,
       "yellow": 2,
       "red": 0,
       "spectators": null,
-      "homeWins": 2,
+      "homeWins": 3,
       "awayWins": 2,
       "draws": 0
     },
     "teams": [
       {
         "name": "ASKÖ HC Urfahr",
-        "games": 2,
+        "games": 3,
         "scheduled": 8,
-        "goals": 49,
-        "sevenMAttempts": 5,
-        "sevenMGoals": 3,
+        "goals": 85,
+        "sevenMAttempts": 6,
+        "sevenMGoals": 4,
         "twoMin": 0,
         "yellow": 1,
         "red": 0,
         "spectators": null,
-        "homeWins": 0,
+        "homeWins": 1,
         "awayWins": 1,
         "draws": 0
       },
       {
         "name": "Handball Eferding",
-        "games": 3,
+        "games": 4,
         "scheduled": 8,
-        "goals": 19,
+        "goals": 28,
         "sevenMAttempts": 1,
         "sevenMGoals": 0,
-        "twoMin": 5,
+        "twoMin": 9,
         "yellow": 1,
         "red": 0,
         "spectators": null,

@@ -7,6 +7,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95049&championship=WHV+26%2F27&group=218869",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95050&championship=WHV+26%2F27&group=218869",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95053&championship=WHV+26%2F27&group=218869",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95056&championship=WHV+26%2F27&group=218869",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95058&championship=WHV+26%2F27&group=218869",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95059&championship=WHV+26%2F27&group=218869",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95060&championship=WHV+26%2F27&group=218869",
@@ -23,7 +24,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218869",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218869"
     ],
-    "importedAt": "2026-12-13T16:02:50.094Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [
     {
@@ -41,14 +42,14 @@
     {
       "rank": 2,
       "team": "concircle WEST WIEN",
-      "played": 4,
-      "won": 3,
+      "played": 5,
+      "won": 4,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 103,
-      "goalsAgainst": 57,
-      "goalDiff": 46,
-      "points": 6
+      "goalsFor": 132,
+      "goalsAgainst": 68,
+      "goalDiff": 64,
+      "points": 8
     },
     {
       "rank": 3,
@@ -65,13 +66,13 @@
     {
       "rank": 4,
       "team": "MADx WAT Atzgersdorf",
-      "played": 5,
+      "played": 6,
       "won": 1,
       "drawn": 0,
-      "lost": 4,
-      "goalsFor": 68,
-      "goalsAgainst": 166,
-      "goalDiff": -98,
+      "lost": 5,
+      "goalsFor": 79,
+      "goalsAgainst": 195,
+      "goalDiff": -116,
       "points": 2
     },
     {
@@ -396,11 +397,17 @@
       "venueId": "18372",
       "home": "concircle WEST WIEN",
       "away": "MADx WAT Atzgersdorf",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 29,
+        "away": 11
+      },
+      "halftime": {
+        "home": 17,
+        "away": 2
+      },
+      "reportId": "95056",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -681,6 +688,26 @@
     "tore": [
       {
         "rank": 1,
+        "name": "Brkic, Andrej",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 39,
+        "games": 5,
+        "attempts": null,
+        "perGame": 7.8
+      },
+      {
+        "rank": 2,
+        "name": "IVANY, Rafael",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 37,
+        "games": 6,
+        "attempts": null,
+        "perGame": 6.17
+      },
+      {
+        "rank": 3,
         "name": "DJENO, Ivan",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -690,7 +717,7 @@
         "perGame": 6.8
       },
       {
-        "rank": 2,
+        "rank": 4,
         "name": "Gerszi, Nils",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -698,26 +725,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 6.8
-      },
-      {
-        "rank": 3,
-        "name": "IVANY, Rafael",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 34,
-        "games": 5,
-        "attempts": null,
-        "perGame": 6.8
-      },
-      {
-        "rank": 4,
-        "name": "Brkic, Andrej",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 33,
-        "games": 4,
-        "attempts": null,
-        "perGame": 8.25
       },
       {
         "rank": 5,
@@ -811,6 +818,16 @@
       },
       {
         "rank": 14,
+        "name": "Riemer, Arthur",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 16,
+        "games": 5,
+        "attempts": null,
+        "perGame": 3.2
+      },
+      {
+        "rank": 15,
         "name": "Weder, Emil",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -820,7 +837,7 @@
         "perGame": 3.2
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "PRENDINGER, Gabriel",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -830,7 +847,17 @@
         "perGame": 2.67
       },
       {
-        "rank": 16,
+        "rank": 17,
+        "name": "Khol, Jakob",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 14,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2.8
+      },
+      {
+        "rank": 18,
         "name": "KLEINOSCHEG, Jonah",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -840,7 +867,7 @@
         "perGame": 2.8
       },
       {
-        "rank": 17,
+        "rank": 19,
         "name": "Zeiml, Moritz",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -850,7 +877,17 @@
         "perGame": 2.8
       },
       {
-        "rank": 18,
+        "rank": 20,
+        "name": "AYDIN, Yusuf",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 13,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.17
+      },
+      {
+        "rank": 21,
         "name": "THIMLER, Noah",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -860,7 +897,7 @@
         "perGame": 2.17
       },
       {
-        "rank": 19,
+        "rank": 22,
         "name": "Svoboda, Felix",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -870,7 +907,7 @@
         "perGame": 4
       },
       {
-        "rank": 20,
+        "rank": 23,
         "name": "Hicker, Theodor",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -880,27 +917,17 @@
         "perGame": 2.2
       },
       {
-        "rank": 21,
-        "name": "Khol, Jakob",
+        "rank": 24,
+        "name": "Fritz, Benedikt",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
-        "value": 10,
-        "games": 4,
-        "attempts": null,
-        "perGame": 2.5
-      },
-      {
-        "rank": 22,
-        "name": "AYDIN, Yusuf",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
         "value": 10,
         "games": 5,
         "attempts": null,
         "perGame": 2
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "NEMEC, Camillo Josef",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -910,7 +937,17 @@
         "perGame": 1.67
       },
       {
-        "rank": 24,
+        "rank": 26,
+        "name": "SALAPIC, Mateo",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 10,
+        "games": 6,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 27,
         "name": "Mosburger, Julian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -920,17 +957,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 25,
-        "name": "Fritz, Benedikt",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 8,
-        "games": 4,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 26,
+        "rank": 28,
         "name": "Hofer, Anton",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -940,17 +967,7 @@
         "perGame": 2
       },
       {
-        "rank": 27,
-        "name": "Riemer, Arthur",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 8,
-        "games": 4,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 28,
+        "rank": 29,
         "name": "ENZMINGER, Fabio",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -960,7 +977,7 @@
         "perGame": 1.6
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "HELL, Fabian",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -970,27 +987,27 @@
         "perGame": 1.6
       },
       {
-        "rank": 30,
-        "name": "SALAPIC, Mateo",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 8,
-        "games": 5,
+        "rank": 31,
+        "name": "CSURA, Dominik",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 7,
+        "games": 3,
         "attempts": null,
-        "perGame": 1.6
+        "perGame": 2.33
       },
       {
-        "rank": 31,
+        "rank": 32,
         "name": "HABLE, Fabian",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
         "value": 7,
-        "games": 4,
+        "games": 5,
         "attempts": null,
-        "perGame": 1.75
+        "perGame": 1.4
       },
       {
-        "rank": 32,
+        "rank": 33,
         "name": "Brandstätter, Fabian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1000,7 +1017,17 @@
         "perGame": 2
       },
       {
-        "rank": 33,
+        "rank": 34,
+        "name": "Katzinger, Karl",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 6,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.5
+      },
+      {
+        "rank": 35,
         "name": "POBROTYN, Franciszek",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1010,7 +1037,7 @@
         "perGame": 1
       },
       {
-        "rank": 34,
+        "rank": 36,
         "name": "Freigassner, Leo",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
@@ -1020,7 +1047,17 @@
         "perGame": 1.67
       },
       {
-        "rank": 35,
+        "rank": 37,
+        "name": "CAKU, Jonas",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 5,
+        "games": 4,
+        "attempts": null,
+        "perGame": 1.25
+      },
+      {
+        "rank": 38,
         "name": "SPULLER, Laurenz",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1030,7 +1067,17 @@
         "perGame": 1.25
       },
       {
-        "rank": 36,
+        "rank": 39,
+        "name": "Markovic, Nikolaus",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 5,
+        "games": 5,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 40,
         "name": "RATTAY, Raphael",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1040,37 +1087,7 @@
         "perGame": 1
       },
       {
-        "rank": 37,
-        "name": "CSURA, Dominik",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 38,
-        "name": "CAKU, Jonas",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 4,
-        "games": 3,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 39,
-        "name": "Markovic, Nikolaus",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 4,
-        "games": 4,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 40,
+        "rank": 41,
         "name": "Kurevija, Julian",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1080,7 +1097,17 @@
         "perGame": 0.8
       },
       {
-        "rank": 41,
+        "rank": 42,
+        "name": "ZEDERBAUER, Jonathan",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 4,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 43,
         "name": "Caesar, Ferdinand",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1090,7 +1117,7 @@
         "perGame": 1
       },
       {
-        "rank": 42,
+        "rank": 44,
         "name": "KOTIK, Max Albert",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1098,26 +1125,6 @@
         "games": 3,
         "attempts": null,
         "perGame": 1
-      },
-      {
-        "rank": 43,
-        "name": "ZEDERBAUER, Jonathan",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 44,
-        "name": "Katzinger, Karl",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.67
       },
       {
         "rank": 45,
@@ -1171,6 +1178,16 @@
       },
       {
         "rank": 50,
+        "name": "HASLIK, Simon",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.33
+      },
+      {
+        "rank": 51,
         "name": "SHEGOW, Karim",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1180,7 +1197,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 51,
+        "rank": 52,
         "name": "PICORUSEVIC, Maksim",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1190,17 +1207,17 @@
         "perGame": 0.25
       },
       {
-        "rank": 52,
-        "name": "KUMMER, Lukas",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
+        "rank": 53,
+        "name": "Weiss, Leopold",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 1,
-        "games": 5,
+        "games": 4,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.25
       },
       {
-        "rank": 53,
+        "rank": 54,
         "name": "PREE, Daniel",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1210,7 +1227,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 54,
+        "rank": 55,
         "name": "SIROKY, Elias",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1218,6 +1235,16 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.2
+      },
+      {
+        "rank": 56,
+        "name": "KUMMER, Lukas",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.17
       }
     ],
     "7m": [
@@ -1243,6 +1270,16 @@
       },
       {
         "rank": 3,
+        "name": "AYDIN, Yusuf",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 6,
+        "games": null,
+        "attempts": 7,
+        "perGame": 1
+      },
+      {
+        "rank": 4,
         "name": "Gerszi, Nils",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1252,24 +1289,14 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Brkic, Andrej",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
-        "value": 4,
+        "value": 5,
         "games": null,
-        "attempts": 5,
+        "attempts": 6,
         "perGame": 1
-      },
-      {
-        "rank": 5,
-        "name": "AYDIN, Yusuf",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 4,
-        "games": null,
-        "attempts": 5,
-        "perGame": 0.8
       },
       {
         "rank": 6,
@@ -1309,7 +1336,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
         "rank": 10,
@@ -1373,16 +1400,6 @@
       },
       {
         "rank": 16,
-        "name": "IVANY, Rafael",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 1,
-        "games": null,
-        "attempts": 2,
-        "perGame": 0.2
-      },
-      {
-        "rank": 17,
         "name": "Kurevija, Julian",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1390,6 +1407,16 @@
         "games": null,
         "attempts": 2,
         "perGame": 0.2
+      },
+      {
+        "rank": 17,
+        "name": "IVANY, Rafael",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.17
       },
       {
         "rank": 18,
@@ -1408,13 +1435,23 @@
         "name": "AYDIN, Yusuf",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
-        "value": 4,
-        "games": 5,
+        "value": 6,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.8
+        "perGame": 1
       },
       {
         "rank": 2,
+        "name": "Weiss, Leopold",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
+        "value": 3,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 3,
         "name": "POBROTYN, Franciszek",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1424,20 +1461,10 @@
         "perGame": 0.66667
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "KOTIK, Max Albert",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
-        "value": 2,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 4,
-        "name": "Weiss, Leopold",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
         "value": 2,
         "games": 3,
         "attempts": null,
@@ -1455,16 +1482,6 @@
       },
       {
         "rank": 6,
-        "name": "IVANY, Rafael",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 3,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.6
-      },
-      {
-        "rank": 7,
         "name": "Rosenberg, Joris",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1474,27 +1491,17 @@
         "perGame": 0.6
       },
       {
-        "rank": 8,
-        "name": "WEILER, Matthieu",
+        "rank": 7,
+        "name": "IVANY, Rafael",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
-        "value": 2,
-        "games": 4,
+        "value": 3,
+        "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
       {
-        "rank": 9,
-        "name": "CSURA, Dominik",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 10,
+        "rank": 8,
         "name": "Gerszi, Nils",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1504,7 +1511,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 11,
+        "rank": 9,
         "name": "HELL, Fabian",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1514,7 +1521,7 @@
         "perGame": 0.4
       },
       {
-        "rank": 12,
+        "rank": 10,
         "name": "Weder, Emil",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1522,6 +1529,26 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.4
+      },
+      {
+        "rank": 11,
+        "name": "WEILER, Matthieu",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 2,
+        "games": 5,
+        "attempts": null,
+        "perGame": 0.4
+      },
+      {
+        "rank": 12,
+        "name": "SALAPIC, Mateo",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
       },
       {
         "rank": 13,
@@ -1545,17 +1572,7 @@
       },
       {
         "rank": 15,
-        "name": "CAKU, Jonas",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 1,
-        "games": 3,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 16,
-        "name": "Katzinger, Karl",
+        "name": "CSURA, Dominik",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
         "value": 1,
@@ -1564,8 +1581,18 @@
         "perGame": 0.33333
       },
       {
+        "rank": 16,
+        "name": "CAKU, Jonas",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 4,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
         "rank": 17,
-        "name": "Mosburger, Julian",
+        "name": "Katzinger, Karl",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
         "value": 1,
@@ -1575,7 +1602,7 @@
       },
       {
         "rank": 18,
-        "name": "Riemer, Arthur",
+        "name": "Mosburger, Julian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
         "value": 1,
@@ -1615,9 +1642,9 @@
       },
       {
         "rank": 22,
-        "name": "KASTNER, Hannes",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
+        "name": "Khol, Jakob",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 1,
         "games": 5,
         "attempts": null,
@@ -1625,16 +1652,6 @@
       },
       {
         "rank": 23,
-        "name": "KUMMER, Lukas",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 24,
         "name": "RATTAY, Raphael",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1644,17 +1661,17 @@
         "perGame": 0.2
       },
       {
-        "rank": 25,
-        "name": "SALAPIC, Mateo",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
+        "rank": 24,
+        "name": "Riemer, Arthur",
+        "club": "Union West-Wien Handball",
+        "team": "concircle WEST WIEN",
         "value": 1,
         "games": 5,
         "attempts": null,
         "perGame": 0.2
       },
       {
-        "rank": 26,
+        "rank": 25,
         "name": "SCRIDON, Ian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1662,6 +1679,16 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.2
+      },
+      {
+        "rank": 26,
+        "name": "KASTNER, Hannes",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       },
       {
         "rank": 27,
@@ -1675,6 +1702,16 @@
       },
       {
         "rank": 28,
+        "name": "KUMMER, Lukas",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 29,
         "name": "NEMEC, Camillo Josef",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1684,7 +1721,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 29,
+        "rank": 30,
         "name": "PRENDINGER, Gabriel",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1694,7 +1731,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 30,
+        "rank": 31,
         "name": "SYCHROVSKY, Florian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1704,7 +1741,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 31,
+        "rank": 32,
         "name": "WALTER, Sebastian",
         "club": "Handball Wölfe Wien",
         "team": "Handball Wölfe Wien",
@@ -1721,9 +1758,9 @@
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
         "rank": 2,
@@ -1757,16 +1794,6 @@
       },
       {
         "rank": 5,
-        "name": "SALAPIC, Mateo",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 6,
         "name": "Weder, Emil",
         "club": "WAT Fünfhaus Handball",
         "team": "WAT Fünfhaus Handball",
@@ -1774,6 +1801,16 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.2
+      },
+      {
+        "rank": 6,
+        "name": "SALAPIC, Mateo",
+        "club": "WAT Atzgersdorf",
+        "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
       }
     ],
     "rot": [
@@ -1793,41 +1830,41 @@
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
         "value": 1,
-        "games": 5,
+        "games": 6,
         "attempts": null,
-        "perGame": 0.2
+        "perGame": 0.16667
       }
     ]
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 13,
+      "games": 14,
       "scheduled": 30,
-      "goals": 587,
-      "sevenMAttempts": 59,
-      "sevenMGoals": 43,
-      "twoMin": 50,
+      "goals": 627,
+      "sevenMAttempts": 62,
+      "sevenMGoals": 46,
+      "twoMin": 55,
       "yellow": 6,
       "red": 2,
       "spectators": null,
-      "homeWins": 7,
+      "homeWins": 8,
       "awayWins": 6,
       "draws": 0
     },
     "teams": [
       {
         "name": "concircle WEST WIEN",
-        "games": 4,
+        "games": 5,
         "scheduled": 12,
-        "goals": 103,
-        "sevenMAttempts": 12,
-        "sevenMGoals": 10,
-        "twoMin": 6,
+        "goals": 132,
+        "sevenMAttempts": 13,
+        "sevenMGoals": 11,
+        "twoMin": 8,
         "yellow": 1,
         "red": 0,
         "spectators": null,
-        "homeWins": 1,
+        "homeWins": 2,
         "awayWins": 2,
         "draws": 0
       },
@@ -1863,12 +1900,12 @@
       },
       {
         "name": "MADx WAT Atzgersdorf",
-        "games": 5,
+        "games": 6,
         "scheduled": 12,
-        "goals": 68,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 5,
-        "twoMin": 13,
+        "goals": 79,
+        "sevenMAttempts": 10,
+        "sevenMGoals": 7,
+        "twoMin": 16,
         "yellow": 1,
         "red": 1,
         "spectators": null,

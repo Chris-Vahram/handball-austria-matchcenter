@@ -3,6 +3,7 @@
     "urls": [
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=WHV+26%2F27&group=218874",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=WHV+26%2F27&group=218874",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95137&championship=WHV+26%2F27&group=218874",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95138&championship=WHV+26%2F27&group=218874",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95139&championship=WHV+26%2F27&group=218874",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=WHV+26%2F27&group=218874",
@@ -12,31 +13,31 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=WHV+26%2F27&group=218874",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=WHV+26%2F27&group=218874"
     ],
-    "importedAt": "2026-12-15T21:44:26.813Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [
     {
       "rank": 1,
-      "team": "UHC Admira Wien",
-      "played": 2,
-      "won": 1,
+      "team": "MGA Fivers /2ak",
+      "played": 3,
+      "won": 2,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 53,
-      "goalsAgainst": 52,
-      "goalDiff": 1,
-      "points": 2
+      "goalsFor": 84,
+      "goalsAgainst": 80,
+      "goalDiff": 4,
+      "points": 4
     },
     {
       "rank": 2,
-      "team": "MGA Fivers /2ak",
-      "played": 2,
+      "team": "UHC Admira Wien",
+      "played": 3,
       "won": 1,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 52,
-      "goalsAgainst": 53,
-      "goalDiff": -1,
+      "lost": 2,
+      "goalsFor": 80,
+      "goalsAgainst": 84,
+      "goalDiff": -4,
       "points": 2
     }
   ],
@@ -96,11 +97,17 @@
       "venueId": "18368",
       "home": "UHC Admira Wien",
       "away": "MGA Fivers /2ak",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 27,
+        "away": 32
+      },
+      "halftime": {
+        "home": 14,
+        "away": 21
+      },
+      "reportId": "95137",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -126,36 +133,56 @@
     "tore": [
       {
         "rank": 1,
-        "name": "BARISIC, Sara",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers /2ak",
-        "value": 19,
-        "games": 2,
-        "attempts": null,
-        "perGame": 9.5
-      },
-      {
-        "rank": 2,
         "name": "CAUSEVIC, Mia",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
-        "value": 16,
-        "games": 2,
+        "value": 28,
+        "games": 3,
         "attempts": null,
-        "perGame": 8
+        "perGame": 9.33
+      },
+      {
+        "rank": 2,
+        "name": "BARISIC, Sara",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
+        "value": 26,
+        "games": 3,
+        "attempts": null,
+        "perGame": 8.67
       },
       {
         "rank": 3,
         "name": "HOFBAUER, Sophie",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
+        "value": 20,
+        "games": 3,
+        "attempts": null,
+        "perGame": 6.67
+      },
+      {
+        "rank": 4,
+        "name": "MARJANOVIC, Lena",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
+        "value": 15,
+        "games": 3,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 5,
+        "name": "RINNER, Marlene",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
         "value": 12,
         "games": 2,
         "attempts": null,
         "perGame": 6
       },
       {
-        "rank": 4,
+        "rank": 6,
         "name": "TRGALOVIC, Hanna",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -165,7 +192,7 @@
         "perGame": 5
       },
       {
-        "rank": 5,
+        "rank": 7,
         "name": "Wrohlich, Lone",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
@@ -175,27 +202,27 @@
         "perGame": 9
       },
       {
-        "rank": 6,
-        "name": "MARJANOVIC, Lena",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers /2ak",
-        "value": 7,
-        "games": 2,
-        "attempts": null,
-        "perGame": 3.5
-      },
-      {
-        "rank": 7,
+        "rank": 8,
         "name": "KARAGAN, Nisa",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
-        "value": 6,
-        "games": 2,
+        "value": 8,
+        "games": 3,
         "attempts": null,
-        "perGame": 3
+        "perGame": 2.67
       },
       {
-        "rank": 8,
+        "rank": 9,
+        "name": "MORADI, Fatemah",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
+        "value": 6,
+        "games": 3,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 10,
         "name": "KARLSEN, Hannah",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
@@ -205,17 +232,7 @@
         "perGame": 5
       },
       {
-        "rank": 9,
-        "name": "RINNER, Marlene",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers /2ak",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 10,
+        "rank": 11,
         "name": "AVDIC, Dilara",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
@@ -225,17 +242,17 @@
         "perGame": 2
       },
       {
-        "rank": 11,
-        "name": "MORADI, Fatemah",
-        "club": "UHC Admira Wien",
-        "team": "UHC Admira Wien",
+        "rank": 12,
+        "name": "HAAS, Daria",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
         "value": 4,
         "games": 2,
         "attempts": null,
         "perGame": 2
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "Yalcin, Acelya",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
@@ -245,7 +262,27 @@
         "perGame": 1.5
       },
       {
-        "rank": 13,
+        "rank": 14,
+        "name": "IONUS, Victori",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
+        "value": 3,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 15,
+        "name": "SALUBSRI, Sriareeya",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 16,
         "name": "Kvam, Naomi",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
@@ -255,18 +292,28 @@
         "perGame": 1
       },
       {
-        "rank": 14,
-        "name": "HAAS, Daria",
+        "rank": 17,
+        "name": "BARISIC, Antonia",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.67
+      },
+      {
+        "rank": 18,
+        "name": "NEUBAUER, Sophie",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
         "value": 1,
         "games": 1,
         "attempts": null,
         "perGame": 1
       },
       {
-        "rank": 15,
-        "name": "BARISIC, Antonia",
+        "rank": 19,
+        "name": "Horvath-Brachmann, Emma",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
         "value": 1,
@@ -275,24 +322,34 @@
         "perGame": 0.5
       },
       {
-        "rank": 16,
+        "rank": 20,
+        "name": "Hosa, Emilia",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 21,
         "name": "Eckerstorfer, Lisa",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33
       },
       {
-        "rank": 17,
-        "name": "IONUS, Victori",
+        "rank": 22,
+        "name": "ELGANAYNY, Sandy",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33
       }
     ],
     "7m": [
@@ -301,9 +358,9 @@
         "name": "BARISIC, Sara",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
-        "value": 6,
+        "value": 9,
         "games": null,
-        "attempts": 7,
+        "attempts": 10,
         "perGame": 3
       },
       {
@@ -311,10 +368,10 @@
         "name": "CAUSEVIC, Mia",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
-        "value": 3,
+        "value": 5,
         "games": null,
-        "attempts": 5,
-        "perGame": 1.5
+        "attempts": 8,
+        "perGame": 1.67
       },
       {
         "rank": 3,
@@ -331,32 +388,42 @@
         "name": "HOFBAUER, Sophie",
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
-        "value": 1,
+        "value": 2,
         "games": null,
-        "attempts": 1,
-        "perGame": 0.5
+        "attempts": 2,
+        "perGame": 0.67
       },
       {
         "rank": 5,
         "name": "MARJANOVIC, Lena",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
+        "value": 2,
+        "games": null,
+        "attempts": 5,
+        "perGame": 0.67
+      },
+      {
+        "rank": 6,
+        "name": "RINNER, Marlene",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
         "value": 1,
         "games": null,
-        "attempts": 3,
+        "attempts": 1,
         "perGame": 0.5
       }
     ],
     "zeitstrafen": [
       {
         "rank": 1,
-        "name": "HAAS, Daria",
-        "club": "MGA Fivers",
-        "team": "MGA Fivers /2ak",
-        "value": 2,
-        "games": 1,
+        "name": "CAUSEVIC, Mia",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
+        "value": 4,
+        "games": 3,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.33333
       },
       {
         "rank": 2,
@@ -364,15 +431,15 @@
         "club": "UHC Admira Wien",
         "team": "UHC Admira Wien",
         "value": 3,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 1.5
+        "perGame": 1
       },
       {
         "rank": 3,
-        "name": "CAUSEVIC, Mia",
-        "club": "UHC Admira Wien",
-        "team": "UHC Admira Wien",
+        "name": "HAAS, Daria",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
         "value": 2,
         "games": 2,
         "attempts": null,
@@ -380,7 +447,7 @@
       },
       {
         "rank": 4,
-        "name": "Hosa, Emilia",
+        "name": "Schnelzer, Eva",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
         "value": 1,
@@ -390,33 +457,53 @@
       },
       {
         "rank": 5,
+        "name": "ELGANAYNY, Sandy",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 6,
+        "name": "KARAGAN, Nisa",
+        "club": "UHC Admira Wien",
+        "team": "UHC Admira Wien",
+        "value": 2,
+        "games": 3,
+        "attempts": null,
+        "perGame": 0.66667
+      },
+      {
+        "rank": 7,
+        "name": "Hosa, Emilia",
+        "club": "MGA Fivers",
+        "team": "MGA Fivers /2ak",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 8,
         "name": "Eckerstorfer, Lisa",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "IONUS, Victori",
         "club": "MGA Fivers",
         "team": "MGA Fivers /2ak",
         "value": 1,
-        "games": 2,
+        "games": 3,
         "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 7,
-        "name": "KARAGAN, Nisa",
-        "club": "UHC Admira Wien",
-        "team": "UHC Admira Wien",
-        "value": 1,
-        "games": 2,
-        "attempts": null,
-        "perGame": 0.5
+        "perGame": 0.33333
       }
     ],
     "gelb": [],
@@ -425,44 +512,44 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 2,
+      "games": 3,
       "scheduled": 4,
-      "goals": 105,
-      "sevenMAttempts": 19,
-      "sevenMGoals": 13,
-      "twoMin": 12,
-      "yellow": 0,
+      "goals": 164,
+      "sevenMAttempts": 29,
+      "sevenMGoals": 21,
+      "twoMin": 18,
+      "yellow": 1,
       "red": 0,
       "spectators": null,
       "homeWins": 2,
-      "awayWins": 0,
+      "awayWins": 1,
       "draws": 0
     },
     "teams": [
       {
         "name": "MGA Fivers /2ak",
-        "games": 2,
+        "games": 3,
         "scheduled": 4,
-        "goals": 52,
-        "sevenMAttempts": 11,
-        "sevenMGoals": 7,
-        "twoMin": 6,
+        "goals": 84,
+        "sevenMAttempts": 17,
+        "sevenMGoals": 12,
+        "twoMin": 9,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       },
       {
         "name": "UHC Admira Wien",
-        "games": 2,
+        "games": 3,
         "scheduled": 4,
-        "goals": 53,
-        "sevenMAttempts": 8,
-        "sevenMGoals": 6,
-        "twoMin": 6,
-        "yellow": 0,
+        "goals": 80,
+        "sevenMAttempts": 12,
+        "sevenMGoals": 9,
+        "twoMin": 9,
+        "yellow": 1,
         "red": 0,
         "spectators": null,
         "homeWins": 1,

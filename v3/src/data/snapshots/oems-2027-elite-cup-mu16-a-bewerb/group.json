@@ -4,6 +4,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90261&championship=%C3%96MS+2027&group=218546",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90264&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90265&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90267&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=90268&championship=%C3%96MS+2027&group=218546",
@@ -36,20 +37,20 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96MS+2027&group=218546",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96MS+2027&group=218546"
     ],
-    "importedAt": "2026-12-20T08:15:18.123Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "BT Füchse",
-      "played": 6,
-      "won": 5,
+      "played": 7,
+      "won": 6,
       "drawn": 0,
       "lost": 1,
-      "goalsFor": 181,
-      "goalsAgainst": 152,
-      "goalDiff": 29,
-      "points": 10
+      "goalsFor": 218,
+      "goalsAgainst": 176,
+      "goalDiff": 42,
+      "points": 12
     },
     {
       "rank": 2,
@@ -114,13 +115,13 @@
     {
       "rank": 7,
       "team": "HST Handball",
-      "played": 7,
+      "played": 8,
       "won": 1,
       "drawn": 1,
-      "lost": 5,
-      "goalsFor": 214,
-      "goalsAgainst": 243,
-      "goalDiff": -29,
+      "lost": 6,
+      "goalsFor": 238,
+      "goalsAgainst": 280,
+      "goalDiff": -42,
       "points": 3
     },
     {
@@ -744,11 +745,17 @@
       "venueId": "18660",
       "home": "BT Füchse",
       "away": "HST Handball",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 37,
+        "away": 24
+      },
+      "halftime": {
+        "home": 22,
+        "away": 12
+      },
+      "reportId": "90264",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -1239,6 +1246,16 @@
       },
       {
         "rank": 5,
+        "name": "Schnabl, Maximilian",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 48,
+        "games": 7,
+        "attempts": null,
+        "perGame": 6.86
+      },
+      {
+        "rank": 6,
         "name": "FISCHER von HOEPFNER, Sebastian",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1248,7 +1265,7 @@
         "perGame": 6
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "SINZINGER, Yanik",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -1258,17 +1275,27 @@
         "perGame": 6.57
       },
       {
-        "rank": 7,
-        "name": "Schnabl, Maximilian",
+        "rank": 8,
+        "name": "Ambrosch, Paul",
         "club": "BT Füchse",
         "team": "BT Füchse",
-        "value": 44,
-        "games": 6,
+        "value": 42,
+        "games": 7,
         "attempts": null,
-        "perGame": 7.33
+        "perGame": 6
       },
       {
-        "rank": 8,
+        "rank": 9,
+        "name": "BINDER, Elias",
+        "club": "Union Handball Club Tulln",
+        "team": "HST Handball",
+        "value": 41,
+        "games": 8,
+        "attempts": null,
+        "perGame": 5.13
+      },
+      {
+        "rank": 10,
         "name": "HRASSNIG, Ilai",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1278,7 +1305,7 @@
         "perGame": 6.67
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "PALAN, Simon",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1288,7 +1315,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "Fritz, Arthur",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1298,7 +1325,7 @@
         "perGame": 5.57
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "GHARAIBEH, Jan",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1308,17 +1335,17 @@
         "perGame": 5.57
       },
       {
-        "rank": 12,
-        "name": "Ambrosch, Paul",
+        "rank": 14,
+        "name": "Höfer, Joel",
         "club": "BT Füchse",
         "team": "BT Füchse",
-        "value": 38,
+        "value": 37,
         "games": 6,
         "attempts": null,
-        "perGame": 6.33
+        "perGame": 6.17
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "PIKISCH, Matteo",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1328,7 +1355,7 @@
         "perGame": 5.29
       },
       {
-        "rank": 14,
+        "rank": 16,
         "name": "Kucerak, Samuel",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1338,17 +1365,7 @@
         "perGame": 4.86
       },
       {
-        "rank": 15,
-        "name": "BINDER, Elias",
-        "club": "Union Handball Club Tulln",
-        "team": "HST Handball",
-        "value": 33,
-        "games": 7,
-        "attempts": null,
-        "perGame": 4.71
-      },
-      {
-        "rank": 16,
+        "rank": 17,
         "name": "KENT, Jakob Alexander",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -1358,7 +1375,7 @@
         "perGame": 4.71
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "MCLACHLAN, Tobey",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1368,7 +1385,7 @@
         "perGame": 7.75
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "GAHURA, Daniel",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -1378,7 +1395,7 @@
         "perGame": 4.43
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "AUZINGER, Jonathan",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1386,16 +1403,6 @@
         "games": 7,
         "attempts": null,
         "perGame": 4.14
-      },
-      {
-        "rank": 20,
-        "name": "Höfer, Joel",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 28,
-        "games": 5,
-        "attempts": null,
-        "perGame": 5.6
       },
       {
         "rank": 21,
@@ -1479,6 +1486,16 @@
       },
       {
         "rank": 29,
+        "name": "VIERTLMAYER, Paul",
+        "club": "Union Handball Club Tulln",
+        "team": "HST Handball",
+        "value": 20,
+        "games": 6,
+        "attempts": null,
+        "perGame": 3.33
+      },
+      {
+        "rank": 30,
         "name": "SULC, Filip",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -1488,7 +1505,7 @@
         "perGame": 3.8
       },
       {
-        "rank": 30,
+        "rank": 31,
         "name": "Agsten, Oliver",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1498,7 +1515,7 @@
         "perGame": 2.57
       },
       {
-        "rank": 31,
+        "rank": 32,
         "name": "KLAMPFL, Thomas",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1508,7 +1525,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 32,
+        "rank": 33,
         "name": "Aigner, Kristian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1518,7 +1535,7 @@
         "perGame": 2.43
       },
       {
-        "rank": 33,
+        "rank": 34,
         "name": "VEIGL, Philip",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1528,7 +1545,7 @@
         "perGame": 2.13
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "TIKVIC, Philip",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1538,7 +1555,7 @@
         "perGame": 8
       },
       {
-        "rank": 35,
+        "rank": 36,
         "name": "Schablas, Philipp",
         "club": "BT Füchse",
         "team": "BT Füchse",
@@ -1548,7 +1565,17 @@
         "perGame": 4
       },
       {
-        "rank": 36,
+        "rank": 37,
+        "name": "Eschenberger, Paul",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 16,
+        "games": 7,
+        "attempts": null,
+        "perGame": 2.29
+      },
+      {
+        "rank": 38,
         "name": "DORNIEDEN, Niklas",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1558,7 +1585,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 37,
+        "rank": 39,
+        "name": "Kraschitzer, Tobias",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 15,
+        "games": 6,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 40,
         "name": "LAMEI, Konstantin",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -1568,7 +1605,7 @@
         "perGame": 2.14
       },
       {
-        "rank": 38,
+        "rank": 41,
         "name": "RODRIGUEZ GERMAN, Dave",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -1578,7 +1615,7 @@
         "perGame": 2
       },
       {
-        "rank": 39,
+        "rank": 42,
         "name": "PRATL, Patrick",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1588,7 +1625,7 @@
         "perGame": 3
       },
       {
-        "rank": 40,
+        "rank": 43,
         "name": "REDER, Immo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1598,7 +1635,7 @@
         "perGame": 3
       },
       {
-        "rank": 41,
+        "rank": 44,
         "name": "TRIEBL, Luis",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1608,17 +1645,17 @@
         "perGame": 2.4
       },
       {
-        "rank": 42,
-        "name": "Eschenberger, Paul",
+        "rank": 45,
+        "name": "Mandl, Simon",
         "club": "BT Füchse",
         "team": "BT Füchse",
         "value": 12,
-        "games": 6,
+        "games": 7,
         "attempts": null,
-        "perGame": 2
+        "perGame": 1.71
       },
       {
-        "rank": 43,
+        "rank": 46,
         "name": "KOREN, Leo",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1628,7 +1665,7 @@
         "perGame": 2.2
       },
       {
-        "rank": 44,
+        "rank": 47,
         "name": "MAZAK, Moritz",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -1638,17 +1675,7 @@
         "perGame": 2.2
       },
       {
-        "rank": 45,
-        "name": "VIERTLMAYER, Paul",
-        "club": "Union Handball Club Tulln",
-        "team": "HST Handball",
-        "value": 11,
-        "games": 5,
-        "attempts": null,
-        "perGame": 2.2
-      },
-      {
-        "rank": 46,
+        "rank": 48,
         "name": "PLANK, Lukas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1658,7 +1685,27 @@
         "perGame": 1.57
       },
       {
-        "rank": 47,
+        "rank": 49,
+        "name": "Weisz, Robert",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 10,
+        "games": 5,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 50,
+        "name": "Lupu, Solomon Valentin",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 10,
+        "games": 7,
+        "attempts": null,
+        "perGame": 1.43
+      },
+      {
+        "rank": 51,
         "name": "WERNICKE, Leopold",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1668,7 +1715,7 @@
         "perGame": 1.43
       },
       {
-        "rank": 48,
+        "rank": 52,
         "name": "PÖLZL, Tim",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1678,7 +1725,7 @@
         "perGame": 2.25
       },
       {
-        "rank": 49,
+        "rank": 53,
         "name": "MAIER, Jonas",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1688,27 +1735,17 @@
         "perGame": 1.8
       },
       {
-        "rank": 50,
-        "name": "Lupu, Solomon Valentin",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 9,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.5
-      },
-      {
-        "rank": 51,
+        "rank": 54,
         "name": "HORVATH, Szabolcs",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
         "value": 9,
-        "games": 7,
+        "games": 8,
         "attempts": null,
-        "perGame": 1.29
+        "perGame": 1.13
       },
       {
-        "rank": 52,
+        "rank": 55,
         "name": "PÖSCHL, Paul",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1718,7 +1755,7 @@
         "perGame": 8
       },
       {
-        "rank": 53,
+        "rank": 56,
         "name": "GOSCH, Adrian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1728,27 +1765,7 @@
         "perGame": 2
       },
       {
-        "rank": 54,
-        "name": "Kraschitzer, Tobias",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 8,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.6
-      },
-      {
-        "rank": 55,
-        "name": "Mandl, Simon",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 8,
-        "games": 6,
-        "attempts": null,
-        "perGame": 1.33
-      },
-      {
-        "rank": 56,
+        "rank": 57,
         "name": "NIKODEMUS, Tim",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1758,7 +1775,7 @@
         "perGame": 1.14
       },
       {
-        "rank": 57,
+        "rank": 58,
         "name": "DUCHEK, Felix",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1768,7 +1785,7 @@
         "perGame": 2.33
       },
       {
-        "rank": 58,
+        "rank": 59,
         "name": "MORIN, Yonas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1778,17 +1795,17 @@
         "perGame": 1.75
       },
       {
-        "rank": 59,
-        "name": "Weisz, Robert",
+        "rank": 60,
+        "name": "Köck, Felix",
         "club": "BT Füchse",
         "team": "BT Füchse",
         "value": 7,
-        "games": 4,
+        "games": 6,
         "attempts": null,
-        "perGame": 1.75
+        "perGame": 1.17
       },
       {
-        "rank": 60,
+        "rank": 61,
         "name": "REUß, Nikolaus",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -1798,7 +1815,7 @@
         "perGame": 1
       },
       {
-        "rank": 61,
+        "rank": 62,
         "name": "Petrin, Jasper",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1808,7 +1825,7 @@
         "perGame": 1.5
       },
       {
-        "rank": 62,
+        "rank": 63,
         "name": "Bachatz, Noah",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1818,20 +1835,10 @@
         "perGame": 1.2
       },
       {
-        "rank": 63,
+        "rank": 64,
         "name": "HOFMANN, Felix",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
-        "value": 6,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1.2
-      },
-      {
-        "rank": 64,
-        "name": "Köck, Felix",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
         "value": 6,
         "games": 5,
         "attempts": null,
@@ -1849,6 +1856,16 @@
       },
       {
         "rank": 66,
+        "name": "MILLMANN, Paul",
+        "club": "Union Handball Club Tulln",
+        "team": "HST Handball",
+        "value": 6,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.75
+      },
+      {
+        "rank": 67,
         "name": "PILLAT, Max",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1858,7 +1875,7 @@
         "perGame": 0.75
       },
       {
-        "rank": 67,
+        "rank": 68,
         "name": "PAPST, Tristan",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1868,7 +1885,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 68,
+        "rank": 69,
         "name": "SORGER, Julius",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -1878,7 +1895,17 @@
         "perGame": 1.67
       },
       {
-        "rank": 69,
+        "rank": 70,
+        "name": "ZORN, Benedikt",
+        "club": "Union Handball Club Tulln",
+        "team": "HST Handball",
+        "value": 5,
+        "games": 3,
+        "attempts": null,
+        "perGame": 1.67
+      },
+      {
+        "rank": 71,
         "name": "GRATZL, Niklas",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -1888,7 +1915,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 70,
+        "rank": 72,
         "name": "Radulov, Hristo",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -1898,7 +1925,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 71,
+        "rank": 73,
         "name": "VEITH, Lorenz",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1908,17 +1935,7 @@
         "perGame": 1.25
       },
       {
-        "rank": 72,
-        "name": "Edlinger, David",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 5,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 73,
+        "rank": 74,
         "name": "PRESCHAN, Matthias",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -1928,7 +1945,17 @@
         "perGame": 1
       },
       {
-        "rank": 74,
+        "rank": 75,
+        "name": "Edlinger, David",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 5,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.83
+      },
+      {
+        "rank": 76,
         "name": "FORSTHUBER, Gregor",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -1936,26 +1963,6 @@
         "games": 7,
         "attempts": null,
         "perGame": 0.71
-      },
-      {
-        "rank": 75,
-        "name": "MILLMANN, Paul",
-        "club": "Union Handball Club Tulln",
-        "team": "HST Handball",
-        "value": 5,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.71
-      },
-      {
-        "rank": 76,
-        "name": "ZORN, Benedikt",
-        "club": "Union Handball Club Tulln",
-        "team": "HST Handball",
-        "value": 4,
-        "games": 2,
-        "attempts": null,
-        "perGame": 2
       },
       {
         "rank": 77,
@@ -2089,6 +2096,26 @@
       },
       {
         "rank": 90,
+        "name": "HORVATH, Levente",
+        "club": "Union Handball Club Tulln",
+        "team": "HST Handball",
+        "value": 3,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.43
+      },
+      {
+        "rank": 91,
+        "name": "GRIMM, Jonathan",
+        "club": "Union Handball Club Tulln",
+        "team": "HST Handball",
+        "value": 2,
+        "games": 1,
+        "attempts": null,
+        "perGame": 2
+      },
+      {
+        "rank": 92,
         "name": "GRETZMACHER, Paul",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -2098,7 +2125,7 @@
         "perGame": 0.67
       },
       {
-        "rank": 91,
+        "rank": 93,
         "name": "SAUERMANN, Niklas",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -2108,7 +2135,7 @@
         "perGame": 0.29
       },
       {
-        "rank": 92,
+        "rank": 94,
         "name": "Svoboda, Moritz",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -2118,7 +2145,7 @@
         "perGame": 0.29
       },
       {
-        "rank": 93,
+        "rank": 95,
         "name": "KUHNERT, Andreas",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -2128,7 +2155,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 94,
+        "rank": 96,
         "name": "GRUBMÜLLER, Leo",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -2138,7 +2165,17 @@
         "perGame": 1
       },
       {
-        "rank": 95,
+        "rank": 97,
+        "name": "GRÖSCHL, Tobias",
+        "club": "Union Handball Club Tulln",
+        "team": "HST Handball",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 98,
         "name": "GROSSBERGER, Leon",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -2148,7 +2185,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 96,
+        "rank": 99,
         "name": "HASIBEDER, Jonas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -2158,7 +2195,7 @@
         "perGame": 0.33
       },
       {
-        "rank": 97,
+        "rank": 100,
         "name": "Thaler, Christoph",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -2166,36 +2203,6 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.2
-      },
-      {
-        "rank": 98,
-        "name": "HORVATH, Levente",
-        "club": "Union Handball Club Tulln",
-        "team": "HST Handball",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.17
-      },
-      {
-        "rank": 99,
-        "name": "KERNMAYER, Dominik",
-        "club": "Handballclub Mödling",
-        "team": "Handballclub Mödling",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.17
-      },
-      {
-        "rank": 100,
-        "name": "Gerstbach, Elias",
-        "club": "Union West-Wien Handball",
-        "team": "concircle WEST WIEN 1",
-        "value": 1,
-        "games": 7,
-        "attempts": null,
-        "perGame": 0.14
       }
     ],
     "7m": [
@@ -2234,10 +2241,10 @@
         "name": "Höfer, Joel",
         "club": "BT Füchse",
         "team": "BT Füchse",
-        "value": 9,
+        "value": 10,
         "games": null,
-        "attempts": 11,
-        "perGame": 1.8
+        "attempts": 12,
+        "perGame": 1.67
       },
       {
         "rank": 5,
@@ -2277,7 +2284,7 @@
         "value": 5,
         "games": null,
         "attempts": 5,
-        "perGame": 0.83
+        "perGame": 0.71
       },
       {
         "rank": 9,
@@ -2357,7 +2364,7 @@
         "value": 2,
         "games": null,
         "attempts": 2,
-        "perGame": 0.5
+        "perGame": 0.4
       },
       {
         "rank": 17,
@@ -2543,16 +2550,6 @@
       },
       {
         "rank": 4,
-        "name": "Höfer, Joel",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 5,
-        "games": 5,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 5,
         "name": "SCHMÖLZ, Luca",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -2560,6 +2557,16 @@
         "games": 3,
         "attempts": null,
         "perGame": 1
+      },
+      {
+        "rank": 5,
+        "name": "Höfer, Joel",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 5,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.83333
       },
       {
         "rank": 6,
@@ -2613,16 +2620,6 @@
       },
       {
         "rank": 11,
-        "name": "Schnabl, Maximilian",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 4,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.66667
-      },
-      {
-        "rank": 12,
         "name": "KLAMPFL, Thomas",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -2632,7 +2629,7 @@
         "perGame": 0.625
       },
       {
-        "rank": 13,
+        "rank": 12,
         "name": "KOREN, Leo",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2640,6 +2637,16 @@
         "games": 5,
         "attempts": null,
         "perGame": 0.6
+      },
+      {
+        "rank": 13,
+        "name": "Ambrosch, Paul",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 4,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.57143
       },
       {
         "rank": 14,
@@ -2673,21 +2680,21 @@
       },
       {
         "rank": 17,
+        "name": "Schnabl, Maximilian",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 4,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.57143
+      },
+      {
+        "rank": 18,
         "name": "PILLAT, Max",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
         "value": 4,
         "games": 8,
-        "attempts": null,
-        "perGame": 0.5
-      },
-      {
-        "rank": 18,
-        "name": "Ambrosch, Paul",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 3,
-        "games": 6,
         "attempts": null,
         "perGame": 0.5
       },
@@ -2793,9 +2800,9 @@
       },
       {
         "rank": 29,
-        "name": "Edlinger, David",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
+        "name": "HOFMANN, Felix",
+        "club": "JAGS Vöslau",
+        "team": "Roomz JAGS Devils",
         "value": 2,
         "games": 5,
         "attempts": null,
@@ -2803,9 +2810,9 @@
       },
       {
         "rank": 30,
-        "name": "HOFMANN, Felix",
-        "club": "JAGS Vöslau",
-        "team": "Roomz JAGS Devils",
+        "name": "Weisz, Robert",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 2,
         "games": 5,
         "attempts": null,
@@ -2833,6 +2840,16 @@
       },
       {
         "rank": 33,
+        "name": "Edlinger, David",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 2,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.33333
+      },
+      {
+        "rank": 34,
         "name": "Eisenbock, Noah",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -2842,7 +2859,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 34,
+        "rank": 35,
         "name": "GRASSER, Leon",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -2852,27 +2869,7 @@
         "perGame": 0.33333
       },
       {
-        "rank": 35,
-        "name": "Lupu, Solomon Valentin",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
         "rank": 36,
-        "name": "Mandl, Simon",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 2,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.33333
-      },
-      {
-        "rank": 37,
         "name": "Aigner, Kristian",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -2882,7 +2879,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 38,
+        "rank": 37,
         "name": "AUZINGER, Jonathan",
         "club": "JAGS Vöslau",
         "team": "Roomz JAGS Devils",
@@ -2892,7 +2889,7 @@
         "perGame": 0.28571
       },
       {
-        "rank": 39,
+        "rank": 38,
         "name": "GROSSBERGER, Fabian",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -2902,10 +2899,20 @@
         "perGame": 0.28571
       },
       {
+        "rank": 39,
+        "name": "Lupu, Solomon Valentin",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 2,
+        "games": 7,
+        "attempts": null,
+        "perGame": 0.28571
+      },
+      {
         "rank": 40,
-        "name": "MILLMANN, Paul",
-        "club": "Union Handball Club Tulln",
-        "team": "HST Handball",
+        "name": "Mandl, Simon",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 2,
         "games": 7,
         "attempts": null,
@@ -2933,6 +2940,16 @@
       },
       {
         "rank": 43,
+        "name": "MILLMANN, Paul",
+        "club": "Union Handball Club Tulln",
+        "team": "HST Handball",
+        "value": 2,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.25
+      },
+      {
+        "rank": 44,
         "name": "GOSCH, Adrian",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -2942,7 +2959,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 44,
+        "rank": 45,
         "name": "MORIN, Yonas",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
@@ -2952,7 +2969,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 45,
+        "rank": 46,
         "name": "Petrin, Jasper",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -2962,7 +2979,7 @@
         "perGame": 0.25
       },
       {
-        "rank": 46,
+        "rank": 47,
         "name": "Radulov, Hristo",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -2972,20 +2989,10 @@
         "perGame": 0.25
       },
       {
-        "rank": 47,
+        "rank": 48,
         "name": "REDER, Immo",
         "club": "HC FIVERS WAT Margareten",
         "team": "HC FIVERS WAT Margareten",
-        "value": 1,
-        "games": 4,
-        "attempts": null,
-        "perGame": 0.25
-      },
-      {
-        "rank": 48,
-        "name": "Weisz, Robert",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
         "value": 1,
         "games": 4,
         "attempts": null,
@@ -3003,26 +3010,6 @@
       },
       {
         "rank": 50,
-        "name": "Kraschitzer, Tobias",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 51,
-        "name": "Köck, Felix",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 52,
         "name": "LASDOCE, Niko Elyjah",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -3032,7 +3019,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 53,
+        "rank": 51,
         "name": "TRIEBL, Luis",
         "club": "HSG XeNTiS Lipizzanerheimat",
         "team": "HSG XeNTiS Lipizzanerheimat",
@@ -3042,27 +3029,7 @@
         "perGame": 0.2
       },
       {
-        "rank": 54,
-        "name": "VIERTLMAYER, Paul",
-        "club": "Union Handball Club Tulln",
-        "team": "HST Handball",
-        "value": 1,
-        "games": 5,
-        "attempts": null,
-        "perGame": 0.2
-      },
-      {
-        "rank": 55,
-        "name": "Eschenberger, Paul",
-        "club": "BT Füchse",
-        "team": "BT Füchse",
-        "value": 1,
-        "games": 6,
-        "attempts": null,
-        "perGame": 0.16667
-      },
-      {
-        "rank": 56,
+        "rank": 52,
         "name": "JELENIK-THEBERY, Istvan",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -3072,7 +3039,27 @@
         "perGame": 0.16667
       },
       {
-        "rank": 57,
+        "rank": 53,
+        "name": "Kraschitzer, Tobias",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 54,
+        "name": "Köck, Felix",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 55,
         "name": "LI, Aaron",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
@@ -3082,7 +3069,7 @@
         "perGame": 0.16667
       },
       {
-        "rank": 58,
+        "rank": 56,
         "name": "Pusch, Theo",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -3092,17 +3079,27 @@
         "perGame": 0.16667
       },
       {
-        "rank": 59,
-        "name": "BINDER, Elias",
+        "rank": 57,
+        "name": "VIERTLMAYER, Paul",
         "club": "Union Handball Club Tulln",
         "team": "HST Handball",
+        "value": 1,
+        "games": 6,
+        "attempts": null,
+        "perGame": 0.16667
+      },
+      {
+        "rank": 58,
+        "name": "Eschenberger, Paul",
+        "club": "BT Füchse",
+        "team": "BT Füchse",
         "value": 1,
         "games": 7,
         "attempts": null,
         "perGame": 0.14286
       },
       {
-        "rank": 60,
+        "rank": 59,
         "name": "GHARAIBEH, Jan",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -3112,7 +3109,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 61,
+        "rank": 60,
         "name": "PLANK, Lukas",
         "club": "Union West-Wien Handball",
         "team": "concircle WEST WIEN 1",
@@ -3122,7 +3119,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 62,
+        "rank": 61,
         "name": "PRIMAVESI, Max",
         "club": "HC LINZ AG",
         "team": "SG HC LINZ AG / Neue Heimat 1",
@@ -3132,7 +3129,7 @@
         "perGame": 0.14286
       },
       {
-        "rank": 63,
+        "rank": 62,
         "name": "SCHOBER, Valentin",
         "club": "Handballclub Mödling",
         "team": "Handballclub Mödling",
@@ -3140,6 +3137,16 @@
         "games": 7,
         "attempts": null,
         "perGame": 0.14286
+      },
+      {
+        "rank": 63,
+        "name": "BINDER, Elias",
+        "club": "Union Handball Club Tulln",
+        "team": "HST Handball",
+        "value": 1,
+        "games": 8,
+        "attempts": null,
+        "perGame": 0.125
       },
       {
         "rank": 64,
@@ -3270,32 +3277,32 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 26,
+      "games": 27,
       "scheduled": 56,
-      "goals": 1554,
-      "sevenMAttempts": 173,
-      "sevenMGoals": 124,
-      "twoMin": 160,
+      "goals": 1615,
+      "sevenMAttempts": 174,
+      "sevenMGoals": 125,
+      "twoMin": 162,
       "yellow": 15,
       "red": 4,
       "spectators": null,
-      "homeWins": 13,
+      "homeWins": 14,
       "awayWins": 12,
       "draws": 1
     },
     "teams": [
       {
         "name": "BT Füchse",
-        "games": 6,
+        "games": 7,
         "scheduled": 14,
-        "goals": 181,
-        "sevenMAttempts": 24,
-        "sevenMGoals": 20,
-        "twoMin": 22,
+        "goals": 218,
+        "sevenMAttempts": 25,
+        "sevenMGoals": 21,
+        "twoMin": 24,
         "yellow": 0,
         "red": 0,
         "spectators": null,
-        "homeWins": 3,
+        "homeWins": 4,
         "awayWins": 2,
         "draws": 0
       },
@@ -3361,9 +3368,9 @@
       },
       {
         "name": "HST Handball",
-        "games": 7,
+        "games": 8,
         "scheduled": 14,
-        "goals": 214,
+        "goals": 238,
         "sevenMAttempts": 16,
         "sevenMGoals": 14,
         "twoMin": 10,

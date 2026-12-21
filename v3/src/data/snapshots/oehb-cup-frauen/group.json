@@ -16,6 +16,8 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96384&championship=%C3%96HB+26%2F27&group=219451",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96385&championship=%C3%96HB+26%2F27&group=219451",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96386&championship=%C3%96HB+26%2F27&group=219451",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96387&championship=%C3%96HB+26%2F27&group=219451",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=96388&championship=%C3%96HB+26%2F27&group=219451",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=%C3%96HB+26%2F27&group=219451",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=%C3%96HB+26%2F27&group=219451",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=%C3%96HB+26%2F27&group=219451",
@@ -23,7 +25,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=%C3%96HB+26%2F27&group=219451",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=%C3%96HB+26%2F27&group=219451"
     ],
-    "importedAt": "2026-12-20T08:15:18.123Z"
+    "importedAt": "2026-12-21T08:59:10.986Z"
   },
   "standings": [],
   "matches": [
@@ -174,11 +176,17 @@
       "venueId": "18608",
       "home": "SMC Innsbruck Handball Tirol",
       "away": "Perchtoldsdorf Devils",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 20,
+        "away": 29
+      },
+      "halftime": {
+        "home": 10,
+        "away": 14
+      },
+      "reportId": "96387",
+      "reportApproved": false,
       "note": null,
       "stage": "Achtelfinale"
     },
@@ -191,11 +199,17 @@
       "venueId": "18374",
       "home": "UHC Gartenstadt Tulln",
       "away": "UHC Müllner Bau Stockerau",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 23,
+        "away": 37
+      },
+      "halftime": {
+        "home": 11,
+        "away": 16
+      },
+      "reportId": "96388",
+      "reportApproved": false,
       "note": null,
       "stage": "Achtelfinale"
     },
@@ -398,6 +412,16 @@
       },
       {
         "rank": 2,
+        "name": "EBENBICHLER, Hanna",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 15,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7.5
+      },
+      {
+        "rank": 3,
         "name": "Dechant, Maja",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -407,7 +431,17 @@
         "perGame": 7
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "name": "DUDAS, Dominika",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 14,
+        "games": 2,
+        "attempts": null,
+        "perGame": 7
+      },
+      {
+        "rank": 5,
         "name": "SCHMID, Laura",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -417,7 +451,7 @@
         "perGame": 7
       },
       {
-        "rank": 4,
+        "rank": 6,
         "name": "Westland, Antonia",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -427,7 +461,7 @@
         "perGame": 6.5
       },
       {
-        "rank": 5,
+        "rank": 7,
         "name": "GRASSL, Amy Sophie",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -437,7 +471,7 @@
         "perGame": 12
       },
       {
-        "rank": 6,
+        "rank": 8,
         "name": "Kiss, Diana",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -447,7 +481,7 @@
         "perGame": 6
       },
       {
-        "rank": 7,
+        "rank": 9,
         "name": "KHOPP, Sophia",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -457,7 +491,7 @@
         "perGame": 5.5
       },
       {
-        "rank": 8,
+        "rank": 10,
         "name": "HELBOK, Vera",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -467,7 +501,7 @@
         "perGame": 10
       },
       {
-        "rank": 9,
+        "rank": 11,
         "name": "LÄNGLE, Ayleen",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -477,7 +511,7 @@
         "perGame": 5
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "ALMASI TOTH, Adrien",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
@@ -487,7 +521,7 @@
         "perGame": 9
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "BRUNNER, Manuela",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -497,7 +531,7 @@
         "perGame": 9
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "SCHWEIGER, Melina Marie",
         "club": "ATV Trofaiach",
         "team": "BT Füchse Style your Smile",
@@ -507,7 +541,7 @@
         "perGame": 9
       },
       {
-        "rank": 13,
+        "rank": 15,
         "name": "Grauer, Juliane",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -517,7 +551,17 @@
         "perGame": 4.5
       },
       {
-        "rank": 14,
+        "rank": 16,
+        "name": "STRANSKY, Sarah",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 9,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4.5
+      },
+      {
+        "rank": 17,
         "name": "Brezenci, Lara",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -527,7 +571,17 @@
         "perGame": 8
       },
       {
-        "rank": 15,
+        "rank": 18,
+        "name": "Flaskár, Emma",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 8,
+        "games": 1,
+        "attempts": null,
+        "perGame": 8
+      },
+      {
+        "rank": 19,
         "name": "BERTO, Anika",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -537,7 +591,7 @@
         "perGame": 4
       },
       {
-        "rank": 16,
+        "rank": 20,
         "name": "HAHN, Sina",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -547,7 +601,7 @@
         "perGame": 4
       },
       {
-        "rank": 17,
+        "rank": 21,
         "name": "MAK, Sofia",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -557,7 +611,7 @@
         "perGame": 4
       },
       {
-        "rank": 18,
+        "rank": 22,
         "name": "FORSTNER, Anna-Lena",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -567,7 +621,7 @@
         "perGame": 7
       },
       {
-        "rank": 19,
+        "rank": 23,
         "name": "NIKOLIC, Ivana",
         "club": "ATV Trofaiach",
         "team": "BT Füchse Style your Smile",
@@ -577,7 +631,17 @@
         "perGame": 7
       },
       {
-        "rank": 20,
+        "rank": 24,
+        "name": "ADAM, Greta",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 25,
         "name": "Juhasz, Fanni",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -587,7 +651,17 @@
         "perGame": 3.5
       },
       {
-        "rank": 21,
+        "rank": 26,
+        "name": "Michálková, Diana",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 27,
         "name": "ASCHAUER, Paula",
         "club": "USV Langenlois",
         "team": "USV Langenlois",
@@ -597,17 +671,7 @@
         "perGame": 6
       },
       {
-        "rank": 22,
-        "name": "BACHER, Katharina",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 6,
-        "games": 1,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 23,
+        "rank": 28,
         "name": "Baus, Janine",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC WAT Fünfhaus",
@@ -617,7 +681,7 @@
         "perGame": 6
       },
       {
-        "rank": 24,
+        "rank": 29,
         "name": "BURES, Larissa",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -627,17 +691,7 @@
         "perGame": 6
       },
       {
-        "rank": 25,
-        "name": "EBENBICHLER, Hanna",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 6,
-        "games": 1,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 26,
+        "rank": 30,
         "name": "FRIEBESZ, Fanni Luca",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -647,7 +701,7 @@
         "perGame": 6
       },
       {
-        "rank": 27,
+        "rank": 31,
         "name": "Kovacs, Flora",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -657,7 +711,7 @@
         "perGame": 6
       },
       {
-        "rank": 28,
+        "rank": 32,
         "name": "PETROVICS, Anna",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -667,7 +721,7 @@
         "perGame": 6
       },
       {
-        "rank": 29,
+        "rank": 33,
         "name": "PROVIN, Naomi",
         "club": "USV Langenlois",
         "team": "USV Langenlois",
@@ -677,7 +731,7 @@
         "perGame": 6
       },
       {
-        "rank": 30,
+        "rank": 34,
         "name": "RINGELHAHN, Emma",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -687,7 +741,7 @@
         "perGame": 6
       },
       {
-        "rank": 31,
+        "rank": 35,
         "name": "SCHMID, Nika",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -697,17 +751,7 @@
         "perGame": 6
       },
       {
-        "rank": 32,
-        "name": "STRANSKY, Sarah",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 6,
-        "games": 1,
-        "attempts": null,
-        "perGame": 6
-      },
-      {
-        "rank": 33,
+        "rank": 36,
         "name": "SZÜCS, Viktoria",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -717,7 +761,7 @@
         "perGame": 6
       },
       {
-        "rank": 34,
+        "rank": 37,
         "name": "ALIBEGOVIC, Sarah",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -727,7 +771,17 @@
         "perGame": 3
       },
       {
-        "rank": 35,
+        "rank": 38,
+        "name": "BACHER, Katharina",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 39,
         "name": "GWIS, Anna",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -737,7 +791,27 @@
         "perGame": 3
       },
       {
-        "rank": 36,
+        "rank": 40,
+        "name": "JACONO, Emilia",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 41,
+        "name": "KOFLER, Katharina",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 42,
         "name": "LAJMIS, Elisabeth",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -747,7 +821,7 @@
         "perGame": 3
       },
       {
-        "rank": 37,
+        "rank": 43,
         "name": "MURNIG, Chiara",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -757,7 +831,17 @@
         "perGame": 3
       },
       {
-        "rank": 38,
+        "rank": 44,
+        "name": "BRUNNER, Nela",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 45,
         "name": "DANNER, Caroline",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -767,7 +851,7 @@
         "perGame": 5
       },
       {
-        "rank": 39,
+        "rank": 46,
         "name": "Dornhofer, Magdalena",
         "club": "HC Weiz",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -777,7 +861,7 @@
         "perGame": 5
       },
       {
-        "rank": 40,
+        "rank": 47,
         "name": "GRASSER, Sabrina",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -787,7 +871,7 @@
         "perGame": 5
       },
       {
-        "rank": 41,
+        "rank": 48,
         "name": "JURKOVIC, Melanie",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -797,7 +881,7 @@
         "perGame": 5
       },
       {
-        "rank": 42,
+        "rank": 49,
         "name": "KLEPATSCH, Verena",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -807,7 +891,7 @@
         "perGame": 5
       },
       {
-        "rank": 43,
+        "rank": 50,
         "name": "KOBER, Barbara",
         "club": "HC Weiz",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -817,7 +901,7 @@
         "perGame": 5
       },
       {
-        "rank": 44,
+        "rank": 51,
         "name": "KOBINGER, Sonja",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -827,7 +911,7 @@
         "perGame": 5
       },
       {
-        "rank": 45,
+        "rank": 52,
         "name": "KOFLER, Lea",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -837,7 +921,7 @@
         "perGame": 5
       },
       {
-        "rank": 46,
+        "rank": 53,
         "name": "KRIEGER, Fiona",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC WAT Fünfhaus",
@@ -847,7 +931,7 @@
         "perGame": 5
       },
       {
-        "rank": 47,
+        "rank": 54,
         "name": "KRISTIC, Katarina",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
@@ -857,7 +941,7 @@
         "perGame": 5
       },
       {
-        "rank": 48,
+        "rank": 55,
         "name": "KÜFFER, Karoline",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -867,7 +951,7 @@
         "perGame": 5
       },
       {
-        "rank": 49,
+        "rank": 56,
         "name": "Leithold, Maria",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -877,7 +961,7 @@
         "perGame": 5
       },
       {
-        "rank": 50,
+        "rank": 57,
         "name": "LOVRIC, Ines",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -887,7 +971,7 @@
         "perGame": 5
       },
       {
-        "rank": 51,
+        "rank": 58,
         "name": "MIHALICS, Patricia",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -897,7 +981,37 @@
         "perGame": 5
       },
       {
-        "rank": 52,
+        "rank": 59,
+        "name": "WILDHACK, Nina",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 5,
+        "games": 1,
+        "attempts": null,
+        "perGame": 5
+      },
+      {
+        "rank": 60,
+        "name": "ADAM, Lilla",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 61,
+        "name": "BÖSCH, Noemi",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 62,
         "name": "Ghidoarca, Maria Adina",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -907,7 +1021,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 53,
+        "rank": 63,
         "name": "Götze, Laura",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -917,7 +1031,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 54,
+        "rank": 64,
+        "name": "KOVACS, Noemi",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 65,
         "name": "ROSSMANN, Hannah",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -927,7 +1051,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 55,
+        "rank": 66,
         "name": "STACHELBERGER, Hannah",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -937,7 +1061,17 @@
         "perGame": 2.5
       },
       {
-        "rank": 56,
+        "rank": 67,
+        "name": "TERENZIANI, Valentina",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 5,
+        "games": 2,
+        "attempts": null,
+        "perGame": 2.5
+      },
+      {
+        "rank": 68,
         "name": "Zoppel, Hannah",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -947,17 +1081,7 @@
         "perGame": 2.5
       },
       {
-        "rank": 57,
-        "name": "ADAM, Greta",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 58,
+        "rank": 69,
         "name": "AUER, Sophia",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -967,7 +1091,7 @@
         "perGame": 4
       },
       {
-        "rank": 59,
+        "rank": 70,
         "name": "BETZ, Katrin",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -977,17 +1101,7 @@
         "perGame": 4
       },
       {
-        "rank": 60,
-        "name": "BÖSCH, Noemi",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 61,
+        "rank": 71,
         "name": "ELLINGER, Laura",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -997,7 +1111,7 @@
         "perGame": 4
       },
       {
-        "rank": 62,
+        "rank": 72,
         "name": "Etzenberger, Julia Emma",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1007,7 +1121,7 @@
         "perGame": 4
       },
       {
-        "rank": 63,
+        "rank": 73,
         "name": "GLIBUSIC, Andela",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1017,7 +1131,7 @@
         "perGame": 4
       },
       {
-        "rank": 64,
+        "rank": 74,
         "name": "GSCHWANDTNER, Nina",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1027,7 +1141,7 @@
         "perGame": 4
       },
       {
-        "rank": 65,
+        "rank": 75,
         "name": "Kiesenebner, Elena",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -1037,7 +1151,7 @@
         "perGame": 4
       },
       {
-        "rank": 66,
+        "rank": 76,
         "name": "KREIKER, Gioia",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -1047,7 +1161,7 @@
         "perGame": 4
       },
       {
-        "rank": 67,
+        "rank": 77,
         "name": "Marjanovic, Renata",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1057,7 +1171,7 @@
         "perGame": 4
       },
       {
-        "rank": 68,
+        "rank": 78,
         "name": "MOMCILOVIC, Iva",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
@@ -1067,7 +1181,7 @@
         "perGame": 4
       },
       {
-        "rank": 69,
+        "rank": 79,
         "name": "MORITZ, Anna",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1077,7 +1191,7 @@
         "perGame": 4
       },
       {
-        "rank": 70,
+        "rank": 80,
         "name": "MUSTEDANAGIC, Ines",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1087,7 +1201,7 @@
         "perGame": 4
       },
       {
-        "rank": 71,
+        "rank": 81,
         "name": "NENADIC, Ariana",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1097,7 +1211,7 @@
         "perGame": 4
       },
       {
-        "rank": 72,
+        "rank": 82,
         "name": "PINT, Lilla",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -1107,7 +1221,7 @@
         "perGame": 4
       },
       {
-        "rank": 73,
+        "rank": 83,
         "name": "Popp, Fiona",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1117,7 +1231,7 @@
         "perGame": 4
       },
       {
-        "rank": 74,
+        "rank": 84,
         "name": "ROZENFELDE, Annija",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -1127,7 +1241,7 @@
         "perGame": 4
       },
       {
-        "rank": 75,
+        "rank": 85,
         "name": "SCHÖNFELDER, Carmen",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1137,7 +1251,7 @@
         "perGame": 4
       },
       {
-        "rank": 76,
+        "rank": 86,
         "name": "TRUTSCHNIG, Alexandra",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1147,7 +1261,27 @@
         "perGame": 4
       },
       {
-        "rank": 77,
+        "rank": 87,
+        "name": "WALKA, Hannah",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 88,
+        "name": "ZEITELBERGER, Sandra",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 4,
+        "games": 1,
+        "attempts": null,
+        "perGame": 4
+      },
+      {
+        "rank": 89,
         "name": "GOJACIC, Hena",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -1157,7 +1291,7 @@
         "perGame": 2
       },
       {
-        "rank": 78,
+        "rank": 90,
         "name": "HAUSER, Elisabeth",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1167,7 +1301,7 @@
         "perGame": 2
       },
       {
-        "rank": 79,
+        "rank": 91,
         "name": "HOFMANN, Heidi",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -1177,7 +1311,7 @@
         "perGame": 2
       },
       {
-        "rank": 80,
+        "rank": 92,
         "name": "NEUCHRIST, Charlotte",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1187,7 +1321,7 @@
         "perGame": 2
       },
       {
-        "rank": 81,
+        "rank": 93,
         "name": "RITTER, Judith",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1197,7 +1331,7 @@
         "perGame": 2
       },
       {
-        "rank": 82,
+        "rank": 94,
         "name": "SCHLEGEL, Emma",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1207,7 +1341,7 @@
         "perGame": 2
       },
       {
-        "rank": 83,
+        "rank": 95,
         "name": "SCHWEIGHOFER, Franziska",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1217,7 +1351,7 @@
         "perGame": 2
       },
       {
-        "rank": 84,
+        "rank": 96,
         "name": "WEISER, Carola",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1227,17 +1361,7 @@
         "perGame": 2
       },
       {
-        "rank": 85,
-        "name": "ADAM, Lilla",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 86,
+        "rank": 97,
         "name": "ALKIC, Ajla",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -1247,7 +1371,7 @@
         "perGame": 3
       },
       {
-        "rank": 87,
+        "rank": 98,
         "name": "BAUER, Johanna",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1257,7 +1381,7 @@
         "perGame": 3
       },
       {
-        "rank": 88,
+        "rank": 99,
         "name": "BÖHM, Sandra",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -1267,120 +1391,10 @@
         "perGame": 3
       },
       {
-        "rank": 89,
+        "rank": 100,
         "name": "BÖHM, Sophia",
         "club": "USV Langenlois",
         "team": "USV Langenlois",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 90,
-        "name": "DJUKIC, Lea",
-        "club": "HC Weiz",
-        "team": "SG TV Gleisdorf/HC Weiz",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 91,
-        "name": "DUDAS, Dominika",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 92,
-        "name": "FRIEDRICH, Emma",
-        "club": "Roomz Hotels ZV Handball Wr.Neustadt",
-        "team": "roomz JAGS WVB",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 93,
-        "name": "HABERL, Lena",
-        "club": "UHC Eggenburg",
-        "team": "UHC AstroKalb Eggenburg",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 94,
-        "name": "HAINDLER, Fabienne",
-        "club": "Handball Sportunion Leoben",
-        "team": "Sportunion Leoben",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 95,
-        "name": "JACONO, Emilia",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 96,
-        "name": "Janisch, Katja Marina",
-        "club": "Handball Sportunion Leoben",
-        "team": "Sportunion Leoben",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 97,
-        "name": "KOFLER, Katharina",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 98,
-        "name": "KRATZER, Theresa",
-        "club": "UHC Graz",
-        "team": "UHC Graz",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 99,
-        "name": "KRISTL, Carina",
-        "club": "ATV Trofaiach",
-        "team": "BT Füchse Style your Smile",
-        "value": 3,
-        "games": 1,
-        "attempts": null,
-        "perGame": 3
-      },
-      {
-        "rank": 100,
-        "name": "LAITA, Giulia",
-        "club": "WAT Atzgersdorf",
-        "team": "MADx WAT Atzgersdorf",
         "value": 3,
         "games": 1,
         "attempts": null,
@@ -1500,16 +1514,6 @@
       },
       {
         "rank": 12,
-        "name": "DUDAS, Dominika",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
-        "value": 2,
-        "games": null,
-        "attempts": 2,
-        "perGame": 2
-      },
-      {
-        "rank": 13,
         "name": "Leithold, Maria",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1519,7 +1523,7 @@
         "perGame": 2
       },
       {
-        "rank": 14,
+        "rank": 13,
         "name": "MUSTEDANAGIC, Ines",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1529,7 +1533,7 @@
         "perGame": 2
       },
       {
-        "rank": 15,
+        "rank": 14,
         "name": "NEJEDLIKOVA, Nicol",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1539,7 +1543,7 @@
         "perGame": 2
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "SCHÖNFELDER, Carmen",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -1549,7 +1553,7 @@
         "perGame": 2
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "WEISER, Carola",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -1559,7 +1563,7 @@
         "perGame": 1
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "ELLINGER, Laura",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -1569,7 +1573,7 @@
         "perGame": 2
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "Marjanovic, Renata",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -1579,7 +1583,7 @@
         "perGame": 2
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "AUGUSTIN, Viktoria",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1589,7 +1593,27 @@
         "perGame": 1
       },
       {
+        "rank": 20,
+        "name": "DUDAS, Dominika",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 1
+      },
+      {
         "rank": 21,
+        "name": "STRANSKY, Sarah",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 2,
+        "games": null,
+        "attempts": 3,
+        "perGame": 1
+      },
+      {
+        "rank": 22,
         "name": "Kiss, Diana",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -1599,7 +1623,7 @@
         "perGame": 1
       },
       {
-        "rank": 22,
+        "rank": 23,
         "name": "SCHMID, Laura",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -1609,7 +1633,7 @@
         "perGame": 1
       },
       {
-        "rank": 23,
+        "rank": 24,
         "name": "BINDER, Melanie",
         "club": "UHC Gänserndorf",
         "team": "UHC Storch Gänserndorf",
@@ -1619,7 +1643,27 @@
         "perGame": 2
       },
       {
-        "rank": 24,
+        "rank": 25,
+        "name": "BRUNNER, Nela",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 26,
+        "name": "Flaskár, Emma",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 1
+      },
+      {
+        "rank": 27,
         "name": "KAIMBERGER, Elina Sophie",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -1629,7 +1673,7 @@
         "perGame": 1
       },
       {
-        "rank": 25,
+        "rank": 28,
         "name": "KLEPATSCH, Verena",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -1639,7 +1683,7 @@
         "perGame": 1
       },
       {
-        "rank": 26,
+        "rank": 29,
         "name": "KOBER, Barbara",
         "club": "HC Weiz",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -1649,7 +1693,7 @@
         "perGame": 1
       },
       {
-        "rank": 27,
+        "rank": 30,
         "name": "KRATZER, Theresa",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1659,7 +1703,7 @@
         "perGame": 1
       },
       {
-        "rank": 28,
+        "rank": 31,
         "name": "PORTENKIRCHNER, Judith",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -1669,7 +1713,7 @@
         "perGame": 1
       },
       {
-        "rank": 29,
+        "rank": 32,
         "name": "PROVIN, Naomi",
         "club": "USV Langenlois",
         "team": "USV Langenlois",
@@ -1679,7 +1723,7 @@
         "perGame": 1
       },
       {
-        "rank": 30,
+        "rank": 33,
         "name": "WALLECHNER, Bianca",
         "club": "USV Langenlois",
         "team": "USV Langenlois",
@@ -1689,7 +1733,7 @@
         "perGame": 1
       },
       {
-        "rank": 31,
+        "rank": 34,
         "name": "ALIBEGOVIC, Sarah",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -1699,7 +1743,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 32,
+        "rank": 35,
         "name": "ARZTMANN, Nina",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1709,7 +1753,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 33,
+        "rank": 36,
         "name": "Grauer, Juliane",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -1719,7 +1763,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 34,
+        "rank": 37,
+        "name": "Michálková, Diana",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 1,
+        "games": null,
+        "attempts": 1,
+        "perGame": 0.5
+      },
+      {
+        "rank": 38,
         "name": "Baus, Janine",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC WAT Fünfhaus",
@@ -1729,7 +1783,7 @@
         "perGame": 1
       },
       {
-        "rank": 35,
+        "rank": 39,
         "name": "COSIC, Anabel",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -1739,7 +1793,7 @@
         "perGame": 1
       },
       {
-        "rank": 36,
+        "rank": 40,
         "name": "ROZENFELDE, Annija",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -1749,7 +1803,7 @@
         "perGame": 1
       },
       {
-        "rank": 37,
+        "rank": 41,
         "name": "SCHWEIGER, Melina Marie",
         "club": "ATV Trofaiach",
         "team": "BT Füchse Style your Smile",
@@ -1759,7 +1813,17 @@
         "perGame": 1
       },
       {
-        "rank": 38,
+        "rank": 42,
+        "name": "SIEBER, Chiara",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 1
+      },
+      {
+        "rank": 43,
         "name": "Bachmann-Tschutschenthaler, Carmen",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -1769,7 +1833,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 39,
+        "rank": 44,
+        "name": "KOVACS, Noemi",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
+      },
+      {
+        "rank": 45,
         "name": "GLIBUSIC, Andela",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -1779,7 +1853,7 @@
         "perGame": 1
       },
       {
-        "rank": 40,
+        "rank": 46,
         "name": "HELBOK, Vera",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -1789,7 +1863,7 @@
         "perGame": 1
       },
       {
-        "rank": 41,
+        "rank": 47,
         "name": "NIKOLIC, Ivana",
         "club": "ATV Trofaiach",
         "team": "BT Füchse Style your Smile",
@@ -1892,6 +1966,26 @@
       },
       {
         "rank": 10,
+        "name": "ADAM, Greta",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 11,
+        "name": "EBENBICHLER, Hanna",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 12,
         "name": "HARTL, Leonie",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -1901,7 +1995,7 @@
         "perGame": 1
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "MURNIG, Chiara",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -1911,7 +2005,7 @@
         "perGame": 1
       },
       {
-        "rank": 12,
+        "rank": 14,
         "name": "SCHMID, Laura",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -1921,7 +2015,17 @@
         "perGame": 1
       },
       {
-        "rank": 13,
+        "rank": 15,
+        "name": "TERENZIANI, Valentina",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 16,
         "name": "WEINKNECHT, Karoline",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -1931,7 +2035,17 @@
         "perGame": 1
       },
       {
-        "rank": 14,
+        "rank": 17,
+        "name": "ACHLEITNER, Chiara",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 18,
         "name": "ALKIC, Ajla",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -1941,7 +2055,7 @@
         "perGame": 1
       },
       {
-        "rank": 15,
+        "rank": 19,
         "name": "ALMASI TOTH, Adrien",
         "club": "MGA Fivers",
         "team": "MGA Fivers",
@@ -1951,17 +2065,7 @@
         "perGame": 1
       },
       {
-        "rank": 16,
-        "name": "BACHER, Katharina",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 17,
+        "rank": 20,
         "name": "BAUER, Johanna",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -1971,7 +2075,7 @@
         "perGame": 1
       },
       {
-        "rank": 18,
+        "rank": 21,
         "name": "BETZ, Katrin",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -1981,17 +2085,7 @@
         "perGame": 1
       },
       {
-        "rank": 19,
-        "name": "BLAAS, Noemi",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 20,
+        "rank": 22,
         "name": "BRUNNER, Manuela",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -2001,7 +2095,7 @@
         "perGame": 1
       },
       {
-        "rank": 21,
+        "rank": 23,
         "name": "BÖHM, Pia",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2011,7 +2105,7 @@
         "perGame": 1
       },
       {
-        "rank": 22,
+        "rank": 24,
         "name": "BÖSCH, Stefanie",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -2021,7 +2115,7 @@
         "perGame": 1
       },
       {
-        "rank": 23,
+        "rank": 25,
         "name": "COLLINI, Jessica",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -2031,7 +2125,7 @@
         "perGame": 1
       },
       {
-        "rank": 24,
+        "rank": 26,
         "name": "COSIC, Anabel",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
@@ -2041,30 +2135,10 @@
         "perGame": 1
       },
       {
-        "rank": 25,
+        "rank": 27,
         "name": "DEIM, Franziska",
         "club": "USV Langenlois",
         "team": "USV Langenlois",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 26,
-        "name": "DUDAS, Dominika",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 27,
-        "name": "EBENBICHLER, Hanna",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -2092,16 +2166,6 @@
       },
       {
         "rank": 30,
-        "name": "GANGL, Carina",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 31,
         "name": "GRASSER, Sabrina",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -2111,7 +2175,7 @@
         "perGame": 1
       },
       {
-        "rank": 32,
+        "rank": 31,
         "name": "HAINDLER, Fabienne",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2121,7 +2185,7 @@
         "perGame": 1
       },
       {
-        "rank": 33,
+        "rank": 32,
         "name": "HAUSER, Hanna",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2131,7 +2195,7 @@
         "perGame": 1
       },
       {
-        "rank": 34,
+        "rank": 33,
         "name": "JUHASZ, Adél",
         "club": "UHC Stockerau",
         "team": "UHC Müllner Bau Stockerau",
@@ -2141,7 +2205,7 @@
         "perGame": 1
       },
       {
-        "rank": 35,
+        "rank": 34,
         "name": "JURIC, Veronika",
         "club": "SK-Handball Traun",
         "team": "SK Konstant Traun/Edelweiss Linz",
@@ -2151,10 +2215,20 @@
         "perGame": 1
       },
       {
-        "rank": 36,
+        "rank": 35,
         "name": "JURKOVIC, Melanie",
         "club": "WAT Atzgersdorf",
         "team": "MADx WAT Atzgersdorf",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 36,
+        "name": "KLEIN, Sabrina",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -2172,16 +2246,6 @@
       },
       {
         "rank": 38,
-        "name": "KOFLER, Katharina",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 39,
         "name": "Kovacs, Flora",
         "club": "HC Lustenau",
         "team": "HC Lustenau",
@@ -2191,7 +2255,7 @@
         "perGame": 1
       },
       {
-        "rank": 40,
+        "rank": 39,
         "name": "KREIKER, Gioia",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -2201,7 +2265,7 @@
         "perGame": 1
       },
       {
-        "rank": 41,
+        "rank": 40,
         "name": "KRIEGER, Fiona",
         "club": "DHC WAT Fünfhaus",
         "team": "DHC WAT Fünfhaus",
@@ -2211,7 +2275,7 @@
         "perGame": 1
       },
       {
-        "rank": 42,
+        "rank": 41,
         "name": "KURZ, Melanie",
         "club": "Roomz Hotels ZV Handball Wr.Neustadt",
         "team": "roomz JAGS WVB",
@@ -2221,7 +2285,7 @@
         "perGame": 1
       },
       {
-        "rank": 43,
+        "rank": 42,
         "name": "KÜFFER, Karoline",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2231,7 +2295,7 @@
         "perGame": 1
       },
       {
-        "rank": 44,
+        "rank": 43,
         "name": "LATTACHER, Zoe - Valentina",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2241,7 +2305,7 @@
         "perGame": 1
       },
       {
-        "rank": 45,
+        "rank": 44,
         "name": "Levchenko, Yevheniia",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2251,7 +2315,7 @@
         "perGame": 1
       },
       {
-        "rank": 46,
+        "rank": 45,
         "name": "MATICEVIC, Martina",
         "club": "Hypo NÖ",
         "team": "Hypo NÖ",
@@ -2261,7 +2325,7 @@
         "perGame": 1
       },
       {
-        "rank": 47,
+        "rank": 46,
         "name": "MILIC, Lea",
         "club": "HC Weiz",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2271,7 +2335,27 @@
         "perGame": 1
       },
       {
+        "rank": 47,
+        "name": "PFEIFER, Lena",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
         "rank": 48,
+        "name": "PILLWAX, Hannah",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 49,
         "name": "POPIC, Julia",
         "club": "HIB Handball Graz",
         "team": "HIB Handball Graz",
@@ -2281,20 +2365,10 @@
         "perGame": 1
       },
       {
-        "rank": 49,
+        "rank": 50,
         "name": "PROVIN, Naomi",
         "club": "USV Langenlois",
         "team": "USV Langenlois",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 50,
-        "name": "Riepel, Marie",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -2352,9 +2426,9 @@
       },
       {
         "rank": 56,
-        "name": "TERENZIANI, Valentina",
-        "club": "UHC Stockerau",
-        "team": "UHC Müllner Bau Stockerau",
+        "name": "THURNER, Anna",
+        "club": "ATV Trofaiach",
+        "team": "BT Füchse Style your Smile",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -2362,9 +2436,9 @@
       },
       {
         "rank": 57,
-        "name": "THURNER, Anna",
-        "club": "ATV Trofaiach",
-        "team": "BT Füchse Style your Smile",
+        "name": "TODOROVIC, Nikolina",
+        "club": "Union Handball Club Tulln",
+        "team": "UHC Gartenstadt Tulln",
         "value": 1,
         "games": 1,
         "attempts": null,
@@ -2402,6 +2476,16 @@
       },
       {
         "rank": 61,
+        "name": "WALKA, Hannah",
+        "club": "UHLZ Perchtoldsdorf",
+        "team": "Perchtoldsdorf Devils",
+        "value": 1,
+        "games": 1,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 62,
         "name": "Winter, Viktoria",
         "club": "HC Weiz",
         "team": "SG TV Gleisdorf/HC Weiz",
@@ -2411,7 +2495,7 @@
         "perGame": 1
       },
       {
-        "rank": 62,
+        "rank": 63,
         "name": "Wostal, Johanna",
         "club": "UHC Hollabrunn",
         "team": "UHC Hollabrunn",
@@ -2421,7 +2505,17 @@
         "perGame": 1
       },
       {
-        "rank": 63,
+        "rank": 64,
+        "name": "ADAM, Lilla",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 65,
         "name": "ALIBEGOVIC, Sarah",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -2431,7 +2525,27 @@
         "perGame": 0.5
       },
       {
-        "rank": 64,
+        "rank": 66,
+        "name": "BACHER, Katharina",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 67,
+        "name": "BLAAS, Noemi",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 68,
         "name": "Dechant, Maja",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2441,7 +2555,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 65,
+        "rank": 69,
+        "name": "DUDAS, Dominika",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 70,
         "name": "FISCHER, Paula",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -2451,7 +2575,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 66,
+        "rank": 71,
+        "name": "GANGL, Carina",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 72,
         "name": "GWIS, Anna",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -2461,7 +2595,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 67,
+        "rank": 73,
         "name": "HAHN, Sina",
         "club": "Union St. Pölten (Frauen)",
         "team": "Union St. Pölten",
@@ -2471,7 +2605,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 68,
+        "rank": 74,
         "name": "HAUSER, Elisabeth",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -2481,7 +2615,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 69,
+        "rank": 75,
         "name": "Ivany, Lena",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2491,7 +2625,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 70,
+        "rank": 76,
+        "name": "KOFLER, Katharina",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 77,
         "name": "KUMPITSCH, Clara",
         "club": "UHC Graz",
         "team": "UHC Graz",
@@ -2501,7 +2645,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 71,
+        "rank": 78,
         "name": "LAJMIS, Elisabeth",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -2511,7 +2655,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 72,
+        "rank": 79,
+        "name": "LOVRINOVIC, Christina",
+        "club": "UHC Stockerau",
+        "team": "UHC Müllner Bau Stockerau",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 80,
         "name": "REINHARDT, Anna-Sophia",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -2521,7 +2675,17 @@
         "perGame": 0.5
       },
       {
-        "rank": 73,
+        "rank": 81,
+        "name": "Riepel, Marie",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 82,
         "name": "Spescha, Hannah",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2531,7 +2695,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 74,
+        "rank": 83,
         "name": "Vuckovic, Vanessa",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2541,7 +2705,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 75,
+        "rank": 84,
         "name": "Westland, Antonia",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2551,7 +2715,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 76,
+        "rank": 85,
         "name": "ZSIAK, Laura",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -2564,16 +2728,6 @@
     "gelb": [
       {
         "rank": 1,
-        "name": "Riepel, Marie",
-        "club": "HIT (SMC Innsbruck Handball Tirol)",
-        "team": "SMC Innsbruck Handball Tirol",
-        "value": 1,
-        "games": 1,
-        "attempts": null,
-        "perGame": 1
-      },
-      {
-        "rank": 2,
         "name": "SCHWEIGER, Melina Marie",
         "club": "ATV Trofaiach",
         "team": "BT Füchse Style your Smile",
@@ -2583,7 +2737,7 @@
         "perGame": 1
       },
       {
-        "rank": 3,
+        "rank": 2,
         "name": "Siller, Gesine",
         "club": "Handball Sportunion Leoben",
         "team": "Sportunion Leoben",
@@ -2593,7 +2747,7 @@
         "perGame": 1
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "Götze, Laura",
         "club": "SSV Dornbirn Schoren",
         "team": "SSV Dornbirn Schoren",
@@ -2603,7 +2757,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "HARTL, Leonie",
         "club": "HC BW Feldkirch",
         "team": "HC Sparkasse BW Feldkirch",
@@ -2613,7 +2767,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "KHOPP, Sophia",
         "club": "Union Korneuburg Handball Damen",
         "team": "Union Korneuburg Damen",
@@ -2623,7 +2777,7 @@
         "perGame": 0.5
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "LAJMIS, Elisabeth",
         "club": "UHC Eggenburg",
         "team": "UHC AstroKalb Eggenburg",
@@ -2633,10 +2787,20 @@
         "perGame": 0.5
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "Resch, Lorena",
         "club": "UHC Graz",
         "team": "UHC Graz",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 8,
+        "name": "Riepel, Marie",
+        "club": "HIT (SMC Innsbruck Handball Tirol)",
+        "team": "SMC Innsbruck Handball Tirol",
         "value": 1,
         "games": 2,
         "attempts": null,
@@ -2659,17 +2823,17 @@
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 14,
+      "games": 16,
       "scheduled": 16,
-      "goals": 764,
-      "sevenMAttempts": 125,
-      "sevenMGoals": 82,
-      "twoMin": 92,
+      "goals": 873,
+      "sevenMAttempts": 138,
+      "sevenMGoals": 89,
+      "twoMin": 104,
       "yellow": 11,
       "red": 1,
       "spectators": null,
       "homeWins": 6,
-      "awayWins": 8,
+      "awayWins": 10,
       "draws": 0
     },
     "teams": [
@@ -2810,17 +2974,17 @@
       },
       {
         "name": "Perchtoldsdorf Devils",
-        "games": 0,
+        "games": 1,
         "scheduled": 1,
-        "goals": 0,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 0,
+        "goals": 29,
+        "sevenMAttempts": 2,
+        "sevenMGoals": 1,
+        "twoMin": 3,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       },
       {
@@ -2870,12 +3034,12 @@
       },
       {
         "name": "SMC Innsbruck Handball Tirol",
-        "games": 1,
+        "games": 2,
         "scheduled": 2,
-        "goals": 29,
-        "sevenMAttempts": 1,
-        "sevenMGoals": 0,
-        "twoMin": 6,
+        "goals": 49,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 2,
+        "twoMin": 7,
         "yellow": 2,
         "red": 0,
         "spectators": null,
@@ -2930,12 +3094,12 @@
       },
       {
         "name": "UHC Gartenstadt Tulln",
-        "games": 0,
+        "games": 1,
         "scheduled": 1,
-        "goals": 0,
-        "sevenMAttempts": 0,
-        "sevenMGoals": 0,
-        "twoMin": 0,
+        "goals": 23,
+        "sevenMAttempts": 4,
+        "sevenMGoals": 2,
+        "twoMin": 3,
         "yellow": 0,
         "red": 0,
         "spectators": null,
@@ -2975,17 +3139,17 @@
       },
       {
         "name": "UHC Müllner Bau Stockerau",
-        "games": 1,
+        "games": 2,
         "scheduled": 2,
-        "goals": 30,
-        "sevenMAttempts": 5,
-        "sevenMGoals": 4,
-        "twoMin": 4,
+        "goals": 67,
+        "sevenMAttempts": 9,
+        "sevenMGoals": 6,
+        "twoMin": 9,
         "yellow": 0,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
-        "awayWins": 1,
+        "awayWins": 2,
         "draws": 0
       },
       {
