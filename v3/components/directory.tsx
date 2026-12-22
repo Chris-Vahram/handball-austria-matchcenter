@@ -42,11 +42,14 @@ export function TopLeagues() {
 
 /** One Bewerb row: phase/group within its league, then round/leader or the "no matches" note (owner "1a"). */
 function BewerbRow({ e }: { e: IndexEntry }) {
+  const { league, region, label } = structureOf(e);
   return (
     <li id={e.slug} className={hasNoMatches(e) ? "no-matches" : undefined}>
       <Link href={`/${e.slug}`}>
         <span>
-          <strong>{structureOf(e).label}</strong>
+          {/* Links read alone (screen reader link list): "Abstiegsrunde" exists in several leagues. */}
+          {label !== league && <span className="sr-only">{league}{region && ` ${region}`}: </span>}
+          <strong>{label}</strong>
           <small>
             {hasNoMatches(e) ? NO_MATCHES : <>{phasePrefix(e)}{e.season} · {e.roundName ?? `Runde ${e.round} von ${e.rounds}`}{e.leader && <> · Erster: {e.leader}</>}</>}
           </small>

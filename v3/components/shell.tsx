@@ -70,7 +70,7 @@ function SeasonLine({ id, importedAt, tab }: { id: CompetitionId; importedAt: st
       <summary><StandLine id={id} importedAt={importedAt} /><Chevron d={DOWN} size={16} /><span className="sr-only">, andere Saison wählen</span></summary>
       <ul>
         {versions.map((v) => (
-          <li key={v.slug}><Link href={hrefOf(v)} aria-current={v.slug === id ? "true" : undefined}>Saison {v.season}</Link></li>
+          <li key={v.slug}><Link href={hrefOf(v)} aria-current={v.slug === id ? "true" : undefined}>Saison {v.season}{bewerbName(v) !== bewerbName(getEntry(id)!) && <small>{bewerbName(v)}</small>}</Link></li>
         ))}
       </ul>
     </details>

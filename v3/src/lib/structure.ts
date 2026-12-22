@@ -45,14 +45,18 @@ const slug = (s: string) => s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, 
 const AREA = "(?:Ost|West|Süd|Nord|Mitte)";
 const REGION_FIRST = new RegExp(`^(${AREA}(?:/${AREA})?) (.+)$`);
 const REGION_LAST = new RegExp(`^(.*(?<!Gruppe|Bewerb|Turnier)) (${AREA}(?:/${AREA})?)$`);
-/** "Ost Hauptrunde" / "Hauptrunde Ost" → region + phase; "Gruppe Ost" and a bare "West" stay labels. */
+const REGION_INSIDE = new RegExp(`(?<!Gruppe|Bewerb|Turnier) (${AREA}(?:/${AREA})?) (?!Wien)`);
+/** "Ost Hauptrunde" / "Hauptrunde Ost" → region + phase; "Gruppe Ost" and a bare "West" stay labels.
+ * "1. Spieltag Ost männlich" → region Ost, label kept whole (cutting the word out would garble it). */
 function splitRegion(label: string): { region: string | null; label: string } {
   const first = label.match(REGION_FIRST), last = label.match(REGION_LAST);
-  return first ? { region: first[1], label: first[2] } : last ? { region: last[2], label: last[1] } : { region: null, label };
+  return first ? { region: first[1], label: first[2] } : last ? { region: last[2], label: last[1] } : { region: label.match(REGION_INSIDE)?.[1] ?? null, label };
 }
 
 /** Remarks nuLiga operators typed into the grouping field ("abgesagt", "nicht für diese Saison"). */
 const NO_LEAGUE = /^(?:abgesagt|nicht )/i;
+/** A bare stage names no competition at all ("Finale" in a cup category). */
+const BARE_STAGE = /^(?:Final ?\d|(?:Viertel|Halb|Klein(?:es )?)?finale)$/i;
 /** The own name says which age group or team it belongs to ("wU16 - GD", "S10-1 …", "… Mädchen", "… NF08"). */
 const SELF_EXPLAINING = /U\d|^S\d|N[MF]\d|männlich|weiblich|Burschen|Mädchen|Nationalteam/i;
 
@@ -69,7 +73,7 @@ export function structureOf(e: Pick<IndexEntry, "verband" | "heading" | "groupin
   const leagueKey = known?.key ?? `${e.verband}-${slug(league)}`;
 
   if (!known && !grouping) {
-    const display = /U ?\d|Nationalteam/.test(e.heading) && !SELF_EXPLAINING.test(e.name) ? `${e.heading} · ${e.name}` : e.name;
+    const display = BARE_STAGE.test(e.name) || (/U ?\d|Nationalteam/.test(e.heading) && !SELF_EXPLAINING.test(e.name)) ? `${e.heading} · ${e.name}` : e.name;
     return { league, leagueKey, sponsor, region: null, label: e.name, display };
   }
 
@@ -78,8 +82,10 @@ export function structureOf(e: Pick<IndexEntry, "verband" | "heading" | "groupin
     return { league, leagueKey, sponsor, region: null, label: name, display: name };
   }
   const rest = name.slice(prefix.length).replace(/^[\s–-]+/, "").replace(/SUPERCUP/, "Supercup");
-  const { region, label } = prefix ? splitRegion(rest) : { region: null, label: rest };
-  const base = region ? `${league} ${region}` : league;
+  const split = splitRegion(rest);
+  // Without the league prefix the name is a sentence of its own: only read the region, keep the label.
+  const { region, label } = prefix ? split : { region: split.region, label: rest };
+  const base = region && label !== rest ? `${league} ${region}` : league;
   return { league, leagueKey, sponsor, region, label: label || league, display: label ? `${base} · ${label}` : base };
 }
 

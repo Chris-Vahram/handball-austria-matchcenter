@@ -49,6 +49,19 @@ describe("structureOf (real nuLiga names)", () => {
     expect(structureOf(e("mU11 - GD", "abgesagt", { heading: "gemischte Jugend U11" }))).toMatchObject({ league: "gemischte Jugend U11", display: "mU11 - GD" });
   });
 
+  it("reads the region inside a name and keeps the label whole", () => {
+    const laz = (name: string) => structureOf(e(name, "LAZ Cup M"));
+    expect(laz("1. Spieltag Ost männlich")).toMatchObject({ region: "Ost", label: "1. Spieltag Ost männlich", display: "LAZ Cup M · 1. Spieltag Ost männlich" });
+    expect(laz("1. Spieltag West 1 männlich").region).toBe("West");
+    expect(laz("2. Spieltag Ost")).toMatchObject({ region: "Ost", label: "2. Spieltag Ost" });
+    expect(laz("Turnier Gruppe Ost Finale").region).toBeNull();
+    expect(laz("European Cup (Krems, West Wien)").region).toBeNull(); // a club
+  });
+
+  it("puts the category before a bare stage name", () => {
+    expect(bewerbName(e("Finale", null, { verband: "sthv", heading: "Männer Cup" }))).toBe("Männer Cup · Finale");
+  });
+
   it("falls back to category heading and own name", () => {
     expect(structureOf(e("LLM-GD", null, { verband: "ooehv", heading: "Männer", name: "Landesliga OÖ" }))).toMatchObject({ league: "Männer", leagueKey: "ooehv-maenner", sponsor: null, region: null, label: "Landesliga OÖ", display: "Landesliga OÖ" });
     expect(bewerbName(e("WHV-U10 - Gr.1", null, { verband: "whv", heading: "Männliche Jugend U10" }))).toBe("WHV-U10 - Gr.1");

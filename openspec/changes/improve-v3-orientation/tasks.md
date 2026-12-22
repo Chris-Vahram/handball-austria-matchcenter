@@ -29,5 +29,9 @@
 ## 6. Verify
 
 - [x] 6.1 Update e2e title/heading expectations; new e2e: ÖHB hierarchy (empty rows last per region, unique league anchors), whole season via switch + direct URL with "Zur aktuellen Runde", header link, sub-page without tabs, home centred at 1280 px, search by old sponsor name, print heading
-- [ ] 6.2 `npm test`, lint, typecheck, `build:e2e` + e2e; screenshots 390/1280 px of home, ÖHB, WHV, Bewerb, Spielplan (both views), team, report; check them yourself
+- [x] 6.2 `npm test`, lint, typecheck, `build:e2e` + e2e; screenshots 390/1280 px of home, ÖHB, WHV, Bewerb, Spielplan (both views), team, report; check them yourself
 - [ ] 6.3 Update `DESIGN.md`, CLAUDE.md status; archive change
+
+## Review log
+
+- 2026-12-22 Codex code review (GPT-6.3 Astra, low) on the merged diff: 5 findings (4 medium, 1 low), all fixed: LAZ Cup regions, long names overflowing narrow screens, indistinguishable directory links for screen readers, duplicate "Finale" titles in the archive, season switch without display names.
