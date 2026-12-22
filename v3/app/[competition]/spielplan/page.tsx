@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { RoundMatches, RoundPicker } from "@ui/schedule";
+import { BreakNote, RoundMatches, RoundPicker, ViewSwitch, WholeSeason } from "@ui/schedule";
 import { NO_MATCHES } from "@ui/directory";
 import { Footer, Header } from "@ui/shell";
 import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
-import { currentRound, roundFromParam, roundsOf } from "@/lib/rounds";
+import { currentRound, roundFromParam, roundsOf, WHOLE_SEASON } from "@/lib/rounds";
 
 type Props = { params: Promise<{ competition: string }>; searchParams: Promise<{ runde?: string | string[] }> };
 
@@ -23,9 +23,11 @@ export default async function SchedulePage({ params, searchParams }: Props) {
   const c = getEntry(competition)!;
   const data = getDataset(competition);
   const raw = (await searchParams).runde;
-  const requested = data ? roundFromParam(data.matches, Array.isArray(raw) ? raw[0] : raw) : null;
+  const runde = Array.isArray(raw) ? raw[0] : raw;
   const rounds = data ? roundsOf(data.matches) : [];
-  const round = requested ?? (data ? currentRound(data.matches) : 1);
+  const current = data ? currentRound(data.matches) : 1;
+  const round = (data && roundFromParam(data.matches, runde)) ?? current;
+  const whole = runde === WHOLE_SEASON;
 
   return (
     <>
@@ -35,8 +37,14 @@ export default async function SchedulePage({ params, searchParams }: Props) {
           <h2 className="sr-only" id="h-spielplan">Spielplan, {rounds.length} Runden</h2>
           {!data ? <p className="empty">Für {c.fullName} wurden noch keine Daten importiert.</p> : !data.matches.length ? <p className="empty">{NO_MATCHES}.</p> : (
             <>
-              <RoundPicker id={competition} data={data} round={round} />
-              <div aria-live="polite"><RoundMatches id={competition} data={data} round={round} /></div>
+              <ViewSwitch id={competition} data={data} whole={whole} />
+              {whole ? <WholeSeason id={competition} data={data} /> : (
+                <>
+                  <RoundPicker id={competition} data={data} round={round} />
+                  {round === current && <BreakNote id={competition} data={data} />}
+                  <div aria-live="polite"><RoundMatches id={competition} data={data} round={round} /></div>
+                </>
+              )}
             </>
           )}
         </section>

@@ -43,6 +43,18 @@ export const isUpcoming = (m: Match, today = todayInVienna()) => m.status === "s
 /** Past date, no result yet: shown as "Ergebnis ausständig", never as the next match. */
 export const isOverdue = (m: Match, today = todayInVienna()) => m.status === "scheduled" && m.date < today;
 
+/**
+ * Break before the current Runde: its first match is more than 10 days away and an earlier Runde has results.
+ * A Runde that has started (some matches played or overdue, the rest postponed) is not "the next Runde", so no note.
+ */
+export function breakNote(matches: Match[], today = todayInVienna()): { from: string; lastRound: number } | null {
+  const current = currentRound(matches, today);
+  const from = matches.filter((m) => m.round === current).map((m) => m.date).sort()[0];
+  const lastRound = roundsOf(matches.filter((m) => m.round < current && m.score)).at(-1);
+  if (!from || !lastRound || Date.parse(from) - Date.parse(today) <= 10 * 24 * 60 * 60 * 1000) return null;
+  return { from, lastRound };
+}
+
 export function roundsOf(matches: Match[]): number[] {
   return [...new Set(matches.map((m) => m.round))].sort((a, b) => a - b);
 }
@@ -53,15 +65,18 @@ const stageOf = (matches: Pick<Match, "round" | "stage">[], round: number) => ma
 /** "Achtelfinale" for knockout stages, else "Runde 7". */
 export const roundLabel = (matches: Pick<Match, "round" | "stage">[], round: number) => stageOf(matches, round) ?? `Runde ${round}`;
 
+/** `?runde=` value of the whole-season view; never the value of a round. */
+export const WHOLE_SEASON = "alle";
+
 /**
  * URL value for a round: the stage slug (stable when nuLiga adds a stage), else the number. Two stages whose
- * names slug alike ("Platz 3/4", "Platz 3–4") get the round appended, so every value maps back to one round.
+ * names slug alike ("Platz 3/4", "Platz 3–4"), or one that slugs to WHOLE_SEASON, get the round appended, so every value maps back to one round.
  */
 export const roundParam = (matches: Pick<Match, "round" | "stage">[], round: number) => {
   const s = stageOf(matches, round);
   if (!s) return String(round);
   const twin = [...new Set(matches.map((m) => m.stage).filter((x): x is string => !!x && x !== s))].some((x) => slug(x) === slug(s));
-  return twin ? `${slug(s)}-${round}` : slug(s);
+  return twin || slug(s) === WHOLE_SEASON ? `${slug(s)}-${round}` : slug(s);
 };
 
 /** Round from a `?runde=` value: stage slug or number; null when unknown. */

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getVenues } from "@/data";
 import type { Dataset, Match, Venue } from "@/domain/schema";
 import { teamKey } from "@/lib/favorites";
-import { isOverdue, roundLabel, roundParam } from "@/lib/rounds";
+import { breakNote, currentRound, isOverdue, isUpcoming, roundLabel, roundParam, WHOLE_SEASON } from "@/lib/rounds";
 import { formatDay, formatShortDate, formatShortDay, formatWeekdayDate, todayInVienna } from "@/lib/format";
 import { roundsOf } from "@/lib/rounds";
 import { Chevron, LEFT, RIGHT } from "./chevron";
@@ -20,8 +20,8 @@ const span = (matches: Match[]) => {
   return days.length ? `${formatShortDate(days[0]).slice(0, 6)} – ${formatShortDate(days.at(-1)!)}` : "";
 };
 
-/** Matches of one round, grouped by day ("Heute" in red on match day). */
-export function RoundMatches({ id, data, round }: { id: string; data: Dataset; round: number }) {
+/** Matches of one round, grouped by day ("Heute" in red on match day). `footnote={false}`: the caller renders one PendingNote. */
+export function RoundMatches({ id, data, round, footnote = true }: { id: string; data: Dataset; round: number; footnote?: boolean }) {
   const inRound = data.matches.filter((m) => m.round === round).sort(byTime);
   const days = [...new Set(inRound.map((m) => m.date))];
   const today = todayInVienna();
@@ -33,8 +33,54 @@ export function RoundMatches({ id, data, round }: { id: string; data: Dataset; r
           {inRound.filter((m) => m.date === day).map((m) => <MatchRow key={`${m.number}-${m.date}-${m.home}`} id={id} m={m} data={data} />)}
         </div>
       ))}
-      <PendingNote matches={inRound} />
+      {footnote && <PendingNote matches={inRound} />}
     </>
+  );
+}
+
+const anchor = (data: Dataset, round: number) => `runde-${roundParam(data.matches, round)}`;
+
+/** "Runde | Ganze Saison" as plain links; the whole season opens at the current round. */
+export function ViewSwitch({ id, data, whole }: { id: string; data: Dataset; whole: boolean }) {
+  return (
+    <nav className="view-switch" aria-label="Umfang des Spielplans">
+      <Link href={`/${id}/spielplan`} aria-current={whole ? undefined : "true"}>Runde</Link>
+      <Link href={`/${id}/spielplan?runde=${WHOLE_SEASON}#${anchor(data, currentRound(data.matches))}`} aria-current={whole ? "true" : undefined}>Ganze Saison</Link>
+    </nav>
+  );
+}
+
+/** Every round under its own heading, the current one marked; starts with the way to it for links without anchor. */
+export function WholeSeason({ id, data }: { id: string; data: Dataset }) {
+  const current = currentRound(data.matches);
+  const over = !data.matches.some((m) => isUpcoming(m));
+  return (
+    <>
+      <p className="to-current"><a className="link-action" href={`#${anchor(data, current)}`}>Zur aktuellen Runde</a></p>
+      <BreakNote id={id} data={data} />
+      {roundsOf(data.matches).map((r) => (
+        <section key={r} aria-labelledby={anchor(data, r)}>
+          <h2 className="round-title" id={anchor(data, r)} aria-current={r === current ? "true" : undefined}>
+            {roundLabel(data.matches, r)} <small>· {span(data.matches.filter((m) => m.round === r))}</small>
+            {r === current && <> <span className="now">{over ? "Zuletzt" : "Aktuell"}</span></>}
+          </h2>
+          <RoundMatches id={id} data={data} round={r} footnote={false} />
+        </section>
+      ))}
+      <PendingNote matches={data.matches} />
+    </>
+  );
+}
+
+/** Says that the next round is a while away and where the last results are; nothing in a normal week. */
+export function BreakNote({ id, data }: { id: string; data: Dataset }) {
+  const pause = breakNote(data.matches);
+  if (!pause) return null;
+  return (
+    <p className="break-note">
+      Pause – nächste Runde ab {formatShortDate(pause.from).slice(0, 6)}{" "}
+      <Link className="link-action" href={`/${id}/spielplan?runde=${roundParam(data.matches, pause.lastRound)}`}>Letzte Ergebnisse ({roundLabel(data.matches, pause.lastRound)})</Link>
+    </p>
   );
 }
 
