@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { AreaList } from "@ui/directory";
+import { AreaList, TopLeagues } from "@ui/directory";
 import { FavoritesHome } from "@ui/client/my-teams";
 import { Footer, TopBar } from "@ui/shell";
 
@@ -11,7 +11,7 @@ export default function Home() {
     <>
       <header className="app-head"><TopBar /></header>
       <main className="page home">
-        <FavoritesHome areas={<AreaList />} />
+        <FavoritesHome areas={<AreaList />} topLeagues={<TopLeagues />} />
       </main>
       <Footer />
     </>

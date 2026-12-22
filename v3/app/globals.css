@@ -17,6 +17,8 @@
   --card-yellow-edge: #6b5600;
   --card-red-edge: #7a0a1c;
   --gutter: 16px;
+  /* One centred column for header, tabs, pages and footer; its content is inset by the gutter. */
+  --content: 960px;
   color-scheme: light;
 }
 
@@ -38,10 +40,12 @@ a { color: inherit; text-underline-offset: 3px; }
 
 /* Shell */
 .app-head { background: var(--w); border-top: 4px solid var(--red); }
-.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; min-height: 52px; padding: 4px var(--gutter); max-width: 1200px; margin: 0 auto; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; min-height: 52px; padding: 4px var(--gutter); max-width: var(--content); margin: 0 auto; }
 .brand { font-family: var(--font-display); font-weight: 800; font-size: 22px; letter-spacing: .01em; text-transform: uppercase; text-decoration: none; }
 .brand span { color: var(--red); }
-.head-inner { max-width: 1200px; margin: 0 auto; }
+.bar-link { display: inline-flex; align-items: center; min-height: 44px; margin-left: auto; font-size: 15px; font-weight: 600; text-decoration: none; }
+.bar-link:hover { text-decoration: underline; }
+.head-inner { max-width: var(--content); margin: 0 auto; }
 .title { padding: 4px var(--gutter) 12px; }
 .title .h1 { color: var(--ink); margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 30px; line-height: 1; text-transform: uppercase; }
 .title p { font-size: 14px; color: var(--mute); margin: 6px 0 0; }
@@ -57,12 +61,11 @@ a { color: inherit; text-underline-offset: 3px; }
 .season-switch a:hover { background: var(--bg); }
 .season-switch a[aria-current="true"] { color: var(--red); box-shadow: inset 3px 0 var(--red); }
 .tabs-wrap { background: var(--w); position: sticky; top: 0; z-index: 2; }
-.tabs { display: flex; gap: 18px; padding: 0; margin: 0 auto; max-width: calc(1200px - 2 * var(--gutter)); border-bottom: 1px solid var(--line); }
-@media (max-width: 1247px) { .tabs { margin: 0 var(--gutter); } }
+.tabs { display: flex; gap: 18px; padding: 0; margin: 0 auto; width: calc(100% - 2 * var(--gutter)); max-width: calc(var(--content) - 2 * var(--gutter)); border-bottom: 1px solid var(--line); }
 .tabs a { font-size: 15px; font-weight: 600; color: var(--mute); min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; }
 .tabs a[aria-current="page"], .tabs a.on { color: var(--ink); box-shadow: inset 0 -3px var(--red); }
 
-.page { max-width: 1200px; margin: 0 auto; }
+.page { max-width: var(--content); margin: 0 auto; }
 .panel { background: var(--w); }
 .panel + .panel { margin-top: 8px; }
 .section-title { font-family: var(--font-display); font-weight: 800; font-size: 22px; text-transform: uppercase; margin: 0; padding: 14px var(--gutter) 8px; }
@@ -115,13 +118,14 @@ a.match:hover { background: var(--hover); }
 
 .empty { padding: 24px var(--gutter); color: var(--mute); }
 
-.foot { max-width: 1200px; margin: 8px auto 0; padding: 16px var(--gutter) 32px; font-size: 12px; color: var(--mute); display: grid; gap: 10px; }
+.foot { max-width: var(--content); margin: 8px auto 0; padding: 16px var(--gutter) 32px; font-size: 12px; color: var(--mute); display: grid; gap: 10px; }
 .btn { display: block; text-align: center; font-size: 15px; font-weight: 600; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 6px; padding: 11px 12px; text-decoration: none; background: var(--w); }
 .btn:hover { background: var(--ink); color: var(--w); }
 
 @media (min-width: 900px) {
   :root { --gutter: 24px; }
-  .liga { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 16px; padding: 16px var(--gutter) 0; align-items: start; }
+  .page { padding: 16px var(--gutter) 0; }
+  .liga { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 16px; align-items: start; }
   .liga .panel + .panel { margin-top: 0; }
   .liga .panel { border-radius: 8px; overflow: hidden; }
   .title .h1 { font-size: 40px; }
@@ -131,6 +135,11 @@ a.match:hover { background: var(--hover); }
   .standings .sun { width: 64px; }
   .standings .goals { width: 76px; }
   .standings .diff { width: 56px; }
+  /* Beside the round column: tighter figures, so team names stay on two lines. */
+  .liga .standings .sp { width: 28px; }
+  .liga .standings .sun { width: 54px; }
+  .liga .standings .goals { width: 68px; }
+  .liga .standings .diff { width: 36px; }
   .foot { grid-template-columns: 1fr auto; align-items: center; }
   .foot .pdf { order: 2; }
 }
@@ -174,7 +183,6 @@ a.match:hover { background: var(--hover); }
 .totals dd { margin: 0; font-weight: 700; font-size: 16px; }
 
 @media (min-width: 900px) {
-  .report, .preview { padding: 16px var(--gutter) 0; }
   .report .panel, .preview .panel { border-radius: 8px; overflow: hidden; }
   .scoreboard .teams p { font-size: 20px; }
   .scoreboard .teams .score { font-size: 64px; }
@@ -208,9 +216,7 @@ a.match:hover { background: var(--hover); }
 .ranking tr.me .nm { color: var(--red-ink); }
 
 @media (min-width: 900px) {
-  .stats { padding: 16px var(--gutter) 0; }
-  .stats .panel { max-width: 760px; }
-  .stats .panel { border-radius: 8px; overflow: hidden; }
+  .stats .panel { padding-top: 16px; border-radius: 8px; overflow: hidden; }
 }
 
 /* Druckansicht Tabelle & Spielplan */
@@ -243,17 +249,18 @@ a.match:hover { background: var(--hover); }
 
 /* Suche */
 .bar { gap: 12px; }
-.search { position: relative; flex: 1 1 140px; max-width: 280px; min-width: 0; margin-left: 12px; }
+.search { position: relative; flex: 1 1 80px; max-width: 280px; min-width: 0; }
 .search svg { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--mute); pointer-events: none; }
 .search input { width: 100%; min-height: 44px; font: inherit; font-size: 16px; padding: 0 10px 0 32px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--bg); color: var(--ink); }
 .search input:focus { background: var(--w); border-color: var(--ink); outline: none; box-shadow: 0 0 0 2px var(--red-soft); }
+/* 320 px: no magnifier, so the whole word "Suchen" fits beside wordmark and link. */
+@media (max-width: 359px) { .bar .search svg { display: none; } .bar .search input { padding: 0 8px; } }
 .hits { list-style: none; margin: 0; padding: 0; }
 .hits a { display: block; padding: 10px var(--gutter); border-top: 1px solid var(--line); text-decoration: none; font-weight: 600; font-size: 15px; }
 .hits a:hover { background: var(--hover); }
 .hits small { display: block; font-weight: 400; font-size: 13px; color: var(--mute); }
 @media (min-width: 900px) {
-  .results { padding: 16px var(--gutter) 0; max-width: 760px; }
-  .results .panel { border-radius: 8px; overflow: hidden; }
+  .results .panel, .schedule-page .panel { border-radius: 8px; overflow: hidden; }
 }
 
 /* Form column (desktop only; the phone table keeps all required columns without scrolling) */
@@ -296,7 +303,6 @@ a.match:hover { background: var(--hover); }
 .squad td:last-child, .squad thead th:last-child { padding-right: 12px; }
 .squad .nm { padding-left: 12px; }
 @media (min-width: 900px) {
-  .team { padding: 16px var(--gutter) 0; }
   .team .panel { border-radius: 8px; overflow: hidden; }
   .team-head h1 { font-size: 40px; }
   .team-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; align-items: start; }
@@ -313,7 +319,7 @@ a.match:hover { background: var(--hover); }
 .compare .nm a { text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
 .compare .nm a:hover { text-decoration-color: currentColor; }
 @media (min-width: 900px) {
-  .stats-overview { padding: 16px var(--gutter) 0; display: grid; gap: 16px; align-items: start; }
+  .stats-overview { display: grid; gap: 16px; align-items: start; }
   .stats-overview .panel { border-radius: 8px; overflow: hidden; }
   .stats-overview .panel + .panel { margin-top: 0; }
   .tstats { grid-template-columns: repeat(5, 1fr); }
@@ -345,7 +351,7 @@ a.match:hover { background: var(--hover); }
 .standings .tm a:hover { text-decoration-color: currentColor; }
 
 /* Breadcrumb header on sub-pages */
-.crumb { max-width: 1200px; margin: 0 auto; padding: 2px var(--gutter) 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 14px; }
+.crumb { max-width: var(--content); margin: 0 auto; padding: 2px var(--gutter) 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 14px; }
 .crumb a { display: inline-flex; align-items: center; gap: 2px; min-height: 44px; font-weight: 700; text-decoration: none; }
 .crumb [aria-current] { color: var(--mute); }
 .crumb small { flex-basis: 100%; color: var(--mute); font-size: 12px; margin-top: -8px; }
@@ -444,7 +450,6 @@ a.match:hover { background: var(--hover); }
 
 @media (min-width: 900px) {
   .crumb { padding-top: 0; }
-  .home, .bewerbe, .venue-page { padding: 16px var(--gutter) 0; max-width: 860px; }
   .home .panel, .bewerbe .panel, .venue-page .panel, .home .home-title { border-radius: 8px; }
   .home .panel, .bewerbe .panel { margin-top: 16px; overflow: hidden; }
   .next-card.big { margin: 16px 0 0; border-radius: 8px; }
@@ -503,7 +508,6 @@ input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; a
 /* Home: heading on the field, content aligned with the wordmark */
 .home .home-title { background: none; }
 @media (min-width: 900px) {
-  .home, .bewerbe, .venue-page { max-width: 1200px; }
   .home .home-title { padding-left: 0; padding-right: 0; margin-bottom: 0; }
 }
 
@@ -524,8 +528,12 @@ input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; a
 .link-action { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
 .entry { padding: 20px var(--gutter) 16px; }
 .entry h1 { margin-bottom: 12px; }
-.search.big { max-width: none; width: 100%; margin-left: 0; }
+.search.big { max-width: none; width: 100%; }
 .search.big input { height: 48px; font-size: 16px; }
+/* First visit: national leagues as plain links (improve-v3-orientation). */
+.top-leagues { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 8px; }
+.top-leagues a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 600; text-decoration: underline; text-decoration-color: var(--line-strong); }
+.top-leagues a:hover { text-decoration-color: currentColor; }
 .entry .hint { margin: 12px 0 0; font-size: 14px; color: var(--mute); }
 
 .mini { width: 100%; border-collapse: collapse; font-size: 15px; }
@@ -582,7 +590,6 @@ body:has(.entry) .app-head .search { display: none; }
 .last-list .grow { flex: 1; min-width: 0; }
 .home .match { grid-template-columns: 72px 1fr auto 18px; }
 .nowrap { white-space: nowrap; }
-@media (min-width: 900px) { .home > * { max-width: 760px; } }
 .comp-list [data-team].me { color: var(--red-ink); font-weight: 700; }
 
 /* Team page results: one line per match (add-archive-cups-density, design 11). Long opponent names wrap, never cut. */

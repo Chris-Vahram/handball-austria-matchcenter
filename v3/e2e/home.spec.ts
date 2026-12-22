@@ -75,7 +75,7 @@ test.describe("Favoriten-Markierung", () => {
   test("followed team stays marked through client navigation and back", async ({ page }) => {
     await page.goto("/hla-challenge-west/team/sk-konstant-traun-edelweiss");
     await page.locator(".team-head .star").click();
-    await page.locator(".tabs").getByRole("link", { name: "Tabelle" }).click();
+    await page.locator(".crumb").getByRole("link").click();
     await expect(page.locator("table.standings tr.me")).toContainText("SK Konstant Traun / Edelweiss");
     await page.locator(".tabs").getByRole("link", { name: "Statistik" }).click();
     await expect(page.locator("table.compare tr.me")).toContainText("SK Konstant Traun / Edelweiss");
