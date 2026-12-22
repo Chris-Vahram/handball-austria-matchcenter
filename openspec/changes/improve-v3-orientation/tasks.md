@@ -1,3 +1,5 @@
+<!-- Agent split (2026-12-22): A = sections 1–3 (worktree, port 3031) ∥ B = section 4 (worktree, port 3032); C = section 5 after A is merged (needs LEAGUES.top, shares shell.tsx); lead = section 6 + Codex code review + archive. Merge order: A/B, then C. -->
+
 ## 1. Structure
 
 - [ ] 1.1 `v3/src/lib/structure.ts`: sponsor split, league/region/label/display derivation, `LEAGUES` correction list (design 1–2)
