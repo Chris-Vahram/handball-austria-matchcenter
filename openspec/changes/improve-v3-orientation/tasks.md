@@ -21,13 +21,13 @@
 
 ## 5. Navigation and layout
 
-- [ ] 5.1 `TopBar`: "Bewerbe" link (design 7)
-- [ ] 5.2 Home first visit: top-league row from `LEAGUES.top` linking `/bewerbe/oehb#<key>`
-- [ ] 5.3 `SubHeader` without tabs, crumb with display name (design 8)
-- [ ] 5.4 `--content` width for header + all pages, centred (design 9)
+- [x] 5.1 `TopBar`: "Bewerbe" link (design 7)
+- [x] 5.2 Home first visit: top-league row from `LEAGUES.top` linking `/bewerbe/oehb#<key>`
+- [x] 5.3 `SubHeader` without tabs, crumb with display name (design 8)
+- [x] 5.4 `--content` width for header + all pages, centred (design 9)
 
 ## 6. Verify
 
-- [ ] 6.1 Update e2e title/heading expectations; new e2e: ÖHB hierarchy (empty rows last per region, unique league anchors), whole season via switch + direct URL with "Zur aktuellen Runde", header link, sub-page without tabs, home centred at 1280 px, search by old sponsor name, print heading
+- [x] 6.1 Update e2e title/heading expectations; new e2e: ÖHB hierarchy (empty rows last per region, unique league anchors), whole season via switch + direct URL with "Zur aktuellen Runde", header link, sub-page without tabs, home centred at 1280 px, search by old sponsor name, print heading
 - [ ] 6.2 `npm test`, lint, typecheck, `build:e2e` + e2e; screenshots 390/1280 px of home, ÖHB, WHV, Bewerb, Spielplan (both views), team, report; check them yourself
 - [ ] 6.3 Update `DESIGN.md`, CLAUDE.md status; archive change
