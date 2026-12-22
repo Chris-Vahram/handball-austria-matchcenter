@@ -298,9 +298,9 @@ Every colour is a custom property in `:root` of `v3/app/globals.css`; rules and 
 
 ## Layout
 
-Mobile-first, single column at 390px with a 16px gutter (`--gutter`) that widens to 24px from 900px. Content is capped at 1200px. The print view is capped at 900px; on desktop the Ranglisten and search pages are capped at 760px and Statistik at 860px; the home column is capped at 760px, left-aligned with the wordmark (declutter finish review 2026-11-22); Bewerbe and venue pages use the full 1200px.
+Mobile-first, single column at 390px with a 16px gutter (`--gutter`) that widens to 24px from 900px. Header, tabs, breadcrumb, every page and the footer share one centred column of 960px (`--content`, improve-v3-orientation 2026-12-22), so the content always starts under the wordmark. The print view is capped at 900px.
 
-- **Mobile:** sections are full-width white blocks separated by 8px of field grey. Competition pages: the wordmark-and-search bar (52px), the competition switch (max 420px) wrapping below it, the title block, and sticky underline tabs. Sub-pages (team, report): the bar, a one-line breadcrumb, then the tabs with none active. Home, Bewerbe, venue and search: the bar alone.
+- **Mobile:** sections are full-width white blocks separated by 8px of field grey. Competition pages: the wordmark-and-search bar (52px), the competition switch (max 420px) wrapping below it, the title block, and sticky underline tabs. Sub-pages (team, report): the bar, a one-line breadcrumb, no tabs. Home, Bewerbe, venue and search: the bar alone.
 - **Desktop (≥900px):** the Liga page splits into a 1.6fr / 1fr grid (standings left, round right) with a 16px gap. The report puts its scoreboard over two lineups side by side. The team page puts results and fixtures left, statistics and players right. Meine-Teams cards flow in an auto-fill grid (min 380px, 16px gap). Sections become rounded panels. The footer splits into source text and a right-aligned PDF button.
 - **Home heading:** "Meine Teams" sits on the field, not in a panel, aligned with the wordmark on desktop.
 - **Rows:** standings rows are 46px tall (48px on desktop), roster rows 40px, fixture rows at least 56px, Bewerbe rows 56px, picker rows 48px, timeline rows 36px. Match rows use a 52px time column, then names, then scores, then an 18px chevron column. Desktop widens the numeric columns instead of adding new ones.
@@ -339,7 +339,7 @@ Mostly square, with small and purposeful corners: 3px on form and result chips, 
 - **State:** the active segment (`aria-current="page"`) fills ink with white text. Inactive segments show ink on white.
 
 ### Tabs
-- Three underline tabs, each a real page (Tabelle, Spielplan, Statistik), in a row with 18px gaps, 15px/600 mute text, 44px tall, sticky at the top over a hairline bottom border. On sub-pages none is active.
+- Three underline tabs, each a real page (Tabelle, Spielplan, Statistik), in a row with 18px gaps, 15px/600 mute text, 44px tall, sticky at the top over a hairline bottom border. Sub-pages have no tabs, only the breadcrumb (one navigation layer).
 - **Active:** ink text with an inset 3px Austrian Red underline. There is no pill or background.
 
 ### Breadcrumb (sub-pages)
@@ -360,8 +360,8 @@ Mostly square, with small and purposeful corners: 3px on form and result chips, 
 - **Form column (desktop ≥900px only):** the last five results as 18px squares with 3px corners and an 11px/700 letter, oldest to newest left to right: S is filled ink, U is Control Line grey, N is white with a 1px grey inset outline and a mute letter. Never red, which belongs to the own team. A legend sentence explains the reading direction. On the phone the column is hidden, so all required columns still fit without horizontal scrolling.
 
 ### Header Bar
-- Phone and desktop: wordmark and search share one row (64px on desktop). The wordmark links home. Competition pages show a 13px "Verband › Bewerb" line above the H1, with a ★ follow star (40px, outline mute; filled Austrian Red when followed) right of the H1.
-- Desktop (≥900px): Competition pages follow with the title and the sticky tabs; sub-pages with the breadcrumb and tabs; home, Bewerbe, venue and search show the bar alone.
+- Phone and desktop: wordmark, a "Bewerbe" text link (15px/600, 44px) and search share one row (64px on desktop). The wordmark links home. Competition pages show a 13px Verband link above the H1, the short display name as H1 ("HLA Challenge Ost · Hauptrunde") and the full nuLiga name incl. sponsor in small mute text under it, with a ★ follow star (40px, outline mute; filled Austrian Red when followed) right of the H1.
+- Desktop (≥900px): Competition pages follow with the title and the sticky tabs; sub-pages with the breadcrumb only; home, Bewerbe, venue and search show the bar alone.
 
 ### Match Row
 - Flashscore form: time on the left spanning both lines (with the date above it where needed), home team over away team, one score per line in the Figure style (winner in ink 800, loser lighter at 700), and the chevron column on report-linked rows. A 12px meta line (venue link · note) runs underneath.
@@ -380,16 +380,19 @@ Mostly square, with small and purposeful corners: 3px on form and result chips, 
 
 ### Round Flipper and Picker (signature)
 - Two 44px circular field-grey buttons with chevrons flank a native select (16px/700, 44px, Control Line border, 6px corners) listing every round as "Runde N · <date span>". Choosing a round submits the GET form; a no-JS button remains. When there is no previous or next round, the circle stays in place at 35% opacity.
+- Above it a two-segment switch "Runde | Ganze Saison" (links, ink fill = active, max 360px). The whole season lists every round under an 18px/700 heading with its dates, the current one tagged "Aktuell" ("Zuletzt" when nothing is upcoming), and starts with "Zur aktuellen Runde".
+- Break note (15px, centred) when the next round is more than 10 days away: "Pause – nächste Runde ab 05.02." plus a link to the last results.
 
 ### Meine Favoriten (home)
 > declutter-v3-first-glance (2026-11-22) replaces the team cards and Bewerb blocks: a first-time visitor found the 2,150 px home "overwhelming and bloated"; owner picked "Eine Spieleliste".
-- **No favorites:** a white panel "Finde dein Team" (Display), a 48px search "Team, Verein oder Bewerb" and a 14px mute hint how ★ works, then "Nach Verband" as 56px rows (association, 13px mute Bewerb count) linking to `/bewerbe#<verband>`. The header search is hidden while this panel exists (`body:has(.entry)`), so one search field per screen. No team list, no Bewerbe list.
+- **No favorites:** a white panel "Finde dein Team" (Display), a 48px search "Team, Verein oder Bewerb" the top national leagues as a wrapping row of 14px/600 text links, a 14px mute hint how ★ works, then "Nach Verband" as 56px rows (association, 13px mute Bewerb count) linking to `/bewerbe#<verband>`. The header search is hidden while this panel exists (`body:has(.entry)`), so one search field per screen. No team list, no Bewerbe list.
 - **Favorites:** "Meine Favoriten" title on the field, then three panels: "Meine nächsten Spiele" (Flashscore match rows with a 72px date + time column — "Sa. 28.11." on one line over "18:00" — home over away, favorite in Deep Red Ink, 12px mute competition line, row links to the Spielvorschau), "Zuletzt" (56px rows: result chip, bold "30:24 bei <opponent>", 13px mute "<team> · <competition>", row links to the report), "Meine Bewerbe" (56px rows: Bewerb name, one 13px line per favorite team "<team> · 7. Platz · 6 Pkt" or "Erster: <leader> · 12 Pkt"), and an "Alle Bewerbe" row. No dark card, no mini table, no round list, no address on the home: they live one tap away on the Spielvorschau and team page.
 - Favorite team names inside list sublines are Deep Red Ink 700 (`.comp-list [data-team].me`).
 - The no-favorites view is the server-rendered default (also without JS and before hydration), so the first paint is never empty and the header search is hidden from the first frame; returning visitors see their lists one frame later.
 
 ### Bewerbe and Venue Pages
 - **Bewerbe:** a Display title and a 13px mute scope line, then one panel per association with the association as a day-header strip and 56px full-row links (16px bold name, 13px mute subline with phase, round and games, right chevron).
+- **Verband page (improve-v3-orientation):** one panel per league: a condensed league heading with the sponsor small and mute under it, regions ("Ost", "West", last "Überregional") as day-header strips, phases or groups as rows. Bewerbe without matches come last in their region as one-line mute rows.
 - **Venue (Halle):** a 28px condensed uppercase name, the postal address as 16px lines, a solid "Route planen" button, a resin fact as label-over-value, then "Kommende Spiele hier" as Bewerbe-style rows.
 
 ### Thin-Data Note
