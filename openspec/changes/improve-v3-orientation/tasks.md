@@ -16,8 +16,8 @@
 
 ## 4. Spielplan
 
-- [ ] 4.1 `?runde=alle` whole-season view with switch "Runde | Ganze Saison", round headings, current marked + anchor (design 5)
-- [ ] 4.2 Break note helper in `lib/rounds.ts` + unit test; render above matches (design 6)
+- [x] 4.1 `?runde=alle` whole-season view with switch "Runde | Ganze Saison", round headings, current marked + anchor (design 5)
+- [x] 4.2 Break note helper in `lib/rounds.ts` + unit test; render above matches (design 6)
 
 ## 5. Navigation and layout
 
