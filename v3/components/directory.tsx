@@ -2,8 +2,8 @@ import Link from "next/link";
 import { Fragment } from "react";
 import { hasNoMatches } from "@/data";
 import type { IndexEntry } from "@/domain/schema";
-import { areasWithCounts, type LeagueSection } from "@/lib/overview";
-import { phasePrefix, structureOf } from "@/lib/structure";
+import { areasWithCounts, leagueSections, type LeagueSection } from "@/lib/overview";
+import { LEAGUES, phasePrefix, structureOf } from "@/lib/structure";
 import { Chevron, RIGHT } from "./chevron";
 
 export const NO_MATCHES = "Keine Spiele auf nuLiga veröffentlicht";
@@ -26,6 +26,17 @@ export function AreaList({ withIds = false, index, base = "/bewerbe" }: { withId
         </li>
       ))}
     </ul>
+  );
+}
+
+/** First visit: the main national leagues. A league missing from the index has no anchor, so its link vanishes (season change). */
+export function TopLeagues() {
+  const shown = LEAGUES.filter((l) => l.top && leagueSections(l.verband).some((s) => s.key === l.key));
+  if (!shown.length) return null;
+  return (
+    <nav className="top-leagues" aria-label="Top-Ligen">
+      {shown.map((l) => <Link key={l.key} href={`/bewerbe/${l.verband}#${l.key}`}>{l.league}</Link>)}
+    </nav>
   );
 }
 

@@ -8,21 +8,22 @@ import { Chevron, DOWN, LEFT } from "./chevron";
 import { FollowStar } from "./client/favorites";
 import { SearchBox } from "./client/search-box";
 
-export type Tab = "tabelle" | "spielplan" | "statistik" | null;
+export type Tab = "tabelle" | "spielplan" | "statistik";
 
-/** Wordmark, optional middle slot (competition switch) and search with suggestions. */
+/** Wordmark, optional middle slot (competition switch), link to the overview and search with suggestions. */
 export function TopBar({ query = "", children }: { query?: string; children?: React.ReactNode }) {
   return (
     <div className="bar">
       <Link href="/" className="brand" aria-label="Matchcenter Startseite">Match<span>center</span></Link>
       {children}
+      <Link href="/bewerbe" className="bar-link">Bewerbe</Link>
       {/* Short placeholder: "Team oder Spieler" was cut at 320 px (pre-mortem); the label keeps the full text. */}
       <SearchBox initial={query} placeholder="Suchen" label="Team oder Spieler" />
     </div>
   );
 }
 
-const TABS: { tab: Exclude<Tab, null>; label: string; path: string }[] = [
+const TABS: { tab: Tab; label: string; path: string }[] = [
   { tab: "tabelle", label: "Tabelle", path: "" },
   { tab: "spielplan", label: "Spielplan", path: "/spielplan" },
   { tab: "statistik", label: "Statistik", path: "/statistik" }
@@ -98,20 +99,17 @@ export function Header({ id, importedAt, tab }: { id: CompetitionId; importedAt:
   );
 }
 
-/** Sub-pages (team, report): a one-line breadcrumb instead of a second large heading; the page owns its h1. */
+/** Sub-pages (team, report, preview, rankings): one back link to the Bewerb, no tabs; the page owns its h1. */
 export function SubHeader({ id, importedAt, crumb }: { id: CompetitionId; importedAt: string | null; crumb: string }) {
   return (
-    <>
-      <header className="app-head">
-        <TopBar />
-        <nav className="crumb" aria-label="Brotkrumen">
-          <Link href={`/${id}`}><Chevron d={LEFT} size={16} />{bewerbName(getEntry(id)!)}</Link>
-          <span aria-current="page">{crumb}</span>
-          <small><StandLine id={id} importedAt={importedAt} /></small>
-        </nav>
-      </header>
-      <Tabs id={id} tab={null} />
-    </>
+    <header className="app-head">
+      <TopBar />
+      <nav className="crumb" aria-label="Brotkrumen">
+        <Link href={`/${id}`}><Chevron d={LEFT} size={16} />{bewerbName(getEntry(id)!)}</Link>
+        <span aria-current="page">{crumb}</span>
+        <small><StandLine id={id} importedAt={importedAt} /></small>
+      </nav>
+    </header>
   );
 }
 

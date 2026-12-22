@@ -20,9 +20,9 @@ const loadBewerb = (id: string) => {
 /**
  * Home. With favorites: three short lists (next matches, last results, my Bewerbe) and one link to all Bewerbe;
  * the rows come from /<slug>/home.json, one request per followed Bewerb or favorite team's Bewerb.
- * Without (and before hydration / without JS): one search, a hint how ★ works, and the Verbände (the header search is hidden by CSS while `.entry` exists).
+ * Without (and before hydration / without JS): one search, the top leagues, a hint how ★ works, and the Verbände (the header search is hidden by CSS while `.entry` exists).
  */
-export function FavoritesHome({ areas }: { areas: ReactNode }) {
+export function FavoritesHome({ areas, topLeagues }: { areas: ReactNode; topLeagues: ReactNode }) {
   const [teamKeys, , teamsReady] = useFavorites(TEAMS);
   const [competitionIds, , compsReady] = useFavorites(COMPETITIONS_KEY);
   const [homes, setHomes] = useState<BewerbHome[]>([]);
@@ -42,6 +42,7 @@ export function FavoritesHome({ areas }: { areas: ReactNode }) {
         <section className="panel entry" aria-labelledby="h-entry">
           <h1 id="h-entry">Finde dein Team</h1>
           <SearchBox placeholder="Team, Verein oder Bewerb" className="search big" />
+          {topLeagues}
           <p className="hint">Tippe bei einem Team oder Bewerb auf <svg className="hint-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" /></svg><span className="sr-only">den Stern</span>, dann siehst du es hier mit nächstem Spiel und Tabelle. Gespeichert nur auf diesem Gerät.</p>
         </section>
         <section className="panel" aria-labelledby="h-verbaende">
