@@ -1,0 +1,31 @@
+## 1. Structure
+
+- [ ] 1.1 `v3/src/lib/structure.ts`: sponsor split, league/region/label/display derivation, `LEAGUES` correction list (design 1–2)
+- [ ] 1.2 `v3/src/lib/structure.test.ts`: real-name fixtures (HLA Meisterliga/Challenge incl. Aufstiegsspiele, HNDBL3BEAT groups, WHA Challenge under "WHA1, WHA2, RLF", Supercup, Landesliga OÖ curated, WHV youth, OÖHV "S10-…" fallback) + "no Bewerb lost" check over the real index
+
+## 2. Verband pages
+
+- [ ] 2.1 `components/directory.tsx`: league sections with sponsor `<small>`, region sub-headings, phase rows, empty rows last; anchors `#<leagueKey>` (design 3); archive pages use it too
+- [ ] 2.2 CSS for league heading / sponsor / region / rows using tokens
+
+## 3. Names
+
+- [ ] 3.1 `BewerbName` → `display` everywhere; source name under h1; breadcrumb without repeated name; `<title>`, search, favourites, season switch labels (design 4)
+
+## 4. Spielplan
+
+- [ ] 4.1 `?runde=alle` whole-season view with switch "Runde | Ganze Saison", round headings, current marked + anchor (design 5)
+- [ ] 4.2 Break note helper in `lib/rounds.ts` + unit test; render above matches (design 6)
+
+## 5. Navigation and layout
+
+- [ ] 5.1 `TopBar`: "Bewerbe" link (design 7)
+- [ ] 5.2 Home first visit: top-league row from `LEAGUES.top` linking `/bewerbe/oehb#<key>`
+- [ ] 5.3 `SubHeader` without tabs, crumb with display name (design 8)
+- [ ] 5.4 `--content` width for header + all pages, centred (design 9)
+
+## 6. Verify
+
+- [ ] 6.1 Update e2e title/heading expectations; new e2e: ÖHB hierarchy (empty rows last per region, unique league anchors), whole season via switch + direct URL with "Zur aktuellen Runde", header link, sub-page without tabs, home centred at 1280 px, search by old sponsor name, print heading
+- [ ] 6.2 `npm test`, lint, typecheck, `build:e2e` + e2e; screenshots 390/1280 px of home, ÖHB, WHV, Bewerb, Spielplan (both views), team, report; check them yourself
+- [ ] 6.3 Update `DESIGN.md`, CLAUDE.md status; archive change
