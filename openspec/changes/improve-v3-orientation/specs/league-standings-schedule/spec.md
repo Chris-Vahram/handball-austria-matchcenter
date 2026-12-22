@@ -1,7 +1,7 @@
 ## MODIFIED Requirements
 
 ### Requirement: Bewerb name from the source
-Every imported Bewerb SHALL have a display name shown on every screen size: league (correction list or nuLiga grouping) + region + phase/group, without sponsor words; without a derivable league, the curated or short source name. The full nuLiga name, including sponsors, MUST stay visible in smaller type under the page title and in the source line. Owner 2026-12-22: "Kurz überall, voll klein".
+Every imported Bewerb SHALL have a display name shown on every screen size: league (correction list or nuLiga grouping) + region + phase/group, without sponsor words; without a derivable league, the curated or short source name, preceded by the category heading when that name alone does not say its age group or team. The full nuLiga name, including sponsors, MUST stay visible in smaller type under the page title and in the source line. Owner 2026-12-22: "Kurz überall, voll klein".
 
 #### Scenario: Curated name
 - **WHEN** the HLA Challenge West page renders on a phone or on desktop
@@ -10,6 +10,10 @@ Every imported Bewerb SHALL have a display name shown on every screen size: leag
 #### Scenario: Uncurated group
 - **WHEN** a WHV group "WHV-U10 - Gr.1" without curated name renders
 - **THEN** its title is "WHV-U10 - Gr.1" on every screen, with "WHV" in the Verband line
+
+#### Scenario: Name without age group
+- **WHEN** the StHV group "Final4" under "StHV MJU16" renders
+- **THEN** its title is "StHV MJU16 · Final4", while its row on the StHV page reads "Final4"
 
 #### Scenario: Sponsor suffix
 - **WHEN** "MEHRLEBEN HLA CHALLENGE Ost Hauptrunde powered by Finanzfuchsgruppe" renders
