@@ -1,9 +1,10 @@
 import Link from "next/link";
+import { Fragment } from "react";
 import { hasNoMatches } from "@/data";
 import type { IndexEntry } from "@/domain/schema";
-import { areasWithCounts } from "@/lib/overview";
+import { areasWithCounts, type LeagueSection } from "@/lib/overview";
+import { phasePrefix, structureOf } from "@/lib/structure";
 import { Chevron, RIGHT } from "./chevron";
-import { BewerbName } from "./shell";
 
 export const NO_MATCHES = "Keine Spiele auf nuLiga veröffentlicht";
 
@@ -28,15 +29,15 @@ export function AreaList({ withIds = false, index, base = "/bewerbe" }: { withId
   );
 }
 
-/** One Bewerb row: name (short on phones, long on desktop) and phase/round/leader or the "no matches" note (owner "1a"). */
-export function BewerbRow({ e }: { e: IndexEntry }) {
+/** One Bewerb row: phase/group within its league, then round/leader or the "no matches" note (owner "1a"). */
+function BewerbRow({ e }: { e: IndexEntry }) {
   return (
     <li id={e.slug} className={hasNoMatches(e) ? "no-matches" : undefined}>
       <Link href={`/${e.slug}`}>
         <span>
-          <strong><BewerbName e={e} /></strong>
+          <strong>{structureOf(e).label}</strong>
           <small>
-            {hasNoMatches(e) ? NO_MATCHES : <>{e.phase && `${e.phase} `}{e.season} · {e.roundName ?? `Runde ${e.round} von ${e.rounds}`}{e.leader && <> · Erster: {e.leader}</>}</>}
+            {hasNoMatches(e) ? NO_MATCHES : <>{phasePrefix(e)}{e.season} · {e.roundName ?? `Runde ${e.round} von ${e.rounds}`}{e.leader && <> · Erster: {e.leader}</>}</>}
           </small>
         </span>
         <Chevron d={RIGHT} size={16} />
@@ -45,16 +46,21 @@ export function BewerbRow({ e }: { e: IndexEntry }) {
   );
 }
 
-/** Body of a Verband page (current or archived season): its Bewerbe under nuLiga's category headings. */
-export function VerbandBody({ code, label, sections, season }: { code: string; label: string; sections: { heading: string; entries: IndexEntry[] }[]; season?: string }) {
+/** Body of a Verband page (current or archived season): league (sponsor small) → region → Bewerbe. */
+export function VerbandBody({ code, label, sections, season }: { code: string; label: string; sections: LeagueSection[]; season?: string }) {
   return (
     <main className="page bewerbe">
       <h1 className="page-title">{code} – {label}{season && <small className="season-tag"> Saison {season} · Archiv</small>}</h1>
       {!sections.length && <section className="panel"><p className="empty">Auf nuLiga sind für {code}{season ? ` in der Saison ${season}` : " derzeit"} keine Bewerbe veröffentlicht.</p></section>}
-      {sections.map((s, i) => (
-        <section key={s.heading} className="panel" aria-labelledby={`h-s${i}`}>
-          <h2 className="day assoc" id={`h-s${i}`}>{s.heading}</h2>
-          <ul className="comp-list">{s.entries.map((e) => <BewerbRow key={e.slug} e={e} />)}</ul>
+      {sections.map((s) => (
+        <section key={s.key} className="panel" aria-labelledby={s.key}>
+          <h2 className="league" id={s.key}>{s.league}{s.sponsor && <> <small>{s.sponsor}</small></>}</h2>
+          {s.regions.map((r) => (
+            <Fragment key={r.region}>
+              {s.regions.some((x) => x.region) && <h3 className="day">{r.region ?? "Überregional"}</h3>}
+              <ul className="comp-list">{r.entries.map((e) => <BewerbRow key={e.slug} e={e} />)}</ul>
+            </Fragment>
+          ))}
         </section>
       ))}
     </main>

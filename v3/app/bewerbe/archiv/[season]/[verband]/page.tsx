@@ -4,7 +4,7 @@ import { VerbandBody } from "@ui/directory";
 import { Footer, TopBar } from "@ui/shell";
 import { getArchiveIndex, seasonFromKey } from "@/data";
 import { AREAS } from "@/importer/config";
-import { areaSections } from "@/lib/overview";
+import { leagueSections } from "@/lib/overview";
 
 type Props = { params: Promise<{ season: string; verband: string }> };
 
@@ -25,7 +25,7 @@ export default async function ArchiveVerband({ params }: Props) {
   return (
     <>
       <header className="app-head"><TopBar /></header>
-      <VerbandBody code={area.code} label={area.label} sections={areaSections(area.slug, getArchiveIndex(s))} season={s} />
+      <VerbandBody code={area.code} label={area.label} sections={leagueSections(area.slug, getArchiveIndex(s))} season={s} />
       <Footer />
     </>
   );
