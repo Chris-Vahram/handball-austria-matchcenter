@@ -40,7 +40,7 @@ test.describe("Tabelle", () => {
     await page.goto("/bewerbe#ooehv");
     await page.locator("#ooehv").getByRole("link").click();
     await page.locator("#landesliga-ooe").getByRole("link").click();
-    await expect(page.locator("h1 .n-short, h1 .n-long").filter({ visible: true })).toHaveText(/Landesliga OÖ|OÖHV Landesliga Männer/);
+    await expect(page.locator("h1")).toHaveText("Landesliga OÖ");
     expect((await page.goto("/hla-challenge-west/torschuetzen"))?.status()).toBe(200);
     expect((await page.goto("/u18-irgendwas"))?.status()).toBe(404);
   });

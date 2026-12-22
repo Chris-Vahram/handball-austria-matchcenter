@@ -5,6 +5,7 @@ import { NO_MATCHES } from "@ui/directory";
 import { Footer, Header } from "@ui/shell";
 import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import { currentRound, roundFromParam, roundsOf, WHOLE_SEASON } from "@/lib/rounds";
+import { bewerbName } from "@/lib/structure";
 
 type Props = { params: Promise<{ competition: string }>; searchParams: Promise<{ runde?: string | string[] }> };
 
@@ -14,7 +15,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition } = await params;
-  return isCompetitionId(competition) ? { title: `${getEntry(competition)!.name} – Spielplan` } : {};
+  return isCompetitionId(competition) ? { title: `${bewerbName(getEntry(competition)!)} – Spielplan` } : {};
 }
 
 export default async function SchedulePage({ params, searchParams }: Props) {

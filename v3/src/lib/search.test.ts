@@ -27,6 +27,13 @@ describe("search", () => {
     expect(search("oberösterreich").competitions.map((e) => e.slug)).toEqual(["landesliga-ooe", "ooehv-s2-08-11-2026"]);
   });
 
+  it("finds a Bewerb by its old sponsor names and its display name (improve-v3-orientation)", () => {
+    for (const q of ["MEHRLEBEN HLA CHALLENGE", "powered by Finanzfuchsgruppe", "HLA Challenge West · Hauptrunde"]) {
+      expect(search(q).competitions.map((e) => e.slug)).toEqual(["hla-challenge-west"]);
+    }
+    expect(suggestions("mehrleben")[0]).toMatchObject({ label: "HLA Challenge West · Hauptrunde", href: "/hla-challenge-west" });
+  });
+
   it("suggests at most 8 entries, Bewerbe first", () => {
     const s = suggestions("tr");
     expect(s.length).toBeLessThanOrEqual(8);

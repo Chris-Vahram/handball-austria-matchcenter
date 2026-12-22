@@ -3,6 +3,7 @@ import { areaOf, getEntry, groupRefOf, isStale, seasonVersions, type Competition
 import type { IndexEntry } from "@/domain/schema";
 import { archiveSeasonOf, seasonKey, sourceUrls } from "@/importer/config";
 import { formatStand } from "@/lib/format";
+import { bewerbName, phasePrefix } from "@/lib/structure";
 import { Chevron, DOWN, LEFT } from "./chevron";
 import { FollowStar } from "./client/favorites";
 import { SearchBox } from "./client/search-box";
@@ -27,12 +28,6 @@ const TABS: { tab: Exclude<Tab, null>; label: string; path: string }[] = [
   { tab: "statistik", label: "Statistik", path: "/statistik" }
 ];
 
-/** Short name on phones, long name from 900 px (owner 2026-12-04); one span when both are equal. */
-export function BewerbName({ e }: { e: IndexEntry }) {
-  if (e.name === e.fullName) return <>{e.name}</>;
-  return <><span className="n-short">{e.name}</span><span className="n-long">{e.fullName}</span></>;
-}
-
 /** Tabs follow the data: Tabelle only with a table, Statistik only with statistics (expand-v3-austria). */
 function Tabs({ id, tab }: { id: CompetitionId; tab: Tab }) {
   const e = getEntry(id)!;
@@ -51,10 +46,10 @@ function Tabs({ id, tab }: { id: CompetitionId; tab: Tab }) {
 function StandLine({ id, importedAt }: { id: CompetitionId; importedAt: string | null }) {
   const c = getEntry(id)!;
   // Archived seasons are finished: season label instead of "Stand" and never "veraltet".
-  if (c.archived) return <>{c.phase && `${c.phase} `}Saison {c.season} · Archiv</>;
+  if (c.archived) return <>{phasePrefix(c)}Saison {c.season} · Archiv</>;
   return (
     <>
-      {c.phase && `${c.phase} `}{c.season}
+      {phasePrefix(c)}{c.season}
       {importedAt && <> · Stand {formatStand(importedAt)}</>}
       {importedAt && isStale(importedAt) && <span className="stale"> · veraltet</span>}
     </>
@@ -81,17 +76,19 @@ function SeasonLine({ id, importedAt, tab }: { id: CompetitionId; importedAt: st
   );
 }
 
-/** Competition pages (Tabelle, Spielplan, Ranglisten, Statistik): big competition title + tabs. */
+/** Competition pages (Tabelle, Spielplan, Ranglisten, Statistik): display name large, full nuLiga name (sponsors) small, tabs. */
 export function Header({ id, importedAt, tab }: { id: CompetitionId; importedAt: string | null; tab: Tab }) {
   const e = getEntry(id)!;
+  const name = bewerbName(e);
   return (
     <>
       <header className="app-head">
         <TopBar />
         <div className="head-inner">
           <div className="title">
-            <p className="verband"><Link href={e.archived ? `/bewerbe/archiv/${seasonKey(archiveSeasonOf(e.championship)!)}/${areaOf(e).slug}` : `/bewerbe/${areaOf(e).slug}`}>{areaOf(e).code}</Link><span aria-hidden="true"> › </span><span className="sr-only">, </span>{e.name}</p>
-            <div className="title-row"><h1 className="h1"><BewerbName e={e} /></h1><FollowStar kind="competition" id={id} label={e.name} /></div>
+            <p className="verband"><Link href={e.archived ? `/bewerbe/archiv/${seasonKey(archiveSeasonOf(e.championship)!)}/${areaOf(e).slug}` : `/bewerbe/${areaOf(e).slug}`}>{areaOf(e).code}</Link></p>
+            <div className="title-row"><h1 className="h1">{name}</h1><FollowStar kind="competition" id={id} label={name} /></div>
+            {e.nuligaName.toLowerCase() !== name.toLowerCase() && <p className="source-name">{e.nuligaName}</p>}
             <SeasonLine id={id} importedAt={importedAt} tab={tab} />
           </div>
         </div>
@@ -108,7 +105,7 @@ export function SubHeader({ id, importedAt, crumb }: { id: CompetitionId; import
       <header className="app-head">
         <TopBar />
         <nav className="crumb" aria-label="Brotkrumen">
-          <Link href={`/${id}`}><Chevron d={LEFT} size={16} />{getEntry(id)!.name}</Link>
+          <Link href={`/${id}`}><Chevron d={LEFT} size={16} />{bewerbName(getEntry(id)!)}</Link>
           <span aria-current="page">{crumb}</span>
           <small><StandLine id={id} importedAt={importedAt} /></small>
         </nav>

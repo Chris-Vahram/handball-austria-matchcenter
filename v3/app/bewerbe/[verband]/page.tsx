@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { VerbandBody } from "@ui/directory";
 import { Footer, TopBar } from "@ui/shell";
 import { AREAS } from "@/importer/config";
-import { areaSections } from "@/lib/overview";
+import { leagueSections } from "@/lib/overview";
 
 type Props = { params: Promise<{ verband: string }> };
 
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return area ? { title: `${area.code} – Bewerbe` } : {};
 }
 
-/** One Verband: its Bewerbe under nuLiga's category headings, in nuLiga order. */
+/** One Verband: its Bewerbe by league and region. */
 export default async function VerbandPage({ params }: Props) {
   const { verband } = await params;
   const area = AREAS.find((a) => a.slug === verband);
@@ -28,7 +28,7 @@ export default async function VerbandPage({ params }: Props) {
   return (
     <>
       <header className="app-head"><TopBar /></header>
-      <VerbandBody code={area.code} label={area.label} sections={areaSections(area.slug)} />
+      <VerbandBody code={area.code} label={area.label} sections={leagueSections(area.slug)} />
       <Footer />
     </>
   );

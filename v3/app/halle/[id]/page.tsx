@@ -7,6 +7,7 @@ import { getDataset, getEntry } from "@/data";
 import { curatedVenueIds, mapsUrl, resinRule, venueWithMatches } from "@/lib/dashboard";
 import { formatDay } from "@/lib/format";
 import { isUpcoming, roundLabel, roundParam } from "@/lib/rounds";
+import { bewerbName } from "@/lib/structure";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -53,7 +54,7 @@ export default async function VenuePage({ params }: Props) {
                 <Link href={`/${competitionId}/spielplan?runde=${roundParam(getDataset(competitionId)!.matches, m.round)}`}>
                   <span>
                     <strong>{m.home} – {m.away}</strong>
-                    <small>{formatDay(m.date)}{m.time && `, ${m.time}`} · {getEntry(competitionId)!.name}, {roundLabel(getDataset(competitionId)!.matches, m.round)}</small>
+                    <small>{formatDay(m.date)}{m.time && `, ${m.time}`} · {bewerbName(getEntry(competitionId)!)}, {roundLabel(getDataset(competitionId)!.matches, m.round)}</small>
                   </span>
                   <Chevron d={RIGHT} size={16} />
                 </Link>

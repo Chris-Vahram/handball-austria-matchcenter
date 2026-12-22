@@ -14,15 +14,15 @@ test.describe("Bewerbe at national scale (expand-v3-austria)", () => {
     expect((await page.goto("/bewerbe/xyz"))?.status()).toBe(404);
   });
 
-  test("short name on the phone, long name on desktop", async ({ page }) => {
-    await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto("/hla-challenge-west");
-    await expect(page.locator("h1 .n-short")).toBeVisible();
-    await expect(page.locator("h1 .n-short")).toHaveText("HLA Challenge West");
-    await expect(page.locator("h1 .n-long")).toBeHidden();
-    await page.setViewportSize({ width: 1440, height: 900 });
-    await expect(page.locator("h1 .n-long")).toHaveText("MEHRLEBEN HLA CHALLENGE West");
-    await expect(page.locator("h1 .n-short")).toBeHidden();
+  test("short name as title on every screen, full nuLiga name small under it", async ({ page }) => {
+    for (const width of [390, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto("/hla-challenge-west");
+      await expect(page.locator("h1")).toHaveText("HLA Challenge West · Hauptrunde");
+      await expect(page.locator(".source-name")).toBeVisible();
+      await expect(page.locator(".source-name")).toHaveText("MEHRLEBEN HLA CHALLENGE West Hauptrunde powered by Finanzfuchsgruppe");
+      await expect(page.locator(".verband")).toHaveText("ÖHB");
+    }
   });
 
   test("Verband page fits 390 px without horizontal scroll", async ({ page }) => {

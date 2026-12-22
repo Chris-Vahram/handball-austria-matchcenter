@@ -16,7 +16,7 @@ test.describe("Teamseite", () => {
     const next = nextMatch(hla, "SK Konstant Traun / Edelweiss", todayInVienna());
     test.skip(!next, "no upcoming Traun match in the snapshot");
     await expect(page.locator(".next-card")).toContainText(next!.home === "SK Konstant Traun / Edelweiss" ? next!.away : next!.home);
-    await expect(page.locator(".next-card")).toContainText("Am Nordsaum 160, 4050 Traun");
+    await expect(page.locator(".next-card")).toContainText(hla.venues[next!.venueId!].address.join(", "));
     await expect(page.locator(".next-card").getByRole("link", { name: "Route planen" })).toHaveAttribute("href", /google\.com\/maps/);
     // Same split as the page: results incl. "Ergebnis ausständig", newest first; the rest after the next match.
     const all = teamMatches(hla, "SK Konstant Traun / Edelweiss");

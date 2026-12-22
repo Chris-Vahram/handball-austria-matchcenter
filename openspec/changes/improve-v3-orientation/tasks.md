@@ -2,17 +2,17 @@
 
 ## 1. Structure
 
-- [ ] 1.1 `v3/src/lib/structure.ts`: sponsor split, league/region/label/display derivation, `LEAGUES` correction list (design 1–2)
-- [ ] 1.2 `v3/src/lib/structure.test.ts`: real-name fixtures (HLA Meisterliga/Challenge incl. Aufstiegsspiele, HNDBL3BEAT groups, WHA Challenge under "WHA1, WHA2, RLF", Supercup, Landesliga OÖ curated, WHV youth, OÖHV "S10-…" fallback) + "no Bewerb lost" check over the real index
+- [x] 1.1 `v3/src/lib/structure.ts`: sponsor split, league/region/label/display derivation, `LEAGUES` correction list (design 1–2)
+- [x] 1.2 `v3/src/lib/structure.test.ts`: real-name fixtures (HLA Meisterliga/Challenge incl. Aufstiegsspiele, HNDBL3BEAT groups, WHA Challenge under "WHA1, WHA2, RLF", Supercup, Landesliga OÖ curated, WHV youth, OÖHV "S10-…" fallback) + "no Bewerb lost" check over the real index
 
 ## 2. Verband pages
 
-- [ ] 2.1 `components/directory.tsx`: league sections with sponsor `<small>`, region sub-headings, phase rows, empty rows last; anchors `#<leagueKey>` (design 3); archive pages use it too
-- [ ] 2.2 CSS for league heading / sponsor / region / rows using tokens
+- [x] 2.1 `components/directory.tsx`: league sections with sponsor `<small>`, region sub-headings, phase rows, empty rows last; anchors `#<leagueKey>` (design 3); archive pages use it too
+- [x] 2.2 CSS for league heading / sponsor / region / rows using tokens
 
 ## 3. Names
 
-- [ ] 3.1 `BewerbName` → `display` everywhere; source name under h1; breadcrumb without repeated name; `<title>`, search, favourites, season switch labels (design 4)
+- [x] 3.1 `BewerbName` → `display` everywhere; source name under h1; breadcrumb without repeated name; `<title>`, search, favourites, season switch labels (design 4)
 
 ## 4. Spielplan
 

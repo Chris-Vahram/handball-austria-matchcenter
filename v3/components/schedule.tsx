@@ -17,7 +17,8 @@ const byTime = (a: Match, b: Match) => (a.date + (a.time ?? "")).localeCompare(b
 
 const span = (matches: Match[]) => {
   const days = [...new Set(matches.map((m) => m.date))].sort();
-  return days.length ? `${formatShortDate(days[0]).slice(0, 6)} – ${formatShortDate(days.at(-1)!)}` : "";
+  if (days.length < 2) return days.length ? formatShortDate(days[0]) : "";
+  return `${formatShortDate(days[0]).slice(0, 6)} – ${formatShortDate(days.at(-1)!)}`;
 };
 
 /** Matches of one round, grouped by day ("Heute" in red on match day). `footnote={false}`: the caller renders one PendingNote. */

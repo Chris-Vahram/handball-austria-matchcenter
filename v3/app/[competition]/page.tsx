@@ -8,6 +8,7 @@ import { Standings } from "@ui/standings";
 import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import { currentRound, roundLabel, roundParam } from "@/lib/rounds";
 import { teamSlug } from "@/lib/teams";
+import { bewerbName } from "@/lib/structure";
 
 type Props = { params: Promise<{ competition: string }> };
 
@@ -20,7 +21,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition } = await params;
-  return isCompetitionId(competition) ? { title: `${getEntry(competition)!.name} – Tabelle` } : {};
+  return isCompetitionId(competition) ? { title: `${bewerbName(getEntry(competition)!)} – Tabelle` } : {};
 }
 
 export default async function LigaPage({ params }: Props) {
@@ -37,7 +38,7 @@ export default async function LigaPage({ params }: Props) {
       <Header id={competition} importedAt={data?.source.importedAt ?? null} tab="tabelle" />
       <main className="page liga">
         {!data ? (
-          <section className="panel"><p className="empty">Für {c.fullName} wurden noch keine Daten importiert.</p></section>
+          <section className="panel"><p className="empty">Für {bewerbName(c)} wurden noch keine Daten importiert.</p></section>
         ) : (
           <>
             <section className="panel" id="tabelle" aria-labelledby="h-tabelle">
