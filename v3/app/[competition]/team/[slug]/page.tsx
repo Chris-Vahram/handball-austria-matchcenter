@@ -10,6 +10,7 @@ import { lastFive } from "@/lib/form";
 import { displayName, formatDay, formatDiff } from "@/lib/format";
 import { isOverdue, isUpcoming, roundLabel } from "@/lib/rounds";
 import { homeAway, nextMatch, teamBySlug, teamMatches, teamPlayers, teamSlug } from "@/lib/teams";
+import { bewerbName } from "@/lib/structure";
 
 type Props = { params: Promise<{ competition: string; slug: string }> };
 
@@ -31,7 +32,7 @@ function load(competition: string, slug: string) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition, slug } = await params;
   const x = load(competition, slug);
-  return x ? { title: `${x.team} – ${getEntry(x.competition)!.name}` } : {};
+  return x ? { title: `${x.team} – ${bewerbName(getEntry(x.competition)!)}` } : {};
 }
 
 const RESULT = { S: "Sieg", U: "Unentschieden", N: "Niederlage" } as const;

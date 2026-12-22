@@ -7,6 +7,7 @@ import { Standings } from "@ui/standings";
 import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import { formatShortDate, formatStand } from "@/lib/format";
 import { roundsOf } from "@/lib/rounds";
+import { bewerbName, phasePrefix } from "@/lib/structure";
 
 type Props = { params: Promise<{ competition: string }> };
 
@@ -19,7 +20,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition } = await params;
-  return isCompetitionId(competition) ? { title: `${getEntry(competition)!.name} – Tabelle und Spielplan`, robots: { index: false } } : {};
+  return isCompetitionId(competition) ? { title: `${bewerbName(getEntry(competition)!)} – Tabelle und Spielplan`, robots: { index: false } } : {};
 }
 
 export default async function PrintPage({ params }: Props) {
@@ -38,8 +39,8 @@ export default async function PrintPage({ params }: Props) {
         <PrintButton />
       </div>
       <header className="print-head">
-        <h1>{c.fullName}</h1>
-        <p>{c.phase} {c.season} · Tabelle und Spielplan · Stand {stand}</p>
+        <h1>{bewerbName(c)}</h1>
+        <p>{phasePrefix(c)}{c.season} · Tabelle und Spielplan · Stand {stand}</p>
       </header>
       <h2>Tabelle</h2>
       <Standings rows={data.standings} />
@@ -65,7 +66,7 @@ export default async function PrintPage({ params }: Props) {
         ))}
       </table>
       <footer className="print-foot">
-        * Spielbericht noch nicht genehmigt · verl. = verlegt. Quelle: nuLiga ({c.fullName}) · Stand {stand} · Unabhängiger Prototyp, kein Angebot von ÖHB oder nuLiga.
+        * Spielbericht noch nicht genehmigt · verl. = verlegt. Quelle: nuLiga ({c.nuligaName}) · Stand {stand} · Unabhängiger Prototyp, kein Angebot von ÖHB oder nuLiga.
       </footer>
     </div>
   );

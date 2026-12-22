@@ -8,6 +8,7 @@ import { Footer, SubHeader } from "@ui/shell";
 import { ThinData } from "@ui/thin-data";
 import { curatedIds, getDataset, getEntry, isCompetitionId } from "@/data";
 import type { StatKind } from "@/importer/config";
+import { bewerbName } from "@/lib/structure";
 
 /** nuLiga ranks suspensions and cards by the per-game value, so that value leads those lists. */
 const PER_GAME: StatKind[] = ["zeitstrafen", "gelb", "rot"];
@@ -32,7 +33,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition } = await params;
-  return isCompetitionId(competition) ? { title: `${getEntry(competition)!.name} – Ranglisten` } : {};
+  return isCompetitionId(competition) ? { title: `${bewerbName(getEntry(competition)!)} – Ranglisten` } : {};
 }
 
 export default async function StatsPage({ params, searchParams }: Props) {
@@ -74,7 +75,7 @@ export default async function StatsPage({ params, searchParams }: Props) {
             <p className="empty">{all.length ? "Für dieses Team gibt es in dieser Liste keine Einträge." : "Noch keine Einträge."}</p>
           ) : (
             <table className="ranking">
-              <caption className="sr-only">{list.value} {c.name}</caption>
+              <caption className="sr-only">{list.value} {bewerbName(c)}</caption>
               <thead>
                 <tr>
                   <th scope="col" className="rk"><abbr title="Rang">#</abbr></th>

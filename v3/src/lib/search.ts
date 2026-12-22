@@ -1,6 +1,7 @@
 import { areaOf, getEntry, getIndex, getSearchIndex, hasNoMatches, type CompetitionId } from "../data";
 import type { Dataset, IndexEntry } from "../domain/schema";
 import { displayName } from "./format";
+import { bewerbName } from "./structure";
 import { teamSlug } from "./teams";
 
 export type TeamHit = { team: string; competitionId: CompetitionId };
@@ -27,8 +28,8 @@ export function clubAliases(data: Pick<Dataset, "stats">): Map<string, string[]>
   return out;
 }
 
-/** Text a Bewerb is found by: short, long and nuLiga name, category heading and Verband. */
-export const competitionTerms = (e: IndexEntry) => [e.name, e.fullName, e.nuligaName, e.heading, areaOf(e).code, areaOf(e).label].join(" ");
+/** Text a Bewerb is found by: display, short, long and nuLiga name, category heading and Verband. */
+export const competitionTerms = (e: IndexEntry) => [bewerbName(e), e.name, e.fullName, e.nuligaName, e.heading, areaOf(e).code, areaOf(e).label].join(" ");
 
 // ponytail: youth is read from nuLiga's category heading and the ÖMS area (all youth); a per-group category field if this misfires.
 const YOUTH = /jugend|\bu ?\d{1,2}\b|[mw]j?u\d{1,2}|minis|sch(ü|u)ler|schul|laz|future cup|nachwuchs/i;
@@ -67,9 +68,9 @@ export function playerHref(p: PlayerHit) {
 export function suggestions(query: string): Suggestion[] {
   const { competitions, teams, players } = search(query);
   const teamPath = (id: string, team: string) => `/${id}/team/${teamSlug(team)}`;
-  const name = (id: string) => getEntry(id)!.name;
+  const name = (id: string) => bewerbName(getEntry(id)!);
   return [
-    ...competitions.map((e): Suggestion => ({ label: e.name, sub: hasNoMatches(e) ? `${areaOf(e).code} · keine Spiele` : `${areaOf(e).code} · ${e.heading}`, href: `/${e.slug}`, kind: "Bewerb" })),
+    ...competitions.map((e): Suggestion => ({ label: bewerbName(e), sub: hasNoMatches(e) ? `${areaOf(e).code} · keine Spiele` : `${areaOf(e).code} · ${e.heading}`, href: `/${e.slug}`, kind: "Bewerb" })),
     ...teams.map((t): Suggestion => ({ label: t.team, sub: name(t.competitionId), href: teamPath(t.competitionId, t.team), kind: "Team" })),
     ...players.map((p): Suggestion => ({ label: displayName(p.name), sub: `${p.team} · ${name(p.competitionId)}`, href: playerHref(p), kind: "Spieler" }))
   ].slice(0, MAX_SUGGESTIONS);

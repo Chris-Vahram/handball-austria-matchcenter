@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NO_MATCHES } from "@ui/directory";
-import { BewerbName, TopBar } from "@ui/shell";
+import { TopBar } from "@ui/shell";
 import { areaOf, getEntry, hasNoMatches } from "@/data";
 import { displayName, formatStand } from "@/lib/format";
 import { coverage } from "@/lib/overview";
 import { MIN_QUERY, PAGE, playerHref, search } from "@/lib/search";
+import { bewerbName } from "@/lib/structure";
 import { teamSlug } from "@/lib/teams";
 
 export const metadata: Metadata = { title: "Suche", robots: { index: false } };
@@ -40,7 +41,7 @@ export default async function SearchPage({ searchParams }: Props) {
               <ul className="hits">
                 {cut(competitions, "bewerbe").map((e) => (
                   <li key={e.slug}>
-                    <Link href={`/${e.slug}`}><BewerbName e={e} /><small>{areaOf(e).code} · {e.heading}{hasNoMatches(e) && ` · ${NO_MATCHES}`}</small></Link>
+                    <Link href={`/${e.slug}`}>{bewerbName(e)}<small>{areaOf(e).code} · {e.heading}{hasNoMatches(e) && ` · ${NO_MATCHES}`}</small></Link>
                   </li>
                 ))}
               </ul>
@@ -53,7 +54,7 @@ export default async function SearchPage({ searchParams }: Props) {
               <ul className="hits">
                 {cut(teams, "teams").map((t) => (
                   <li key={`${t.competitionId}|${t.team}`}>
-                    <Link href={`/${t.competitionId}/team/${teamSlug(t.team)}`}>{t.team}<small>{getEntry(t.competitionId)!.name} · {areaOf(getEntry(t.competitionId)!).code}</small></Link>
+                    <Link href={`/${t.competitionId}/team/${teamSlug(t.team)}`}>{t.team}<small>{bewerbName(getEntry(t.competitionId)!)} · {areaOf(getEntry(t.competitionId)!).code}</small></Link>
                   </li>
                 ))}
               </ul>
@@ -66,7 +67,7 @@ export default async function SearchPage({ searchParams }: Props) {
               <ul className="hits">
                 {cut(players, "spieler").map((p) => (
                   <li key={`${p.competitionId}|${p.team}|${p.name}`}>
-                    <Link href={playerHref(p)}>{displayName(p.name)}<small>{p.team} · {getEntry(p.competitionId)!.name}</small></Link>
+                    <Link href={playerHref(p)}>{displayName(p.name)}<small>{p.team} · {bewerbName(getEntry(p.competitionId)!)}</small></Link>
                   </li>
                 ))}
               </ul>

@@ -9,6 +9,7 @@ import type { TeamStats } from "@/domain/schema";
 import { displayName } from "@/lib/format";
 import { teamSlug } from "@/lib/teams";
 import { Chevron, RIGHT } from "@ui/chevron";
+import { bewerbName } from "@/lib/structure";
 
 type Props = { params: Promise<{ competition: string }> };
 
@@ -21,7 +22,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { competition } = await params;
-  return isCompetitionId(competition) ? { title: `${getEntry(competition)!.name} – Statistik` } : {};
+  return isCompetitionId(competition) ? { title: `${bewerbName(getEntry(competition)!)} – Statistik` } : {};
 }
 
 const dec = (n: number) => n.toFixed(1).replace(".", ",");
@@ -44,14 +45,14 @@ export default async function StatsOverview({ params }: Props) {
       <Header id={competition} importedAt={data?.source.importedAt ?? null} tab="statistik" />
       <main className="page stats-overview">
         {!g ? (
-          <section className="panel"><p className="empty">Für {c.fullName} gibt es noch keine Statistik.</p></section>
+          <section className="panel"><p className="empty">Für {bewerbName(c)} gibt es noch keine Statistik.</p></section>
         ) : (
           <>
             {scorers.length > 0 && (
               <section className="panel" aria-labelledby="h-top">
                 <h2 className="section-title" id="h-top">Torschützen <small>Top 10</small></h2>
                 <table className="ranking">
-                  <caption className="sr-only">Die zehn besten Torschützen {c.name}</caption>
+                  <caption className="sr-only">Die zehn besten Torschützen {bewerbName(c)}</caption>
                   <thead><tr><th scope="col" className="rk"><abbr title="Rang">#</abbr></th><th scope="col" className="nm">Spieler · Team</th><th scope="col"><abbr title="Spiele">Sp</abbr></th><th scope="col" className="val">Tore</th></tr></thead>
                   <tbody>
                     {scorers.map((r) => (
