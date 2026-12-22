@@ -53,3 +53,14 @@ Venue address, route link and resin rule of a favorite team's next match SHALL r
 #### Scenario: Route from the home
 - **WHEN** the visitor taps the next-match row of a favorite team
 - **THEN** the Spielvorschau opens and shows the venue with address and "Route planen"
+
+### Requirement: Top leagues on first visit
+The home page without favorites SHALL show, under the search, a short row of the main national leagues from the curated list, each linking to that league on its Verband page.
+
+#### Scenario: Jump to HLA Meisterliga
+- **WHEN** a first-time visitor taps "HLA Meisterliga" under the search
+- **THEN** the ÖHB page opens scrolled to the HLA Meisterliga league heading
+
+#### Scenario: With favorites
+- **WHEN** the visitor has favorites
+- **THEN** the favorites home is shown without the top-league row
