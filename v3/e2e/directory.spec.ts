@@ -25,6 +25,17 @@ test.describe("Bewerbe at national scale (expand-v3-austria)", () => {
     }
   });
 
+  test("ÖHB page: league heading with the sponsor small, region, phase row, unique ids", async ({ page }) => {
+    await page.goto("/bewerbe/oehb");
+    const league = page.locator("section[aria-labelledby=hla-challenge]");
+    await expect(league.locator("h2")).toHaveText("HLA Challenge MEHRLEBEN … powered by Finanzfuchsgruppe");
+    await expect(league.locator("h2 small")).toHaveText("MEHRLEBEN … powered by Finanzfuchsgruppe");
+    await expect(league.locator("h3")).toHaveText("West");
+    await expect(league.locator("#hla-challenge-west strong")).toHaveText("Hauptrunde");
+    const ids = await page.locator("[id]").evaluateAll((all) => all.map((x) => x.id));
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
   test("Verband page fits 390 px without horizontal scroll", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     for (const path of ["/bewerbe", "/bewerbe/oehb", "/bewerbe/ooehv"]) {

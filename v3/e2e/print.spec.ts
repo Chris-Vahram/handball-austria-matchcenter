@@ -5,11 +5,12 @@ test("Tabelle & Spielplan print view contains the full season", async ({ page, b
   await page.goto("/hla-challenge-west");
   await page.getByRole("link", { name: "Tabelle & Spielplan als PDF" }).click();
   await expect(page).toHaveURL(/\/hla-challenge-west\/druck$/);
+  await expect(page.locator("h1")).toHaveText("HLA Challenge West · Hauptrunde");
   await expect(page.locator("table.standings tbody tr")).toHaveCount(8);
   await expect(page.locator(".print-schedule tbody tr")).toHaveCount(56);
   const text = await page.locator(".print").innerText();
   expect(text).not.toMatch(/BÖSC|SZÜC|BUBA|PILL\./);
-  expect(text).toContain("Quelle: nuLiga");
+  expect(text).toContain("Quelle: nuLiga (MEHRLEBEN HLA CHALLENGE West Hauptrunde powered by Finanzfuchsgruppe)");
   await page.emulateMedia({ media: "print" });
   const pdf = await page.pdf({ format: "A4" });
   expect(pdf.byteLength).toBeGreaterThan(10_000);

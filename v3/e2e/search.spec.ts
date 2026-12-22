@@ -57,6 +57,13 @@ test.describe("Suche", () => {
     await expect(page.locator(".hits")).toContainText("SK Konstant Traun / Edelweiss");
   });
 
+  test("finds a Bewerb by its sponsor names, listed with its short name", async ({ page }) => {
+    for (const q of ["MEHRLEBEN HLA CHALLENGE", "powered by Finanzfuchsgruppe"]) {
+      await page.goto(`/suche?q=${encodeURIComponent(q)}`);
+      await expect(page.locator(".hits a[href='/hla-challenge-west']")).toContainText("HLA Challenge West · Hauptrunde");
+    }
+  });
+
   test("states when nothing is found", async ({ page }) => {
     await page.goto("/suche?q=xyzq");
     await expect(page.getByText("Nichts gefunden für „xyzq“.")).toBeVisible();
