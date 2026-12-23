@@ -9,6 +9,7 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95819&championship=KHV+26%2F27&group=218660",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95824&championship=KHV+26%2F27&group=218660",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95827&championship=KHV+26%2F27&group=218660",
+      "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingReport?meeting=95828&championship=KHV+26%2F27&group=218660",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerGoals&championship=KHV+26%2F27&group=218660",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSevenMeterGoals&championship=KHV+26%2F27&group=218660",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerSuspensions&championship=KHV+26%2F27&group=218660",
@@ -16,31 +17,31 @@
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=playerRedCards&championship=KHV+26%2F27&group=218660",
       "https://oehb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBAT.woa/wa/groupMeetingStatistics?displayType=groupAndTeams&championship=KHV+26%2F27&group=218660"
     ],
-    "importedAt": "2026-12-15T21:44:26.813Z"
+    "importedAt": "2026-12-23T08:50:57.292Z"
   },
   "standings": [
     {
       "rank": 1,
       "team": "SC Ferlach",
-      "played": 1,
-      "won": 1,
+      "played": 2,
+      "won": 2,
       "drawn": 0,
       "lost": 0,
-      "goalsFor": 36,
-      "goalsAgainst": 21,
-      "goalDiff": 15,
-      "points": 2
+      "goalsFor": 71,
+      "goalsAgainst": 47,
+      "goalDiff": 24,
+      "points": 4
     },
     {
       "rank": 2,
       "team": "SCA St. Veit",
-      "played": 1,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 21,
-      "goalsAgainst": 36,
-      "goalDiff": -15,
+      "lost": 2,
+      "goalsFor": 47,
+      "goalsAgainst": 71,
+      "goalDiff": -24,
       "points": 0
     }
   ],
@@ -192,11 +193,17 @@
       "venueId": "19066",
       "home": "SCA St. Veit",
       "away": "SC Ferlach",
-      "status": "scheduled",
-      "score": null,
-      "halftime": null,
-      "reportId": null,
-      "reportApproved": null,
+      "status": "played",
+      "score": {
+        "home": 26,
+        "away": 35
+      },
+      "halftime": {
+        "home": 18,
+        "away": 18
+      },
+      "reportId": "95828",
+      "reportApproved": false,
       "note": null,
       "stage": null
     },
@@ -446,43 +453,73 @@
         "name": "ARTUNJAK, David",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
-        "value": 8,
-        "games": 1,
+        "value": 26,
+        "games": 2,
         "attempts": null,
-        "perGame": 8
+        "perGame": 13
       },
       {
         "rank": 2,
         "name": "VERDERBER, Lorenz",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
-        "value": 8,
-        "games": 1,
+        "value": 20,
+        "games": 2,
         "attempts": null,
-        "perGame": 8
+        "perGame": 10
       },
       {
         "rank": 3,
-        "name": "ULLREICH, Benito",
-        "club": "SC Ferlach",
-        "team": "SC Ferlach",
-        "value": 7,
-        "games": 1,
-        "attempts": null,
-        "perGame": 7
-      },
-      {
-        "rank": 4,
         "name": "HÖLZL, Simon",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
-        "value": 6,
-        "games": 1,
+        "value": 15,
+        "games": 2,
         "attempts": null,
-        "perGame": 6
+        "perGame": 7.5
+      },
+      {
+        "rank": 4,
+        "name": "KOPEINIG, Simon",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 9,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4.5
       },
       {
         "rank": 5,
+        "name": "ULLREICH, Benito",
+        "club": "SC Ferlach",
+        "team": "SC Ferlach",
+        "value": 9,
+        "games": 2,
+        "attempts": null,
+        "perGame": 4.5
+      },
+      {
+        "rank": 6,
+        "name": "LANGGNER, Luka",
+        "club": "SC Ferlach",
+        "team": "SC Ferlach",
+        "value": 7,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3.5
+      },
+      {
+        "rank": 7,
+        "name": "SCHWINGER, Luca",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 6,
+        "games": 2,
+        "attempts": null,
+        "perGame": 3
+      },
+      {
+        "rank": 8,
         "name": "AHM, Lorenz",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -492,7 +529,7 @@
         "perGame": 4
       },
       {
-        "rank": 6,
+        "rank": 9,
         "name": "RABL, Simon",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -502,17 +539,7 @@
         "perGame": 4
       },
       {
-        "rank": 7,
-        "name": "SCHWINGER, Luca",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 4,
-        "games": 1,
-        "attempts": null,
-        "perGame": 4
-      },
-      {
-        "rank": 8,
+        "rank": 10,
         "name": "Fister, Ben",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -522,17 +549,17 @@
         "perGame": 3
       },
       {
-        "rank": 9,
-        "name": "KOPEINIG, Simon",
+        "rank": 11,
+        "name": "GAUGG, Elias",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
         "value": 3,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 3
+        "perGame": 1.5
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "ANGERSCHMID, Luis",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -542,37 +569,37 @@
         "perGame": 2
       },
       {
-        "rank": 11,
+        "rank": 13,
         "name": "Klemenc, Nico Raphael",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
         "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 12,
-        "name": "LANGGNER, Luka",
-        "club": "SC Ferlach",
-        "team": "SC Ferlach",
-        "value": 2,
-        "games": 1,
-        "attempts": null,
-        "perGame": 2
-      },
-      {
-        "rank": 13,
-        "name": "GAUGG, Elias",
-        "club": "SCA St.Veit",
-        "team": "SCA St. Veit",
-        "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
         "perGame": 1
       },
       {
         "rank": 14,
+        "name": "KOGLER, Valentin",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 15,
+        "name": "WACZAUNEK, Leo",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 2,
+        "games": 2,
+        "attempts": null,
+        "perGame": 1
+      },
+      {
+        "rank": 16,
         "name": "KRAGGER, Stefan",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -582,7 +609,7 @@
         "perGame": 1
       },
       {
-        "rank": 15,
+        "rank": 17,
         "name": "Pirolt, Tobias",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
@@ -592,7 +619,7 @@
         "perGame": 1
       },
       {
-        "rank": 16,
+        "rank": 18,
         "name": "STULLER, Louis",
         "club": "SC Ferlach",
         "team": "SC Ferlach",
@@ -600,6 +627,16 @@
         "games": 1,
         "attempts": null,
         "perGame": 1
+      },
+      {
+        "rank": 19,
+        "name": "Reitinger, Felix",
+        "club": "SC Ferlach",
+        "team": "SC Ferlach",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
       }
     ],
     "7m": [
@@ -608,10 +645,10 @@
         "name": "VERDERBER, Lorenz",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
-        "value": 2,
+        "value": 5,
         "games": null,
-        "attempts": 2,
-        "perGame": 2
+        "attempts": 6,
+        "perGame": 2.5
       },
       {
         "rank": 2,
@@ -631,7 +668,7 @@
         "value": 1,
         "games": null,
         "attempts": 1,
-        "perGame": 1
+        "perGame": 0.5
       },
       {
         "rank": 4,
@@ -642,6 +679,16 @@
         "games": null,
         "attempts": 2,
         "perGame": 1
+      },
+      {
+        "rank": 5,
+        "name": "SCHWINGER, Luca",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 1,
+        "games": null,
+        "attempts": 2,
+        "perGame": 0.5
       }
     ],
     "zeitstrafen": [
@@ -667,32 +714,73 @@
       },
       {
         "rank": 3,
+        "name": "HÖLZL, Simon",
+        "club": "SC Ferlach",
+        "team": "SC Ferlach",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 4,
+        "name": "ULLREICH, Benito",
+        "club": "SC Ferlach",
+        "team": "SC Ferlach",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 5,
         "name": "WACZAUNEK, Leo",
         "club": "SCA St.Veit",
         "team": "SCA St. Veit",
         "value": 1,
-        "games": 1,
+        "games": 2,
         "attempts": null,
-        "perGame": 1
+        "perGame": 0.5
       }
     ],
-    "gelb": [],
+    "gelb": [
+      {
+        "rank": 1,
+        "name": "HÖLZL, Simon",
+        "club": "SC Ferlach",
+        "team": "SC Ferlach",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      },
+      {
+        "rank": 2,
+        "name": "WACZAUNEK, Leo",
+        "club": "SCA St.Veit",
+        "team": "SCA St. Veit",
+        "value": 1,
+        "games": 2,
+        "attempts": null,
+        "perGame": 0.5
+      }
+    ],
     "rot": []
   },
   "groupStats": {
     "group": {
       "name": "Gruppenstatistik",
-      "games": 1,
+      "games": 2,
       "scheduled": 19,
-      "goals": 57,
-      "sevenMAttempts": 9,
-      "sevenMGoals": 5,
-      "twoMin": 3,
-      "yellow": 0,
+      "goals": 118,
+      "sevenMAttempts": 15,
+      "sevenMGoals": 9,
+      "twoMin": 5,
+      "yellow": 2,
       "red": 0,
       "spectators": null,
       "homeWins": 1,
-      "awayWins": 0,
+      "awayWins": 1,
       "draws": 0
     },
     "teams": [
@@ -713,28 +801,28 @@
       },
       {
         "name": "SC Ferlach",
-        "games": 1,
+        "games": 2,
         "scheduled": 11,
-        "goals": 36,
+        "goals": 71,
         "sevenMAttempts": 3,
         "sevenMGoals": 2,
-        "twoMin": 2,
-        "yellow": 0,
+        "twoMin": 4,
+        "yellow": 1,
         "red": 0,
         "spectators": null,
         "homeWins": 1,
-        "awayWins": 0,
+        "awayWins": 1,
         "draws": 0
       },
       {
         "name": "SCA St. Veit",
-        "games": 1,
+        "games": 2,
         "scheduled": 10,
-        "goals": 21,
-        "sevenMAttempts": 6,
-        "sevenMGoals": 3,
+        "goals": 47,
+        "sevenMAttempts": 12,
+        "sevenMGoals": 7,
         "twoMin": 1,
-        "yellow": 0,
+        "yellow": 1,
         "red": 0,
         "spectators": null,
         "homeWins": 0,
